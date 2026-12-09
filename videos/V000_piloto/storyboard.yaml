@@ -1,0 +1,43 @@
+video: V000
+titulo: "La pendiente que puede apagar una ciudad"
+estado: guion_borrador_para_revision
+curso: "Unidad 1 — Matemáticas Aplicadas"
+nivel: B
+fps: 30
+resolucion: [1920, 1080]
+duracion_estimada_min: [6, 6.5]
+estilo: "Narración con hook; animación vectorial narrativa y explicativa; cortinilla sonora original; gráficas como apoyo"
+escenas:
+  - id: 01_hook_red
+    tiempo: "00:00–00:31"
+    objetivo: Abrir con el evento eléctrico y suscitar la pregunta sobre decisiones basadas en la rapidez de cambio.
+    elementos: [mapa_de_red, relampago, turbinas, central, medidor_analogico, rele, isla_de_generacion]
+    nota: "Reconstrucción visual esquemática, no cronología al segundo."
+  - id: 02_identidad_y_concepto
+    tiempo: "00:32–01:27"
+    objetivo: Identificar curso/unidad y explicar secante, tangente, derivada y muestreo.
+    elementos: [cortinilla_sonora_original, cinta_de_senal, muestras_luminosas, secantes, tangente, rele]
+  - id: 03_montaje_aplicaciones
+    tiempo: "01:28–02:03"
+    objetivo: Mostrar la misma idea en seis áreas.
+    elementos: [medidor_de_energia, condensador, dron, esfera_mecanica, reactor_quimico, relieve_de_perdida]
+  - id: 04_caso_red_britanica
+    tiempo: "02:04–03:42"
+    objetivo: Conectar estimación de RoCoF con protecciones y decisiones de operación.
+    elementos: [red, caida_de_generacion, muestras_de_frecuencia, secante_discreta, LFDD, fasor_vector_shift]
+    cifras: ["~350 MW generación distribuida por RoCoF (estimación del informe)", "931 MW de demanda desconectada por LFDD", "umbral LFDD 48.8 Hz"]
+    nota: "Separar RoCoF de vector shift; no atribuir un segundo exacto."
+  - id: 05_casos_covid
+    tiempo: "03:43–04:24"
+    objetivo: Relacionar pendiente de casos acumulados con incidencia y secante semanal.
+    elementos: [cinta_de_casos, pila_acumulada, ventana_movil_7_dias, indicador_de_tendencia]
+    nota: "Datos sintéticos rotulados en pantalla durante toda la escena."
+  - id: 06_compromiso_error
+    tiempo: "04:25–05:18"
+    objetivo: Visualizar el conflicto entre error de aproximación y amplificación del ruido.
+    elementos: [tecnico_ajustando_perilla, senal_ideal, ruido, dos_canales_de_error, valle, particula]
+    nota: "Óptimo cercano a 0.02 s solo en esta simulación sintética parametrizada."
+  - id: 07_cierre_laboratorio
+    tiempo: "05:19–05:51"
+    objetivo: Sintetizar tres ideas y dirigir al laboratorio.
+    elementos: [red_de_seis_aplicaciones, cursor_de_intervalo, secantes, consigna_de_laboratorio]

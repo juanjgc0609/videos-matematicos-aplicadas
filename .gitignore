@@ -1,0 +1,30 @@
+# Python / uv
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Manim renders and cache
+media/
+models/
+*.mp4
+*.mov
+*.webm
+*.wav
+*.mp3
+*.aac
+
+# Local/editor state
+.env
+.vscode/
+.cursor/
+
+# DaVinci Resolve cache/proxies (keep project files separately)
+CacheClip/
+ProxyMedia/
+OptimizedMedia/
+
+# OS files
+Thumbs.db
+.DS_Store
