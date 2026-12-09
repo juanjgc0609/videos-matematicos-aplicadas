@@ -41,13 +41,18 @@ Actualizado: 2026-12-09
 - La escena 4 anima seis microescenarios enlazados: red eléctrica, condensador, control de dron, mecánica, reactor químico y relieve de pérdida de un modelo.
 - Se actualizó la narración maestra y el SRT para incorporar la entrada de dos segundos en la escena de identidad. El audio maestro dura ahora aproximadamente 5 min 53 s.
 - Git está inicializado localmente en `master`, sin remoto configurado. Primer commit local: `55a7885` (`Start V000 pilot with Alex narration`). Los WAV, videos renderizados y pesos del modelo se excluyen del repositorio.
-- Próximo hito de repositorio remoto: cuando estén listas todas las escenas y exista un primer corte integrado de baja resolución con voz y subtítulos para revisión. En ese momento avisaré antes de configurar el remoto y subirlo; aún no hay archivos subidos a GitHub ni a otro servicio.
+- El guion completo quedó convertido en ocho escenas Manim narradas: hook, cortinilla e identidad, secante a decisión, seis aplicaciones, protección de la red británica, casos y promedio semanal, compromiso de error y cierre con el Laboratorio 1.
+- Se ensambló el primer corte integrado de revisión: `media/preview/V000_primer_corte_revision.mp4`, 854×480 a 15 fps, 5:53.83, H.264/AAC estéreo 48 kHz y subtítulos seleccionables. El audio de revisión se normalizó aproximadamente a −16 LUFS y −1.5 dBTP; esto no es aún mezcla ni máster final.
+- Subtítulos de revisión: `media/preview/V000_preview.srt`. Informe de ensamblaje: `media/preview/reporte_preview.json`. Los archivos grandes de medios siguen fuera de Git.
+- Se creó en DaVinci Resolve 21 el proyecto `V000 - La pendiente que puede apagar una ciudad`, con la línea de tiempo `V000_Corte_Revision` que contiene el corte integrado. Resolve lo guarda en su biblioteca local de proyectos; todavía no se exportó un `.drp` portátil.
+- Hito para repositorio remoto alcanzado el 2026-12-09: ya existen las ocho escenas y el corte integrado de revisión. El código y la documentación se pueden subir después de elegir proveedor y destino; todavía no hay remoto configurado ni archivos subidos. Avisaré antes de conectar la cuenta y hacer el primer push.
 
 ## Pendiente de producción
 
-- Desarrollar y sincronizar las escenas 5–8, revisar pronunciación y narración completa.
-- Montar el primer corte integrado de baja resolución con todas las escenas, audio y subtítulos y revisarlo antes de subir el código fuente a un remoto.
-- Ajustar mezcla de voz en Fairlight; normalizar a un nivel integrado adecuado y limitar picos antes de exportar.
+- Revisar el corte integrado escena por escena: legibilidad, sincronía, transiciones, pronunciación de nombres y subtítulos.
+- Ajustar mezcla de voz en Fairlight; la normalización del preview sirve solo para revisión y no sustituye una mezcla final.
+- Cuando se elija el remoto, preparar y revisar `.gitignore`, subir el código fuente y documentación, y guardar los medios pesados en almacenamiento adecuado; no incluir WAV ni pesos de Kokoro en Git.
+- Exportar una copia portátil `.drp` del proyecto de Resolve y enlazar los medios si se necesita abrir la edición en otro equipo.
 - Renderizar el máster a 1080p30 y terminar la exportación en Resolve.
 
 ## Nota de terminal
