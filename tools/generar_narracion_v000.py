@@ -21,6 +21,7 @@ LANG = "es"
 SPEED = 0.95
 PARAGRAPH_GAP = 0.30
 SCENE_GAP = 0.75
+SCENE_PRE_ROLLS = {2: 2.0}  # cortinilla original antes de la presentación del curso
 
 
 def extract_narration(script: str) -> list[tuple[int, str, list[str]]]:
@@ -68,6 +69,11 @@ def main() -> None:
 
     try:
         for scene_number, title, paragraphs in scenes:
+            pre_roll = SCENE_PRE_ROLLS.get(scene_number, 0.0)
+            if pre_roll:
+                silence = np.zeros(round(pre_roll * (sample_rate or 24_000)), dtype=np.float32)
+                master_parts.append(silence)
+                cursor += pre_roll
             scene_parts: list[np.ndarray] = []
             paragraph_timings: list[dict[str, object]] = []
             for paragraph_number, paragraph in enumerate(paragraphs, start=1):

@@ -33,7 +33,22 @@ Actualizado: 2026-12-09
 - El usuario eligió `em_alex`; se creó un generador de narración por párrafos que prepara WAV por escena, pista maestra, tiempos reales y subtítulos SRT.
 - Narración completa generada localmente con Alex, 5 min 50 s; WAV por escena/párrafo, WAV maestro, `timing.json` y SRT: `media/audio/V000_Alex/` (ignorado por Git).
 - Hook de Manim renderizado con narración sincronizada: 854×480, 30 fps, 31.0 s, H.264 + AAC estéreo 48 kHz: `media/videos/escena_01/480p30/HookRedBritanica.mp4`. Es una previsualización, no el corte final.
-- Pendiente: revisión visual final del hook, elegir voz, desarrollar escenas restantes, sincronizar audio y subtítulos, renderizar fuente a 1080p30 y terminar montaje en Resolve.
+- El usuario eligió la voz Alex y confirmó que el audio del portátil volvió a la normalidad tras reiniciarlo.
+- Se generó una cortinilla sonora original de dos segundos y se sincronizó la identificación del curso después del hook.
+- Escena 2, identidad del curso: preview 854×480, 15 fps, 13.07 s, con cortinilla y voz sincronizada: `media/videos/escena_02/480p15/IdentidadCurso.mp4`.
+- Escena 3, secante a decisión: preview 854×480, 15 fps, 43.73 s; video y voz quedan sincronizados: `media/videos/escena_03/480p15/SecanteAlaDecision.mp4`.
+- Escena 4, seis aplicaciones: preview 854×480, 15 fps, 35.73 s; video y voz quedan sincronizados: `media/videos/escena_04/480p15/SeisAplicaciones.mp4`.
+- La escena 4 anima seis microescenarios enlazados: red eléctrica, condensador, control de dron, mecánica, reactor químico y relieve de pérdida de un modelo.
+- Se actualizó la narración maestra y el SRT para incorporar la entrada de dos segundos en la escena de identidad. El audio maestro dura ahora aproximadamente 5 min 53 s.
+- Git está inicializado localmente en `master`, sin remoto configurado. Primer commit local: `55a7885` (`Start V000 pilot with Alex narration`). Los WAV, videos renderizados y pesos del modelo se excluyen del repositorio.
+- Próximo hito de repositorio remoto: cuando estén listas todas las escenas y exista un primer corte integrado de baja resolución con voz y subtítulos para revisión. En ese momento avisaré antes de configurar el remoto y subirlo; aún no hay archivos subidos a GitHub ni a otro servicio.
+
+## Pendiente de producción
+
+- Desarrollar y sincronizar las escenas 5–8, revisar pronunciación y narración completa.
+- Montar el primer corte integrado de baja resolución con todas las escenas, audio y subtítulos y revisarlo antes de subir el código fuente a un remoto.
+- Ajustar mezcla de voz en Fairlight; normalizar a un nivel integrado adecuado y limitar picos antes de exportar.
+- Renderizar el máster a 1080p30 y terminar la exportación en Resolve.
 
 ## Nota de terminal
 
