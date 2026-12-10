@@ -17,11 +17,15 @@ Actualizado: 2026-12-09
 - Render de `PrimeraIdea` completado a calidad baja (480p15): `media/videos/escena_01/480p15/PrimeraIdea.mp4`.
 - Prueba en Resolve completada: importó video y audio y exportó `PruebaResolve.mp4` en Descargas. El archivo es H.264, 1920×1080, 24 fps, 4.01 s, con audio AAC a 48 kHz estéreo.
 
-## Pendiente
+## Estado de V000
 
-- Para el video final, renderizar Manim en calidad 1080p30; el hook actual es una vista previa 480p30.
+- El usuario aprobó la voz Andrés y el corte integrado de revisión, sin subtítulos ni personaje en pantalla.
+- Máster final renderizado y verificado: `media/masters/V000_final_1080p30.mp4`, H.264, 1920×1080, 30 fps constantes, AAC estéreo a 48 kHz, 6:03.30, sin subtítulos ni pista de subtítulos.
+- El máster se normalizó a aproximadamente −16 LUFS integrados; la medición da un pico verdadero de −2.63 dBTP.
+- Las duraciones de video y audio difieren en 0.10 s; los cambios de escena y la narración por párrafos usan el mismo mapa temporal de Andrés. Se inspeccionaron las escenas del relé, los 931 MW, la gráfica semanal y el cierre en el máster.
+- El paquete de medios fuente `V000_audio_fuente_Andres.zip` contiene los 36 MP3 originales, los WAV sincronizados y `timing.json`.
+- Se está preparando el primer push al repositorio privado de GitHub; los renders y el ZIP de medios se adjuntarán a la publicación para mantenerlos fuera del historial Git.
 - Inkscape, Blender, Motion Canvas y `manim-voiceover`: no instalados; esperar a que una escena concreta los justifique.
-- Revisar pronunciación, ritmo y niveles de la narración completa de Alex antes de aceptar el audio maestro.
 
 ## Producción del primer video — 2026-12-09
 
@@ -31,7 +35,7 @@ Actualizado: 2026-12-09
 - Se corrigió la distinción conceptual: 6° se refiere históricamente a protección vector shift, mientras 20° se cita en el contexto de ride-through de IEEE 1547-2018; no son ajustes de RoCoF equivalentes.
 - Kokoro local instalado como extra opcional reproducible (`kokoro-onnx` y `soundfile`); se generaron audiciones de dos voces españolas sin transmitir el guion a un servicio externo.
 - El usuario eligió `em_alex`; se creó un generador de narración por párrafos que prepara WAV por escena, pista maestra, tiempos reales y subtítulos SRT.
-- Narración completa generada localmente con Alex, 5 min 50 s; WAV por escena/párrafo, WAV maestro, `timing.json` y SRT: `media/audio/V000_Alex/` (ignorado por Git).
+- Narración completa generada localmente con Alex; WAV por escena/párrafo, WAV maestro y `timing.json`: `media/audio/V000_Alex/` (ignorado por Git). La versión de video se entrega sin subtítulos.
 - Hook de Manim renderizado con narración sincronizada: 854×480, 30 fps, 31.0 s, H.264 + AAC estéreo 48 kHz: `media/videos/escena_01/480p30/HookRedBritanica.mp4`. Es una previsualización, no el corte final.
 - El usuario eligió la voz Alex y confirmó que el audio del portátil volvió a la normalidad tras reiniciarlo.
 - Se generó una cortinilla sonora original de dos segundos y se sincronizó la identificación del curso después del hook.
@@ -42,18 +46,23 @@ Actualizado: 2026-12-09
 - Se actualizó la narración maestra y el SRT para incorporar la entrada de dos segundos en la escena de identidad. El audio maestro dura ahora aproximadamente 5 min 53 s.
 - Git está inicializado localmente en `master`, sin remoto configurado. Primer commit local: `55a7885` (`Start V000 pilot with Alex narration`). Los WAV, videos renderizados y pesos del modelo se excluyen del repositorio.
 - El guion completo quedó convertido en ocho escenas Manim narradas: hook, cortinilla e identidad, secante a decisión, seis aplicaciones, protección de la red británica, casos y promedio semanal, compromiso de error y cierre con el Laboratorio 1.
-- Se ensambló el primer corte integrado de revisión: `media/preview/V000_primer_corte_revision.mp4`, 854×480 a 15 fps, 5:53.83, H.264/AAC estéreo 48 kHz y subtítulos seleccionables. El audio de revisión se normalizó aproximadamente a −16 LUFS y −1.5 dBTP; esto no es aún mezcla ni máster final.
-- Subtítulos de revisión: `media/preview/V000_preview.srt`. Informe de ensamblaje: `media/preview/reporte_preview.json`. Los archivos grandes de medios siguen fuera de Git.
+- Se ensambló una nueva versión de revisión después de la retroalimentación: `media/preview/V000_primer_corte_revision.mp4`, 854×480 a 15 fps, 6:03.34, H.264/AAC estéreo 48 kHz, sin subtítulos ni pista de subtítulos. El audio se normalizó aproximadamente a −16 LUFS y −1.5 dBTP; todavía es una mezcla de revisión, no el máster final.
+- Se revisaron fotogramas en 00:58, 01:02, 01:37, 02:03, 02:07, 03:25, 03:34, 03:49, 05:40 y 05:44. Se ajustaron posiciones y rastros para que la secante larga se distinga, las líneas convergentes queden limitadas a su explicación, los títulos no se encimen y las comparaciones de RoCoF/vector shift no arrastren gráficos de otra escena.
+- Las escenas 4, 5 y 8 se volvieron a renderizar tras la inspección; las ocho escenas del nuevo corte corresponden a la voz Alex y sus tiempos por frase. Los medios grandes siguen fuera de Git.
+- En una revisión posterior, se quitó el conector rojo que cruzaba del relé a los generadores; tres marcas × identifican ahora las fuentes que se desconectan. En la gráfica de notificaciones, los datos sintéticos muestran ambos domingos bajos y el repunte del lunes; la altura de cada barra se calcula con la escala exacta del eje para que todas toquen la base.
+- Tras revisar la referencia visual de Codist, se volvió a pulir la escena 4: posición, velocidad y aceleración se trazan a la vez que se mueve la bola; la concentración del reactor se dibuja conforme avanza la reacción; las transiciones despejan el título anterior antes de introducir el nuevo. Se renderizó y se incorporó al corte de revisión actualizado.
+- Se generó en Fish Audio una prueba de 410 caracteres con la voz Andrés y Drama 3, usando dirección de actuación en español y énfasis explícito; la herramienta produjo dos tomas de 16 s y 15 s. El usuario aprobó la voz y pidió revisar su sincronía con las animaciones.
+- La narración actual de Alex suma aproximadamente 911 palabras en 344.3 s hablados (159 ppm). La prueba de Andrés tiene 37 palabras en 15–16 s (139–148 ppm), entre 7 % y 12 % más lenta; sus duraciones reales por frase harán falta para recalibrar el video completo.
 - Se creó en DaVinci Resolve 21 el proyecto `V000 - La pendiente que puede apagar una ciudad`, con la línea de tiempo `V000_Corte_Revision` que contiene el corte integrado. Resolve lo guarda en su biblioteca local de proyectos; todavía no se exportó un `.drp` portátil.
 - Hito para repositorio remoto alcanzado el 2026-12-09: ya existen las ocho escenas y el corte integrado de revisión. El código y la documentación se pueden subir después de elegir proveedor y destino; todavía no hay remoto configurado ni archivos subidos. Avisaré antes de conectar la cuenta y hacer el primer push.
 
 ## Pendiente de producción
 
-- Revisar el corte integrado escena por escena: legibilidad, sincronía, transiciones, pronunciación de nombres y subtítulos.
+- Revisar el nuevo corte completo: legibilidad, sincronía, transiciones y pronunciación de nombres. La versión entregada va sin subtítulos y sin personaje en pantalla.
 - Ajustar mezcla de voz en Fairlight; la normalización del preview sirve solo para revisión y no sustituye una mezcla final.
 - Cuando se elija el remoto, preparar y revisar `.gitignore`, subir el código fuente y documentación, y guardar los medios pesados en almacenamiento adecuado; no incluir WAV ni pesos de Kokoro en Git.
 - Exportar una copia portátil `.drp` del proyecto de Resolve y enlazar los medios si se necesita abrir la edición en otro equipo.
-- Renderizar el máster a 1080p30 y terminar la exportación en Resolve.
+- Crear el repositorio privado de GitHub, subir el código/documentación y adjuntar el video maestro y el paquete de audio.
 
 ## Nota de terminal
 

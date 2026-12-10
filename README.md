@@ -25,13 +25,24 @@ Para abrir el proyecto en Cursor:
 cursor .
 ```
 
-## Render de prueba
+## Render de revisión
 
 ```powershell
-uv run manim -pql videos/V000_piloto/escenas/escena_01.py PrimeraIdea
+uv run manim -ql --fps 15 videos/V000_piloto/escenas/escena_01.py HookRedBritanica
 ```
 
-Los renders y las cachés quedan fuera de Git. El código, fichas, guiones, storyboards y configuraciones sí se versionan.
+## Render maestro de V000
+
+Renderiza cada escena a 1080p30 y luego ensambla el máster sin subtítulos:
+
+```powershell
+uv run manim -qh --fps 30 videos/V000_piloto/escenas/escena_01.py HookRedBritanica
+uv run python tools/ensamblar_master_v000.py
+```
+
+Repite el primer comando para las demás clases listadas en `tools/ensamblar_master_v000.py`. El máster queda en `media/masters/V000_final_1080p30.mp4`.
+
+Los renders, medios generados y cachés quedan fuera de Git; el código, las fichas, los guiones, el storyboard y las configuraciones sí se versionan. Los medios finales se distribuyen como adjuntos de una publicación privada del repositorio.
 
 ## Estructura
 

@@ -10,7 +10,7 @@ class CompromisoDeError(Scene):
     def construct(self):
         self.camera.background_color = "#08111F"
         root = Path(__file__).resolve().parents[3]
-        self.add_sound(str(root / "media" / "audio" / "V000_Alex" / "escena_07.wav"))
+        self.add_sound(str(root / "media" / "audio" / "V000_Andres" / "escena_07.wav"))
         cyan, amber, red = "#54D6E8", "#FFC857", "#FF5A68"
         muted, white = "#8EA3B7", "#EAF2F8"
 

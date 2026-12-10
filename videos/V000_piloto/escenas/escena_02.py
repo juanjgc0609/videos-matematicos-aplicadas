@@ -10,7 +10,7 @@ class IdentidadCurso(Scene):
     def construct(self):
         self.camera.background_color = "#08111F"
         root = Path(__file__).resolve().parents[3]
-        audio_dir = root / "media" / "audio" / "V000_Alex"
+        audio_dir = root / "media" / "audio" / "V000_Andres"
         self.add_sound(str(audio_dir / "cortinilla_original.wav"))
         self.add_sound(str(audio_dir / "escena_02.wav"), time_offset=2.0)
 

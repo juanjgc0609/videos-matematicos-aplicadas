@@ -1,4 +1,4 @@
-"""Integra las ocho escenas de V000 en un corte de revisión con subtítulos."""
+"""Integra las ocho escenas de V000 en un corte de revisión sin subtítulos."""
 
 from __future__ import annotations
 
@@ -11,13 +11,13 @@ ROOT = Path(__file__).resolve().parents[1]
 VIDEO_ROOT = ROOT / "media" / "videos"
 OUT_DIR = ROOT / "media" / "preview"
 STAGING = OUT_DIR / "staging"
-TIMING = ROOT / "media" / "audio" / "V000_Alex" / "timing.json"
+TIMING = ROOT / "media" / "audio" / "V000_Andres" / "timing.json"
 GAP = 0.75
 FPS = 15
 WIDTH, HEIGHT = 854, 480
 
 SCENES = [
-    (1, "escena_01/480p30/HookRedBritanica.mp4"),
+    (1, "escena_01/480p15/HookRedBritanica.mp4"),
     (2, "escena_02/480p15/IdentidadCurso.mp4"),
     (3, "escena_03/480p15/SecanteAlaDecision.mp4"),
     (4, "escena_04/480p15/SeisAplicaciones.mp4"),
@@ -39,17 +39,19 @@ def probe(path: Path) -> dict:
     return json.loads(raw)
 
 
-def duration_of_audio(path: Path) -> float:
+def stream_duration(path: Path, stream_type: str) -> float:
     data = probe(path)
-    audio = next(stream for stream in data["streams"] if stream["codec_type"] == "audio")
-    return float(audio["duration"])
+    stream = next(stream for stream in data["streams"] if stream["codec_type"] == stream_type)
+    return float(stream["duration"])
 
 
-def normalize_scene(source: Path, output: Path, duration: float) -> None:
+def normalize_scene(source: Path, output: Path, duration: float, source_video_duration: float) -> float:
+    visual_tempo = duration / source_video_duration
     video_filter = (
         f"fps={FPS},scale={WIDTH}:{HEIGHT}:force_original_aspect_ratio=decrease,"
         f"pad={WIDTH}:{HEIGHT}:(ow-iw)/2:(oh-ih)/2:color=black,"
-        f"tpad=stop_mode=clone:stop_duration=4,trim=duration={duration:.6f},setpts=PTS-STARTPTS"
+        f"setpts=PTS*{visual_tempo:.8f},tpad=stop_mode=clone:stop_duration=4,"
+        f"trim=duration={duration:.6f},setpts=PTS-STARTPTS"
     )
     audio_filter = (
         f"aresample=48000,apad=pad_dur={duration:.6f},"
@@ -63,6 +65,7 @@ def normalize_scene(source: Path, output: Path, duration: float) -> None:
         "-c:a", "aac", "-b:a", "128k", "-ar", "48000", "-ac", "2",
         "-movflags", "+faststart", str(output),
     ])
+    return visual_tempo
 
 
 def make_gap(output: Path) -> None:
@@ -76,30 +79,6 @@ def make_gap(output: Path) -> None:
     ])
 
 
-def srt_time(seconds: float) -> str:
-    millis = round(seconds * 1000)
-    hours, millis = divmod(millis, 3_600_000)
-    minutes, millis = divmod(millis, 60_000)
-    whole, millis = divmod(millis, 1000)
-    return f"{hours:02}:{minutes:02}:{whole:02},{millis:03}"
-
-
-def write_subtitles(timing: dict, offsets: dict[int, float], out_path: Path) -> None:
-    rows: list[tuple[float, float, str]] = []
-    for scene in timing["escenas"]:
-        number = int(scene["escena"])
-        first_part_time = float(scene["partes"][0]["inicio_s"])
-        scene_origin = first_part_time - (2.0 if number == 2 else 0.0)
-        for part in scene["partes"]:
-            start = offsets[number] + float(part["inicio_s"]) - scene_origin
-            end = offsets[number] + float(part["fin_s"]) - scene_origin
-            rows.append((start, end, str(part["texto"])))
-    blocks = []
-    for index, (start, end, text) in enumerate(rows, 1):
-        blocks.append(f"{index}\n{srt_time(start)} --> {srt_time(end)}\n{text}")
-    out_path.write_text("\n\n".join(blocks) + "\n", encoding="utf-8-sig")
-
-
 def main() -> None:
     if not TIMING.is_file():
         raise FileNotFoundError(f"Falta la sincronización de voz: {TIMING}")
@@ -110,16 +89,24 @@ def main() -> None:
     segments: list[Path] = []
     offsets: dict[int, float] = {}
     durations: dict[int, float] = {}
+    source_video_durations: dict[int, float] = {}
+    visual_tempos: dict[int, float] = {}
     cursor = 0.0
+    scene_timings = {int(scene["escena"]): scene for scene in timing["escenas"]}
     for number, relative in SCENES:
         source = VIDEO_ROOT / relative
         if not source.is_file():
             raise FileNotFoundError(f"Falta el render de la escena {number}: {source}")
-        duration = duration_of_audio(source)
+        scene_timing = scene_timings[number]
+        duration = float(scene_timing["duracion_s"]) + float(scene_timing.get("pre_roll_s", 0.0))
+        source_video_duration = stream_duration(source, "video")
         durations[number] = duration
+        source_video_durations[number] = round(source_video_duration, 3)
         offsets[number] = cursor
         normalized = STAGING / f"escena_{number:02}.mp4"
-        normalize_scene(source, normalized, duration)
+        visual_tempos[number] = round(
+            normalize_scene(source, normalized, duration, source_video_duration), 5
+        )
         segments.append(normalized)
         cursor += duration
 
@@ -142,25 +129,28 @@ def main() -> None:
         "-movflags", "+faststart", str(silent_mix),
     ])
 
-    srt = OUT_DIR / "V000_preview.srt"
-    write_subtitles(timing, offsets, srt)
     final = OUT_DIR / "V000_primer_corte_revision.mp4"
     run([
-        "ffmpeg", "-y", "-i", str(silent_mix), "-i", str(srt),
-        "-map", "0:v:0", "-map", "0:a:0", "-map", "1:s:0",
-        "-c:v", "copy", "-c:a", "copy", "-c:s", "mov_text",
-        "-metadata:s:s:0", "language=spa", "-movflags", "+faststart", str(final),
+        "ffmpeg", "-y", "-i", str(silent_mix),
+        "-map", "0:v:0", "-map", "0:a:0",
+        "-c:v", "copy", "-c:a", "copy",
+        "-movflags", "+faststart", str(final),
     ])
 
     report = {
         "video": str(final.relative_to(ROOT)),
-        "subtitulos": str(srt.relative_to(ROOT)),
+        "subtitulos_incrustados": False,
+        "pista_de_subtitulos": False,
         "resolucion": f"{WIDTH}x{HEIGHT}",
         "fps": FPS,
         "normalizacion_de_revision": "loudnorm -16 LUFS integrados, pico verdadero máximo -1.5 dBTP (una pasada)",
+        "voz": timing["voz"],
+        "duracion_narracion_s": timing["duracion_total_s"],
         "separacion_escenas_s": GAP,
         "duracion_aproximada_s": round(cursor, 3),
         "duraciones_por_escena_s": durations,
+        "duraciones_video_original_s": source_video_durations,
+        "factor_tiempo_visual_por_escena": visual_tempos,
     }
     report_path = OUT_DIR / "reporte_preview.json"
     report_path.write_text(json.dumps(report, indent=2, ensure_ascii=False), encoding="utf-8")

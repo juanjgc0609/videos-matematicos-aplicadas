@@ -1,33 +1,24 @@
-# Voz sintética local
+# Voz sintética
 
-## Motor elegido para la audición
+## Voz aprobada para V000
 
-- Motor: `kokoro-onnx` 0.6.1 con el modelo Kokoro 82M, ejecutado localmente con ONNX Runtime.
-- Voces de prueba: `ef_dora` y `em_alex`, ambas catalogadas como voces en español por el proyecto del modelo.
-- El guion de prueba no sale del equipo: la generación ocurre localmente.
-- Licencias declaradas: wrapper MIT y modelo Apache 2.0. Conservar el aviso del modelo en el paquete de producción.
-- La documentación del modelo advierte que el soporte de idiomas distintos del inglés y la cantidad de datos de voz pueden variar. Escuchar y revisar pronunciación antes de aprobar.
-- Hash SHA-256 de `kokoro-v1.0.onnx`: `BEB0D1848DEE9A49DA392CC3DF26958D46CFA35D321EDF434F52949153F0DF3A`.
-- Hash SHA-256 de `voices-v1.0.bin`: `BCA610B8308E8D99F32E6FE4197E7EC01679264EFED0CAC9140FE9C29F1FBF7D`.
+- Servicio: Fish Audio.
+- Voz: Andrés.
+- Modelo: Fish Audio Drama 3 Creative.
+- Dirección: curiosa, ágil y clara, con énfasis interpretativos; sin susurro ni estilo de relajación.
+- Se generaron 36 fragmentos de narración en español dentro del saldo gratuito disponible. No se compraron créditos.
+- La voz se adaptó a los tiempos de los párrafos con `atempo` de FFmpeg y preservación de tono. Los factores aplicados están registrados en `media/audio/V000_Andres/timing.json`.
+- La mezcla final se entrega sin subtítulos ni pista de subtítulos.
 
-## Generar y comparar muestras
+## Archivos locales de audio
 
-```powershell
-uv run --extra voz python tools/generar_pruebas_voz.py
-```
+`tools/preparar_voz_andres_v000.py` organiza los MP3 fuente de Fish Audio en 36 fragmentos, genera WAV por párrafo y escena, crea la narración maestra y escribe el mapa temporal. Los archivos generados se guardan en `media/audio/V000_Andres/` y no se incluyen en Git. Para conservarlos con el proyecto, se adjuntan en el paquete de audio de la publicación privada de V000.
 
-El script escribe WAV PCM en `media/voz_prueba/`, que está excluida de Git. El usuario eligió `em_alex` después de comparar las muestras.
+## Pruebas anteriores con Kokoro
 
-## Narración de V000
+Kokoro ONNX se instaló para comparar voces localmente. Se probaron `ef_dora` y `em_alex`, pero el usuario eligió Andrés de Fish Audio para la versión aprobada de V000. Los comandos `tools/generar_pruebas_voz.py` y `tools/generar_narracion_v000.py` documentan esa fase anterior; no son el flujo de voz de la versión final.
 
-```powershell
-.\.venv\Scripts\python.exe tools/generar_narracion_v000.py
-```
+Los modelos ONNX y los archivos de voz se guardan en `models/tts/kokoro/`, excluida de Git por su tamaño. Hashes verificados en la instalación inicial:
 
-El script toma los bloques de narración de `videos/V000_piloto/guion.md`, genera audio por párrafos y por escena, crea una pista maestra WAV, escribe `timing.json` con las duraciones reales y prepara subtítulos SRT sincronizados. La carpeta de salida está en `media/audio/V000_Alex/` y se excluye de Git.
-
-Muestras actuales: `media/voz_prueba/muestra_ef_dora.wav` (21.98 s) y `media/voz_prueba/muestra_em_alex.wav` (22.17 s), mono PCM de 24 kHz. El texto de audición incluye las cifras del apagón y vocabulario eléctrico.
-
-## Modelos locales
-
-Los archivos ONNX y de voces se descargan desde la versión de modelos enlazada por el proyecto `kokoro-onnx` y se guardan en `models/tts/kokoro/`. `models/` está excluido de Git para no incluir cientos de MB de pesos en el repositorio. Registrar sus hashes con `Get-FileHash` al preparar una copia de archivo reproducible.
+- `kokoro-v1.0.onnx`: `BEB0D1848DEE9A49DA392CC3DF26958D46CFA35D321EDF434F52949153F0DF3A`
+- `voices-v1.0.bin`: `BCA610B8308E8D99F32E6FE4197E7EC01679264EFED0CAC9140FE9C29F1FBF7D`

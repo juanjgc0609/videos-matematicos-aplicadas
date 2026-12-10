@@ -9,7 +9,7 @@ class HookRedBritanica(Scene):
     def construct(self):
         self.camera.background_color = "#08111F"
         project_root = Path(__file__).resolve().parents[3]
-        narration = project_root / "media" / "audio" / "V000_Alex" / "escena_01.wav"
+        narration = project_root / "media" / "audio" / "V000_Andres" / "escena_01.wav"
         self.add_sound(str(narration))
         cyan = "#54D6E8"
         amber = "#FFC857"

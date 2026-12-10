@@ -10,7 +10,7 @@ class SecanteAlaDecision(Scene):
     def construct(self):
         self.camera.background_color = "#08111F"
         root = Path(__file__).resolve().parents[3]
-        self.add_sound(str(root / "media" / "audio" / "V000_Alex" / "escena_03.wav"))
+        self.add_sound(str(root / "media" / "audio" / "V000_Andres" / "escena_03.wav"))
 
         cyan, amber, red = "#54D6E8", "#FFC857", "#FF5A68"
         muted, panel = "#8EA3B7", "#102537"
@@ -51,7 +51,15 @@ class SecanteAlaDecision(Scene):
 
         dot0 = Dot(p0, radius=0.09, color=amber)
         dot1 = always_redraw(lambda: Dot(p1(), radius=0.09, color=amber))
-        secant = always_redraw(lambda: Line(p0, p1(), color=amber, stroke_width=3))
+        def secant_line(interval, color=amber, width=4.5, opacity=1):
+            slope = (f(x0 + interval) - f(x0)) / interval
+            left_x, right_x = x0 - 2.8, x0 + 2.8
+            left_y = f(x0) + slope * (left_x - x0)
+            right_y = f(x0) + slope * (right_x - x0)
+            return Line(axes.c2p(left_x, left_y), axes.c2p(right_x, right_y),
+                        color=color, stroke_width=width, stroke_opacity=opacity)
+
+        secant = always_redraw(lambda: secant_line(h.get_value()))
         self.play(FadeIn(dot0, scale=0.5), FadeIn(dot1, scale=0.5), Create(secant), run_time=0.65)
 
         delta_t = always_redraw(lambda: DoubleArrow(
@@ -60,21 +68,39 @@ class SecanteAlaDecision(Scene):
         ))
         delta_label = always_redraw(lambda: MathTex(r"\Delta t", color=amber, font_size=26)
                                     .next_to(delta_t, DOWN, buff=0.04))
+        delta_f = always_redraw(lambda: DoubleArrow(
+            axes.c2p(x0 + h.get_value(), f(x0)), p1(), color=WHITE, buff=0,
+            stroke_width=2, tip_length=0.11,
+        ))
+        delta_f_label = always_redraw(lambda: MathTex(r"\Delta f", color=WHITE, font_size=22)
+                                      .next_to(delta_f, RIGHT, buff=0.05))
+        guide0 = DashedLine(axes.c2p(x0, -1.30), p0, color=amber, dash_length=0.07, stroke_width=1.5)
+        guide1 = always_redraw(lambda: DashedLine(
+            axes.c2p(x0 + h.get_value(), -1.30), p1(), color=amber,
+            dash_length=0.07, stroke_width=1.5,
+        ))
         formula = MathTex(r"\text{pendiente} = \frac{\Delta f}{\Delta t}", color=WHITE, font_size=34)
-        formula.to_corner(UR, buff=0.55)
-        self.play(Create(delta_t), FadeIn(delta_label), Write(formula), run_time=0.8)
+        formula.move_to(UP * 2.15 + LEFT * 0.4)
+        self.play(Create(delta_t), FadeIn(delta_label), Create(delta_f), FadeIn(delta_f_label),
+                  Create(guide0), Create(guide1), Write(formula), run_time=0.8)
         self.wait(2.0)
         self.play(LaggedStart(*[Indicate(dot, color=WHITE) for dot in sample_dots],
                               lag_ratio=0.08), run_time=3.5)
 
         # Al disminuir el intervalo, la recta secante converge a la tangente local.
-        self.play(h.animate.set_value(0.38), run_time=5.5, rate_func=smooth)
+        convergence_steps = [2.5, 2.0, 1.5, 1.0, 0.68, 0.38]
+        for next_h in convergence_steps:
+            previous = secant_line(h.get_value(), width=2.5, opacity=0.27)
+            self.add(previous)
+            self.play(h.animate.set_value(next_h), run_time=5.5 / len(convergence_steps),
+                      rate_func=smooth)
+        self.bring_to_front(secant, dot0, dot1, delta_f, delta_f_label)
         derivative = MathTex(r"\lim_{\Delta t\to 0}\frac{\Delta f}{\Delta t}",
                              color=cyan, font_size=34).move_to(formula)
         self.play(TransformMatchingTex(formula, derivative), run_time=0.9)
         slope = 0.42 * 0.8 * np.cos(0.8 * x0) - 0.035
         tangent = axes.plot(lambda x: f(x0) + slope * (x - x0),
-                            x_range=[x0 - 1.1, x0 + 1.1], color=WHITE, stroke_width=2.5)
+                            x_range=[x0 - 2.8, x0 + 2.8], color=WHITE, stroke_width=4.5)
         self.play(Create(tangent), run_time=0.85)
         self.wait(1.6)
         self.play(Indicate(tangent, color=cyan, scale_factor=1.04), run_time=3.0)
@@ -96,6 +122,7 @@ class SecanteAlaDecision(Scene):
         formula_discrete = MathTex(r"\frac{f_k-f_{k-1}}{\Delta t}", color=cyan, font_size=33)
         formula_discrete.to_corner(UL, buff=0.55).shift(DOWN * 0.85)
         self.play(FadeOut(formula), FadeOut(derivative), FadeOut(delta_t), FadeOut(delta_label),
+                  FadeOut(delta_f), FadeOut(delta_f_label), FadeOut(guide0), FadeOut(guide1),
                   FadeIn(relay, shift=0.15 * LEFT), run_time=0.9)
         self.play(FadeIn(readout1, shift=0.1 * UP), FadeIn(readout2, shift=0.1 * DOWN),
                   Write(division), Write(formula_discrete), run_time=1.0)

@@ -42,7 +42,19 @@ Una señal recorre la pantalla como una cinta de medición. Un sensor toma muest
 
 **Narración**
 
-La pendiente aparece cada vez que preguntamos qué tan rápido cambia algo. En una red, la pendiente de la energía acumulada es potencia. En un circuito, la corriente describe cómo cambia la carga. En control, una señal de cambio ayuda a corregir el rumbo. En mecánica, derivar posición da velocidad, y derivar otra vez da aceleración. En un reactor químico, la concentración revela la velocidad de reacción. Y al entrenar un modelo, el gradiente indica hacia dónde puede bajar la pérdida.
+La pendiente aparece cada vez que preguntamos qué tan rápido cambia algo.
+
+En una red, la pendiente de la energía acumulada es potencia.
+
+En un circuito, la corriente describe cómo cambia la carga.
+
+En control, una señal de cambio ayuda a corregir el rumbo.
+
+En mecánica, derivar posición da velocidad, y derivar otra vez da aceleración.
+
+En un reactor químico, la concentración revela la velocidad de reacción.
+
+Y al entrenar un modelo, el gradiente indica hacia dónde puede bajar la pérdida.
 
 Seis sistemas distintos. La misma pregunta: ¿cuánto cambia una cantidad cuando avanza otra?
 
@@ -54,13 +66,23 @@ Montaje continuo de seis microescenas: rueda de medidor que acumula energía y a
 
 **Narración**
 
-Volvamos al nueve de agosto de dos mil diecinueve. El rayo no fue toda la historia: la línea se despejó, pero coincidieron pérdidas de generación en Hornsea y Little Barford. Al caer la frecuencia, una protección llamada RoCoF —rapidez de cambio de frecuencia— detectó una variación grande. Los informes estiman que unos trescientos cincuenta megavatios de generación distribuida se desconectaron por RoCoF. Más tarde, al caer la frecuencia por debajo de cuarenta y ocho coma ocho hercios, actuó el deslastre automático de demanda. El operador reportó novecientos treinta y un megavatios de demanda desconectada.
+Volvamos al nueve de agosto de dos mil diecinueve. El rayo no fue toda la historia: la línea se despejó, pero coincidieron pérdidas de generación en Hornsea y Little Barford.
+
+Al caer la frecuencia, una protección llamada RoCoF —rapidez de cambio de frecuencia— detectó una variación grande.
+
+Los informes estiman que unos trescientos cincuenta megavatios de generación distribuida se desconectaron por RoCoF.
+
+Más tarde, al caer la frecuencia por debajo de cuarenta y ocho coma ocho hercios, actuó el deslastre automático de demanda. El operador reportó novecientos treinta y un megavatios de demanda desconectada.
 
 El relé no dibuja una tangente perfecta. Compara lecturas: frecuencia ahora menos frecuencia antes, dividido por el tiempo entre ambas. Eso es una secante aplicada a datos.
 
-Si usa una ventana muy corta, responde deprisa, pero el ruido puede exagerar la pendiente. Si la ventana es larga, la medida se suaviza, pero puede reaccionar tarde.
+Si usa una ventana muy corta, responde deprisa, pero el ruido puede exagerar la pendiente.
 
-Hay otra protección que conviene no confundir con RoCoF. El desplazamiento vectorial observa un salto del ángulo de fase, no la pendiente de la frecuencia. En equipos antiguos se usó históricamente un umbral de seis grados. A veces se compara con veinte grados, pero esa cifra corresponde al ride-through de IEEE 1547-2018, otra norma y otro contexto. No significa que Gran Bretaña recomendara configurar RoCoF a veinte grados.
+Si la ventana es larga, la medida se suaviza, pero puede reaccionar tarde.
+
+Hay otra protección que conviene no confundir con RoCoF. El desplazamiento vectorial observa un salto del ángulo de fase, no la pendiente de la frecuencia. En equipos antiguos se usó históricamente un umbral de seis grados.
+
+A veces se compara con veinte grados, pero esa cifra corresponde al ride-through de IEEE 1547-2018, otra norma y otro contexto. No significa que Gran Bretaña recomendara configurar RoCoF a veinte grados.
 
 La lección no es «hacer la ventana lo más pequeña posible». Es medir con una ventana apropiada, entender qué protección está actuando y conocer los límites del instrumento.
 
@@ -102,7 +124,13 @@ Un técnico animado ajusta una perilla de intervalo. Una señal ideal y una señ
 
 **Narración**
 
-Quédate con tres ideas. Una: la derivada describe una rapidez de cambio y se estima en la práctica con secantes sobre datos muestreados. Dos: el intervalo de muestreo influye en el equilibrio entre aproximación, ruido y rapidez de respuesta. Y tres: en el Laboratorio uno vas a explorar esa sucesión de secantes, fijar un criterio de error épsilon y escribir el código que lo comprueba.
+Quédate con tres ideas.
+
+Una: la derivada describe una rapidez de cambio y se estima en la práctica con secantes sobre datos muestreados.
+
+Dos: el intervalo de muestreo influye en el equilibrio entre aproximación, ruido y rapidez de respuesta.
+
+Y tres: en el Laboratorio uno vas a explorar esa sucesión de secantes, fijar un criterio de error épsilon y escribir el código que lo comprueba.
 
 Antes de programar, prueba el simulador: cambia el intervalo y observa qué mejora y qué empeora. La pregunta que nos llevamos es esta: ¿qué tan cerca basta?
 
