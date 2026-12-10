@@ -24,7 +24,8 @@ Actualizado: 2026-12-09
 - El máster se normalizó a aproximadamente −16 LUFS integrados; la medición da un pico verdadero de −2.63 dBTP.
 - Las duraciones de video y audio difieren en 0.10 s; los cambios de escena y la narración por párrafos usan el mismo mapa temporal de Andrés. Se inspeccionaron las escenas del relé, los 931 MW, la gráfica semanal y el cierre en el máster.
 - El paquete de medios fuente `V000_audio_fuente_Andres.zip` contiene los 36 MP3 originales, los WAV sincronizados y `timing.json`.
-- Se está preparando el primer push al repositorio privado de GitHub; los renders y el ZIP de medios se adjuntarán a la publicación para mantenerlos fuera del historial Git.
+- Código y documentación subidos a [videos-matematicos-aplicadas](https://github.com/juanjgc0609/videos-matematicos-aplicadas), repositorio privado en la rama `master`.
+- Publicación privada `v000-final` creada con el máster 1080p30 y el ZIP de audio fuente; ambos archivos se descargaron desde GitHub y sus SHA-256 coinciden con los locales.
 - Inkscape, Blender, Motion Canvas y `manim-voiceover`: no instalados; esperar a que una escena concreta los justifique.
 
 ## Producción del primer video — 2026-12-09
@@ -61,8 +62,7 @@ Actualizado: 2026-12-09
 - Revisar el nuevo corte completo: legibilidad, sincronía, transiciones y pronunciación de nombres. La versión entregada va sin subtítulos y sin personaje en pantalla.
 - Ajustar mezcla de voz en Fairlight; la normalización del preview sirve solo para revisión y no sustituye una mezcla final.
 - Cuando se elija el remoto, preparar y revisar `.gitignore`, subir el código fuente y documentación, y guardar los medios pesados en almacenamiento adecuado; no incluir WAV ni pesos de Kokoro en Git.
-- Exportar una copia portátil `.drp` del proyecto de Resolve y enlazar los medios si se necesita abrir la edición en otro equipo.
-- Crear el repositorio privado de GitHub, subir el código/documentación y adjuntar el video maestro y el paquete de audio.
+- Exportar una copia portátil `.drp` de Resolve solo si se requiere continuar la edición de la línea de tiempo de revisión en otro equipo; el máster final se ensambló desde las escenas de Manim.
 
 ## Nota de terminal
 
