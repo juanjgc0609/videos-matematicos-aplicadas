@@ -1,0 +1,34 @@
+[
+  {
+    "escena": 1,
+    "texto": "Un medidor muestra que ahora estás consumiendo cierta potencia. Pero la factura no cobra “lo que pasa ahora”: cobra la energía que se acumuló durante horas. ¿Cómo se convierte una lectura de kilovatios en kilovatios-hora? Imagina que el medidor solo nos deja mirar una vez cada hora. ¿Qué sumarías? Y, si miráramos más seguido, ¿qué cambiaría?"
+  },
+  {
+    "escena": 2,
+    "texto": "Unidad tres de Matemáticas Aplicadas. La idea que vamos a construir es sencilla de decir y poderosa de usar: dividir el tiempo, medir una tasa en cada tramo, multiplicar por el ancho del tramo y sumar. La integral definida aparece cuando refinamos esa suma y hacemos que los intervalos se vuelvan pequeños."
+  },
+  {
+    "escena": 3,
+    "texto": "En el eje horizontal está el tiempo; en el vertical, la potencia. Un kilovatio durante una hora entrega un kilovatio-hora. En cada tramo, multiplicamos la potencia por su duración: altura por ancho. Las lecturas izquierda y derecha dan estimaciones distintas. Al estrechar los intervalos, los rectángulos siguen mejor la curva. En el límite, el área bajo ella es la energía transferida."
+  },
+  {
+    "escena": 4,
+    "texto": "Ahora cambiemos de objeto. Un tanque ya contiene agua y recibe un caudal que varía con el tiempo. La integral mide cuánto volumen entró. Para saber cuánto hay al final, añadimos ese cambio al volumen inicial. Tres tanques reciben el mismo flujo, pero terminan con niveles distintos porque comenzaron en puntos distintos."
+  },
+  {
+    "escena": 5,
+    "texto": "La misma operación cuenta otras historias. Acumular velocidad da desplazamiento. La tasa de una bomba de infusión se convierte en dosis administrada. En una población, nacimientos menos muertes forman la tasa neta; su integral da el cambio. Cada caso tiene unidades y quizá una condición inicial. La pregunta se repite: ¿qué cantidad se acumula?"
+  },
+  {
+    "escena": 6,
+    "texto": "Probemos una función concreta: equis al cuadrado más uno, desde menos uno hasta dos. Con seis rectángulos, el ancho es medio. Muestreando a la izquierda, la suma da cinco coma tres siete cinco; a la derecha, seis coma ocho siete cinco. La integral exacta vale seis, entre ambas. Donde la curva sube, una suma queda corta y la otra se pasa."
+  },
+  {
+    "escena": 7,
+    "texto": "Más rectángulos suelen reducir el error, aunque exigen más cálculo. En el ejemplo de potencia, con seis intervalos la suma izquierda queda por debajo y la derecha por encima de trescientos cincuenta y cuatro coma seis kilovatios-hora. Al aumentar ene, ambas se acercan. En ingeniería preguntamos: ¿qué precisión necesitamos y cuánto cálculo podemos asumir?"
+  },
+  {
+    "escena": 8,
+    "texto": "Quédate con tres ideas. La integral convierte una tasa en cambio acumulado; el ancho de los intervalos controla la aproximación; y el valor inicial también cuenta. En el Laboratorio de la Unidad tres compararás sumas izquierda y derecha, ajustarás ene y añadirás la condición inicial. Antes de programar, mueve el simulador: ¿qué se aproxima y qué permanece igual?"
+  }
+]

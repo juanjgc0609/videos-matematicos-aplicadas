@@ -1,0 +1,29 @@
+video: V001
+titulo: "De una tasa a un total: la idea detrás de la integral"
+curso: "Unidad 3 — Matemáticas Aplicadas I"
+formato: {resolucion: [1920, 1080], fps: 30, subtitulos: false}
+voz: {servicio: "Fish Audio", nombre: "Andrés", modelo: "Fish Audio S1 (plan gratuito)", estilo: "curioso, ágil, claro y enérgico; con énfasis y pausas automáticas revisadas"}
+estilo_visual: "animación vectorial narrativa; objetos y procesos visibles; datos y fórmulas anclados a lo que explican; sin presentador ni imitación de diapositivas"
+escenas:
+  - id: hook_medidor
+    pregunta: "¿Cómo convierte un medidor de potencia una tasa en energía?"
+    acciones: [medidor late, cargas de casa responden, pulsos entran al acumulador, contador suma bloques]
+    formula: "energía ≈ potencia × tiempo"
+  - id: identidad_y_mapa
+    acciones: [cortinilla original, pulsos forman la curva, primer rectángulo aparece, escalera de intervalos]
+  - id: tasa_a_integral
+    acciones: [ejes centrales, muestreo por izquierda, muestreo por derecha, aproximaciones superpuestas como rastro, área se rellena]
+    datos: "P(t) sintética; 40 a 70 kW entre 6:00 y 12:00; integral 354.6 kWh"
+  - id: condicion_inicial
+    acciones: [tanque llena dinámicamente, tres niveles iniciales, igual caudal produce igual subida, niveles finales separados]
+    formula: "Q(b)=Q₀+∫ₐᵇ r(t)dt"
+  - id: aplicaciones
+    acciones: [vehículo recorre trayectoria y área de v(t) avanza odómetro, gotas acumulan dosis en bolsa de infusión, nacimientos y muertes modifican población]
+  - id: ejemplo_colab12
+    acciones: [parábola se dibuja, seis rectángulos izquierdos, seis derechos, sumas quedan como huella, integral exacta entre estimaciones]
+    datos: "f(x)=x²+1, [-1,2], n=6, Δx=0.5; izquierda 5.375, exacta 6, derecha 6.875"
+  - id: precision
+    acciones: [6 a 12 a 24 y más intervalos, rastros de estimaciones, dos cotas convergen, control visual de precisión/costo]
+  - id: laboratorio
+    acciones: [retorno a escenas previas, flujo conecta acumulaciones, simulador como invitación a explorar]
+    retos: [predecir qué suma queda corta, ajustar n para una tolerancia, sumar una condición inicial]

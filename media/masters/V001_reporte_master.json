@@ -1,0 +1,71 @@
+{
+  "video": "media/masters/V001_final_1080p30.mp4",
+  "titulo": "De una tasa a un total: la idea detrás de la integral",
+  "voz": "Andrés",
+  "codec_video": "h264",
+  "codec_audio": "aac",
+  "resolucion": "1920x1080",
+  "fps": 30,
+  "duracion_s": 145.733,
+  "subtitulos": false,
+  "normalizacion_audio": "loudnorm -16 LUFS, true peak -1.5 dBTP",
+  "pausa_entre_escenas_s": 0.28,
+  "escenas": [
+    {
+      "escena": 1,
+      "nombre": "HookMedidor",
+      "duracion_video_s": 17.666,
+      "duracion_audio_s": 17.515,
+      "voz_esperada_s": 17.493
+    },
+    {
+      "escena": 2,
+      "nombre": "IdentidadCurso",
+      "duracion_video_s": 17.567,
+      "duracion_audio_s": 17.429,
+      "voz_esperada_s": 15.508
+    },
+    {
+      "escena": 3,
+      "nombre": "TasaAIntegral",
+      "duracion_video_s": 19.833,
+      "duracion_audio_s": 19.669,
+      "voz_esperada_s": 19.635
+    },
+    {
+      "escena": 4,
+      "nombre": "CondicionInicial",
+      "duracion_video_s": 16.9,
+      "duracion_audio_s": 16.768,
+      "voz_esperada_s": 16.735
+    },
+    {
+      "escena": 5,
+      "nombre": "Aplicaciones",
+      "duracion_video_s": 18.033,
+      "duracion_audio_s": 17.92,
+      "voz_esperada_s": 17.885
+    },
+    {
+      "escena": 6,
+      "nombre": "EjemploColab12",
+      "duracion_video_s": 17.566,
+      "duracion_audio_s": 17.451,
+      "voz_esperada_s": 17.415
+    },
+    {
+      "escena": 7,
+      "nombre": "Precision",
+      "duracion_video_s": 17.765,
+      "duracion_audio_s": 17.621,
+      "voz_esperada_s": 17.597
+    },
+    {
+      "escena": 8,
+      "nombre": "CierreLaboratorio",
+      "duracion_video_s": 18.533,
+      "duracion_audio_s": 18.411,
+      "voz_esperada_s": 18.381
+    }
+  ]
+}
