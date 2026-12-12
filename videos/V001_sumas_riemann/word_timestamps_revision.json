@@ -1,0 +1,3859 @@
+{
+  "escena_01_parte_01": [
+    {
+      "start": 0.0,
+      "end": 0.3,
+      "word": " Una"
+    },
+    {
+      "start": 0.3,
+      "end": 0.5,
+      "word": " auto"
+    },
+    {
+      "start": 0.5,
+      "end": 0.9,
+      "word": " mantiene"
+    },
+    {
+      "start": 0.9,
+      "end": 1.46,
+      "word": " 40"
+    },
+    {
+      "start": 1.46,
+      "end": 1.96,
+      "word": " kilómetros"
+    },
+    {
+      "start": 1.96,
+      "end": 2.26,
+      "word": " por"
+    },
+    {
+      "start": 2.26,
+      "end": 2.46,
+      "word": " hora"
+    },
+    {
+      "start": 2.46,
+      "end": 2.84,
+      "word": " durante"
+    },
+    {
+      "start": 2.84,
+      "end": 3.16,
+      "word": " 2"
+    },
+    {
+      "start": 3.16,
+      "end": 3.54,
+      "word": " horas."
+    },
+    {
+      "start": 4.1,
+      "end": 4.32,
+      "word": " En"
+    },
+    {
+      "start": 4.32,
+      "end": 4.5,
+      "word": " una"
+    },
+    {
+      "start": 4.5,
+      "end": 4.96,
+      "word": " gráfica"
+    },
+    {
+      "start": 4.96,
+      "end": 5.06,
+      "word": " de"
+    },
+    {
+      "start": 5.06,
+      "end": 5.42,
+      "word": " velocidad"
+    },
+    {
+      "start": 5.42,
+      "end": 5.84,
+      "word": " contra"
+    },
+    {
+      "start": 5.84,
+      "end": 6.28,
+      "word": " tiempo,"
+    },
+    {
+      "start": 6.74,
+      "end": 6.94,
+      "word": " eso"
+    },
+    {
+      "start": 6.94,
+      "end": 7.1,
+      "word": " es"
+    },
+    {
+      "start": 7.1,
+      "end": 7.28,
+      "word": " una"
+    },
+    {
+      "start": 7.28,
+      "end": 7.56,
+      "word": " línea"
+    },
+    {
+      "start": 7.56,
+      "end": 8.18,
+      "word": " horizontal."
+    },
+    {
+      "start": 8.88,
+      "end": 9.08,
+      "word": " El"
+    },
+    {
+      "start": 9.08,
+      "end": 9.26,
+      "word": " área"
+    },
+    {
+      "start": 9.26,
+      "end": 9.72,
+      "word": " debajo"
+    },
+    {
+      "start": 9.72,
+      "end": 10.06,
+      "word": " forma"
+    },
+    {
+      "start": 10.06,
+      "end": 10.3,
+      "word": " un"
+    },
+    {
+      "start": 10.3,
+      "end": 10.96,
+      "word": " rectángulo,"
+    },
+    {
+      "start": 11.4,
+      "end": 11.78,
+      "word": " 40"
+    },
+    {
+      "start": 11.78,
+      "end": 12.06,
+      "word": " x"
+    },
+    {
+      "start": 12.06,
+      "end": 12.3,
+      "word": " 2,"
+    },
+    {
+      "start": 12.74,
+      "end": 13.28,
+      "word": " 80"
+    },
+    {
+      "start": 13.28,
+      "end": 13.9,
+      "word": " kilómetros,"
+    },
+    {
+      "start": 14.4,
+      "end": 14.74,
+      "word": " fácil."
+    },
+    {
+      "start": 15.34,
+      "end": 15.58,
+      "word": " Pero"
+    },
+    {
+      "start": 15.58,
+      "end": 15.86,
+      "word": " ¿qué"
+    },
+    {
+      "start": 15.86,
+      "end": 16.22,
+      "word": " pasa"
+    },
+    {
+      "start": 16.22,
+      "end": 16.38,
+      "word": " si"
+    },
+    {
+      "start": 16.38,
+      "end": 16.52,
+      "word": " la"
+    },
+    {
+      "start": 16.52,
+      "end": 17.0,
+      "word": " gráfica"
+    },
+    {
+      "start": 17.0,
+      "end": 17.16,
+      "word": " se"
+    },
+    {
+      "start": 17.16,
+      "end": 17.58,
+      "word": " curva"
+    },
+    {
+      "start": 17.58,
+      "end": 17.84,
+      "word": " y"
+    },
+    {
+      "start": 17.84,
+      "end": 18.0,
+      "word": " la"
+    },
+    {
+      "start": 18.0,
+      "end": 18.34,
+      "word": " velocidad"
+    },
+    {
+      "start": 18.34,
+      "end": 19.08,
+      "word": " cambia"
+    },
+    {
+      "start": 19.08,
+      "end": 19.34,
+      "word": " durante"
+    },
+    {
+      "start": 19.34,
+      "end": 19.62,
+      "word": " el"
+    },
+    {
+      "start": 19.62,
+      "end": 19.96,
+      "word": " viaje?"
+    }
+  ],
+  "escena_01_parte_02": [
+    {
+      "start": 0.0,
+      "end": 0.28,
+      "word": " Un"
+    },
+    {
+      "start": 0.28,
+      "end": 0.56,
+      "word": " solo"
+    },
+    {
+      "start": 0.56,
+      "end": 1.18,
+      "word": " rectángulo"
+    },
+    {
+      "start": 1.18,
+      "end": 1.46,
+      "word": " ya"
+    },
+    {
+      "start": 1.46,
+      "end": 1.6,
+      "word": " no"
+    },
+    {
+      "start": 1.6,
+      "end": 2.04,
+      "word": " representa"
+    },
+    {
+      "start": 2.04,
+      "end": 2.4,
+      "word": " bien"
+    },
+    {
+      "start": 2.4,
+      "end": 2.76,
+      "word": " todo"
+    },
+    {
+      "start": 2.76,
+      "end": 2.98,
+      "word": " el"
+    },
+    {
+      "start": 2.98,
+      "end": 3.6,
+      "word": " recorrido."
+    },
+    {
+      "start": 4.16,
+      "end": 4.38,
+      "word": " ¿Cómo"
+    },
+    {
+      "start": 4.38,
+      "end": 4.86,
+      "word": " sumamos"
+    },
+    {
+      "start": 4.86,
+      "end": 5.02,
+      "word": " lo"
+    },
+    {
+      "start": 5.02,
+      "end": 5.18,
+      "word": " que"
+    },
+    {
+      "start": 5.18,
+      "end": 5.44,
+      "word": " queda"
+    },
+    {
+      "start": 5.44,
+      "end": 5.7,
+      "word": " bajo"
+    },
+    {
+      "start": 5.7,
+      "end": 5.98,
+      "word": " esa"
+    },
+    {
+      "start": 5.98,
+      "end": 6.38,
+      "word": " curva?"
+    }
+  ],
+  "escena_02_parte_01": [
+    {
+      "start": 0.0,
+      "end": 0.34,
+      "word": " Esa"
+    },
+    {
+      "start": 0.34,
+      "end": 0.6,
+      "word": " pregunta"
+    },
+    {
+      "start": 0.6,
+      "end": 1.14,
+      "word": " abre"
+    },
+    {
+      "start": 1.14,
+      "end": 1.34,
+      "word": " la"
+    },
+    {
+      "start": 1.34,
+      "end": 1.66,
+      "word": " unidad"
+    },
+    {
+      "start": 1.66,
+      "end": 2.04,
+      "word": " 3"
+    },
+    {
+      "start": 2.04,
+      "end": 2.2,
+      "word": " de"
+    },
+    {
+      "start": 2.2,
+      "end": 2.82,
+      "word": " matemáticas"
+    },
+    {
+      "start": 2.82,
+      "end": 3.52,
+      "word": " aplicadas."
+    },
+    {
+      "start": 4.02,
+      "end": 4.2,
+      "word": " En"
+    },
+    {
+      "start": 4.2,
+      "end": 4.3,
+      "word": " la"
+    },
+    {
+      "start": 4.3,
+      "end": 4.52,
+      "word": " red,"
+    },
+    {
+      "start": 4.9,
+      "end": 4.98,
+      "word": " la"
+    },
+    {
+      "start": 4.98,
+      "end": 5.42,
+      "word": " potencia"
+    },
+    {
+      "start": 5.42,
+      "end": 5.6,
+      "word": " se"
+    },
+    {
+      "start": 5.6,
+      "end": 6.06,
+      "word": " acumula"
+    },
+    {
+      "start": 6.06,
+      "end": 6.32,
+      "word": " como"
+    },
+    {
+      "start": 6.32,
+      "end": 6.74,
+      "word": " energía,"
+    },
+    {
+      "start": 7.3,
+      "end": 7.48,
+      "word": " en"
+    },
+    {
+      "start": 7.48,
+      "end": 7.64,
+      "word": " un"
+    },
+    {
+      "start": 7.64,
+      "end": 7.98,
+      "word": " tanque"
+    },
+    {
+      "start": 7.98,
+      "end": 8.44,
+      "word": " el"
+    },
+    {
+      "start": 8.44,
+      "end": 8.86,
+      "word": " caudal"
+    },
+    {
+      "start": 8.86,
+      "end": 9.14,
+      "word": " como"
+    },
+    {
+      "start": 9.14,
+      "end": 9.58,
+      "word": " volumen."
+    },
+    {
+      "start": 10.2,
+      "end": 10.68,
+      "word": " Volvamos"
+    },
+    {
+      "start": 10.68,
+      "end": 10.9,
+      "word": " al"
+    },
+    {
+      "start": 10.9,
+      "end": 11.2,
+      "word": " auto,"
+    },
+    {
+      "start": 11.64,
+      "end": 11.84,
+      "word": " su"
+    },
+    {
+      "start": 11.84,
+      "end": 12.22,
+      "word": " velocidad"
+    },
+    {
+      "start": 12.22,
+      "end": 12.6,
+      "word": " pasa"
+    },
+    {
+      "start": 12.6,
+      "end": 12.8,
+      "word": " de"
+    },
+    {
+      "start": 12.8,
+      "end": 13.16,
+      "word": " 20"
+    },
+    {
+      "start": 13.16,
+      "end": 13.32,
+      "word": " a"
+    },
+    {
+      "start": 13.32,
+      "end": 13.82,
+      "word": " 40"
+    },
+    {
+      "start": 13.82,
+      "end": 14.3,
+      "word": " kilómetros"
+    },
+    {
+      "start": 14.3,
+      "end": 14.58,
+      "word": " por"
+    },
+    {
+      "start": 14.58,
+      "end": 14.84,
+      "word": " hora,"
+    },
+    {
+      "start": 15.24,
+      "end": 15.44,
+      "word": " según"
+    },
+    {
+      "start": 15.44,
+      "end": 15.64,
+      "word": " el"
+    },
+    {
+      "start": 15.64,
+      "end": 15.9,
+      "word": " modelo"
+    },
+    {
+      "start": 15.9,
+      "end": 16.34,
+      "word": " 20"
+    },
+    {
+      "start": 16.34,
+      "end": 16.6,
+      "word": " más"
+    },
+    {
+      "start": 16.6,
+      "end": 16.98,
+      "word": " 5"
+    },
+    {
+      "start": 16.98,
+      "end": 17.22,
+      "word": " por"
+    },
+    {
+      "start": 17.22,
+      "end": 17.36,
+      "word": " el"
+    },
+    {
+      "start": 17.36,
+      "end": 17.72,
+      "word": " tiempo"
+    },
+    {
+      "start": 17.72,
+      "end": 17.86,
+      "word": " al"
+    },
+    {
+      "start": 17.86,
+      "end": 18.4,
+      "word": " cuadrado."
+    },
+    {
+      "start": 18.9,
+      "end": 19.06,
+      "word": " Si"
+    },
+    {
+      "start": 19.06,
+      "end": 19.58,
+      "word": " mantuviera"
+    },
+    {
+      "start": 19.58,
+      "end": 19.96,
+      "word": " 20"
+    },
+    {
+      "start": 19.96,
+      "end": 20.28,
+      "word": " todo"
+    },
+    {
+      "start": 20.28,
+      "end": 20.52,
+      "word": " el"
+    },
+    {
+      "start": 20.52,
+      "end": 20.82,
+      "word": " viaje,"
+    },
+    {
+      "start": 21.26,
+      "end": 21.84,
+      "word": " recorrería"
+    },
+    {
+      "start": 21.84,
+      "end": 22.42,
+      "word": " 40"
+    },
+    {
+      "start": 22.42,
+      "end": 23.04,
+      "word": " kilómetros,"
+    },
+    {
+      "start": 23.5,
+      "end": 23.68,
+      "word": " a"
+    },
+    {
+      "start": 23.68,
+      "end": 24.16,
+      "word": " 40"
+    },
+    {
+      "start": 24.16,
+      "end": 24.62,
+      "word": " a"
+    },
+    {
+      "start": 24.62,
+      "end": 25.12,
+      "word": " 80."
+    }
+  ],
+  "escena_02_parte_02": [
+    {
+      "start": 0.0,
+      "end": 0.26,
+      "word": " El"
+    },
+    {
+      "start": 0.26,
+      "end": 0.76,
+      "word": " recorrido"
+    },
+    {
+      "start": 0.76,
+      "end": 1.06,
+      "word": " real"
+    },
+    {
+      "start": 1.06,
+      "end": 1.32,
+      "word": " queda"
+    },
+    {
+      "start": 1.32,
+      "end": 1.56,
+      "word": " más"
+    },
+    {
+      "start": 1.56,
+      "end": 1.92,
+      "word": " cerca"
+    },
+    {
+      "start": 1.92,
+      "end": 2.06,
+      "word": " de"
+    },
+    {
+      "start": 2.06,
+      "end": 2.28,
+      "word": " cual."
+    }
+  ],
+  "escena_03_parte_01": [
+    {
+      "start": 0.0,
+      "end": 0.52,
+      "word": " Dividamos"
+    },
+    {
+      "start": 0.52,
+      "end": 0.72,
+      "word": " las"
+    },
+    {
+      "start": 0.72,
+      "end": 0.94,
+      "word": " dos"
+    },
+    {
+      "start": 0.94,
+      "end": 1.22,
+      "word": " horas"
+    },
+    {
+      "start": 1.22,
+      "end": 1.44,
+      "word": " en"
+    },
+    {
+      "start": 1.44,
+      "end": 1.84,
+      "word": " cuatro"
+    },
+    {
+      "start": 1.84,
+      "end": 2.16,
+      "word": " tramos"
+    },
+    {
+      "start": 2.16,
+      "end": 2.86,
+      "word": " iguales,"
+    },
+    {
+      "start": 3.16,
+      "end": 3.4,
+      "word": " media"
+    },
+    {
+      "start": 3.4,
+      "end": 3.66,
+      "word": " hora"
+    },
+    {
+      "start": 3.66,
+      "end": 3.9,
+      "word": " cada"
+    },
+    {
+      "start": 3.9,
+      "end": 4.34,
+      "word": " uno."
+    },
+    {
+      "start": 4.82,
+      "end": 5.0,
+      "word": " En"
+    },
+    {
+      "start": 5.0,
+      "end": 5.22,
+      "word": " cada"
+    },
+    {
+      "start": 5.22,
+      "end": 5.58,
+      "word": " tramo"
+    },
+    {
+      "start": 5.58,
+      "end": 6.0,
+      "word": " usamos"
+    },
+    {
+      "start": 6.0,
+      "end": 6.26,
+      "word": " una"
+    },
+    {
+      "start": 6.26,
+      "end": 6.66,
+      "word": " lectura"
+    },
+    {
+      "start": 6.66,
+      "end": 6.82,
+      "word": " de"
+    },
+    {
+      "start": 6.82,
+      "end": 7.24,
+      "word": " velocidad,"
+    },
+    {
+      "start": 7.68,
+      "end": 7.86,
+      "word": " como"
+    },
+    {
+      "start": 7.86,
+      "end": 8.02,
+      "word": " si"
+    },
+    {
+      "start": 8.02,
+      "end": 8.26,
+      "word": " fuera"
+    },
+    {
+      "start": 8.26,
+      "end": 8.8,
+      "word": " constante."
+    },
+    {
+      "start": 9.48,
+      "end": 9.72,
+      "word": " Así"
+    },
+    {
+      "start": 9.72,
+      "end": 10.36,
+      "word": " aproximamos"
+    },
+    {
+      "start": 10.36,
+      "end": 10.54,
+      "word": " la"
+    },
+    {
+      "start": 10.54,
+      "end": 10.86,
+      "word": " curva"
+    },
+    {
+      "start": 10.86,
+      "end": 11.08,
+      "word": " con"
+    },
+    {
+      "start": 11.08,
+      "end": 11.76,
+      "word": " rectángulos,"
+    },
+    {
+      "start": 12.22,
+      "end": 12.56,
+      "word": " tiempo"
+    },
+    {
+      "start": 12.56,
+      "end": 12.86,
+      "word": " por"
+    },
+    {
+      "start": 12.86,
+      "end": 13.34,
+      "word": " velocidad."
+    },
+    {
+      "start": 14.0,
+      "end": 14.14,
+      "word": " El"
+    },
+    {
+      "start": 14.14,
+      "end": 14.48,
+      "word": " primero"
+    },
+    {
+      "start": 14.48,
+      "end": 15.06,
+      "word": " recorre"
+    },
+    {
+      "start": 15.06,
+      "end": 15.44,
+      "word": " 10"
+    },
+    {
+      "start": 15.44,
+      "end": 16.18,
+      "word": " kilómetros."
+    },
+    {
+      "start": 16.86,
+      "end": 17.08,
+      "word": " Las"
+    },
+    {
+      "start": 17.08,
+      "end": 17.46,
+      "word": " lecturas"
+    },
+    {
+      "start": 17.46,
+      "end": 17.68,
+      "word": " del"
+    },
+    {
+      "start": 17.68,
+      "end": 18.14,
+      "word": " comienzo"
+    },
+    {
+      "start": 18.14,
+      "end": 18.5,
+      "word": " suman"
+    },
+    {
+      "start": 18.5,
+      "end": 19.28,
+      "word": " 48"
+    },
+    {
+      "start": 19.28,
+      "end": 20.48,
+      "word": ",75,"
+    },
+    {
+      "start": 21.08,
+      "end": 21.28,
+      "word": " las"
+    },
+    {
+      "start": 21.28,
+      "end": 21.44,
+      "word": " del"
+    },
+    {
+      "start": 21.44,
+      "end": 21.8,
+      "word": " final"
+    },
+    {
+      "start": 21.8,
+      "end": 22.9,
+      "word": " 58"
+    },
+    {
+      "start": 22.9,
+      "end": 24.26,
+      "word": ",75."
+    }
+  ],
+  "escena_03_parte_02": [
+    {
+      "start": 0.0,
+      "end": 0.28,
+      "word": " Son"
+    },
+    {
+      "start": 0.28,
+      "end": 0.52,
+      "word": " dos"
+    },
+    {
+      "start": 0.52,
+      "end": 1.16,
+      "word": " estimaciones"
+    },
+    {
+      "start": 1.16,
+      "end": 1.36,
+      "word": " del"
+    },
+    {
+      "start": 1.36,
+      "end": 1.66,
+      "word": " mismo"
+    },
+    {
+      "start": 1.66,
+      "end": 2.04,
+      "word": " viaje,"
+    },
+    {
+      "start": 2.4,
+      "end": 2.66,
+      "word": " como"
+    },
+    {
+      "start": 2.66,
+      "end": 2.8,
+      "word": " la"
+    },
+    {
+      "start": 2.8,
+      "end": 3.1,
+      "word": " curva"
+    },
+    {
+      "start": 3.1,
+      "end": 3.52,
+      "word": " crece,"
+    },
+    {
+      "start": 3.94,
+      "end": 4.08,
+      "word": " una"
+    },
+    {
+      "start": 4.08,
+      "end": 4.34,
+      "word": " deja"
+    },
+    {
+      "start": 4.34,
+      "end": 4.8,
+      "word": " huecos"
+    },
+    {
+      "start": 4.8,
+      "end": 5.06,
+      "word": " y"
+    },
+    {
+      "start": 5.06,
+      "end": 5.2,
+      "word": " la"
+    },
+    {
+      "start": 5.2,
+      "end": 5.5,
+      "word": " otra"
+    },
+    {
+      "start": 5.5,
+      "end": 5.68,
+      "word": " se"
+    },
+    {
+      "start": 5.68,
+      "end": 6.08,
+      "word": " pasa."
+    },
+    {
+      "start": 6.62,
+      "end": 6.94,
+      "word": " ¿Cómo"
+    },
+    {
+      "start": 6.94,
+      "end": 7.46,
+      "word": " acercamos"
+    },
+    {
+      "start": 7.46,
+      "end": 7.96,
+      "word": " ambas?"
+    }
+  ],
+  "escena_04_parte_01": [
+    {
+      "start": 0.0,
+      "end": 0.24,
+      "word": " Con"
+    },
+    {
+      "start": 0.24,
+      "end": 0.58,
+      "word": " cuatro"
+    },
+    {
+      "start": 0.58,
+      "end": 0.94,
+      "word": " tramos,"
+    },
+    {
+      "start": 1.24,
+      "end": 1.34,
+      "word": " la"
+    },
+    {
+      "start": 1.34,
+      "end": 1.66,
+      "word": " brecha"
+    },
+    {
+      "start": 1.66,
+      "end": 1.88,
+      "word": " es"
+    },
+    {
+      "start": 1.88,
+      "end": 2.2,
+      "word": " 10"
+    },
+    {
+      "start": 2.2,
+      "end": 2.86,
+      "word": " kilómetros."
+    },
+    {
+      "start": 3.38,
+      "end": 3.66,
+      "word": " Los"
+    },
+    {
+      "start": 3.66,
+      "end": 4.1,
+      "word": " excesos"
+    },
+    {
+      "start": 4.1,
+      "end": 4.24,
+      "word": " de"
+    },
+    {
+      "start": 4.24,
+      "end": 4.36,
+      "word": " la"
+    },
+    {
+      "start": 4.36,
+      "end": 4.72,
+      "word": " derecha"
+    },
+    {
+      "start": 4.72,
+      "end": 4.9,
+      "word": " se"
+    },
+    {
+      "start": 4.9,
+      "end": 5.2,
+      "word": " apilan"
+    },
+    {
+      "start": 5.2,
+      "end": 5.42,
+      "word": " en"
+    },
+    {
+      "start": 5.42,
+      "end": 5.6,
+      "word": " una"
+    },
+    {
+      "start": 5.6,
+      "end": 6.08,
+      "word": " columna,"
+    },
+    {
+      "start": 6.48,
+      "end": 6.74,
+      "word": " media"
+    },
+    {
+      "start": 6.74,
+      "end": 7.02,
+      "word": " hora"
+    },
+    {
+      "start": 7.02,
+      "end": 7.24,
+      "word": " por"
+    },
+    {
+      "start": 7.24,
+      "end": 7.6,
+      "word": " 20"
+    },
+    {
+      "start": 7.6,
+      "end": 8.18,
+      "word": " kilómetros"
+    },
+    {
+      "start": 8.18,
+      "end": 8.44,
+      "word": " por"
+    },
+    {
+      "start": 8.44,
+      "end": 8.72,
+      "word": " hora."
+    },
+    {
+      "start": 9.3,
+      "end": 9.5,
+      "word": " Si"
+    },
+    {
+      "start": 9.5,
+      "end": 9.96,
+      "word": " dividimos"
+    },
+    {
+      "start": 9.96,
+      "end": 10.24,
+      "word": " cada"
+    },
+    {
+      "start": 10.24,
+      "end": 10.64,
+      "word": " tramo"
+    },
+    {
+      "start": 10.64,
+      "end": 10.88,
+      "word": " por"
+    },
+    {
+      "start": 10.88,
+      "end": 10.98,
+      "word": " la"
+    },
+    {
+      "start": 10.98,
+      "end": 11.26,
+      "word": " mitad,"
+    },
+    {
+      "start": 11.7,
+      "end": 11.76,
+      "word": " la"
+    },
+    {
+      "start": 11.76,
+      "end": 12.12,
+      "word": " brecha"
+    },
+    {
+      "start": 12.12,
+      "end": 12.52,
+      "word": " también"
+    },
+    {
+      "start": 12.52,
+      "end": 12.76,
+      "word": " se"
+    },
+    {
+      "start": 12.76,
+      "end": 13.0,
+      "word": " divide,"
+    },
+    {
+      "start": 13.44,
+      "end": 13.64,
+      "word": " de"
+    },
+    {
+      "start": 13.64,
+      "end": 13.9,
+      "word": " 10"
+    },
+    {
+      "start": 13.9,
+      "end": 14.06,
+      "word": " a"
+    },
+    {
+      "start": 14.06,
+      "end": 14.44,
+      "word": " 5"
+    },
+    {
+      "start": 14.44,
+      "end": 14.84,
+      "word": " y"
+    },
+    {
+      "start": 14.84,
+      "end": 15.02,
+      "word": " luego"
+    },
+    {
+      "start": 15.02,
+      "end": 15.42,
+      "word": " a"
+    },
+    {
+      "start": 15.42,
+      "end": 15.72,
+      "word": " 2"
+    },
+    {
+      "start": 15.72,
+      "end": 16.44,
+      "word": ",5."
+    },
+    {
+      "start": 16.96,
+      "end": 17.2,
+      "word": " Si"
+    },
+    {
+      "start": 17.2,
+      "end": 17.34,
+      "word": " la"
+    },
+    {
+      "start": 17.34,
+      "end": 17.6,
+      "word": " taza"
+    },
+    {
+      "start": 17.6,
+      "end": 18.02,
+      "word": " sube"
+    },
+    {
+      "start": 18.02,
+      "end": 18.16,
+      "word": " y"
+    },
+    {
+      "start": 18.16,
+      "end": 18.46,
+      "word": " baja,"
+    },
+    {
+      "start": 18.78,
+      "end": 19.3,
+      "word": " izquierda"
+    },
+    {
+      "start": 19.3,
+      "end": 19.4,
+      "word": " y"
+    },
+    {
+      "start": 19.4,
+      "end": 19.8,
+      "word": " derecha"
+    },
+    {
+      "start": 19.8,
+      "end": 20.08,
+      "word": " ya"
+    },
+    {
+      "start": 20.08,
+      "end": 20.24,
+      "word": " no"
+    },
+    {
+      "start": 20.24,
+      "end": 20.84,
+      "word": " garantizan"
+    },
+    {
+      "start": 20.84,
+      "end": 21.12,
+      "word": " quedar"
+    },
+    {
+      "start": 21.12,
+      "end": 21.28,
+      "word": " a"
+    },
+    {
+      "start": 21.28,
+      "end": 21.58,
+      "word": " cada"
+    },
+    {
+      "start": 21.58,
+      "end": 21.92,
+      "word": " lado"
+    },
+    {
+      "start": 21.92,
+      "end": 22.14,
+      "word": " del"
+    },
+    {
+      "start": 22.14,
+      "end": 22.48,
+      "word": " total."
+    }
+  ],
+  "escena_05_parte_01": [
+    {
+      "start": 0.0,
+      "end": 0.24,
+      "word": " En"
+    },
+    {
+      "start": 0.24,
+      "end": 0.48,
+      "word": " cada"
+    },
+    {
+      "start": 0.48,
+      "end": 0.8,
+      "word": " tramo"
+    },
+    {
+      "start": 0.8,
+      "end": 1.5,
+      "word": " multiplicamos"
+    },
+    {
+      "start": 1.5,
+      "end": 1.74,
+      "word": " una"
+    },
+    {
+      "start": 1.74,
+      "end": 2.06,
+      "word": " velocidad"
+    },
+    {
+      "start": 2.06,
+      "end": 3.02,
+      "word": " representativa"
+    },
+    {
+      "start": 3.02,
+      "end": 3.26,
+      "word": " por"
+    },
+    {
+      "start": 3.26,
+      "end": 3.44,
+      "word": " su"
+    },
+    {
+      "start": 3.44,
+      "end": 3.76,
+      "word": " ancho"
+    },
+    {
+      "start": 3.76,
+      "end": 4.0,
+      "word": " y"
+    },
+    {
+      "start": 4.0,
+      "end": 4.52,
+      "word": " sumamos."
+    },
+    {
+      "start": 5.04,
+      "end": 5.24,
+      "word": " ¿Qué"
+    },
+    {
+      "start": 5.24,
+      "end": 5.54,
+      "word": " pasa"
+    },
+    {
+      "start": 5.54,
+      "end": 5.78,
+      "word": " cuando"
+    },
+    {
+      "start": 5.78,
+      "end": 6.0,
+      "word": " los"
+    },
+    {
+      "start": 6.0,
+      "end": 6.26,
+      "word": " tramos"
+    },
+    {
+      "start": 6.26,
+      "end": 6.46,
+      "word": " se"
+    },
+    {
+      "start": 6.46,
+      "end": 6.82,
+      "word": " vuelven"
+    },
+    {
+      "start": 6.82,
+      "end": 7.36,
+      "word": " diminutos?"
+    }
+  ],
+  "escena_05_parte_02": [
+    {
+      "start": 0.0,
+      "end": 0.24,
+      "word": " La"
+    },
+    {
+      "start": 0.24,
+      "end": 0.58,
+      "word": " suma"
+    },
+    {
+      "start": 0.58,
+      "end": 0.74,
+      "word": " se"
+    },
+    {
+      "start": 0.74,
+      "end": 1.16,
+      "word": " acercan"
+    },
+    {
+      "start": 1.16,
+      "end": 1.28,
+      "word": " a"
+    },
+    {
+      "start": 1.28,
+      "end": 1.42,
+      "word": " un"
+    },
+    {
+      "start": 1.42,
+      "end": 1.78,
+      "word": " mismo"
+    },
+    {
+      "start": 1.78,
+      "end": 2.2,
+      "word": " valor,"
+    },
+    {
+      "start": 2.56,
+      "end": 2.9,
+      "word": " ese"
+    },
+    {
+      "start": 2.9,
+      "end": 3.26,
+      "word": " límite"
+    },
+    {
+      "start": 3.26,
+      "end": 3.46,
+      "word": " se"
+    },
+    {
+      "start": 3.46,
+      "end": 3.74,
+      "word": " llama"
+    },
+    {
+      "start": 3.74,
+      "end": 4.48,
+      "word": " integral"
+    },
+    {
+      "start": 4.48,
+      "end": 5.2,
+      "word": " definida."
+    },
+    {
+      "start": 5.68,
+      "end": 5.9,
+      "word": " El"
+    },
+    {
+      "start": 5.9,
+      "end": 6.34,
+      "word": " símbolo"
+    },
+    {
+      "start": 6.34,
+      "end": 6.66,
+      "word": " resume"
+    },
+    {
+      "start": 6.66,
+      "end": 6.92,
+      "word": " el"
+    },
+    {
+      "start": 6.92,
+      "end": 7.38,
+      "word": " proceso,"
+    },
+    {
+      "start": 7.86,
+      "end": 8.18,
+      "word": " partir,"
+    },
+    {
+      "start": 8.64,
+      "end": 9.26,
+      "word": " aproximar"
+    },
+    {
+      "start": 9.26,
+      "end": 9.58,
+      "word": " y"
+    },
+    {
+      "start": 9.58,
+      "end": 10.14,
+      "word": " acumular."
+    },
+    {
+      "start": 10.82,
+      "end": 11.12,
+      "word": " Mira"
+    },
+    {
+      "start": 11.12,
+      "end": 11.62,
+      "word": " avanzar"
+    },
+    {
+      "start": 11.62,
+      "end": 11.78,
+      "word": " el"
+    },
+    {
+      "start": 11.78,
+      "end": 12.2,
+      "word": " extremo"
+    },
+    {
+      "start": 12.2,
+      "end": 12.56,
+      "word": " final,"
+    },
+    {
+      "start": 12.96,
+      "end": 13.16,
+      "word": " el"
+    },
+    {
+      "start": 13.16,
+      "end": 13.36,
+      "word": " área"
+    },
+    {
+      "start": 13.36,
+      "end": 13.64,
+      "word": " bajo"
+    },
+    {
+      "start": 13.64,
+      "end": 13.8,
+      "word": " la"
+    },
+    {
+      "start": 13.8,
+      "end": 14.14,
+      "word": " curva"
+    },
+    {
+      "start": 14.14,
+      "end": 14.6,
+      "word": " crece"
+    },
+    {
+      "start": 14.6,
+      "end": 14.8,
+      "word": " con"
+    },
+    {
+      "start": 14.8,
+      "end": 14.94,
+      "word": " el"
+    },
+    {
+      "start": 14.94,
+      "end": 15.54,
+      "word": " recorrido,"
+    },
+    {
+      "start": 15.94,
+      "end": 16.36,
+      "word": " kilómetros"
+    },
+    {
+      "start": 16.36,
+      "end": 16.72,
+      "word": " por"
+    },
+    {
+      "start": 16.72,
+      "end": 16.92,
+      "word": " hora"
+    },
+    {
+      "start": 16.92,
+      "end": 17.16,
+      "word": " por"
+    },
+    {
+      "start": 17.16,
+      "end": 17.52,
+      "word": " horas"
+    },
+    {
+      "start": 17.52,
+      "end": 17.94,
+      "word": " dan"
+    },
+    {
+      "start": 17.94,
+      "end": 18.72,
+      "word": " kilómetros."
+    },
+    {
+      "start": 19.26,
+      "end": 19.64,
+      "word": " Entre"
+    },
+    {
+      "start": 19.64,
+      "end": 19.98,
+      "word": " 0"
+    },
+    {
+      "start": 19.98,
+      "end": 20.16,
+      "word": " y"
+    },
+    {
+      "start": 20.16,
+      "end": 20.36,
+      "word": " 2"
+    },
+    {
+      "start": 20.36,
+      "end": 20.72,
+      "word": " horas,"
+    },
+    {
+      "start": 21.04,
+      "end": 21.2,
+      "word": " el"
+    },
+    {
+      "start": 21.2,
+      "end": 21.44,
+      "word": " modelo"
+    },
+    {
+      "start": 21.44,
+      "end": 21.72,
+      "word": " da"
+    },
+    {
+      "start": 21.72,
+      "end": 22.32,
+      "word": " 53"
+    },
+    {
+      "start": 22.32,
+      "end": 23.0,
+      "word": " y"
+    },
+    {
+      "start": 23.0,
+      "end": 23.16,
+      "word": " un"
+    },
+    {
+      "start": 23.16,
+      "end": 23.6,
+      "word": " tercio"
+    },
+    {
+      "start": 23.6,
+      "end": 24.24,
+      "word": " kilómetros."
+    }
+  ],
+  "escena_06_parte_01": [
+    {
+      "start": 0.0,
+      "end": 0.26,
+      "word": " En"
+    },
+    {
+      "start": 0.26,
+      "end": 0.34,
+      "word": " la"
+    },
+    {
+      "start": 0.34,
+      "end": 0.56,
+      "word": " red,"
+    },
+    {
+      "start": 0.8,
+      "end": 0.96,
+      "word": " la"
+    },
+    {
+      "start": 0.96,
+      "end": 1.44,
+      "word": " potencia"
+    },
+    {
+      "start": 1.44,
+      "end": 1.86,
+      "word": " indica"
+    },
+    {
+      "start": 1.86,
+      "end": 2.12,
+      "word": " que"
+    },
+    {
+      "start": 2.12,
+      "end": 2.34,
+      "word": " tan"
+    },
+    {
+      "start": 2.34,
+      "end": 2.7,
+      "word": " rápido"
+    },
+    {
+      "start": 2.7,
+      "end": 2.96,
+      "word": " se"
+    },
+    {
+      "start": 2.96,
+      "end": 3.32,
+      "word": " consume"
+    },
+    {
+      "start": 3.32,
+      "end": 3.92,
+      "word": " energía,"
+    },
+    {
+      "start": 4.32,
+      "end": 4.46,
+      "word": " el"
+    },
+    {
+      "start": 4.46,
+      "end": 4.82,
+      "word": " medidor"
+    },
+    {
+      "start": 4.82,
+      "end": 5.38,
+      "word": " acumula"
+    },
+    {
+      "start": 5.38,
+      "end": 5.5,
+      "word": " el"
+    },
+    {
+      "start": 5.5,
+      "end": 5.84,
+      "word": " total."
+    },
+    {
+      "start": 6.32,
+      "end": 6.5,
+      "word": " En"
+    },
+    {
+      "start": 6.5,
+      "end": 6.72,
+      "word": " este"
+    },
+    {
+      "start": 6.72,
+      "end": 7.06,
+      "word": " modelo"
+    },
+    {
+      "start": 7.06,
+      "end": 7.64,
+      "word": " pasa"
+    },
+    {
+      "start": 7.64,
+      "end": 7.8,
+      "word": " de"
+    },
+    {
+      "start": 7.8,
+      "end": 8.28,
+      "word": " 40"
+    },
+    {
+      "start": 8.28,
+      "end": 8.58,
+      "word": " a"
+    },
+    {
+      "start": 8.58,
+      "end": 9.08,
+      "word": " 70"
+    },
+    {
+      "start": 9.08,
+      "end": 9.74,
+      "word": " kilovatios"
+    },
+    {
+      "start": 9.74,
+      "end": 10.12,
+      "word": " entre"
+    },
+    {
+      "start": 10.12,
+      "end": 10.3,
+      "word": " las"
+    },
+    {
+      "start": 10.3,
+      "end": 10.56,
+      "word": " 6"
+    },
+    {
+      "start": 10.56,
+      "end": 10.84,
+      "word": " y"
+    },
+    {
+      "start": 10.84,
+      "end": 10.98,
+      "word": " el"
+    },
+    {
+      "start": 10.98,
+      "end": 11.22,
+      "word": " medio"
+    },
+    {
+      "start": 11.22,
+      "end": 11.54,
+      "word": " día."
+    }
+  ],
+  "escena_06_parte_02": [
+    {
+      "start": 0.0,
+      "end": 0.24,
+      "word": " Con"
+    },
+    {
+      "start": 0.24,
+      "end": 0.46,
+      "word": " 6"
+    },
+    {
+      "start": 0.46,
+      "end": 1.08,
+      "word": " intervalos"
+    },
+    {
+      "start": 1.08,
+      "end": 1.2,
+      "word": " de"
+    },
+    {
+      "start": 1.2,
+      "end": 1.4,
+      "word": " 1"
+    },
+    {
+      "start": 1.4,
+      "end": 1.7,
+      "word": " hora,"
+    },
+    {
+      "start": 2.02,
+      "end": 2.1,
+      "word": " la"
+    },
+    {
+      "start": 2.1,
+      "end": 2.4,
+      "word": " suma"
+    },
+    {
+      "start": 2.4,
+      "end": 2.94,
+      "word": " izquierda"
+    },
+    {
+      "start": 2.94,
+      "end": 3.06,
+      "word": " y"
+    },
+    {
+      "start": 3.06,
+      "end": 3.46,
+      "word": " derecha"
+    },
+    {
+      "start": 3.46,
+      "end": 3.68,
+      "word": " dan"
+    },
+    {
+      "start": 3.68,
+      "end": 3.92,
+      "word": " unos"
+    },
+    {
+      "start": 3.92,
+      "end": 5.24,
+      "word": " 339"
+    },
+    {
+      "start": 5.24,
+      "end": 5.62,
+      "word": " y"
+    },
+    {
+      "start": 5.62,
+      "end": 6.92,
+      "word": " 369"
+    },
+    {
+      "start": 6.92,
+      "end": 7.64,
+      "word": " kilovatios"
+    },
+    {
+      "start": 7.64,
+      "end": 7.96,
+      "word": " hora."
+    },
+    {
+      "start": 8.38,
+      "end": 8.56,
+      "word": " El"
+    },
+    {
+      "start": 8.56,
+      "end": 9.08,
+      "word": " incremento"
+    },
+    {
+      "start": 9.08,
+      "end": 9.6,
+      "word": " exacto"
+    },
+    {
+      "start": 9.6,
+      "end": 9.82,
+      "word": " es"
+    },
+    {
+      "start": 9.82,
+      "end": 10.2,
+      "word": " cerca"
+    },
+    {
+      "start": 10.2,
+      "end": 10.36,
+      "word": " de"
+    },
+    {
+      "start": 10.36,
+      "end": 12.1,
+      "word": " 355."
+    },
+    {
+      "start": 12.68,
+      "end": 12.88,
+      "word": " Con"
+    },
+    {
+      "start": 12.88,
+      "end": 13.34,
+      "word": " 26"
+    },
+    {
+      "start": 13.34,
+      "end": 14.12,
+      "word": " intervalos,"
+    },
+    {
+      "start": 14.28,
+      "end": 14.42,
+      "word": " el"
+    },
+    {
+      "start": 14.42,
+      "end": 14.62,
+      "word": " error"
+    },
+    {
+      "start": 14.62,
+      "end": 15.0,
+      "word": " baja"
+    },
+    {
+      "start": 15.0,
+      "end": 15.24,
+      "word": " del"
+    },
+    {
+      "start": 15.24,
+      "end": 15.54,
+      "word": " 1"
+    },
+    {
+      "start": 15.54,
+      "end": 15.94,
+      "word": "%"
+    },
+    {
+      "start": 15.94,
+      "end": 16.52,
+      "word": " a"
+    },
+    {
+      "start": 16.52,
+      "end": 16.96,
+      "word": " costa"
+    },
+    {
+      "start": 16.96,
+      "end": 17.08,
+      "word": " de"
+    },
+    {
+      "start": 17.08,
+      "end": 17.28,
+      "word": " más"
+    },
+    {
+      "start": 17.28,
+      "end": 17.8,
+      "word": " lecturas."
+    },
+    {
+      "start": 18.4,
+      "end": 18.84,
+      "word": " ¿Cuántas"
+    },
+    {
+      "start": 18.84,
+      "end": 19.24,
+      "word": " bastan?"
+    }
+  ],
+  "escena_06_parte_03": [
+    {
+      "start": 0.0,
+      "end": 0.28,
+      "word": " El"
+    },
+    {
+      "start": 0.28,
+      "end": 0.84,
+      "word": " trapecio"
+    },
+    {
+      "start": 0.84,
+      "end": 1.36,
+      "word": " conecta"
+    },
+    {
+      "start": 1.36,
+      "end": 1.64,
+      "word": " dos"
+    },
+    {
+      "start": 1.64,
+      "end": 2.08,
+      "word": " lecturas"
+    },
+    {
+      "start": 2.08,
+      "end": 2.38,
+      "word": " con"
+    },
+    {
+      "start": 2.38,
+      "end": 2.58,
+      "word": " una"
+    },
+    {
+      "start": 2.58,
+      "end": 3.06,
+      "word": " recta."
+    },
+    {
+      "start": 3.44,
+      "end": 3.46,
+      "word": " Si"
+    },
+    {
+      "start": 3.46,
+      "end": 3.58,
+      "word": " el"
+    },
+    {
+      "start": 3.58,
+      "end": 3.78,
+      "word": " ancho"
+    },
+    {
+      "start": 3.78,
+      "end": 4.26,
+      "word": " cambia,"
+    },
+    {
+      "start": 4.56,
+      "end": 4.72,
+      "word": " cada"
+    },
+    {
+      "start": 4.72,
+      "end": 5.1,
+      "word": " tramo"
+    },
+    {
+      "start": 5.1,
+      "end": 5.44,
+      "word": " usa"
+    },
+    {
+      "start": 5.44,
+      "end": 5.62,
+      "word": " el"
+    },
+    {
+      "start": 5.62,
+      "end": 6.0,
+      "word": " suyo."
+    },
+    {
+      "start": 6.58,
+      "end": 6.8,
+      "word": " Simpson"
+    },
+    {
+      "start": 6.8,
+      "end": 7.58,
+      "word": " ajusta"
+    },
+    {
+      "start": 7.58,
+      "end": 7.8,
+      "word": " una"
+    },
+    {
+      "start": 7.8,
+      "end": 8.3,
+      "word": " parábola"
+    },
+    {
+      "start": 8.3,
+      "end": 8.48,
+      "word": " a"
+    },
+    {
+      "start": 8.48,
+      "end": 8.74,
+      "word": " tres"
+    },
+    {
+      "start": 8.74,
+      "end": 9.22,
+      "word": " lecturas"
+    },
+    {
+      "start": 9.22,
+      "end": 10.0,
+      "word": " igualmente"
+    },
+    {
+      "start": 10.0,
+      "end": 10.68,
+      "word": " espaciadas."
+    },
+    {
+      "start": 11.16,
+      "end": 11.38,
+      "word": " En"
+    },
+    {
+      "start": 11.38,
+      "end": 11.64,
+      "word": " esta"
+    },
+    {
+      "start": 11.64,
+      "end": 12.08,
+      "word": " curva"
+    },
+    {
+      "start": 12.08,
+      "end": 12.58,
+      "word": " suave"
+    },
+    {
+      "start": 12.58,
+      "end": 12.74,
+      "word": " y"
+    },
+    {
+      "start": 12.74,
+      "end": 13.36,
+      "word": " cuadrática,"
+    },
+    {
+      "start": 13.76,
+      "end": 14.32,
+      "word": " recupera"
+    },
+    {
+      "start": 14.32,
+      "end": 14.44,
+      "word": " el"
+    },
+    {
+      "start": 14.44,
+      "end": 14.7,
+      "word": " valor"
+    },
+    {
+      "start": 14.7,
+      "end": 15.44,
+      "word": " exacto."
+    },
+    {
+      "start": 15.86,
+      "end": 16.22,
+      "word": " Ahora"
+    },
+    {
+      "start": 16.22,
+      "end": 16.64,
+      "word": " Simpson"
+    },
+    {
+      "start": 16.64,
+      "end": 17.4,
+      "word": " compuesto"
+    },
+    {
+      "start": 17.4,
+      "end": 17.78,
+      "word": " divide"
+    },
+    {
+      "start": 17.78,
+      "end": 18.06,
+      "word": " el"
+    },
+    {
+      "start": 18.06,
+      "end": 18.62,
+      "word": " intervalo"
+    },
+    {
+      "start": 18.62,
+      "end": 18.76,
+      "word": " en"
+    },
+    {
+      "start": 18.76,
+      "end": 18.96,
+      "word": " más"
+    },
+    {
+      "start": 18.96,
+      "end": 19.38,
+      "word": " tramos"
+    },
+    {
+      "start": 19.38,
+      "end": 19.84,
+      "word": " y"
+    },
+    {
+      "start": 19.84,
+      "end": 20.28,
+      "word": " ajusta"
+    },
+    {
+      "start": 20.28,
+      "end": 20.52,
+      "word": " una"
+    },
+    {
+      "start": 20.52,
+      "end": 21.06,
+      "word": " parábola"
+    },
+    {
+      "start": 21.06,
+      "end": 21.3,
+      "word": " por"
+    },
+    {
+      "start": 21.3,
+      "end": 21.64,
+      "word": " cada"
+    },
+    {
+      "start": 21.64,
+      "end": 22.08,
+      "word": " tres"
+    },
+    {
+      "start": 22.08,
+      "end": 22.46,
+      "word": " puntos."
+    }
+  ],
+  "escena_06_parte_04": [
+    {
+      "start": 0.0,
+      "end": 0.34,
+      "word": " Mira"
+    },
+    {
+      "start": 0.34,
+      "end": 0.6,
+      "word": " cómo"
+    },
+    {
+      "start": 0.6,
+      "end": 1.0,
+      "word": " siguen"
+    },
+    {
+      "start": 1.0,
+      "end": 1.14,
+      "word": " la"
+    },
+    {
+      "start": 1.14,
+      "end": 1.5,
+      "word": " curva."
+    },
+    {
+      "start": 2.04,
+      "end": 2.42,
+      "word": " Cambiamos"
+    },
+    {
+      "start": 2.42,
+      "end": 2.56,
+      "word": " a"
+    },
+    {
+      "start": 2.56,
+      "end": 2.72,
+      "word": " una"
+    },
+    {
+      "start": 2.72,
+      "end": 3.08,
+      "word": " señal"
+    },
+    {
+      "start": 3.08,
+      "end": 3.24,
+      "word": " con"
+    },
+    {
+      "start": 3.24,
+      "end": 3.36,
+      "word": " un"
+    },
+    {
+      "start": 3.36,
+      "end": 3.78,
+      "word": " pico"
+    },
+    {
+      "start": 3.78,
+      "end": 4.3,
+      "word": " estrecho"
+    },
+    {
+      "start": 4.3,
+      "end": 4.5,
+      "word": " entre"
+    },
+    {
+      "start": 4.5,
+      "end": 5.0,
+      "word": " lecturas."
+    },
+    {
+      "start": 5.52,
+      "end": 5.68,
+      "word": " Una"
+    },
+    {
+      "start": 5.68,
+      "end": 6.14,
+      "word": " parábola"
+    },
+    {
+      "start": 6.14,
+      "end": 6.62,
+      "word": " amplia"
+    },
+    {
+      "start": 6.62,
+      "end": 6.9,
+      "word": " puede"
+    },
+    {
+      "start": 6.9,
+      "end": 7.46,
+      "word": " pasarlo"
+    },
+    {
+      "start": 7.46,
+      "end": 7.66,
+      "word": " por"
+    },
+    {
+      "start": 7.66,
+      "end": 8.0,
+      "word": " alto."
+    },
+    {
+      "start": 8.5,
+      "end": 8.62,
+      "word": " Al"
+    },
+    {
+      "start": 8.62,
+      "end": 8.9,
+      "word": " pasar"
+    },
+    {
+      "start": 8.9,
+      "end": 9.1,
+      "word": " de"
+    },
+    {
+      "start": 9.1,
+      "end": 9.34,
+      "word": " 6"
+    },
+    {
+      "start": 9.34,
+      "end": 9.58,
+      "word": " a"
+    },
+    {
+      "start": 9.58,
+      "end": 9.84,
+      "word": " 12"
+    },
+    {
+      "start": 9.84,
+      "end": 10.58,
+      "word": " intervalos,"
+    },
+    {
+      "start": 10.84,
+      "end": 11.24,
+      "word": " añadimos"
+    },
+    {
+      "start": 11.24,
+      "end": 11.78,
+      "word": " muestras"
+    },
+    {
+      "start": 11.78,
+      "end": 12.02,
+      "word": " y"
+    },
+    {
+      "start": 12.02,
+      "end": 12.44,
+      "word": " seguimos"
+    },
+    {
+      "start": 12.44,
+      "end": 12.84,
+      "word": " mejor"
+    },
+    {
+      "start": 12.84,
+      "end": 13.0,
+      "word": " el"
+    },
+    {
+      "start": 13.0,
+      "end": 13.4,
+      "word": " pico."
+    },
+    {
+      "start": 13.92,
+      "end": 14.16,
+      "word": " No"
+    },
+    {
+      "start": 14.16,
+      "end": 14.6,
+      "word": " significa"
+    },
+    {
+      "start": 14.6,
+      "end": 14.88,
+      "word": " que"
+    },
+    {
+      "start": 14.88,
+      "end": 15.34,
+      "word": " Simson"
+    },
+    {
+      "start": 15.34,
+      "end": 15.84,
+      "word": " Falle,"
+    },
+    {
+      "start": 16.16,
+      "end": 16.54,
+      "word": " cualquier"
+    },
+    {
+      "start": 16.54,
+      "end": 17.06,
+      "word": " método"
+    },
+    {
+      "start": 17.06,
+      "end": 17.44,
+      "word": " depende"
+    },
+    {
+      "start": 17.44,
+      "end": 17.8,
+      "word": " de"
+    },
+    {
+      "start": 17.8,
+      "end": 18.08,
+      "word": " dónde"
+    },
+    {
+      "start": 18.08,
+      "end": 18.66,
+      "word": " medimos."
+    },
+    {
+      "start": 19.28,
+      "end": 19.52,
+      "word": " Con"
+    },
+    {
+      "start": 19.52,
+      "end": 19.98,
+      "word": " picos"
+    },
+    {
+      "start": 19.98,
+      "end": 20.12,
+      "word": " o"
+    },
+    {
+      "start": 20.12,
+      "end": 20.46,
+      "word": " ruido,"
+    },
+    {
+      "start": 20.88,
+      "end": 21.32,
+      "word": " verifica"
+    },
+    {
+      "start": 21.32,
+      "end": 21.6,
+      "word": " si"
+    },
+    {
+      "start": 21.6,
+      "end": 21.78,
+      "word": " hay"
+    },
+    {
+      "start": 21.78,
+      "end": 22.1,
+      "word": " datos"
+    },
+    {
+      "start": 22.1,
+      "end": 22.8,
+      "word": " suficientes."
+    }
+  ],
+  "escena_07_parte_01": [
+    {
+      "start": 0.0,
+      "end": 0.34,
+      "word": " Mira"
+    },
+    {
+      "start": 0.34,
+      "end": 0.5,
+      "word": " el"
+    },
+    {
+      "start": 0.5,
+      "end": 0.84,
+      "word": " tanque,"
+    },
+    {
+      "start": 1.18,
+      "end": 1.48,
+      "word": " durante"
+    },
+    {
+      "start": 1.48,
+      "end": 1.88,
+      "word": " 6"
+    },
+    {
+      "start": 1.88,
+      "end": 2.2,
+      "word": " horas"
+    },
+    {
+      "start": 2.2,
+      "end": 2.62,
+      "word": " el"
+    },
+    {
+      "start": 2.62,
+      "end": 2.98,
+      "word": " caudal"
+    },
+    {
+      "start": 2.98,
+      "end": 3.22,
+      "word": " baja"
+    },
+    {
+      "start": 3.22,
+      "end": 3.44,
+      "word": " de"
+    },
+    {
+      "start": 3.44,
+      "end": 3.82,
+      "word": " 14"
+    },
+    {
+      "start": 3.82,
+      "end": 4.28,
+      "word": " a"
+    },
+    {
+      "start": 4.28,
+      "end": 4.58,
+      "word": " 8"
+    },
+    {
+      "start": 4.58,
+      "end": 5.22,
+      "word": ",8"
+    },
+    {
+      "start": 5.22,
+      "end": 5.54,
+      "word": " metros"
+    },
+    {
+      "start": 5.54,
+      "end": 6.08,
+      "word": " cúbicos"
+    },
+    {
+      "start": 6.08,
+      "end": 6.36,
+      "word": " por"
+    },
+    {
+      "start": 6.36,
+      "end": 6.6,
+      "word": " hora,"
+    },
+    {
+      "start": 6.94,
+      "end": 7.14,
+      "word": " pero"
+    },
+    {
+      "start": 7.14,
+      "end": 7.42,
+      "word": " sigue"
+    },
+    {
+      "start": 7.42,
+      "end": 8.04,
+      "word": " positivo,"
+    },
+    {
+      "start": 8.4,
+      "end": 8.6,
+      "word": " el"
+    },
+    {
+      "start": 8.6,
+      "end": 8.86,
+      "word": " agua"
+    },
+    {
+      "start": 8.86,
+      "end": 9.28,
+      "word": " aún"
+    },
+    {
+      "start": 9.28,
+      "end": 9.7,
+      "word": " entra"
+    },
+    {
+      "start": 9.7,
+      "end": 10.26,
+      "word": " cada"
+    },
+    {
+      "start": 10.26,
+      "end": 10.5,
+      "word": " vez"
+    },
+    {
+      "start": 10.5,
+      "end": 10.82,
+      "word": " más"
+    },
+    {
+      "start": 10.82,
+      "end": 11.48,
+      "word": " despacio."
+    },
+    {
+      "start": 11.92,
+      "end": 12.16,
+      "word": " Este"
+    },
+    {
+      "start": 12.16,
+      "end": 12.4,
+      "word": " modelo"
+    },
+    {
+      "start": 12.4,
+      "end": 12.9,
+      "word": " añade"
+    },
+    {
+      "start": 12.9,
+      "end": 13.14,
+      "word": " unos"
+    },
+    {
+      "start": 13.14,
+      "end": 13.76,
+      "word": " 64"
+    },
+    {
+      "start": 13.76,
+      "end": 14.64,
+      "word": " metros"
+    },
+    {
+      "start": 14.64,
+      "end": 15.3,
+      "word": " cúbicos,"
+    },
+    {
+      "start": 15.74,
+      "end": 15.82,
+      "word": " si"
+    },
+    {
+      "start": 15.82,
+      "end": 16.3,
+      "word": " empezamos"
+    },
+    {
+      "start": 16.3,
+      "end": 16.52,
+      "word": " con"
+    },
+    {
+      "start": 16.52,
+      "end": 17.08,
+      "word": " 50,"
+    },
+    {
+      "start": 17.44,
+      "end": 17.82,
+      "word": " termina"
+    },
+    {
+      "start": 17.82,
+      "end": 18.2,
+      "word": " cerca"
+    },
+    {
+      "start": 18.2,
+      "end": 18.4,
+      "word": " de"
+    },
+    {
+      "start": 18.4,
+      "end": 19.18,
+      "word": " 114,"
+    },
+    {
+      "start": 19.94,
+      "end": 20.18,
+      "word": " si"
+    },
+    {
+      "start": 20.18,
+      "end": 20.66,
+      "word": " empezamos"
+    },
+    {
+      "start": 20.66,
+      "end": 20.84,
+      "word": " con"
+    },
+    {
+      "start": 20.84,
+      "end": 21.24,
+      "word": " 20,"
+    },
+    {
+      "start": 21.66,
+      "end": 21.88,
+      "word": " cerca"
+    },
+    {
+      "start": 21.88,
+      "end": 22.1,
+      "word": " de"
+    },
+    {
+      "start": 22.1,
+      "end": 22.8,
+      "word": " 84."
+    }
+  ],
+  "escena_07_parte_02": [
+    {
+      "start": 0.0,
+      "end": 0.24,
+      "word": " La"
+    },
+    {
+      "start": 0.24,
+      "end": 0.52,
+      "word": " misma"
+    },
+    {
+      "start": 0.52,
+      "end": 0.9,
+      "word": " cantidad"
+    },
+    {
+      "start": 0.9,
+      "end": 1.18,
+      "word": " se"
+    },
+    {
+      "start": 1.18,
+      "end": 1.56,
+      "word": " suma"
+    },
+    {
+      "start": 1.56,
+      "end": 1.72,
+      "word": " a"
+    },
+    {
+      "start": 1.72,
+      "end": 1.92,
+      "word": " cada"
+    },
+    {
+      "start": 1.92,
+      "end": 2.44,
+      "word": " condición"
+    },
+    {
+      "start": 2.44,
+      "end": 2.84,
+      "word": " inicial."
+    }
+  ],
+  "escena_08_parte_01": [
+    {
+      "start": 0.0,
+      "end": 0.5,
+      "word": " Pensemos"
+    },
+    {
+      "start": 0.5,
+      "end": 0.66,
+      "word": " en"
+    },
+    {
+      "start": 0.66,
+      "end": 0.82,
+      "word": " una"
+    },
+    {
+      "start": 0.82,
+      "end": 1.22,
+      "word": " población"
+    },
+    {
+      "start": 1.22,
+      "end": 1.6,
+      "word": " cuya"
+    },
+    {
+      "start": 1.6,
+      "end": 1.94,
+      "word": " tasa"
+    },
+    {
+      "start": 1.94,
+      "end": 2.06,
+      "word": " de"
+    },
+    {
+      "start": 2.06,
+      "end": 2.54,
+      "word": " crecimiento"
+    },
+    {
+      "start": 2.54,
+      "end": 3.0,
+      "word": " primero"
+    },
+    {
+      "start": 3.0,
+      "end": 3.5,
+      "word": " sube"
+    },
+    {
+      "start": 3.5,
+      "end": 3.76,
+      "word": " y"
+    },
+    {
+      "start": 3.76,
+      "end": 4.0,
+      "word": " luego"
+    },
+    {
+      "start": 4.0,
+      "end": 4.46,
+      "word": " baja."
+    },
+    {
+      "start": 5.0,
+      "end": 5.12,
+      "word": " En"
+    },
+    {
+      "start": 5.12,
+      "end": 5.34,
+      "word": " 8"
+    },
+    {
+      "start": 5.34,
+      "end": 5.72,
+      "word": " años,"
+    },
+    {
+      "start": 5.9,
+      "end": 6.0,
+      "word": " con"
+    },
+    {
+      "start": 6.0,
+      "end": 6.26,
+      "word": " 6"
+    },
+    {
+      "start": 6.26,
+      "end": 6.92,
+      "word": " intervalos"
+    },
+    {
+      "start": 6.92,
+      "end": 7.02,
+      "word": " de"
+    },
+    {
+      "start": 7.02,
+      "end": 7.22,
+      "word": " 1"
+    },
+    {
+      "start": 7.22,
+      "end": 7.48,
+      "word": " año"
+    },
+    {
+      "start": 7.48,
+      "end": 7.64,
+      "word": " y"
+    },
+    {
+      "start": 7.64,
+      "end": 7.92,
+      "word": " 4"
+    },
+    {
+      "start": 7.92,
+      "end": 8.38,
+      "word": " meses,"
+    },
+    {
+      "start": 8.78,
+      "end": 8.9,
+      "word": " las"
+    },
+    {
+      "start": 8.9,
+      "end": 9.22,
+      "word": " sumas"
+    },
+    {
+      "start": 9.22,
+      "end": 9.78,
+      "word": " izquierda"
+    },
+    {
+      "start": 9.78,
+      "end": 9.9,
+      "word": " y"
+    },
+    {
+      "start": 9.9,
+      "end": 10.32,
+      "word": " derecha"
+    },
+    {
+      "start": 10.32,
+      "end": 10.52,
+      "word": " dan"
+    },
+    {
+      "start": 10.52,
+      "end": 10.92,
+      "word": " cerca"
+    },
+    {
+      "start": 10.92,
+      "end": 11.08,
+      "word": " de"
+    },
+    {
+      "start": 11.08,
+      "end": 11.7,
+      "word": " 102"
+    },
+    {
+      "start": 11.7,
+      "end": 12.06,
+      "word": " y"
+    },
+    {
+      "start": 12.06,
+      "end": 12.86,
+      "word": " 107"
+    },
+    {
+      "start": 12.86,
+      "end": 13.6,
+      "word": " individuos."
+    },
+    {
+      "start": 13.98,
+      "end": 14.2,
+      "word": " El"
+    },
+    {
+      "start": 14.2,
+      "end": 14.52,
+      "word": " cambio"
+    },
+    {
+      "start": 14.52,
+      "end": 15.02,
+      "word": " exacto"
+    },
+    {
+      "start": 15.02,
+      "end": 15.14,
+      "word": " del"
+    },
+    {
+      "start": 15.14,
+      "end": 15.46,
+      "word": " modelo"
+    },
+    {
+      "start": 15.46,
+      "end": 15.86,
+      "word": " es"
+    },
+    {
+      "start": 15.86,
+      "end": 16.18,
+      "word": " alrededor"
+    },
+    {
+      "start": 16.18,
+      "end": 16.6,
+      "word": " de"
+    },
+    {
+      "start": 16.6,
+      "end": 17.46,
+      "word": " 109."
+    },
+    {
+      "start": 18.06,
+      "end": 18.42,
+      "word": " Ambas"
+    },
+    {
+      "start": 18.42,
+      "end": 18.76,
+      "word": " quedaron"
+    },
+    {
+      "start": 18.76,
+      "end": 18.98,
+      "word": " por"
+    },
+    {
+      "start": 18.98,
+      "end": 19.38,
+      "word": " debajo"
+    },
+    {
+      "start": 19.38,
+      "end": 19.74,
+      "word": " porque"
+    },
+    {
+      "start": 19.74,
+      "end": 19.94,
+      "word": " el"
+    },
+    {
+      "start": 19.94,
+      "end": 20.28,
+      "word": " pico"
+    },
+    {
+      "start": 20.28,
+      "end": 20.78,
+      "word": " ocurrió"
+    },
+    {
+      "start": 20.78,
+      "end": 21.04,
+      "word": " entre"
+    },
+    {
+      "start": 21.04,
+      "end": 21.6,
+      "word": " lecturas."
+    }
+  ],
+  "escena_08_parte_02": [
+    {
+      "start": 0.0,
+      "end": 0.28,
+      "word": " ¿Cómo"
+    },
+    {
+      "start": 0.28,
+      "end": 0.6,
+      "word": " pudo"
+    },
+    {
+      "start": 0.6,
+      "end": 0.94,
+      "word": " pasar?"
+    },
+    {
+      "start": 1.4,
+      "end": 1.52,
+      "word": " En"
+    },
+    {
+      "start": 1.52,
+      "end": 1.68,
+      "word": " una"
+    },
+    {
+      "start": 1.68,
+      "end": 2.02,
+      "word": " curva"
+    },
+    {
+      "start": 2.02,
+      "end": 2.18,
+      "word": " que"
+    },
+    {
+      "start": 2.18,
+      "end": 2.54,
+      "word": " sube"
+    },
+    {
+      "start": 2.54,
+      "end": 2.66,
+      "word": " y"
+    },
+    {
+      "start": 2.66,
+      "end": 2.98,
+      "word": " baja,"
+    },
+    {
+      "start": 3.3,
+      "end": 3.62,
+      "word": " ninguna"
+    },
+    {
+      "start": 3.62,
+      "end": 4.08,
+      "word": " suma"
+    },
+    {
+      "start": 4.08,
+      "end": 4.66,
+      "word": " garantiza"
+    },
+    {
+      "start": 4.66,
+      "end": 4.8,
+      "word": " que"
+    },
+    {
+      "start": 4.8,
+      "end": 5.02,
+      "word": " dar"
+    },
+    {
+      "start": 5.02,
+      "end": 5.12,
+      "word": " a"
+    },
+    {
+      "start": 5.12,
+      "end": 5.44,
+      "word": " cada"
+    },
+    {
+      "start": 5.44,
+      "end": 5.86,
+      "word": " lado."
+    },
+    {
+      "start": 6.3,
+      "end": 6.5,
+      "word": " Si"
+    },
+    {
+      "start": 6.5,
+      "end": 7.0,
+      "word": " empezamos"
+    },
+    {
+      "start": 7.0,
+      "end": 7.22,
+      "word": " con"
+    },
+    {
+      "start": 7.22,
+      "end": 8.08,
+      "word": " 250"
+    },
+    {
+      "start": 8.08,
+      "end": 9.0,
+      "word": " individuos,"
+    },
+    {
+      "start": 9.26,
+      "end": 9.76,
+      "word": " terminamos"
+    },
+    {
+      "start": 9.76,
+      "end": 10.14,
+      "word": " cerca"
+    },
+    {
+      "start": 10.14,
+      "end": 10.32,
+      "word": " de"
+    },
+    {
+      "start": 10.32,
+      "end": 11.8,
+      "word": " 359."
+    }
+  ],
+  "escena_09_parte_01": [
+    {
+      "start": 0.0,
+      "end": 0.76,
+      "word": " Electricidad,"
+    },
+    {
+      "start": 1.16,
+      "end": 1.38,
+      "word": " agua,"
+    },
+    {
+      "start": 1.7,
+      "end": 1.96,
+      "word": " movimiento"
+    },
+    {
+      "start": 1.96,
+      "end": 2.3,
+      "word": " y"
+    },
+    {
+      "start": 2.3,
+      "end": 2.68,
+      "word": " población,"
+    },
+    {
+      "start": 3.2,
+      "end": 3.4,
+      "word": " tazas"
+    },
+    {
+      "start": 3.4,
+      "end": 4.08,
+      "word": " distintas,"
+    },
+    {
+      "start": 4.24,
+      "end": 4.48,
+      "word": " una"
+    },
+    {
+      "start": 4.48,
+      "end": 5.02,
+      "word": " estructura"
+    },
+    {
+      "start": 5.02,
+      "end": 5.34,
+      "word": " común."
+    },
+    {
+      "start": 5.98,
+      "end": 6.14,
+      "word": " La"
+    },
+    {
+      "start": 6.14,
+      "end": 6.42,
+      "word": " cantidad"
+    },
+    {
+      "start": 6.42,
+      "end": 6.88,
+      "word": " final"
+    },
+    {
+      "start": 6.88,
+      "end": 7.28,
+      "word": " es"
+    },
+    {
+      "start": 7.28,
+      "end": 7.4,
+      "word": " la"
+    },
+    {
+      "start": 7.4,
+      "end": 7.82,
+      "word": " inicial"
+    },
+    {
+      "start": 7.82,
+      "end": 8.14,
+      "word": " más"
+    },
+    {
+      "start": 8.14,
+      "end": 8.34,
+      "word": " lo"
+    },
+    {
+      "start": 8.34,
+      "end": 9.0,
+      "word": " acumulado."
+    },
+    {
+      "start": 9.56,
+      "end": 9.8,
+      "word": " Llevate"
+    },
+    {
+      "start": 9.8,
+      "end": 9.98,
+      "word": " la"
+    },
+    {
+      "start": 9.98,
+      "end": 10.2,
+      "word": " idea"
+    },
+    {
+      "start": 10.2,
+      "end": 11.06,
+      "word": " laboratorio,"
+    },
+    {
+      "start": 11.38,
+      "end": 11.56,
+      "word": " para"
+    },
+    {
+      "start": 11.56,
+      "end": 11.86,
+      "word": " X"
+    },
+    {
+      "start": 11.86,
+      "end": 12.08,
+      "word": " al"
+    },
+    {
+      "start": 12.08,
+      "end": 12.46,
+      "word": " cuadrado"
+    },
+    {
+      "start": 12.46,
+      "end": 12.76,
+      "word": " más"
+    },
+    {
+      "start": 12.76,
+      "end": 13.06,
+      "word": " 1"
+    },
+    {
+      "start": 13.06,
+      "end": 13.5,
+      "word": " entre"
+    },
+    {
+      "start": 13.5,
+      "end": 13.84,
+      "word": " menos"
+    },
+    {
+      "start": 13.84,
+      "end": 14.14,
+      "word": " 1"
+    },
+    {
+      "start": 14.14,
+      "end": 14.34,
+      "word": " y"
+    },
+    {
+      "start": 14.34,
+      "end": 14.58,
+      "word": " 2,"
+    },
+    {
+      "start": 14.96,
+      "end": 15.16,
+      "word": " seis"
+    },
+    {
+      "start": 15.16,
+      "end": 15.84,
+      "word": " rectángulos"
+    },
+    {
+      "start": 15.84,
+      "end": 16.38,
+      "word": " usan"
+    },
+    {
+      "start": 16.38,
+      "end": 16.78,
+      "word": " ancho"
+    },
+    {
+      "start": 16.78,
+      "end": 16.92,
+      "word": " de"
+    },
+    {
+      "start": 16.92,
+      "end": 17.28,
+      "word": " medio."
+    },
+    {
+      "start": 17.82,
+      "end": 17.96,
+      "word": " La"
+    },
+    {
+      "start": 17.96,
+      "end": 18.26,
+      "word": " suma"
+    },
+    {
+      "start": 18.26,
+      "end": 18.74,
+      "word": " izquierda"
+    },
+    {
+      "start": 18.74,
+      "end": 18.88,
+      "word": " da"
+    },
+    {
+      "start": 18.88,
+      "end": 19.08,
+      "word": " unos"
+    },
+    {
+      "start": 19.08,
+      "end": 19.56,
+      "word": " 5"
+    },
+    {
+      "start": 19.56,
+      "end": 20.36,
+      "word": ",4."
+    },
+    {
+      "start": 20.7,
+      "end": 20.86,
+      "word": " El"
+    },
+    {
+      "start": 20.86,
+      "end": 21.04,
+      "word": " valor"
+    },
+    {
+      "start": 21.04,
+      "end": 21.68,
+      "word": " exacto"
+    },
+    {
+      "start": 21.68,
+      "end": 21.82,
+      "word": " es"
+    },
+    {
+      "start": 21.82,
+      "end": 22.16,
+      "word": " 6,"
+    },
+    {
+      "start": 22.58,
+      "end": 22.72,
+      "word": " la"
+    },
+    {
+      "start": 22.72,
+      "end": 23.16,
+      "word": " derecha"
+    },
+    {
+      "start": 23.16,
+      "end": 23.5,
+      "word": " unos"
+    },
+    {
+      "start": 23.5,
+      "end": 23.92,
+      "word": " 6"
+    },
+    {
+      "start": 23.92,
+      "end": 24.58,
+      "word": ",9."
+    }
+  ],
+  "escena_09_parte_04": [
+    {
+      "start": 0.0,
+      "end": 0.64,
+      "word": " Comprébalo"
+    },
+    {
+      "start": 0.64,
+      "end": 0.74,
+      "word": " en"
+    },
+    {
+      "start": 0.74,
+      "end": 0.86,
+      "word": " el"
+    },
+    {
+      "start": 0.86,
+      "end": 1.38,
+      "word": " simulador,"
+    },
+    {
+      "start": 1.78,
+      "end": 2.16,
+      "word": " medimos,"
+    },
+    {
+      "start": 2.5,
+      "end": 2.94,
+      "word": " partimos,"
+    },
+    {
+      "start": 3.34,
+      "end": 3.74,
+      "word": " sumamos"
+    },
+    {
+      "start": 3.74,
+      "end": 4.08,
+      "word": " y"
+    },
+    {
+      "start": 4.08,
+      "end": 4.58,
+      "word": " decidimos"
+    },
+    {
+      "start": 4.58,
+      "end": 4.8,
+      "word": " si"
+    },
+    {
+      "start": 4.8,
+      "end": 5.08,
+      "word": " basta"
+    },
+    {
+      "start": 5.08,
+      "end": 5.26,
+      "word": " la"
+    },
+    {
+      "start": 5.26,
+      "end": 5.82,
+      "word": " precisión."
+    }
+  ],
+  "escena_09_parte_03": [
+    {
+      "start": 0.0,
+      "end": 0.24,
+      "word": " Si"
+    },
+    {
+      "start": 0.24,
+      "end": 0.7,
+      "word": " duplicas"
+    },
+    {
+      "start": 0.7,
+      "end": 0.82,
+      "word": " las"
+    },
+    {
+      "start": 0.82,
+      "end": 1.24,
+      "word": " partes,"
+    },
+    {
+      "start": 1.54,
+      "end": 1.64,
+      "word": " ¿qué"
+    },
+    {
+      "start": 1.64,
+      "end": 1.94,
+      "word": " pasa"
+    },
+    {
+      "start": 1.94,
+      "end": 2.14,
+      "word": " con"
+    },
+    {
+      "start": 2.14,
+      "end": 2.28,
+      "word": " el"
+    },
+    {
+      "start": 2.28,
+      "end": 2.6,
+      "word": " ancho"
+    },
+    {
+      "start": 2.6,
+      "end": 2.68,
+      "word": " y"
+    },
+    {
+      "start": 2.68,
+      "end": 2.78,
+      "word": " la"
+    },
+    {
+      "start": 2.78,
+      "end": 3.14,
+      "word": " brecha"
+    },
+    {
+      "start": 3.14,
+      "end": 3.34,
+      "word": " entre"
+    },
+    {
+      "start": 3.34,
+      "end": 3.84,
+      "word": " sumas?"
+    }
+  ],
+  "escena_09_parte_02": [
+    {
+      "start": 3.9,
+      "end": 4.38,
+      "word": " centro"
+    },
+    {
+      "start": 4.38,
+      "end": 4.53,
+      "word": " de"
+    },
+    {
+      "start": 4.53,
+      "end": 4.92,
+      "word": " cada"
+    },
+    {
+      "start": 4.92,
+      "end": 5.55,
+      "word": " tramo."
+    }
+  ]
+}

@@ -1,4 +1,4 @@
-"""Concatena las ocho escenas de V001 en un máster 1080p30 con voz sincronizada."""
+"""Concatena las nueve escenas de V001 en un máster 1080p30 con voz sincronizada."""
 
 from __future__ import annotations
 
@@ -7,18 +7,19 @@ import subprocess
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
-VIDEO_DIR = ROOT / "media" / "videos" / "riemann" / "1080p30"
-AUDIO_DIR = ROOT / "media" / "audio" / "V001_Andres"
+VIDEO_DIR = ROOT / "tmp" / "render_v001_final" / "videos" / "v001_revision" / "1080p30"
+AUDIO_DIR = ROOT / "media" / "audio" / "V001_Andres_revision_ritmo"
 OUT_DIR = ROOT / "media" / "masters"
 STAGING = OUT_DIR / "V001_staging"
 TIMING = AUDIO_DIR / "timing.json"
 OUT = OUT_DIR / "V001_final_1080p30.mp4"
 WIDTH, HEIGHT, FPS = 1920, 1080, 30
-GAP = 0.28
+GAP = 0.18
 
 SCENES = [
-    "HookMedidor", "IdentidadCurso", "TasaAIntegral", "CondicionInicial",
-    "Aplicaciones", "EjemploColab12", "Precision", "CierreLaboratorio",
+    "ViajeConstante", "MapaAplicaciones", "PartirElTiempo", "BrechaSeCierra",
+    "IntegralDefinida", "DemandaElectrica", "TanqueCondicionInicial",
+    "PoblacionNoMonotona", "CierreAplicacionesLaboratorio",
 ]
 
 
@@ -75,7 +76,7 @@ def main() -> None:
             "nombre": name,
             "duracion_video_s": round(float(video["duration"]), 3),
             "duracion_audio_s": round(float(audio["duration"]), 3),
-            "voz_esperada_s": timing["escenas"][i - 1]["duracion_voz_s"],
+            "voz_esperada_s": timing["escenas"][i - 1]["duracion_voz_y_pausas_s"],
         })
         if i < len(SCENES):
             gap = STAGING / f"separador_{i:02}.mp4"
@@ -98,7 +99,7 @@ def main() -> None:
     final = probe(OUT)
     report = {
         "video": str(OUT.relative_to(ROOT)).replace("\\", "/"),
-        "titulo": "De una tasa a un total: la idea detrás de la integral",
+        "titulo": "La integral: sumar lo que cambia",
         "voz": "Andrés",
         "codec_video": next(s["codec_name"] for s in final["streams"] if s["codec_type"] == "video"),
         "codec_audio": next(s["codec_name"] for s in final["streams"] if s["codec_type"] == "audio"),

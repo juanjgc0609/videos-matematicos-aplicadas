@@ -1,0 +1,143 @@
+{
+  "video": "V001",
+  "voz": "Andrés",
+  "modelo": "Fish Audio Drama 3 Creative (igual que V000)",
+  "velocidad_generacion": "1x; sin ralentización posterior para conservar la interpretación y el timbre",
+  "tono": "curioso, interpretativo, académico, claro y enérgico; voz tranquila y articulada, nunca susurrada ni somnolienta",
+  "direccion_actuacion": "Aplicar las etiquetas [curious] y [emphasis] exactamente como marcas de intención; mantener pausas y énfasis naturales, no leer las etiquetas. Las pausas largas se insertan después de generar el audio.",
+  "limite_por_fragmento": 390,
+  "escenas": [
+    {
+      "escena": 1,
+      "titulo": "Un viaje sencillo… hasta que la velocidad cambia",
+      "texto": "Un auto mantiene cuarenta kilómetros por hora durante dos horas. En una gráfica de velocidad contra tiempo, eso es una línea horizontal. El área debajo forma un rectángulo: cuarenta por dos, ochenta kilómetros. Fácil. Pero ¿qué pasa si la gráfica se curva y la velocidad cambia durante el viaje? Un solo rectángulo ya no representa bien todo el recorrido. ¿Cómo sumamos lo que queda bajo esa curva?",
+      "texto_fish": "[curious] Un auto mantiene cuarenta kilómetros por hora durante dos horas. En una gráfica de velocidad contra tiempo, eso es una línea horizontal. El área debajo forma un rectángulo: cuarenta por dos, [emphasis] ochenta kilómetros. Fácil. Pero [curious] ¿qué pasa si la gráfica se curva y [emphasis] la velocidad cambia durante el viaje? Un solo rectángulo ya no representa bien todo el recorrido. [curious] ¿Cómo sumamos lo que queda bajo esa curva?",
+      "fragmentos": [
+        "[curious] Un auto mantiene cuarenta kilómetros por hora durante dos horas. En una gráfica de velocidad contra tiempo, eso es una línea horizontal. El área debajo forma un rectángulo: cuarenta por dos, [emphasis] ochenta kilómetros. Fácil. Pero [curious] ¿qué pasa si la gráfica se curva y [emphasis] la velocidad cambia durante el viaje?",
+        "Un solo rectángulo ya no representa bien todo el recorrido. [curious] ¿Cómo sumamos lo que queda bajo esa curva?"
+      ],
+      "pausas_despues_s": [
+        0.0,
+        1.6
+      ]
+    },
+    {
+      "escena": 2,
+      "titulo": "Una tasa y lo que se acumula",
+      "texto": "Esa pregunta abre la Unidad tres de Matemáticas Aplicadas. En la red, la potencia se acumula como energía; en un tanque, el caudal como volumen. Volvamos al auto: su velocidad pasa de veinte a cuarenta kilómetros por hora, según el modelo veinte más cinco por el tiempo al cuadrado. Si mantuviera veinte todo el viaje, recorrería cuarenta kilómetros; a cuarenta, ochenta. ¿El recorrido real queda más cerca de cuál?",
+      "texto_fish": "Esa pregunta abre la Unidad tres de Matemáticas Aplicadas. En la red, la potencia se acumula como energía; en un tanque, el caudal como volumen. [curious] Volvamos al auto: su velocidad pasa de veinte a cuarenta kilómetros por hora, según el modelo veinte más cinco por el tiempo al cuadrado. Si mantuviera veinte todo el viaje, recorrería cuarenta kilómetros; a cuarenta, ochenta. ¿El recorrido real queda más cerca de cuál?",
+      "fragmentos": [
+        "Esa pregunta abre la Unidad tres de Matemáticas Aplicadas. En la red, la potencia se acumula como energía; en un tanque, el caudal como volumen. [curious] Volvamos al auto: su velocidad pasa de veinte a cuarenta kilómetros por hora, según el modelo veinte más cinco por el tiempo al cuadrado. Si mantuviera veinte todo el viaje, recorrería cuarenta kilómetros; a cuarenta, ochenta.",
+        "¿El recorrido real queda más cerca de cuál?"
+      ],
+      "pausas_despues_s": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "escena": 3,
+      "titulo": "Partir el tiempo para estimar",
+      "texto": "Dividamos las dos horas en cuatro tramos iguales: media hora cada uno. En cada tramo usamos una lectura de velocidad, como si fuera constante. Así aproximamos la curva con rectángulos: tiempo por velocidad. El primero recorre diez kilómetros. Las lecturas del comienzo suman cuarenta y ocho coma setenta y cinco; las del final, cincuenta y ocho coma setenta y cinco. Son dos estimaciones del mismo viaje. Como la curva crece, una deja huecos y la otra se pasa. ¿Cómo acercamos ambas?",
+      "texto_fish": "Dividamos las dos horas en cuatro tramos iguales: media hora cada uno. En cada tramo usamos una lectura de velocidad, como si fuera constante. Así aproximamos la curva con rectángulos: tiempo por velocidad. El primero recorre [emphasis] diez kilómetros. Las lecturas del comienzo suman cuarenta y ocho coma setenta y cinco; las del final, cincuenta y ocho coma setenta y cinco. Son dos estimaciones del mismo viaje. Como la curva crece, una deja huecos y la otra se pasa. [curious] ¿Cómo acercamos ambas?",
+      "fragmentos": [
+        "Dividamos las dos horas en cuatro tramos iguales: media hora cada uno. En cada tramo usamos una lectura de velocidad, como si fuera constante. Así aproximamos la curva con rectángulos: tiempo por velocidad. El primero recorre [emphasis] diez kilómetros. Las lecturas del comienzo suman cuarenta y ocho coma setenta y cinco; las del final, cincuenta y ocho coma setenta y cinco.",
+        "Son dos estimaciones del mismo viaje. Como la curva crece, una deja huecos y la otra se pasa. [curious] ¿Cómo acercamos ambas?"
+      ],
+      "pausas_despues_s": [
+        0.0,
+        1.25
+      ]
+    },
+    {
+      "escena": 4,
+      "titulo": "Hacer más pequeños los tramos",
+      "texto": "Con cuatro tramos, la brecha es diez kilómetros. Los excesos de la derecha se apilan en una columna: media hora por veinte kilómetros por hora. Si dividimos cada tramo por la mitad, la brecha también se divide: de diez a cinco, y luego a dos coma cinco. Si la tasa sube y baja, izquierda y derecha ya no garantizan quedar a cada lado del total.",
+      "texto_fish": "[curious] Con cuatro tramos, la brecha es [emphasis] diez kilómetros. Los excesos de la derecha se apilan en una columna: media hora por veinte kilómetros por hora. Si dividimos cada tramo por la mitad, la brecha también se divide: de diez a cinco, y luego a dos coma cinco. [curious] Si la tasa sube y baja, izquierda y derecha ya no garantizan quedar a cada lado del total.",
+      "fragmentos": [
+        "[curious] Con cuatro tramos, la brecha es [emphasis] diez kilómetros. Los excesos de la derecha se apilan en una columna: media hora por veinte kilómetros por hora. Si dividimos cada tramo por la mitad, la brecha también se divide: de diez a cinco, y luego a dos coma cinco. [curious] Si la tasa sube y baja, izquierda y derecha ya no garantizan quedar a cada lado del total."
+      ],
+      "pausas_despues_s": [
+        0.0
+      ]
+    },
+    {
+      "escena": 5,
+      "titulo": "Ahora sí: la integral definida",
+      "texto": "En cada tramo multiplicamos una velocidad representativa por su ancho y sumamos. ¿Qué pasa cuando los tramos se vuelven diminutos? [PAUSA REAL] Las sumas se acercan a un mismo valor. Ese límite se llama integral definida. El símbolo resume el proceso: partir, aproximar y acumular. Mira avanzar el extremo final: el área bajo la curva crece con el recorrido. Kilómetros por hora por horas dan kilómetros. Entre cero y dos horas, el modelo da cincuenta y tres y un tercio kilómetros.",
+      "texto_fish": "En cada tramo multiplicamos una velocidad representativa por su ancho y sumamos. [curious] ¿Qué pasa cuando los tramos se vuelven diminutos? Las sumas se acercan a un mismo valor. Ese límite se llama [emphasis] integral definida. El símbolo resume el proceso: [emphasis] partir, aproximar y acumular. Mira avanzar el extremo final: el área bajo la curva crece con el recorrido. Kilómetros por hora por horas dan kilómetros. Entre cero y dos horas, el modelo da cincuenta y tres y un tercio kilómetros.",
+      "fragmentos": [
+        "En cada tramo multiplicamos una velocidad representativa por su ancho y sumamos. [curious] ¿Qué pasa cuando los tramos se vuelven diminutos?",
+        "Las sumas se acercan a un mismo valor. Ese límite se llama [emphasis] integral definida. El símbolo resume el proceso: [emphasis] partir, aproximar y acumular. Mira avanzar el extremo final: el área bajo la curva crece con el recorrido. Kilómetros por hora por horas dan kilómetros. Entre cero y dos horas, el modelo da cincuenta y tres y un tercio kilómetros."
+      ],
+      "pausas_despues_s": [
+        1.7,
+        0.0
+      ]
+    },
+    {
+      "escena": 6,
+      "titulo": "Potencia y energía",
+      "texto": "En la red, la potencia indica qué tan rápido se consume energía; el medidor acumula el total. En este modelo, pasa de cuarenta a setenta kilovatios entre las seis y el mediodía. Con seis intervalos de una hora, las sumas izquierda y derecha dan unos trescientos treinta y nueve y trescientos sesenta y nueve kilovatios-hora; el incremento exacto es cerca de trescientos cincuenta y cinco. Con veintiséis intervalos, el error baja del uno por ciento, a costa de más lecturas. ¿Cuántas bastan? El trapecio conecta dos lecturas con una recta; si el ancho cambia, cada tramo usa el suyo. Simpson ajusta una parábola a tres lecturas igualmente espaciadas. En esta curva suave y cuadrática, recupera el valor exacto. Ahora Simpson compuesto divide el intervalo en más tramos y ajusta una parábola por cada tres puntos. Mira cómo siguen la curva. Cambiemos a una señal con un pico estrecho entre lecturas: una parábola amplia puede pasarlo por alto. Al pasar de seis a doce intervalos, añadimos muestras y seguimos mejor el pico. No significa que Simpson falle: cualquier método depende de dónde medimos. Con picos o ruido, verifica si hay datos suficientes.",
+      "texto_fish": "En la red, la [emphasis] potencia indica qué tan rápido se consume energía; el medidor acumula el total. En este modelo, pasa de cuarenta a setenta kilovatios entre las seis y el mediodía. Con seis intervalos de una hora, las sumas izquierda y derecha dan unos trescientos treinta y nueve y trescientos sesenta y nueve kilovatios-hora; el incremento exacto es cerca de [emphasis] trescientos cincuenta y cinco. Con veintiséis intervalos, el error baja del uno por ciento, a costa de más lecturas. ¿Cuántas bastan? El [emphasis] trapecio conecta dos lecturas con una recta; si el ancho cambia, cada tramo usa el suyo. [emphasis] Simpson ajusta una parábola a tres lecturas igualmente espaciadas. En esta [emphasis] curva suave y cuadrática, recupera el valor exacto. Ahora [emphasis] Simpson compuesto divide el intervalo en más tramos y ajusta una parábola por cada tres puntos. Mira cómo siguen la curva. Cambiemos a una señal con un [emphasis] pico estrecho entre lecturas: una parábola amplia puede pasarlo por alto. Al pasar de seis a doce intervalos, añadimos muestras y seguimos mejor el pico. No significa que [emphasis] Simpson falle: cualquier método depende de dónde medimos. Con picos o ruido, verifica si hay datos suficientes.",
+      "fragmentos": [
+        "En la red, la [emphasis] potencia indica qué tan rápido se consume energía; el medidor acumula el total. En este modelo, pasa de cuarenta a setenta kilovatios entre las seis y el mediodía.",
+        "Con seis intervalos de una hora, las sumas izquierda y derecha dan unos trescientos treinta y nueve y trescientos sesenta y nueve kilovatios-hora; el incremento exacto es cerca de [emphasis] trescientos cincuenta y cinco. Con veintiséis intervalos, el error baja del uno por ciento, a costa de más lecturas. ¿Cuántas bastan?",
+        "El [emphasis] trapecio conecta dos lecturas con una recta; si el ancho cambia, cada tramo usa el suyo. [emphasis] Simpson ajusta una parábola a tres lecturas igualmente espaciadas. En esta [emphasis] curva suave y cuadrática, recupera el valor exacto. Ahora [emphasis] Simpson compuesto divide el intervalo en más tramos y ajusta una parábola por cada tres puntos.",
+        "Mira cómo siguen la curva. Cambiemos a una señal con un [emphasis] pico estrecho entre lecturas: una parábola amplia puede pasarlo por alto. Al pasar de seis a doce intervalos, añadimos muestras y seguimos mejor el pico. No significa que [emphasis] Simpson falle: cualquier método depende de dónde medimos. Con picos o ruido, verifica si hay datos suficientes."
+      ],
+      "pausas_despues_s": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "escena": 7,
+      "titulo": "Caudal y volumen inicial",
+      "texto": "Mira el tanque. Durante seis horas, el caudal baja de catorce a ocho coma ocho metros cúbicos por hora, pero sigue positivo: el agua aún entra, cada vez más despacio. Este modelo añade unos sesenta y cuatro metros cúbicos. Si empezamos con cincuenta, termina cerca de ciento catorce; si empezamos con veinte, cerca de ochenta y cuatro. La misma cantidad se suma a cada condición inicial.",
+      "texto_fish": "[curious] Mira el tanque. Durante seis horas, el caudal baja de catorce a ocho coma ocho metros cúbicos por hora, pero sigue positivo: el agua aún entra, cada vez más despacio. Este modelo añade unos [emphasis] sesenta y cuatro metros cúbicos. Si empezamos con cincuenta, termina cerca de ciento catorce; si empezamos con veinte, cerca de ochenta y cuatro. La misma cantidad se suma a cada [emphasis] condición inicial.",
+      "fragmentos": [
+        "[curious] Mira el tanque. Durante seis horas, el caudal baja de catorce a ocho coma ocho metros cúbicos por hora, pero sigue positivo: el agua aún entra, cada vez más despacio. Este modelo añade unos [emphasis] sesenta y cuatro metros cúbicos. Si empezamos con cincuenta, termina cerca de ciento catorce; si empezamos con veinte, cerca de ochenta y cuatro.",
+        "La misma cantidad se suma a cada [emphasis] condición inicial."
+      ],
+      "pausas_despues_s": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "escena": 8,
+      "titulo": "Una tasa que primero sube y luego baja",
+      "texto": "Pensemos en una población cuya tasa de crecimiento primero sube y luego baja. En ocho años, con seis intervalos de un año y cuatro meses, las sumas izquierda y derecha dan cerca de ciento dos y ciento siete individuos. El cambio exacto del modelo es alrededor de ciento nueve; ambas quedaron por debajo porque el pico ocurrió entre lecturas. [PAUSA REAL] ¿Cómo pudo pasar? En una curva que sube y baja, ninguna suma garantiza quedar a cada lado. Si empezamos con doscientos cincuenta individuos, terminamos cerca de trescientos cincuenta y nueve.",
+      "texto_fish": "Pensemos en una población cuya tasa de crecimiento primero sube y luego baja. En ocho años, con seis intervalos de un año y cuatro meses, las sumas izquierda y derecha dan cerca de ciento dos y ciento siete individuos. El cambio exacto del modelo es alrededor de [emphasis] ciento nueve; ambas quedaron por debajo porque el pico ocurrió entre lecturas. [curious] ¿Cómo pudo pasar? En una curva que sube y baja, ninguna suma garantiza quedar a cada lado. Si empezamos con doscientos cincuenta individuos, terminamos cerca de trescientos cincuenta y nueve.",
+      "fragmentos": [
+        "Pensemos en una población cuya tasa de crecimiento primero sube y luego baja. En ocho años, con seis intervalos de un año y cuatro meses, las sumas izquierda y derecha dan cerca de ciento dos y ciento siete individuos. El cambio exacto del modelo es alrededor de [emphasis] ciento nueve; ambas quedaron por debajo porque el pico ocurrió entre lecturas.",
+        "[curious] ¿Cómo pudo pasar? En una curva que sube y baja, ninguna suma garantiza quedar a cada lado. Si empezamos con doscientos cincuenta individuos, terminamos cerca de trescientos cincuenta y nueve."
+      ],
+      "pausas_despues_s": [
+        1.7,
+        1.4
+      ]
+    },
+    {
+      "escena": 9,
+      "titulo": "Del modelo al laboratorio",
+      "texto": "Electricidad, agua, movimiento y población: tasas distintas, una estructura común. La cantidad final es la inicial más lo acumulado. Llévate la idea al laboratorio: para equis al cuadrado más uno, entre menos uno y dos, seis rectángulos usan ancho de medio. La suma izquierda da unos cinco coma cuatro; el valor exacto es seis; la derecha, unos seis coma nueve. El punto medio toma la altura de la función en el centro de cada tramo. Así comparamos tres aproximaciones: izquierda, derecha y punto medio. Si duplicas las partes, ¿qué pasa con el ancho y la brecha entre sumas? [PAUSA REAL] Compruébalo en el simulador: medimos, partimos, sumamos y decidimos si basta la precisión.",
+      "texto_fish": "Electricidad, agua, movimiento y población: tasas distintas, una estructura común. [emphasis] La cantidad final es la inicial más lo acumulado. Llévate la idea al laboratorio: para equis al cuadrado más uno, entre menos uno y dos, seis rectángulos usan ancho de medio. La suma izquierda da unos cinco coma cuatro; el valor exacto es seis; la derecha, unos seis coma nueve. El [emphasis] punto medio toma la altura de la función en el centro de cada tramo. Así comparamos tres aproximaciones: izquierda, derecha y [emphasis] punto medio. Si duplicas las partes, ¿qué pasa con el ancho y la brecha entre sumas? Compruébalo en el simulador: medimos, partimos, sumamos y decidimos si basta la precisión.",
+      "fragmentos": [
+        "Electricidad, agua, movimiento y población: tasas distintas, una estructura común. [emphasis] La cantidad final es la inicial más lo acumulado. Llévate la idea al laboratorio: para equis al cuadrado más uno, entre menos uno y dos, seis rectángulos usan ancho de medio. La suma izquierda da unos cinco coma cuatro; el valor exacto es seis; la derecha, unos seis coma nueve.",
+        "El [emphasis] punto medio toma la altura de la función en el centro de cada tramo. Así comparamos tres aproximaciones: izquierda, derecha y [emphasis] punto medio.",
+        "Si duplicas las partes, ¿qué pasa con el ancho y la brecha entre sumas?",
+        "Compruébalo en el simulador: medimos, partimos, sumamos y decidimos si basta la precisión."
+      ],
+      "pausas_despues_s": [
+        0.0,
+        0.35,
+        1.7,
+        0.6
+      ]
+    }
+  ]
+}

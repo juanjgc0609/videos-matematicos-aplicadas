@@ -1,71 +1,78 @@
 {
   "video": "media/masters/V001_final_1080p30.mp4",
-  "titulo": "De una tasa a un total: la idea detrás de la integral",
+  "titulo": "La integral: sumar lo que cambia",
   "voz": "Andrés",
   "codec_video": "h264",
   "codec_audio": "aac",
   "resolucion": "1920x1080",
   "fps": 30,
-  "duracion_s": 145.733,
+  "duracion_s": 361.168,
   "subtitulos": false,
   "normalizacion_audio": "loudnorm -16 LUFS, true peak -1.5 dBTP",
-  "pausa_entre_escenas_s": 0.28,
+  "pausa_entre_escenas_s": 0.18,
   "escenas": [
     {
       "escena": 1,
-      "nombre": "HookMedidor",
-      "duracion_video_s": 17.666,
-      "duracion_audio_s": 17.515,
-      "voz_esperada_s": 17.493
+      "nombre": "ViajeConstante",
+      "duracion_video_s": 30.43,
+      "duracion_audio_s": 30.443,
+      "voz_esperada_s": 30.404
     },
     {
       "escena": 2,
-      "nombre": "IdentidadCurso",
-      "duracion_video_s": 17.567,
-      "duracion_audio_s": 17.429,
-      "voz_esperada_s": 15.508
+      "nombre": "MapaAplicaciones",
+      "duracion_video_s": 31.965,
+      "duracion_audio_s": 31.957,
+      "voz_esperada_s": 29.935
     },
     {
       "escena": 3,
-      "nombre": "TasaAIntegral",
-      "duracion_video_s": 19.833,
-      "duracion_audio_s": 19.669,
-      "voz_esperada_s": 19.635
+      "nombre": "PartirElTiempo",
+      "duracion_video_s": 36.333,
+      "duracion_audio_s": 36.331,
+      "voz_esperada_s": 36.301
     },
     {
       "escena": 4,
-      "nombre": "CondicionInicial",
-      "duracion_video_s": 16.9,
-      "duracion_audio_s": 16.768,
-      "voz_esperada_s": 16.735
+      "nombre": "BrechaSeCierra",
+      "duracion_video_s": 24.099,
+      "duracion_audio_s": 24.085,
+      "voz_esperada_s": 24.056
     },
     {
       "escena": 5,
-      "nombre": "Aplicaciones",
-      "duracion_video_s": 18.033,
-      "duracion_audio_s": 17.92,
-      "voz_esperada_s": 17.885
+      "nombre": "IntegralDefinida",
+      "duracion_video_s": 36.1,
+      "duracion_audio_s": 36.117,
+      "voz_esperada_s": 36.078
     },
     {
       "escena": 6,
-      "nombre": "EjemploColab12",
-      "duracion_video_s": 17.566,
-      "duracion_audio_s": 17.451,
-      "voz_esperada_s": 17.415
+      "nombre": "DemandaElectrica",
+      "duracion_video_s": 81.863,
+      "duracion_audio_s": 81.877,
+      "voz_esperada_s": 81.845
     },
     {
       "escena": 7,
-      "nombre": "Precision",
-      "duracion_video_s": 17.765,
-      "duracion_audio_s": 17.621,
-      "voz_esperada_s": 17.597
+      "nombre": "TanqueCondicionInicial",
+      "duracion_video_s": 28.433,
+      "duracion_audio_s": 28.437,
+      "voz_esperada_s": 28.4
     },
     {
       "escena": 8,
-      "nombre": "CierreLaboratorio",
-      "duracion_video_s": 18.533,
-      "duracion_audio_s": 18.411,
-      "voz_esperada_s": 18.381
+      "nombre": "PoblacionNoMonotona",
+      "duracion_video_s": 39.365,
+      "duracion_audio_s": 39.36,
+      "voz_esperada_s": 39.336
+    },
+    {
+      "escena": 9,
+      "nombre": "CierreAplicacionesLaboratorio",
+      "duracion_video_s": 51.165,
+      "duracion_audio_s": 51.157,
+      "voz_esperada_s": 51.128
     }
   ]
 }

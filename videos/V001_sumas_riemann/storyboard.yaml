@@ -1,29 +1,93 @@
 video: V001
-titulo: "De una tasa a un total: la idea detrás de la integral"
+titulo: "La integral: sumar lo que cambia"
 curso: "Unidad 3 — Matemáticas Aplicadas I"
-formato: {resolucion: [1920, 1080], fps: 30, subtitulos: false}
-voz: {servicio: "Fish Audio", nombre: "Andrés", modelo: "Fish Audio S1 (plan gratuito)", estilo: "curioso, ágil, claro y enérgico; con énfasis y pausas automáticas revisadas"}
-estilo_visual: "animación vectorial narrativa; objetos y procesos visibles; datos y fórmulas anclados a lo que explican; sin presentador ni imitación de diapositivas"
-escenas:
-  - id: hook_medidor
-    pregunta: "¿Cómo convierte un medidor de potencia una tasa en energía?"
-    acciones: [medidor late, cargas de casa responden, pulsos entran al acumulador, contador suma bloques]
-    formula: "energía ≈ potencia × tiempo"
-  - id: identidad_y_mapa
-    acciones: [cortinilla original, pulsos forman la curva, primer rectángulo aparece, escalera de intervalos]
-  - id: tasa_a_integral
-    acciones: [ejes centrales, muestreo por izquierda, muestreo por derecha, aproximaciones superpuestas como rastro, área se rellena]
-    datos: "P(t) sintética; 40 a 70 kW entre 6:00 y 12:00; integral 354.6 kWh"
-  - id: condicion_inicial
-    acciones: [tanque llena dinámicamente, tres niveles iniciales, igual caudal produce igual subida, niveles finales separados]
-    formula: "Q(b)=Q₀+∫ₐᵇ r(t)dt"
-  - id: aplicaciones
-    acciones: [vehículo recorre trayectoria y área de v(t) avanza odómetro, gotas acumulan dosis en bolsa de infusión, nacimientos y muertes modifican población]
-  - id: ejemplo_colab12
-    acciones: [parábola se dibuja, seis rectángulos izquierdos, seis derechos, sumas quedan como huella, integral exacta entre estimaciones]
-    datos: "f(x)=x²+1, [-1,2], n=6, Δx=0.5; izquierda 5.375, exacta 6, derecha 6.875"
-  - id: precision
-    acciones: [6 a 12 a 24 y más intervalos, rastros de estimaciones, dos cotas convergen, control visual de precisión/costo]
-  - id: laboratorio
-    acciones: [retorno a escenas previas, flujo conecta acumulaciones, simulador como invitación a explorar]
-    retos: [predecir qué suma queda corta, ajustar n para una tolerancia, sumar una condición inicial]
+fuente_academica: "El sílabo oficial define el alcance; las diapositivas heredadas son material complementario, no temario normativo"
+estado: "guion y animación visual 720p30 revisados; pendiente voz Andrés y ensamblaje del corte hablado"
+duracion_objetivo: "aproximadamente 6 min; se permite una extensión breve para conservar pausas y comprensión"
+formato: {resolucion_revision: "720p para legibilidad matemática", resolucion_final: "1920x1080", fps: 30, subtitulos: false}
+voz:
+  servicio: "Fish Audio"
+  nombre: "Andrés"
+  estilo: "curioso, interpretativo, expresivo y claro; enérgico sin correr ni susurrar"
+  regla: "Sin subtítulos ni presentador; las ecuaciones y rótulos son objetos visuales"
+estilo_visual: "animación narrativa vectorial; ejemplos representativos de aplicación; MathTex anclado al fenómeno; encuadre despejado"
+convenciones:
+  suma_izquierda: "azul"
+  suma_derecha: "naranja"
+  totalizador: "la tasa aporta franjas al objeto que acumula"
+  decimal: "punto en fórmulas y cifras renderizadas; voz lee coma"
+  fuente_datos: "mismas funciones y valores que el Colab/simulador; verificar antes del render"
+secuencia:
+  - id: viaje_constante
+    duracion_aprox: "0:00–0:25"
+    objetivo: "Una tasa constante por tiempo forma un rectángulo y da un total"
+    narracion: "40 km/h durante 2 h = 80 km"
+    accion: [auto en carretera, reloj avanza dos horas, dibujar v=40, un límite móvil llena el área gradualmente mientras avanza el odómetro]
+    formula_latex: "40\\,\\frac{\\mathrm{km}}{\\mathrm h}\\times2\\,\\mathrm h=80\\,\\mathrm{km}"
+    transicion: "rectángulo se curva cuando la velocidad empieza a cambiar"
+  - id: tasas_no_totales
+    duracion_aprox: "0:25–1:10"
+    objetivo: "Las mediciones disponibles son tasas; el total y su punto de partida son incógnitas"
+    accion: [montaje de ejemplos representativos antes de explicar rectángulos: medidor eléctrico kW→energía kWh, tanque m³/h→volumen, velocímetro m/s→desplazamiento, bomba mg/h→dosis mg, población con nacimientos menos muertes→cambio neto; junto a cada tasa aparece el totalizador desconocido; agujas e instrumentos se transforman entre sí; vuelve el auto y la curva creciente]
+    regla: "presentar energía, volumen, movimiento, infusión y población como ejemplos narrativos, no como una lista oficial del sílabo; guardar la explicación matemática de cada caso para después de definir la integral"
+    funcion: "v(t)=20+5t^2, 0≤t≤2; t en horas"
+    estimaciones_fallidas: ["20×2=40 km", "40×2=80 km"]
+    interaccion: "pausa de 3 s: cuál está más cerca del total real"
+    regla: "no mostrar integral ni área sombreada antes de construir rectángulos"
+  - id: particion_rectangulos
+    duracion_aprox: "1:10–2:00"
+    objetivo: "La partición reduce el intervalo grande a tramos que la tasa puede representar"
+    accion: [regla temporal se divide en cuatro mitades de hora, cortes se pliegan a la gráfica, rectángulos izquierdos y derechos se construyen uno por uno, la pregunta final transforma las alturas a los puntos medios, resaltar faltantes y sobrantes]
+    formula_latex: "\\Delta t=0.5\\,\\mathrm h;\\quad20\\,\\frac{\\mathrm{km}}{\\mathrm h}\\times0.5\\,\\mathrm h=10\\,\\mathrm{km}"
+    estimaciones: {izquierda_n4: "48.75 km", derecha_n4: "58.75 km"}
+    punto_medio: {n4: "53.125 km", muestras: "centro de cada subintervalo"}
+    interaccion: "pausa 2 s antes de revelar las sumas"
+  - id: brecha_y_refinamiento
+    duracion_aprox: "2:00–2:35"
+    objetivo: "En una función creciente la diferencia de las dos sumas da una cota que se estrecha"
+    accion: [franjas derecha menos izquierda se apilan en una columna, columna adelgaza al duplicar n de 4 a 8 a 16 a 32, recta numérica estrecha el rango del total]
+    formula_latex: "R_n-L_n=\\Delta t\\,[v(2)-v(0)]"
+    brechas: {n4: "10 km", n8: "5 km", n16: "2.5 km", n32: "1.25 km"}
+    advertencia: "no presentar esta cota como regla universal para curvas no monótonas"
+  - id: integral_definida
+    duracion_aprox: "2:35–3:15"
+    objetivo: "Nombrar la acumulación como el límite de las sumas ya motivadas"
+    accion: [sigma se transforma en símbolo integral, el eje muestra 0 y el límite móvil b recorre hasta b=2, el área bajo la curva crece junto con D(b), el valor exacto aparece al terminar; el resultado lleva una sola unidad visible]
+    formula_latex: "\\int_0^2v(t)\\,dt=\\lim_{n\\to\\infty}\\sum_{i=1}^{n}v(\\xi_i)\\,\\Delta t"
+    valor_exacto: "160/3 ≈ 53.333 km"
+    regla: "la palabra integral se oye cuando Σ se transforma en ∫; aquí llamarlo distancia, no desplazamiento"
+  - id: demanda_electrica
+    duracion_aprox: "3:15–4:00"
+    objetivo: "La aplicación eléctrica hace visible que elegir n es una decisión de precisión y coste"
+    datos_referencia: {origen: "modelo ilustrativo heredado, no dato oficial del sílabo", periodo: "6:00–12:00", potencia: "40→70 kW", n6_izquierda: "338.9 kWh", n6_derecha: "368.9 kWh", exacto: "354.6 kWh", n_menor_1_por_ciento: 26}
+    accion: [curva se transforma en edificio y medidor, rotular como modelo ilustrativo, cada intervalo aporta energía al totalizador, n aumenta hasta error menor a 1%, regla del trapecio pasa de dos a cuatro tramos y actualiza su aproximación]
+    formula_latex: "\\Delta E=\\int_a^bP(t)\\,dt;\\quad\\mathrm{kW}\\cdot\\mathrm h=\\mathrm{kWh}"
+    cautela: "el material complementario no imprime P(t); cotejar curva y cifra de n=26 con el Cuaderno Colab oficial antes de presentarlas como datos del curso"
+  - id: tanque_condicion_inicial
+    duracion_aprox: "4:00–4:40"
+    objetivo: "Un caudal decreciente invierte las cotas; Q₀ determina el nivel final sin cambiar el incremento"
+    datos_referencia: {origen: "material complementario heredado; verificar con el Cuaderno Colab oficial", caudal: "14→8.8 m³/h", intervalo: "6 h", incremento_exacto: "63.6 m³", inicial: ["20 m³", "50 m³", "80 m³"], final: ["83.6 m³", "113.6 m³", "143.6 m³"], sumas_incremento_izquierda_n6: "66.3 m³", sumas_incremento_derecha_n6: "61.1 m³", cotas_finales_para_V0_50: ["111.1 m³", "116.3 m³"]}
+    accion: [tres tanques muestran niveles iniciales y reciben el mismo incremento proporcional, curva q positiva decreciente con área acumulada verde y rótulo ΔV≈63.6 m³ se vincula a un tanque cuyo nivel sigue subiendo, marcar V₀=50 m³ y V(6)=113.6 m³, indicar ΔV_L>ΔV_R porque q decrece, etiquetar como modelo ilustrativo con unidades y dominio 0–6 h]
+    formula_latex: "V(6)=V_0+\\int_0^6q(t)\\,dt"
+    cautela: "mostrar la curva cualitativamente; no inventar q(t); confirmar los valores del ejemplo antes de atribuirlos al curso"
+  - id: poblacion_no_monotona
+    duracion_aprox: "4:40–5:15"
+    objetivo: "Si la tasa sube y baja, ambas sumas pueden quedar al mismo lado del exacto"
+    datos_referencia: {origen: "material complementario heredado; verificar con el Cuaderno Colab oficial", tasa: "30·t·e^(−t/2) ind./año", periodo: "0–8 años", exacto: "109 ind.", izquierda_n6: "101.5", derecha_n6: "107.4"}
+    accion: [curva crece y cae, huecos y excesos se rayan, recta numérica amplia compara L6≈101.5, R6≈107.4 y exacto≈109, marcar t=0 y t=8, sumar a N₀=250 para llegar a N(8)≈359]
+    regla: "refutar explícitamente la idea de que izquierda y derecha siempre encierran el valor"
+  - id: transferencias_y_laboratorio
+    duracion_aprox: "aprox. 55 s; extensión breve aceptable si mantiene el ritmo explicativo"
+    objetivo: "Sintetizar tres aplicaciones con tasa, acumulación y condición inicial; conectar con laboratorio y Colab 12"
+    accion: [mostrar tres tarjetas consistentes de electricidad, tanque y población; unirlas con Q(b)=Q(a)+integral y Q₀=Q(a); instanciar la estructura con E(12)=E(6)+ΔE=E(6)+354.6 kWh, V(6)=50+63.6=113.6 m³ y N(8)=250+109≈359; narrar izquierda, derecha y punto medio mientras cada regla se construye en el gráfico; revelar las tres sumas y Colab 12]
+    formula_latex: "Q(b)=Q(a)+\\int_a^br(t)\\,dt;\\quad Q_0=Q(a)"
+    colab12: "f(x)=x²+1 en [−1,2], n=6, Δx=0.5: izquierda 5.375; punto medio 5.9375; exacto 6; derecha 6.875"
+    interaccion: "si duplicas n, ¿qué pasa con la brecha Rₙ−Lₙ?; el ancho de los subintervalos es Δx=(b−a)/n"
+    cierre_visual: "MEDIMOS → PARTIMOS → SUMAMOS → DECIDIMOS"
+    duracion_minima_voz: "45 s; mantener cadencia clara y permitir una extensión breve sobre 6 min si la explicación lo requiere"
+verificacion:
+  nucleo: "v(t)=20+5t²; L4=48.75 km; R4=58.75 km; integral=160/3 km"
+  curso_fuentes: "El sílabo oficial define el alcance; el Cuaderno Colab debe confirmar los ejemplos y valores antes del render final"
+  curva_demanda: "si se valida el ejemplo, graficar una curva esquemática con extremos 40→70 kW y sin atribuirle fórmula exacta"
+  curva_tanque: "si se valida el ejemplo, animar un esquema decreciente sin atribuirle fórmula exacta"
+  audio: "Andrés, Fish Audio Drama 3 Creative, velocidad 1x; frase nueva generada con énfasis; tempo postprocesado 0.97 y sincronía comprobada con el render"
