@@ -1,4 +1,4 @@
 interface:
   display_name: "Videos matemáticos aplicados"
-  short_description: "Diseña, anima, narra y revisa videos matemáticos"
-  default_prompt: "Usa $video-matematicas-aplicadas para producir este video matemático."
+  short_description: "Produce videos matemáticos de principio a fin"
+  default_prompt: "Usa $video-matematicas-aplicadas para investigar, guionizar, animar, narrar, sincronizar, revisar y entregar este episodio sin asumir un tema matemático específico."
