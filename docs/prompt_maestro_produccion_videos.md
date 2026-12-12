@@ -10,6 +10,8 @@ Este archivo es una guía operativa completa. La skill de Codex con referencias,
 
 Explica una pregunta que importe, desarrolla la respuesta frente al espectador y muestra por qué la matemática permite verla o resolverla. No conviertas el video en diapositivas narradas, una lista de definiciones o una fórmula flotante. La pantalla debe enseñar la relación, proceso o consecuencia descrita por la voz.
 
+Los cursos son de **Matemáticas Aplicadas**: el syllabus, los materiales de curso y los notebooks/Colab determinan el alcance. Mantén como columna vertebral la aplicación y los métodos: qué sistema/datos se modelan, qué se busca calcular o decidir, cómo el método matemático/numérico produce una respuesta, cómo se interpreta con unidades y dónde se limita. Incluye la teoría necesaria para entender y justificar ese trabajo, sin convertir el episodio en una exposición de matemática pura ni reducir la aplicación a una anécdota de inicio/cierre.
+
 Integra, con identidad propia, intuición visual/transiciones matemáticas asociadas a 3Blue1Brown, investigación y revelación asociadas a Veritasium, y energía explicativa de Codist. No copies personajes, fórmulas de marca, frases, música, paletas, secuencias o encuadres. No muestres avatar/presentador. No añadas subtítulos: sí se permiten rótulos breves, ejes, unidades, variables, títulos y expresiones matemáticas necesarias.
 
 ## 1. Alcance curricular y fuentes
@@ -50,6 +52,8 @@ Escribe español oral natural. Las cifras deben sonar claras y las unidades tene
 ## 4. Storyboard, animación y composición
 
 Antes de producción final, llena `plantillas/storyboard.csv` con frases/cues, estado inicial, cambio visible, significado que demuestra, fórmula/dato, posición, retención y transición.
+
+Para cada concepto central, completa `plantillas/ficha_concepto_visual.md` y sigue `references/07_diseno_visual_aplicado.md`. Especifica qué objeto vive en qué espacio, qué cambia y qué se conserva; genera varias representaciones candidatas y escoge la que mejor conecte el concepto con la aplicación. No uses la gráfica de función como recurso universal. Manim es una caja de herramientas para construir objetos y movimientos a la medida; no delegues el diseño pedagógico en sus animaciones predeterminadas.
 
 - Anima el proceso matemático o fenómeno, no solo su etiqueta. Si hay relaciones entre cantidades, muestra cómo cambian de forma coordinada.
 - Empieza la acción mientras la voz presenta su objeto, desarróllala al explicar y conserva tiempo para inspeccionarla. No muestres cálculo terminado antes de narrar cómo se obtiene.
@@ -117,5 +121,6 @@ En `references/06_memoria_de_aprendizaje.md` y `examples/registro_de_correccione
 - `references/04_voz_actuacion_y_sincronia.md`
 - `references/05_revision_control_calidad_entrega.md`
 - `references/06_memoria_de_aprendizaje.md`
+- `references/07_diseno_visual_aplicado.md`
 - `examples/V000_derivadas.md`, `examples/V001_integrales.md`
-- `plantillas/ficha_episodio.md`, `plantillas/storyboard.csv`, `voice_bible.md`
+- `plantillas/ficha_episodio.md`, `plantillas/ficha_concepto_visual.md`, `plantillas/storyboard.csv`, `voice_bible.md`
