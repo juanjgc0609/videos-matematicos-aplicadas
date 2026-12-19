@@ -5,9 +5,9 @@
 - **ID curricular:** `VID-MAIV-U3-02`
 - **Resultado de aprendizaje:** RA5
 - **Bloque conceptual:** Lyapunov, energía y bifurcaciones: estabilidad más allá de la linealización
-- **Cuadernos:** Cuaderno 15: sistemas hamiltonianos, disipativos, Lyapunov, LaSalle, Störmer–Verlet y SINDy como extensión; Colab 7 para bifurcación transcrítica
+- **Cuadernos:** Cuaderno 15: sistemas hamiltonianos, disipativos, Lyapunov, LaSalle, Störmer–Verlet y SINDy como extensión; Entrega 7 para bifurcación transcrítica
 - **Laboratorio:** Laboratorio 3 — Equilibrios no lineales y calibración
-- **Colabs:** Colab 7 — Lyapunov, bifurcaciones y rigidez
+- **Colabs:** Entrega 7 — Lyapunov, bifurcaciones y rigidez
 - **Simuladores:** simulador_lyapunov_bifurcaciones.html
 - **Escenas:** 8
 - **Narración:** 649 palabras habladas; 4.48 min de voz continua; aproximadamente 4.79 min con 7 % de pausas.

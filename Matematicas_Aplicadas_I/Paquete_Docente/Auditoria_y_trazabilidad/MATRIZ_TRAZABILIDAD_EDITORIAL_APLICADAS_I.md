@@ -82,19 +82,19 @@ La siguiente tabla registra los 33 archivos activos. `PASS` indica ejecución lo
 | `Notebooks/Cuaderno_13_la_derivada.ipynb` | Cuaderno de contenido · Unidad 2 | 11 | 2 | PASS | Definición geométrica de derivada; secantes y tangente ahora se visualizan localmente. |
 | `Notebooks/Cuaderno_15_derivacion_implicita.ipynb` | Cuaderno de contenido · Unidad 2 | 7 | 1 | PASS | Derivación implícita y condición local de despeje; ejecución limpia aprobada. |
 | `Notebooks/Cuaderno_14_aproximaciones_de_primer_orden.ipynb` | Cuaderno de contenido · Unidad 2 | 37 | 15 | PASS | Aproximación de primer orden, Newton y diferencias finitas; las visualizaciones externas se hicieron locales. |
-| `Entregas/Entrega_1_sucesiones_series_convergencia.ipynb` | Entrega 1 · Unidad 1 | 11 | 3 | PASS | Entrega calificable de sucesiones, series, convergencia, error y métodos iterativos; rúbrica de 100 puntos. |
-| `Entregas/Entrega_2_raices_interpolacion.ipynb` | Entrega 2 · Unidad 1 | 8 | 2 | PASS | Entrega calificable de raíces e interpolación; rúbrica de 100 puntos. |
-| `Entregas/Entrega_4_diferenciacion_optimizacion.ipynb` | Entrega 4 · Unidad 2 | 10 | 3 | PASS | Entrega calificable de diferencias finitas, Richardson y optimización; rúbrica de 100 puntos. |
-| `Entregas/Entrega_6_cuadratura_calibracion_modelos.ipynb` | Entrega 6 · Unidad 3 | 11 | 3 | PASS | Entrega calificable de cuadratura, calibración y modelos; rúbrica de 100 puntos. |
-| `Entregas/Entrega_3_aproximaciones_sucesiones_raices.ipynb` | Entrega 3 · Unidad 1 | 11 | 3 | PASS | Entrega calificable integradora de aproximaciones, sucesiones y raíces; rúbrica de 100 puntos. |
-| `Entregas/Entrega_5_derivadas_aproximacion_optimizacion.ipynb` | Entrega 5 · Unidad 2 | 13 | 4 | PASS | Entrega calificable de derivadas, aproximación y optimización; rúbrica de 100 puntos. |
-| `Entregas/Entrega_7_integracion_modelos_EDO.ipynb` | Entrega 7 · Unidad 3 | 13 | 4 | PASS | Entrega calificable de integración y modelos; rúbrica de 100 puntos. |
+| `Entregas/Entrega_01_sucesiones_series_convergencia.ipynb` | Entrega 1 · Unidad 1 | 11 | 3 | PASS | Entrega calificable de sucesiones, series, convergencia, error y métodos iterativos; rúbrica de 100 puntos. |
+| `Entregas/Entrega_02_raices_interpolacion.ipynb` | Entrega 2 · Unidad 1 | 8 | 2 | PASS | Entrega calificable de raíces e interpolación; rúbrica de 100 puntos. |
+| `Entregas/Entrega_04_diferenciacion_optimizacion.ipynb` | Entrega 4 · Unidad 2 | 10 | 3 | PASS | Entrega calificable de diferencias finitas, Richardson y optimización; rúbrica de 100 puntos. |
+| `Entregas/Entrega_06_cuadratura_calibracion_modelos.ipynb` | Entrega 6 · Unidad 3 | 11 | 3 | PASS | Entrega calificable de cuadratura, calibración y modelos; rúbrica de 100 puntos. |
+| `Entregas/Entrega_03_aproximaciones_sucesiones_raices.ipynb` | Entrega 3 · Unidad 1 | 11 | 3 | PASS | Entrega calificable integradora de aproximaciones, sucesiones y raíces; rúbrica de 100 puntos. |
+| `Entregas/Entrega_05_derivadas_aproximacion_optimizacion.ipynb` | Entrega 5 · Unidad 2 | 13 | 4 | PASS | Entrega calificable de derivadas, aproximación y optimización; rúbrica de 100 puntos. |
+| `Entregas/Entrega_07_integracion_modelos_EDO.ipynb` | Entrega 7 · Unidad 3 | 13 | 4 | PASS | Entrega calificable de integración y modelos; rúbrica de 100 puntos. |
 | `Jornadas/MA_I-1raJRP_redisenada.ipynb` | Jornada escrita · Unidad 1 | 7 | 0 | Documento | Evaluación escrita sin código; 50 puntos (15+15+20), centrada en Unidad 1. |
 | `Jornadas/MA_I-2daJRP_redisenada.ipynb` | Jornada escrita · Unidad 2 | 7 | 0 | Documento | Evaluación escrita sin código; 50 puntos (15+15+20), centrada en Unidad 2. |
 | `Jornadas/MA_I-3raJRP_redisenada.ipynb` | Jornada escrita · Unidad 3 | 7 | 0 | Documento | Evaluación escrita sin código; 50 puntos (15+15+20), centrada en Unidad 3; Tarea C se alinea con Euler escalar enseñado en I. |
-| `Laboratorios/Laboratorio_1_calibracion_y_raices.ipynb` | Laboratorio evaluado · Articulación U1–U2 | 11 | 3 | PASS | Laboratorio 1 (3 %); calibración, residuos y raíces; nivel IAG 3 del sílabo. |
-| `Laboratorios/Laboratorio_2_optimizacion_1d.ipynb` | Laboratorio evaluado · Unidad 2 | 10 | 3 | PASS | Laboratorio 2 (3 %); optimización unidimensional; nivel IAG 3 del sílabo. |
-| `Laboratorios/Laboratorio_3_cuadratura_y_EDO.ipynb` | Laboratorio evaluado · Unidad 3 | 9 | 2 | PASS | Laboratorio 3 (4 %); cuadratura y EDO; nivel IAG 3 del sílabo. |
+| `Laboratorios/Laboratorio_01_calibracion_y_raices.ipynb` | Laboratorio evaluado · Articulación U1–U2 | 11 | 3 | PASS | Laboratorio 1 (3 %); calibración, residuos y raíces; nivel IAG 3 del sílabo. |
+| `Laboratorios/Laboratorio_02_optimizacion_1d.ipynb` | Laboratorio evaluado · Unidad 2 | 10 | 3 | PASS | Laboratorio 2 (3 %); optimización unidimensional; nivel IAG 3 del sílabo. |
+| `Laboratorios/Laboratorio_03_cuadratura_y_EDO.ipynb` | Laboratorio evaluado · Unidad 3 | 9 | 2 | PASS | Laboratorio 3 (4 %); cuadratura y EDO; nivel IAG 3 del sílabo. |
 
 ## 5. Cambios de mayor impacto incorporados en la copia de cierre
 

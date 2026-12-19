@@ -3,7 +3,7 @@
 ## Materiales primarios
 - `Cuaderno 5: Heun, RK4, orden, error y control adaptativo`.
 - `Laboratorio 1 — EDO y métodos de orden superior`.
-- `Colab 2 — Heun, RK4, error y convergencia; referencia adicional Colab 1`.
+- `Entrega 2 — Heun, RK4, error y convergencia; referencia adicional Entrega 1`.
 - `simulador_heun_rk4.html`.
 - Resultado de aprendizaje: RA2.
 - Catálogo oficial del curso: `02_Recursos_digitales/Videos/README.md`, ID `VID-MAIV-U1-02`.

@@ -48,7 +48,7 @@ La visualización debe construir la idea, no decorar la narración. Los siguient
 - **Ancla de voz:** En el Laboratorio 2 variarás matrices, condiciones iniciales y parámetros mecánicos. La predicción no debe empezar por adivinar la
 - **Idea visual:** Cerrar con flujo `modelo → A → autovalores/autovectores → retrato de fase → interpretación física`. Dejar una matriz sin resolver en pantalla y preguntar qué tipo de retrato anticiparía el estudiante.
 - **Inferencia matemática:** El espectro guía la interpretación cualitativa y la elección de condiciones iniciales que conviene explorar.
-- **Datos/fórmulas:** RA3; Laboratorio 2; Colab 3 y 4; simulador_sistemas_lineales.html.
+- **Datos/fórmulas:** RA3; Laboratorio 2; Entrega 3 y 4; simulador_sistemas_lineales.html.
 
 ## Lenguaje técnico
 - Manim para las representaciones matemáticas y cuantitativas.

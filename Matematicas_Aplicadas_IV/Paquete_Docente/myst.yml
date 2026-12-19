@@ -24,8 +24,8 @@ project:
         - file: Notebooks/Cuaderno_03_campos_de_direcciones.ipynb
         - file: Notebooks/Cuaderno_04_ecuaciones_diferenciales_lineales_de_primer_orden.ipynb
         - file: Notebooks/Cuaderno_05_aplicaciones_de_edo_y_metodos_de_orden_superior.ipynb
-        - file: Evaluaciones/Colab_01_EDO_lineales_modelacion.ipynb
-        - file: Evaluaciones/Colab_02_Heun_RK4_convergencia.ipynb
+        - file: Evaluaciones/Entrega_01_modelacion_EDO_lineales.ipynb
+        - file: Evaluaciones/Entrega_02_Heun_RK4_convergencia.ipynb
     - title: Unidad 2. Sistemas lineales de EDO
       children:
         - file: Notebooks/Cuaderno_06_sistemas_de_ecuaciones_diferenciales_de_primer_orden.ipynb
@@ -34,8 +34,8 @@ project:
         - file: Notebooks/Cuaderno_09_estabilidad_de_sistemas_lineales_canonicos.ipynb
         - file: Notebooks/Cuaderno_10_sistemas_masa_resorte.ipynb
         - file: Notebooks/Cuaderno_11_estabilidad_rigidez_bdf_radau.ipynb
-        - file: Evaluaciones/Colab_03_sistemas_lineales_espectro.ipynb
-        - file: Evaluaciones/Colab_04_retratos_fase_Euler_sistemas.ipynb
+        - file: Evaluaciones/Entrega_03_sistemas_lineales_espectro.ipynb
+        - file: Evaluaciones/Entrega_04_retratos_fase_Euler_sistemas.ipynb
     - title: Unidad 3. Sistemas no lineales de EDO y calibración dinámica
       children:
         - file: Notebooks/Cuaderno_12_sistemas_de_ecuaciones_diferenciales_no_lineales.ipynb
@@ -43,7 +43,7 @@ project:
         - file: Notebooks/Cuaderno_14_modelos_poblacionales_no_lineales.ipynb
         - file: Notebooks/Cuaderno_15_hamiltonianos_lyapunov_sindy.ipynb
         - file: Notebooks/Cuaderno_16_calibracion_modelos_dinamicos.ipynb
-        - file: Evaluaciones/Colab_05_calibracion_dinamica.ipynb
-        - file: Evaluaciones/Colab_06_no_linealidad_energia.ipynb
+        - file: Evaluaciones/Entrega_05_calibracion_dinamica.ipynb
+        - file: Evaluaciones/Entrega_06_no_linealidad_energia.ipynb
         - file: Evaluaciones/Colab_07_Lyapunov_bifurcaciones_rigidez.ipynb
     - file: Proyecto/ProyectoMatematicasAplicadas4.ipynb

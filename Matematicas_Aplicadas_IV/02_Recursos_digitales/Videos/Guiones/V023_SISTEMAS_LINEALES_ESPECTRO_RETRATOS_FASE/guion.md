@@ -1,13 +1,13 @@
 # V023 — El movimiento completo está escondido en una matriz
 
-**Curso:** Matemáticas Aplicadas IV · **Unidad:** U2  
-**ID curricular estable:** `VID-MAIV-U2-01`  
-**RA:** RA3  
-**Bloque:** Sistemas lineales de EDO: espectro, retratos de fase y estabilidad  
-**Material:** Cuadernos 6–10: sistemas vectoriales, sistemas lineales planos, autovalores, retratos de fase y masa–resorte  
-**Laboratorio:** Laboratorio 2 — Sistemas lineales, estabilidad y rigidez  
-**Colabs:** Colab 3 — Sistemas lineales y espectro; Colab 4 — Retratos de fase y Euler vectorial  
-**Simulador:** simulador_sistemas_lineales.html  
+**Curso:** Matemáticas Aplicadas IV · **Unidad:** U2
+**ID curricular estable:** `VID-MAIV-U2-01`
+**RA:** RA3
+**Bloque:** Sistemas lineales de EDO: espectro, retratos de fase y estabilidad
+**Material:** Cuadernos 6–10: sistemas vectoriales, sistemas lineales planos, autovalores, retratos de fase y masa–resorte
+**Laboratorio:** Laboratorio 2 — Sistemas lineales, estabilidad y rigidez
+**Entrega vinculada:** Entrega 3 — Sistemas lineales y espectro; Entrega 4 — Retratos de fase y Euler vectorial
+**Simulador:** simulador_sistemas_lineales.html
 **Estado:** guion escrito; no hay voz, escena animada ni render en esta entrega.
 
 ## Pregunta narrativa
@@ -160,7 +160,7 @@ El espectro guía la interpretación cualitativa y la elección de condiciones i
 
 **Formulación/datos que se mostrarán**
 
-`RA3; Laboratorio 2; Colab 3 y 4; simulador_sistemas_lineales.html.`
+`RA3; Laboratorio 2; Entrega 3 y 4; simulador_sistemas_lineales.html.`
 
 ## Duración orientativa
 

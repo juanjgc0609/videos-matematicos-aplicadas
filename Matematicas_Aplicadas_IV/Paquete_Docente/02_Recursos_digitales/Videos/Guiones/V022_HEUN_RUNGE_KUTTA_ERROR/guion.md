@@ -1,13 +1,13 @@
 # V022 — Dos pendientes no son lo mismo que una buena predicción
 
-**Curso:** Matemáticas Aplicadas IV · **Unidad:** U1  
-**ID curricular estable:** `VID-MAIV-U1-02`  
-**RA:** RA2  
-**Bloque:** Heun y Runge–Kutta: aproximar trayectorias y controlar el error  
-**Material:** Cuaderno 5: Heun, RK4, orden, error y control adaptativo  
-**Laboratorio:** Laboratorio 1 — EDO y métodos de orden superior  
-**Colabs:** Colab 2 — Heun, RK4, error y convergencia; referencia adicional Colab 1  
-**Simulador:** simulador_heun_rk4.html  
+**Curso:** Matemáticas Aplicadas IV · **Unidad:** U1
+**ID curricular estable:** `VID-MAIV-U1-02`
+**RA:** RA2
+**Bloque:** Heun y Runge–Kutta: aproximar trayectorias y controlar el error
+**Material:** Cuaderno 5: Heun, RK4, orden, error y control adaptativo
+**Laboratorio:** Laboratorio 1 — EDO y métodos de orden superior
+**Entrega vinculada:** Entrega 2 — Heun, RK4, error y convergencia; referencia adicional Entrega 1
+**Simulador:** simulador_heun_rk4.html
 **Estado:** guion escrito; no hay voz, escena animada ni render en esta entrega.
 
 ## Pregunta narrativa
@@ -142,7 +142,7 @@ El control adaptativo distribuye el esfuerzo de cómputo donde el estimador loca
 
 **Formulación/datos que se mostrarán**
 
-`Colab 2: solve_ivp, rtol, atol y eventos; no prometer cota global automática.`
+`Entrega 2: solve_ivp, rtol, atol y eventos; no prometer cota global automática.`
 
 ## Escena 8 — Elegir un método es justificar una decisión
 
@@ -160,7 +160,7 @@ La selección del integrador debe justificarse por error, costo y característic
 
 **Formulación/datos que se mostrarán**
 
-`RA2; Laboratorio 1; Colab 2; simulador Heun/RK4.`
+`RA2; Laboratorio 1; Entrega 2; simulador Heun/RK4.`
 
 ## Duración orientativa
 

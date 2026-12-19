@@ -1,13 +1,13 @@
 # V025 — Los puntos donde nada cambia no cuentan toda la historia
 
-**Curso:** Matemáticas Aplicadas IV · **Unidad:** U3  
-**ID curricular estable:** `VID-MAIV-U3-01`  
-**RA:** RA4  
-**Bloque:** Sistemas no lineales: equilibrios, nulclinas y estabilidad local  
-**Material:** Cuadernos 11–13: sistemas autónomos, péndulo, Jacobiana, linealización, Lotka–Volterra y competencia  
-**Laboratorio:** Laboratorio 3 — Equilibrios no lineales y calibración  
-**Colabs:** Colab 6 — No linealidad y energía  
-**Simulador:** simulador_no_lineal.html  
+**Curso:** Matemáticas Aplicadas IV · **Unidad:** U3
+**ID curricular estable:** `VID-MAIV-U3-01`
+**RA:** RA4
+**Bloque:** Sistemas no lineales: equilibrios, nulclinas y estabilidad local
+**Material:** Cuadernos 11–13: sistemas autónomos, péndulo, Jacobiana, linealización, Lotka–Volterra y competencia
+**Laboratorio:** Laboratorio 3 — Equilibrios no lineales y calibración
+**Entrega vinculada:** Entrega 6 — No linealidad y energía
+**Simulador:** simulador_no_lineal.html
 **Estado:** guion escrito; no hay voz, escena animada ni render en esta entrega.
 
 ## Pregunta narrativa
@@ -160,7 +160,7 @@ La exploración útil combina modelo, nulclinas, retrato de fase, condiciones in
 
 **Formulación/datos que se mostrarán**
 
-`RA4; Laboratorio 3; Colab 6; simulador_no_lineal.html.`
+`RA4; Laboratorio 3; Entrega 6; simulador_no_lineal.html.`
 
 ## Duración orientativa
 

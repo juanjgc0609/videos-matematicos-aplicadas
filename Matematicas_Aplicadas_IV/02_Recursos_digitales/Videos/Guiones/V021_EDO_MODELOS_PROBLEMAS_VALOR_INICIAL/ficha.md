@@ -7,7 +7,7 @@
 - **Bloque conceptual:** EDO como modelos dinámicos y problemas de valor inicial
 - **Cuadernos:** Cuaderno 1; articulación con Cuaderno 5 y Cuaderno 6 como puente
 - **Laboratorio:** Laboratorio 1 — EDO y métodos de orden superior
-- **Colabs:** Colab 1 — EDO lineales de primer orden y modelación
+- **Colabs:** Entrega 1 — EDO lineales de primer orden y modelación
 - **Simuladores:** simulador_edo_campos.html
 - **Escenas:** 8
 - **Narración:** 617 palabras; 4.26 min de voz continua; aproximadamente 4.55 min incluyendo 7 % de pausas.

@@ -3,7 +3,7 @@
 ## Materiales primarios
 - `Cuadernos 6–10: sistemas vectoriales, sistemas lineales planos, autovalores, retratos de fase y masa–resorte`.
 - `Laboratorio 2 — Sistemas lineales, estabilidad y rigidez`.
-- `Colab 3 — Sistemas lineales y espectro; Colab 4 — Retratos de fase y Euler vectorial`.
+- `Entrega 3 — Sistemas lineales y espectro; Entrega 4 — Retratos de fase y Euler vectorial`.
 - `simulador_sistemas_lineales.html`.
 - Resultado de aprendizaje: RA3.
 - Catálogo oficial del curso: `02_Recursos_digitales/Videos/README.md`, ID `VID-MAIV-U2-01`.

@@ -41,7 +41,7 @@ Se consolidaron las diez actividades complementarias originales y los tres Colab
 6. Sistemas no lineales, poblaciones y energía.
 7. Lyapunov, bifurcaciones y rigidez.
 
-Se preservaron las diez Entregas fuente y los tres Colabs anteriores en el paquete docente/histórico. Se corrigió también la fórmula LaTeX de dos compartimentos en el Colab 5, que contenía un carácter de control y no se renderizaba correctamente.
+Se preservaron las diez Entregas fuente y los tres Colabs anteriores en el paquete docente/histórico. Se corrigió también la fórmula LaTeX de dos compartimentos en el Entrega 5, que contenía un carácter de control y no se renderizaba correctamente.
 
 ### Jornadas y proyecto
 

@@ -7,7 +7,7 @@
 - **Bloque conceptual:** Heun y Runge–Kutta: aproximar trayectorias y controlar el error
 - **Cuadernos:** Cuaderno 5: Heun, RK4, orden, error y control adaptativo
 - **Laboratorio:** Laboratorio 1 — EDO y métodos de orden superior
-- **Colabs:** Colab 2 — Heun, RK4, error y convergencia; referencia adicional Colab 1
+- **Colabs:** Entrega 2 — Heun, RK4, error y convergencia; referencia adicional Entrega 1
 - **Simuladores:** simulador_heun_rk4.html
 - **Escenas:** 8
 - **Narración:** 570 palabras; 3.93 min de voz continua; aproximadamente 4.21 min incluyendo 7 % de pausas.

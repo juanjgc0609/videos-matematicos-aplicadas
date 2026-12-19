@@ -33,51 +33,50 @@ project:
     - file: README.md
     - file: 01_Resultados_de_aprendizaje/README.md
     - file: 02_Recursos_digitales/README.md
-    - file: 02_Recursos_digitales/Videos/README.md
     - file: 02_Recursos_digitales/Simuladores_y_herramientas/README.md
-    - title: Calendario y documentación del curso
+    - title: Calendario y lecturas
       children:
-        - file: 05_Documentacion_y_archivo/DISTRIBUCION_PROPUESTA_16_SEMANAS.md
+        - file: 04_Evaluacion_de_resultados/Calendario_academico.md
         - file: 05_Documentacion_y_archivo/BIBLIOGRAFIA_Y_MAPA_DE_LECTURAS.md
     - title: Unidad 1. Aproximación, precisión, raíces, interpolación y cuadratura
       children:
         - file: 03_Experimentos_de_aprendizaje/Notebooks/Unidad_1/Cuaderno_01_celdas_de_texto_y_markdown.ipynb
         - file: 03_Experimentos_de_aprendizaje/Notebooks/Unidad_1/Cuaderno_02_celdas_de_codigo_y_primeros_pasos_con_python.ipynb
         - file: 03_Experimentos_de_aprendizaje/Notebooks/Unidad_1/Cuaderno_03_sucesiones_y_limites_de_sucesiones.ipynb
+        - file: 04_Evaluacion_de_resultados/Entregas/Entrega_01_sucesiones_series_convergencia.ipynb
         - file: 03_Experimentos_de_aprendizaje/Notebooks/Unidad_1/Cuaderno_04_funciones.ipynb
         - file: 03_Experimentos_de_aprendizaje/Notebooks/Unidad_1/Cuaderno_05_limites_y_continuidad_de_funciones.ipynb
         - file: 03_Experimentos_de_aprendizaje/Notebooks/Unidad_1/Cuaderno_06_teoremas_sobre_limites.ipynb
         - file: 03_Experimentos_de_aprendizaje/Notebooks/Unidad_1/Cuaderno_07_error_convergencia_estabilidad.ipynb
         - file: 03_Experimentos_de_aprendizaje/Notebooks/Unidad_1/Cuaderno_08_raices_interpolacion.ipynb
+        - file: 04_Evaluacion_de_resultados/Entregas/Entrega_02_raices_interpolacion.ipynb
         - file: 03_Experimentos_de_aprendizaje/Notebooks/Unidad_1/Cuaderno_09_la_integral_definida.ipynb
         - file: 03_Experimentos_de_aprendizaje/Notebooks/Unidad_1/Cuaderno_10_sumas_de_riemann.ipynb
+        - file: 04_Evaluacion_de_resultados/Entregas/Entrega_03_aproximaciones_sucesiones_raices.ipynb
         - file: 03_Experimentos_de_aprendizaje/Notebooks/Unidad_1/Cuaderno_11_aproximacion_numerica_de_integrales.ipynb
         - file: 03_Experimentos_de_aprendizaje/Notebooks/Unidad_1/Cuaderno_12_cuadratura_avanzada.ipynb
-        - file: 04_Evaluacion_de_resultados/Entregas/Entrega_1_sucesiones_series_convergencia.ipynb
-        - file: 04_Evaluacion_de_resultados/Entregas/Entrega_2_raices_interpolacion.ipynb
-        - file: 04_Evaluacion_de_resultados/Entregas/Entrega_3_aproximaciones_sucesiones_raices.ipynb
     - title: Unidad 2. Derivadas, sensibilidad y optimización
       children:
         - file: 03_Experimentos_de_aprendizaje/Notebooks/Unidad_2/Cuaderno_13_la_derivada.ipynb
         - file: 03_Experimentos_de_aprendizaje/Notebooks/Unidad_2/Cuaderno_14_aproximaciones_de_primer_orden.ipynb
         - file: 03_Experimentos_de_aprendizaje/Notebooks/Unidad_2/Cuaderno_15_derivacion_implicita.ipynb
         - file: 03_Experimentos_de_aprendizaje/Notebooks/Unidad_2/Cuaderno_16_diferenciacion_numerica.ipynb
+        - file: 04_Evaluacion_de_resultados/Entregas/Entrega_04_diferenciacion_optimizacion.ipynb
         - file: 03_Experimentos_de_aprendizaje/Notebooks/Unidad_2/Cuaderno_17_optimizacion.ipynb
         - file: 03_Experimentos_de_aprendizaje/Notebooks/Unidad_2/Cuaderno_18_optimizacion_numerica_1d.ipynb
-        - file: 04_Evaluacion_de_resultados/Entregas/Entrega_4_diferenciacion_optimizacion.ipynb
-        - file: 04_Evaluacion_de_resultados/Entregas/Entrega_5_derivadas_aproximacion_optimizacion.ipynb
+        - file: 04_Evaluacion_de_resultados/Entregas/Entrega_05_derivadas_aproximacion_optimizacion.ipynb
     - title: Unidad 3. Integración y modelos diferenciales
       children:
         - file: 03_Experimentos_de_aprendizaje/Notebooks/Unidad_3/Cuaderno_19_teorema_fundamental_del_calculo.ipynb
+        - file: 04_Evaluacion_de_resultados/Entregas/Entrega_06_cuadratura_calibracion_modelos.ipynb
         - file: 03_Experimentos_de_aprendizaje/Notebooks/Unidad_3/Cuaderno_20_calibracion_modelos_separables.ipynb
-        - file: 04_Evaluacion_de_resultados/Entregas/Entrega_6_cuadratura_calibracion_modelos.ipynb
-        - file: 04_Evaluacion_de_resultados/Entregas/Entrega_7_integracion_modelos_EDO.ipynb
+        - file: 04_Evaluacion_de_resultados/Entregas/Entrega_07_integracion_modelos_EDO.ipynb
     - title: Laboratorios
       children:
         - file: 03_Experimentos_de_aprendizaje/Laboratorios/README.md
-        - file: 03_Experimentos_de_aprendizaje/Laboratorios/Laboratorio_1_calibracion_y_raices.ipynb
-        - file: 03_Experimentos_de_aprendizaje/Laboratorios/Laboratorio_2_optimizacion_1d.ipynb
-        - file: 03_Experimentos_de_aprendizaje/Laboratorios/Laboratorio_3_cuadratura_y_EDO.ipynb
+        - file: 03_Experimentos_de_aprendizaje/Laboratorios/Laboratorio_01_calibracion_y_raices.ipynb
+        - file: 03_Experimentos_de_aprendizaje/Laboratorios/Laboratorio_02_optimizacion_1d.ipynb
+        - file: 03_Experimentos_de_aprendizaje/Laboratorios/Laboratorio_03_cuadratura_y_EDO.ipynb
 site:
   template: book-theme
   options:

@@ -72,9 +72,9 @@ La bibliografía distingue los textos recomendados por el sílabo institucional,
 
 ## Correspondencia por evaluaciones y jornadas
 
-- **Colab 1:** Blanchard, cap. 1, modelación y EDO de primer orden; Heath, cap. 9, métodos numéricos para problemas de valor inicial; Nocedal–Wright, cap. 10, calibración no lineal.
-- **Colab 2:** Blanchard, cap. 3, sistemas lineales y valores propios; Strang, cap. 6, sistemas lineales y exponencial matricial.
-- **Colab 3:** Blanchard, cap. 5, sistemas no lineales, hamiltonianos y disipativos; Khalil, cap. 4, §§4.1–4.3, estabilidad de Lyapunov e invariancia; Strogatz, cap. 6, §§6.1–6.7, retratos de fase, sistemas conservativos y péndulo; Hairer–Wanner–Lubich, caps. 5 y 7.
+- **Entrega 1:** Blanchard, cap. 1, modelación y EDO de primer orden; Heath, cap. 9, métodos numéricos para problemas de valor inicial; Nocedal–Wright, cap. 10, calibración no lineal.
+- **Entrega 2:** Blanchard, cap. 3, sistemas lineales y valores propios; Strang, cap. 6, sistemas lineales y exponencial matricial.
+- **Entrega 3:** Blanchard, cap. 5, sistemas no lineales, hamiltonianos y disipativos; Khalil, cap. 4, §§4.1–4.3, estabilidad de Lyapunov e invariancia; Strogatz, cap. 6, §§6.1–6.7, retratos de fase, sistemas conservativos y péndulo; Hairer–Wanner–Lubich, caps. 5 y 7.
 - **Jornada 1:** Blanchard, cap. 1 y cap. 7; Hairer et al., vol. I, cap. II; Hairer–Wanner, vol. II, caps. IV–V.
 - **Jornada 2:** Blanchard, cap. 3; Strang, cap. 6; Strogatz, cap. 5.
 - **Jornada 3:** Blanchard, cap. 5, §§5.1–5.4; Khalil, cap. 4, §§4.1–4.3; Strogatz, caps. 3 y 6; Hairer–Wanner–Lubich, caps. 5 y 7.

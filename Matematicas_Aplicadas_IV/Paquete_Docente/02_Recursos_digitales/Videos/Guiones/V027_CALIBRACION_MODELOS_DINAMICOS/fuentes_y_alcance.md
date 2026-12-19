@@ -3,7 +3,7 @@
 ## Materiales primarios
 - `Cuaderno 16: calibración, Jacobiano de residuos, identificabilidad, sensibilidad, incertidumbre y validación`.
 - `Laboratorio 3 — Equilibrios no lineales y calibración`.
-- `Colab 5 — Calibración dinámica; Proyecto integrado`.
+- `Entrega 5 — Calibración dinámica; Proyecto integrado`.
 - `simulador_calibracion_dinamica.html`.
 - Resultado de aprendizaje: RA6.
 - Catálogo oficial del curso: `02_Recursos_digitales/Videos/README.md`, ID `VID-MAIV-U3-03`.

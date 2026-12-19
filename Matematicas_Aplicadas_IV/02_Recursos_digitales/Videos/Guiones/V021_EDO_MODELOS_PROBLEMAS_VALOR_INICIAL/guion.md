@@ -1,13 +1,13 @@
 # V021 — La ley del cambio no es la trayectoria
 
-**Curso:** Matemáticas Aplicadas IV · **Unidad:** U1  
-**ID curricular estable:** `VID-MAIV-U1-01`  
-**RA:** RA1  
-**Bloque:** EDO como modelos dinámicos y problemas de valor inicial  
-**Material:** Cuaderno 1; articulación con Cuaderno 5 y Cuaderno 6 como puente  
-**Laboratorio:** Laboratorio 1 — EDO y métodos de orden superior  
-**Colabs:** Colab 1 — EDO lineales de primer orden y modelación  
-**Simulador:** simulador_edo_campos.html  
+**Curso:** Matemáticas Aplicadas IV · **Unidad:** U1
+**ID curricular estable:** `VID-MAIV-U1-01`
+**RA:** RA1
+**Bloque:** EDO como modelos dinámicos y problemas de valor inicial
+**Material:** Cuaderno 1; articulación con Cuaderno 5 y Cuaderno 6 como puente
+**Laboratorio:** Laboratorio 1 — EDO y métodos de orden superior
+**Entrega vinculada:** Entrega 1 — EDO lineales de primer orden y modelación
+**Simulador:** simulador_edo_campos.html
 **Estado:** guion escrito; no hay voz, escena animada ni render en esta entrega.
 
 ## Pregunta narrativa

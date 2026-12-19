@@ -42,13 +42,13 @@ La visualización debe construir la idea, no decorar la narración. Los siguient
 - **Ancla de voz:** Un paso muy pequeño puede ser costoso; uno muy grande puede perder cambios importantes. Los integradores adaptativos estiman el er
 - **Idea visual:** Mostrar una malla densa en una zona de cambio rápido y una malla más abierta donde la curva es suave. Aparece un evento como línea horizontal y un punto donde la trayectoria lo cruza. Panel lateral con rtol y atol; no presentar esos valores como error global certificado.
 - **Inferencia matemática:** El control adaptativo distribuye el esfuerzo de cómputo donde el estimador local lo necesita.
-- **Datos/fórmulas:** Colab 2: solve_ivp, rtol, atol y eventos; no prometer cota global automática.
+- **Datos/fórmulas:** Entrega 2: solve_ivp, rtol, atol y eventos; no prometer cota global automática.
 
 ## E08
 - **Ancla de voz:** En el Laboratorio 1 compararás métodos con una misma ecuación y observarás cómo cambia el error al refinar el paso. La decisión no
 - **Idea visual:** Volver a las dos curvas del comienzo. Presentar una ficha de decisión con precisión, costo, regularidad y eventos. Cerrar sobre un caso de trayectoria donde se pregunta: “¿qué evidencia te haría reducir el paso?”
 - **Inferencia matemática:** La selección del integrador debe justificarse por error, costo y características del problema.
-- **Datos/fórmulas:** RA2; Laboratorio 1; Colab 2; simulador Heun/RK4.
+- **Datos/fórmulas:** RA2; Laboratorio 1; Entrega 2; simulador Heun/RK4.
 
 ## Lenguaje técnico
 - Manim para las representaciones matemáticas y cuantitativas.

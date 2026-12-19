@@ -28,45 +28,45 @@ project:
     - file: README.md
     - file: 01_Resultados_de_aprendizaje/README.md
     - file: 02_Recursos_digitales/README.md
-    - file: 02_Recursos_digitales/Videos/README.md
     - file: 02_Recursos_digitales/Simuladores_y_herramientas/README.md
-    - file: 05_Documentacion_y_archivo/DISTRIBUCION_PROPUESTA_16_SEMANAS.md
+    - title: Calendario y lecturas
+      children:
+        - file: 04_Evaluacion_de_resultados/Calendario_academico.md
+        - file: 05_Documentacion_y_archivo/BIBLIOGRAFIA_Y_MAPA_DE_LECTURAS.md
     - title: Unidad 1. Sistemas lineales, subespacios y ortogonalidad
       children:
         - file: 03_Experimentos_de_aprendizaje/Notebooks/Unidad_1/Cuaderno_01_sistemas_lineales_y_matrices.ipynb
+        - file: 04_Evaluacion_de_resultados/Entregas/Entrega_01_sistemas_lineales_rango_condicionamiento.ipynb
         - file: 03_Experimentos_de_aprendizaje/Notebooks/Unidad_1/Cuaderno_02_independencia_y_subespacios_fundamentales.ipynb
+        - file: 04_Evaluacion_de_resultados/Entregas/Entrega_02_subespacios_bases_independencia.ipynb
         - file: 03_Experimentos_de_aprendizaje/Notebooks/Unidad_1/Cuaderno_03_ortogonalidad_proyecciones_qr.ipynb
-        - file: 04_Evaluacion_de_resultados/Entregas/Entrega_01.ipynb
-        - file: 04_Evaluacion_de_resultados/Entregas/Entrega_02.ipynb
-        - file: 04_Evaluacion_de_resultados/Entregas/Entrega_03.ipynb
+        - file: 04_Evaluacion_de_resultados/Entregas/Entrega_03_ortogonalidad_proyecciones_QR.ipynb
     - title: Unidad 2. Mínimos cuadrados, valores propios y SVD
       children:
         - file: 03_Experimentos_de_aprendizaje/Notebooks/Unidad_2/Cuaderno_04_minimos_cuadrados_y_proyecciones.ipynb
+        - file: 04_Evaluacion_de_resultados/Entregas/Entrega_04_minimos_cuadrados.ipynb
         - file: 03_Experimentos_de_aprendizaje/Notebooks/Unidad_2/Cuaderno_05_ajuste_de_datos_y_validacion.ipynb
         - file: 03_Experimentos_de_aprendizaje/Notebooks/Unidad_2/Cuaderno_06_valores_vectores_propios_diagonalizacion.ipynb
+        - file: 04_Evaluacion_de_resultados/Entregas/Entrega_05_ajuste_datos_validacion.ipynb
         - file: 03_Experimentos_de_aprendizaje/Notebooks/Unidad_2/Cuaderno_07_diagonalizacion_ortogonal_svd.ipynb
         - file: 03_Experimentos_de_aprendizaje/Notebooks/Unidad_2/Cuaderno_08_metodos_numericos_espectrales_gershgorin.ipynb
-        - file: 04_Evaluacion_de_resultados/Entregas/Entrega_04.ipynb
-        - file: 04_Evaluacion_de_resultados/Entregas/Entrega_05.ipynb
     - title: Unidad 3. Problemas inversos, regularización, optimización numérica y análisis de datos
       children:
         - file: 03_Experimentos_de_aprendizaje/Notebooks/Unidad_3/Cuaderno_09_problemas_inversos_regularizacion.ipynb
+        - file: 04_Evaluacion_de_resultados/Entregas/Entrega_06_valores_propios_SVD.ipynb
         - file: 03_Experimentos_de_aprendizaje/Notebooks/Unidad_3/Cuaderno_10_minimos_cuadrados_no_lineales_gn_lm.ipynb
+        - file: 04_Evaluacion_de_resultados/Entregas/Entrega_07_problemas_inversos_regularizacion.ipynb
         - file: 03_Experimentos_de_aprendizaje/Notebooks/Unidad_3/Cuaderno_11_pca_covarianza_validacion.ipynb
-        - file: 04_Evaluacion_de_resultados/Entregas/Entrega_06.ipynb
-        - file: 04_Evaluacion_de_resultados/Entregas/Entrega_07.ipynb
-    - title: Material complementario. Cálculo vectorial aplicado
+    - title: Material complementario
       children:
         - file: 03_Experimentos_de_aprendizaje/Notebooks/Complementario/Material_complementario_calculo_vectorial_integrales_linea_superficie.ipynb
     - file: 04_Evaluacion_de_resultados/Proyecto/Proyecto_Matematicas_Aplicadas_III.ipynb
-    - title: Laboratorios guiados
+    - title: Laboratorios
       children:
         - file: 03_Experimentos_de_aprendizaje/Laboratorios/README.md
-        - file: 03_Experimentos_de_aprendizaje/Laboratorios/Laboratorio_1_condicionamiento_y_perturbaciones.ipynb
-        - file: 03_Experimentos_de_aprendizaje/Laboratorios/Laboratorio_2_proyecciones_ajuste_validacion.ipynb
-        - file: 03_Experimentos_de_aprendizaje/Laboratorios/Laboratorio_3_inversos_regularizacion_PCA.ipynb
-    - file: 05_Documentacion_y_archivo/ARCHIVO_MATERIAL_ANTERIOR.md
-
+        - file: 03_Experimentos_de_aprendizaje/Laboratorios/Laboratorio_01_condicionamiento_y_perturbaciones.ipynb
+        - file: 03_Experimentos_de_aprendizaje/Laboratorios/Laboratorio_02_proyecciones_ajuste_validacion.ipynb
+        - file: 03_Experimentos_de_aprendizaje/Laboratorios/Laboratorio_03_inversos_regularizacion_PCA.ipynb
 site:
   template: book-theme
   options:

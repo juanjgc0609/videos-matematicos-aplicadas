@@ -2,7 +2,7 @@
 
 ## Materiales curriculares primarios consultados
 
-Notebooks/Cuaderno_04_derivadas_parciales_diferenciabilidad_gradiente.ipynb; Notebooks/Cuaderno_05_jacobiano_regla_cadena_hessiano.ipynb; Notebooks/Cuaderno_07_newton_optimizacion_numerica.ipynb; Entregas/MA_II-Entrega_04_derivadas_parciales_operadores.ipynb; Laboratorios/Laboratorio_2_geometria_gradiente_optimizacion.ipynb
+Notebooks/Cuaderno_04_derivadas_parciales_diferenciabilidad_gradiente.ipynb; Notebooks/Cuaderno_05_jacobiano_regla_cadena_hessiano.ipynb; Notebooks/Cuaderno_07_newton_optimizacion_numerica.ipynb; Entregas/Entrega_04_derivadas_parciales_operadores.ipynb; Laboratorios/Laboratorio_02_geometria_gradiente_optimizacion.ipynb
 
 ## Alcance de la correspondencia
 

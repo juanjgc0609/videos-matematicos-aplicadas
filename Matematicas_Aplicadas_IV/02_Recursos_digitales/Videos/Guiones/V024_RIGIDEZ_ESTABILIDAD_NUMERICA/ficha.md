@@ -7,7 +7,7 @@
 - **Bloque conceptual:** Rigidez y estabilidad numérica: cuándo cambiar el integrador
 - **Cuadernos:** Cuaderno 11: estabilidad absoluta, rigidez, A-estabilidad, L-estabilidad y método de líneas
 - **Laboratorio:** Laboratorio 2 — Sistemas lineales, estabilidad y rigidez
-- **Colabs:** Colab 7 — Lyapunov, bifurcaciones y rigidez
+- **Colabs:** Entrega 7 — Lyapunov, bifurcaciones y rigidez
 - **Simuladores:** simulador_rigidez.html
 - **Escenas:** 8
 - **Narración:** 555 palabras; 3.83 min de voz continua; aproximadamente 4.10 min incluyendo 7 % de pausas.

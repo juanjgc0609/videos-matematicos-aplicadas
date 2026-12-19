@@ -3,7 +3,7 @@
 ## Materiales primarios
 - `Cuaderno 1; articulación con Cuaderno 5 y Cuaderno 6 como puente`.
 - `Laboratorio 1 — EDO y métodos de orden superior`.
-- `Colab 1 — EDO lineales de primer orden y modelación`.
+- `Entrega 1 — EDO lineales de primer orden y modelación`.
 - `simulador_edo_campos.html`.
 - Resultado de aprendizaje: RA1.
 - Catálogo oficial del curso: `02_Recursos_digitales/Videos/README.md`, ID `VID-MAIV-U1-01`.

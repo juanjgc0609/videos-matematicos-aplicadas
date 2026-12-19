@@ -10,11 +10,11 @@ ruta,resultado,celdas_codigo,segundos,observacion
 03_Experimentos_de_aprendizaje/Notebooks/Cuaderno_09_integrales_dobles_regiones_generales.ipynb,PASS,7,3.27,Kernel limpio; figura local del tetraedro ejecuta.
 03_Experimentos_de_aprendizaje/Notebooks/Cuaderno_10_integrales_triples_mapeos_geometricos.ipynb,PASS,8,3.56,"Kernel limpio; figuras locales de caja, cilindro, malla polar y esfera ejecutan."
 03_Experimentos_de_aprendizaje/Notebooks/Cuaderno_11_monte_carlo_integracion_multiple.ipynb,PASS,5,3.6,Rerun aislado tras fallo de comunicación en lote; sin excepciones de celda.
-04_Evaluacion_de_resultados/Entregas/MA_II-Entrega_01_vectores_matrices_transformaciones.ipynb,PASS,8,2.12,Kernel limpio; sin excepciones.
-04_Evaluacion_de_resultados/Entregas/MA_II-Entrega_02_sistemas_iterativos_markov.ipynb,PASS,4,2.29,Kernel limpio; contenido verificado: sistemas iterativos y cadenas de Markov.
-04_Evaluacion_de_resultados/Entregas/MA_II-Entrega_03_funciones_multivariables.ipynb,PASS,4,2.45,Kernel limpio; contenido verificado: funciones multivariables y geometría de nivel.
-04_Evaluacion_de_resultados/Entregas/MA_II-Entrega_04_derivadas_parciales_operadores.ipynb,PASS,8,2.39,Kernel limpio; sin excepciones.
-04_Evaluacion_de_resultados/Entregas/MA_II-Entrega_05_optimizacion_newton.ipynb,PASS,8,2.16,Kernel limpio; sin excepciones.
-04_Evaluacion_de_resultados/Entregas/MA_II-Entrega_06_integrales_dobles_cambio_variables.ipynb,PASS,8,2.74,Kernel limpio; sin excepciones.
-04_Evaluacion_de_resultados/Entregas/MA_II-Entrega_07_integrales_triples_monte_carlo.ipynb,PASS,4,2.59,Kernel limpio; sin excepciones.
+04_Evaluacion_de_resultados/Entregas/Entrega_01_vectores_matrices_transformaciones.ipynb,PASS,8,2.12,Kernel limpio; sin excepciones.
+04_Evaluacion_de_resultados/Entregas/Entrega_02_sistemas_iterativos_markov.ipynb,PASS,4,2.29,Kernel limpio; contenido verificado: sistemas iterativos y cadenas de Markov.
+04_Evaluacion_de_resultados/Entregas/Entrega_03_funciones_multivariables.ipynb,PASS,4,2.45,Kernel limpio; contenido verificado: funciones multivariables y geometría de nivel.
+04_Evaluacion_de_resultados/Entregas/Entrega_04_derivadas_parciales_operadores.ipynb,PASS,8,2.39,Kernel limpio; sin excepciones.
+04_Evaluacion_de_resultados/Entregas/Entrega_05_optimizacion_newton.ipynb,PASS,8,2.16,Kernel limpio; sin excepciones.
+04_Evaluacion_de_resultados/Entregas/Entrega_06_integrales_dobles_cambio_variables.ipynb,PASS,8,2.74,Kernel limpio; sin excepciones.
+04_Evaluacion_de_resultados/Entregas/Entrega_07_integrales_triples_monte_carlo.ipynb,PASS,4,2.59,Kernel limpio; sin excepciones.
 04_Evaluacion_de_resultados/Proyecto/MA_II-Proyecto_nb-est.ipynb,PASS,21,2.43,Kernel limpio; sin excepciones.

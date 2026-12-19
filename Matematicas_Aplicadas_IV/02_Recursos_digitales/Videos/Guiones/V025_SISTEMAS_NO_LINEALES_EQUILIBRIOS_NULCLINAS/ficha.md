@@ -7,7 +7,7 @@
 - **Bloque conceptual:** Sistemas no lineales: equilibrios, nulclinas y estabilidad local
 - **Cuadernos:** Cuadernos 11–13: sistemas autónomos, péndulo, Jacobiana, linealización, Lotka–Volterra y competencia
 - **Laboratorio:** Laboratorio 3 — Equilibrios no lineales y calibración
-- **Colabs:** Colab 6 — No linealidad y energía
+- **Colabs:** Entrega 6 — No linealidad y energía
 - **Simuladores:** simulador_no_lineal.html
 - **Escenas:** 8
 - **Narración:** 521 palabras; 3.59 min de voz continua; aproximadamente 3.84 min incluyendo 7 % de pausas.

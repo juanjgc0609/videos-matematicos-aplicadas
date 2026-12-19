@@ -157,13 +157,13 @@ Las referencias se vuelven a presentar dentro de cada cuaderno con su tema concr
   - Heath, M. T. (2018). *Scientific Computing: An Introductory Survey* (Revised 2nd ed.). Society for Industrial and Applied Mathematics. ISBN 978-1-61197-557-4. Capítulos 8–9: cuadratura y problemas de valor inicial.
   - Süli, E., & Mayers, D. F. (2003). *An Introduction to Numerical Analysis*. Cambridge University Press. https://doi.org/10.1017/CBO9780511801181. Capítulos 7 y 12: integración numérica y EDO.
   - Boyce, W. E., DiPrima, R. C., & Meade, D. B. (2017). *Elementary Differential Equations and Boundary Value Problems* (11th ed.). Wiley. ISBN 978-1-119-32063-0. Capítulo 2: ecuaciones separables y modelos de primer orden.
-- `03_Experimentos_de_aprendizaje/Laboratorios/Laboratorio_1_calibracion_y_raices.ipynb` — **Laboratorio 1: calibración e incertidumbre**
+- `03_Experimentos_de_aprendizaje/Laboratorios/Laboratorio_01_calibracion_y_raices.ipynb` — **Laboratorio 1: calibración e incertidumbre**
   - Burden, R. L., Faires, J. D., & Burden, A. M. (2016). *Numerical Analysis* (10th ed.). Cengage Learning. ISBN 978-1-305-25366-7. Capítulos 2–3: raíces e interpolación.
   - Heath, M. T. (2018). *Scientific Computing: An Introductory Survey* (Revised 2nd ed.). Society for Industrial and Applied Mathematics. ISBN 978-1-61197-557-4. Capítulos 5 y 7: ecuaciones no lineales e interpolación.
-- `03_Experimentos_de_aprendizaje/Laboratorios/Laboratorio_2_optimizacion_1d.ipynb` — **Laboratorio 2: optimización de un modelo**
+- `03_Experimentos_de_aprendizaje/Laboratorios/Laboratorio_02_optimizacion_1d.ipynb` — **Laboratorio 2: optimización de un modelo**
   - Heath, M. T. (2018). *Scientific Computing: An Introductory Survey* (Revised 2nd ed.). Society for Industrial and Applied Mathematics. ISBN 978-1-61197-557-4. Capítulo 6: optimización.
   - Nocedal, J., & Wright, S. J. (2006). *Numerical Optimization* (2nd ed.). Springer. https://doi.org/10.1007/978-0-387-40065-5. Capítulos 2–4: minimización no restringida, búsqueda lineal y región de confianza.
-- `03_Experimentos_de_aprendizaje/Laboratorios/Laboratorio_3_cuadratura_y_EDO.ipynb` — **Laboratorio 3: acumulación y simulación**
+- `03_Experimentos_de_aprendizaje/Laboratorios/Laboratorio_03_cuadratura_y_EDO.ipynb` — **Laboratorio 3: acumulación y simulación**
   - Heath, M. T. (2018). *Scientific Computing: An Introductory Survey* (Revised 2nd ed.). Society for Industrial and Applied Mathematics. ISBN 978-1-61197-557-4. Capítulos 8–9: cuadratura y problemas de valor inicial.
   - Süli, E., & Mayers, D. F. (2003). *An Introduction to Numerical Analysis*. Cambridge University Press. https://doi.org/10.1017/CBO9780511801181. Capítulos 7 y 12: integración numérica y EDO.
   - Boyce, W. E., DiPrima, R. C., & Meade, D. B. (2017). *Elementary Differential Equations and Boundary Value Problems* (11th ed.). Wiley. ISBN 978-1-119-32063-0. Capítulo 2: modelos separables.
@@ -213,13 +213,13 @@ La secuencia de lectura sigue la nueva organización del rediseño v4: fundament
 
 **Entregas integradoras (siete)**
 
-- `04_Evaluacion_de_resultados/Entregas/MA_II-Entrega_01_vectores_matrices_transformaciones.ipynb` — vectores, matrices y transformaciones; lecturas Lax–Terrell, cap. 2, y Boyd–Vandenberghe.
-- `04_Evaluacion_de_resultados/Entregas/MA_II-Entrega_02_sistemas_iterativos_markov.ipynb` — sistemas iterativos y cadenas de Markov; Salgado–Wise, caps. 3–4 y 6; Norris, cap. 1.
-- `04_Evaluacion_de_resultados/Entregas/MA_II-Entrega_03_funciones_multivariables.ipynb` — funciones multivariables y geometría de nivel; Lax–Terrell, cap. 3.
-- `04_Evaluacion_de_resultados/Entregas/MA_II-Entrega_04_derivadas_parciales_operadores.ipynb` — derivadas parciales y operadores diferenciales; Lax–Terrell, caps. 4–5.
-- `04_Evaluacion_de_resultados/Entregas/MA_II-Entrega_05_optimizacion_newton.ipynb` — optimización multivariable y Newton; Nocedal–Wright y Salgado–Wise, caps. 15–16.
-- `04_Evaluacion_de_resultados/Entregas/MA_II-Entrega_06_integrales_dobles_cambio_variables.ipynb` — integrales dobles y cambio de variables; Lax–Terrell, cap. 7; Marsden–Tromba, caps. 5–6.
-- `04_Evaluacion_de_resultados/Entregas/MA_II-Entrega_07_integrales_triples_monte_carlo.ipynb` — integrales triples y Monte Carlo; Lax–Terrell, cap. 7; Owen, integración Monte Carlo.
+- `04_Evaluacion_de_resultados/Entregas/Entrega_01_vectores_matrices_transformaciones.ipynb` — vectores, matrices y transformaciones; lecturas Lax–Terrell, cap. 2, y Boyd–Vandenberghe.
+- `04_Evaluacion_de_resultados/Entregas/Entrega_02_sistemas_iterativos_markov.ipynb` — sistemas iterativos y cadenas de Markov; Salgado–Wise, caps. 3–4 y 6; Norris, cap. 1.
+- `04_Evaluacion_de_resultados/Entregas/Entrega_03_funciones_multivariables.ipynb` — funciones multivariables y geometría de nivel; Lax–Terrell, cap. 3.
+- `04_Evaluacion_de_resultados/Entregas/Entrega_04_derivadas_parciales_operadores.ipynb` — derivadas parciales y operadores diferenciales; Lax–Terrell, caps. 4–5.
+- `04_Evaluacion_de_resultados/Entregas/Entrega_05_optimizacion_newton.ipynb` — optimización multivariable y Newton; Nocedal–Wright y Salgado–Wise, caps. 15–16.
+- `04_Evaluacion_de_resultados/Entregas/Entrega_06_integrales_dobles_cambio_variables.ipynb` — integrales dobles y cambio de variables; Lax–Terrell, cap. 7; Marsden–Tromba, caps. 5–6.
+- `04_Evaluacion_de_resultados/Entregas/Entrega_07_integrales_triples_monte_carlo.ipynb` — integrales triples y Monte Carlo; Lax–Terrell, cap. 7; Owen, integración Monte Carlo.
 
 **Documentación técnica**
 

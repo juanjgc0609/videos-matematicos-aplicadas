@@ -2,7 +2,7 @@
 
 ## Materiales curriculares primarios consultados
 
-Notebooks/Cuaderno_01_vectores_matrices_transformaciones.ipynb; Entregas/MA_II-Entrega_01_vectores_matrices_transformaciones.ipynb; Laboratorios/Laboratorio_1_transformaciones_y_Markov.ipynb; 02_Recursos_digitales/Simuladores/simulador_transformaciones.html
+Notebooks/Cuaderno_01_vectores_matrices_transformaciones.ipynb; Entregas/Entrega_01_vectores_matrices_transformaciones.ipynb; Laboratorios/Laboratorio_01_transformaciones_y_Markov.ipynb; 02_Recursos_digitales/Simuladores/simulador_transformaciones.html
 
 ## Alcance de la correspondencia
 

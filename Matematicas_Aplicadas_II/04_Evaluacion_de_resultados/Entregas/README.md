@@ -18,13 +18,13 @@ Las once fuentes permanecen preservadas en `_archivo/Entregas_version_3_pre_cons
 
 ## Archivos activos en orden cronológico
 
-1. `MA_II-Entrega_01_vectores_matrices_transformaciones.ipynb` — vectores y matrices.
-2. `MA_II-Entrega_02_sistemas_iterativos_markov.ipynb` — sistemas iterativos y Markov.
-3. `MA_II-Entrega_03_funciones_multivariables.ipynb` — funciones de varias variables.
-4. `MA_II-Entrega_04_derivadas_parciales_operadores.ipynb` — derivadas parciales y operadores.
-5. `MA_II-Entrega_05_optimizacion_newton.ipynb` — optimización y Newton.
-6. `MA_II-Entrega_06_integrales_dobles_cambio_variables.ipynb` — integrales dobles.
-7. `MA_II-Entrega_07_integrales_triples_monte_carlo.ipynb` — integrales triples y Monte Carlo.
+1. `Entrega_01_vectores_matrices_transformaciones.ipynb` — vectores y matrices.
+2. `Entrega_02_sistemas_iterativos_markov.ipynb` — sistemas iterativos y Markov.
+3. `Entrega_03_funciones_multivariables.ipynb` — funciones de varias variables.
+4. `Entrega_04_derivadas_parciales_operadores.ipynb` — derivadas parciales y operadores.
+5. `Entrega_05_optimizacion_newton.ipynb` — optimización y Newton.
+6. `Entrega_06_integrales_dobles_cambio_variables.ipynb` — integrales dobles.
+7. `Entrega_07_integrales_triples_monte_carlo.ipynb` — integrales triples y Monte Carlo.
 
 
 ## Parciales y unidades

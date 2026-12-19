@@ -1,17 +1,13 @@
-# Simuladores interactivos — Matemáticas Aplicadas IV
+# Simuladores interactivos
 
-Aplicaciones HTML autónomas, sin librerías externas ni conexión de red. Se utilizan para observar relaciones, modificar parámetros y formular interpretaciones; no sustituyen la demostración, la justificación ni la validación del estudiante.
+Estas herramientas permiten explorar conceptos, modificar parámetros y contrastar conjeturas. Úsalas junto con las explicaciones y actividades de los cuadernos.
 
-| Archivo | Uso didáctico |
+| Recurso | Acceso |
 |---|---|
-| [`simulador_calibracion_dinamica.html`](simulador_calibracion_dinamica.html) | Ajuste exploratorio de parámetros en un modelo logístico. |
-| [`simulador_edo_campos.html`](simulador_edo_campos.html) | Campo de direcciones y solución logística exacta. |
-| [`simulador_heun_rk4.html`](simulador_heun_rk4.html) | Comparación de Euler, Heun y RK4 frente a una solución exacta. |
-| [`simulador_lyapunov_bifurcaciones.html`](simulador_lyapunov_bifurcaciones.html) | Potencial, equilibrios y trayectoria de una dinámica tipo gradiente. |
-| [`simulador_no_lineal.html`](simulador_no_lineal.html) | Nulclinas, equilibrio coexistente y órbitas de Lotka–Volterra. |
-| [`simulador_rigidez.html`](simulador_rigidez.html) | Escalas temporales y estabilidad de Euler explícito/implícito. |
-| [`simulador_sistemas_lineales.html`](simulador_sistemas_lineales.html) | Retratos de fase y clasificación de sistemas lineales. |
-
-## Accesibilidad y uso
-
-Los controles tienen etiquetas asociadas, foco visible para teclado y los gráficos incluyen descripciones accesibles. Los archivos no envían datos y no cargan recursos externos. Para consultar el recurso desde un notebook o laboratorio se utiliza una ruta relativa a `02_Recursos_digitales/Simuladores_y_herramientas/`.
+| [Calibración de modelos dinámicos](https://juanjgc0609.github.io/videos-matematicos-aplicadas/Matematicas_Aplicadas_IV/simuladores/simulador_calibracion_dinamica.html) | [Abrir simulador](https://juanjgc0609.github.io/videos-matematicos-aplicadas/Matematicas_Aplicadas_IV/simuladores/simulador_calibracion_dinamica.html) |
+| [Campos de direcciones](https://juanjgc0609.github.io/videos-matematicos-aplicadas/Matematicas_Aplicadas_IV/simuladores/simulador_edo_campos.html) | [Abrir simulador](https://juanjgc0609.github.io/videos-matematicos-aplicadas/Matematicas_Aplicadas_IV/simuladores/simulador_edo_campos.html) |
+| [Métodos de Euler, Heun y Runge–Kutta](https://juanjgc0609.github.io/videos-matematicos-aplicadas/Matematicas_Aplicadas_IV/simuladores/simulador_heun_rk4.html) | [Abrir simulador](https://juanjgc0609.github.io/videos-matematicos-aplicadas/Matematicas_Aplicadas_IV/simuladores/simulador_heun_rk4.html) |
+| [Estabilidad y bifurcaciones](https://juanjgc0609.github.io/videos-matematicos-aplicadas/Matematicas_Aplicadas_IV/simuladores/simulador_lyapunov_bifurcaciones.html) | [Abrir simulador](https://juanjgc0609.github.io/videos-matematicos-aplicadas/Matematicas_Aplicadas_IV/simuladores/simulador_lyapunov_bifurcaciones.html) |
+| [Equilibrios y nulclinas](https://juanjgc0609.github.io/videos-matematicos-aplicadas/Matematicas_Aplicadas_IV/simuladores/simulador_no_lineal.html) | [Abrir simulador](https://juanjgc0609.github.io/videos-matematicos-aplicadas/Matematicas_Aplicadas_IV/simuladores/simulador_no_lineal.html) |
+| [Rigidez y estabilidad numérica](https://juanjgc0609.github.io/videos-matematicos-aplicadas/Matematicas_Aplicadas_IV/simuladores/simulador_rigidez.html) | [Abrir simulador](https://juanjgc0609.github.io/videos-matematicos-aplicadas/Matematicas_Aplicadas_IV/simuladores/simulador_rigidez.html) |
+| [Sistemas lineales y retratos de fase](https://juanjgc0609.github.io/videos-matematicos-aplicadas/Matematicas_Aplicadas_IV/simuladores/simulador_sistemas_lineales.html) | [Abrir simulador](https://juanjgc0609.github.io/videos-matematicos-aplicadas/Matematicas_Aplicadas_IV/simuladores/simulador_sistemas_lineales.html) |

@@ -48,7 +48,7 @@ La visualización debe construir la idea, no decorar la narración. Los siguient
 - **Ancla de voz:** En el Laboratorio 2 compararás un método explícito y dos métodos rígidos con tolerancias declaradas. El número de pasos no es el e
 - **Idea visual:** Cerrar con una matriz de decisión: “escalas”, “estabilidad”, “error”, “costo”. El sistema rígido vuelve a aparecer con sus tres trayectorias y una tabla donde se reportan las métricas del entorno, sin convertir un conteo particular en ley general.
 - **Inferencia matemática:** La elección del integrador es una decisión basada en estabilidad, precisión, costo y objetivo del modelo.
-- **Datos/fórmulas:** RA3; Laboratorio 2; Cuaderno 11; Colab 7; simulador_rigidez.html.
+- **Datos/fórmulas:** RA3; Laboratorio 2; Cuaderno 11; Entrega 7; simulador_rigidez.html.
 
 ## Lenguaje técnico
 - Manim para las representaciones matemáticas y cuantitativas.

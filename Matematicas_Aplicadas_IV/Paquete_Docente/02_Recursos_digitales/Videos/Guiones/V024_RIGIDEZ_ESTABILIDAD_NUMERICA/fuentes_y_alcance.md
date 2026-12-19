@@ -3,7 +3,7 @@
 ## Materiales primarios
 - `Cuaderno 11: estabilidad absoluta, rigidez, A-estabilidad, L-estabilidad y método de líneas`.
 - `Laboratorio 2 — Sistemas lineales, estabilidad y rigidez`.
-- `Colab 7 — Lyapunov, bifurcaciones y rigidez`.
+- `Entrega 7 — Lyapunov, bifurcaciones y rigidez`.
 - `simulador_rigidez.html`.
 - Resultado de aprendizaje: RA3.
 - Catálogo oficial del curso: `02_Recursos_digitales/Videos/README.md`, ID `VID-MAIV-U2-02`.

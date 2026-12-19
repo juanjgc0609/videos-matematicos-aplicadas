@@ -48,7 +48,7 @@ La visualización debe construir la idea, no decorar la narración. Los siguient
 - **Ancla de voz:** Una gráfica puede sugerir estabilidad, una linealización puede clasificar un equilibrio hiperbólico y una función de Lyapunov pued
 - **Idea visual:** Montaje con tres capas: retrato de fase, espectro local y función Lyapunov. Colocar debajo “observación numérica”, “criterio local”, “argumento de estabilidad”. Cerrar con una pregunta que obligue a identificar qué hipótesis falta.
 - **Inferencia matemática:** La conclusión de estabilidad debe indicar si es local/global, estable/asintótica y bajo qué hipótesis.
-- **Datos/fórmulas:** RA5; Cuaderno 15; Colab 7; Laboratorio 3.
+- **Datos/fórmulas:** RA5; Cuaderno 15; Entrega 7; Laboratorio 3.
 
 ## Lenguaje técnico
 - Manim para las representaciones matemáticas y cuantitativas.

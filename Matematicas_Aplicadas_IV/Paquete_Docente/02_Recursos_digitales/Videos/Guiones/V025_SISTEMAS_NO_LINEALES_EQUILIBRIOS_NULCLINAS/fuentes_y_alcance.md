@@ -3,7 +3,7 @@
 ## Materiales primarios
 - `Cuadernos 11–13: sistemas autónomos, péndulo, Jacobiana, linealización, Lotka–Volterra y competencia`.
 - `Laboratorio 3 — Equilibrios no lineales y calibración`.
-- `Colab 6 — No linealidad y energía`.
+- `Entrega 6 — No linealidad y energía`.
 - `simulador_no_lineal.html`.
 - Resultado de aprendizaje: RA4.
 - Catálogo oficial del curso: `02_Recursos_digitales/Videos/README.md`, ID `VID-MAIV-U3-01`.

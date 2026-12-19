@@ -48,7 +48,7 @@ La visualización debe construir la idea, no decorar la narración. Los siguient
 - **Ancla de voz:** En el Laboratorio 3 y en el proyecto integrado, calibrarás modelos dinámicos y reservarás datos para comprobarlos. La pregunta fin
 - **Idea visual:** Cerrar con una secuencia: modelo→parámetros→simulación→residuos→Jacobiano→validación. La última imagen muestra la curva predicha y puntos reservados, con la pregunta “¿qué evidencia faltaría para confiar?”.
 - **Inferencia matemática:** La confianza en un modelo requiere estructura, identificabilidad, validación e interpretación de incertidumbre.
-- **Datos/fórmulas:** RA6; Laboratorio 3; Cuaderno 16; Colab 5; simulador_calibracion_dinamica.html.
+- **Datos/fórmulas:** RA6; Laboratorio 3; Cuaderno 16; Entrega 5; simulador_calibracion_dinamica.html.
 
 ## Lenguaje técnico
 - Manim para las representaciones matemáticas y cuantitativas.

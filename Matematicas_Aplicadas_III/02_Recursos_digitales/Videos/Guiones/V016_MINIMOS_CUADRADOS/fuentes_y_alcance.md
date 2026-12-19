@@ -3,7 +3,7 @@
 ## Fuentes principales
 - Matemáticas Aplicadas III, `Notebooks/Cuaderno_04_minimos_cuadrados_y_proyecciones.ipynb`, en particular definición del sistema, ejercicio geométrico, ecuaciones normales, QR y comparación condicionada.
 - `Notebooks/Cuaderno_05_ajuste_de_datos_y_validacion.ipynb`, datos sintéticos y partición entrenamiento/validación/prueba.
-- `Laboratorios/Laboratorio_2_minimos_cuadrados_y_ajuste.ipynb` y `Entregas/Entrega_03`–`Entrega_04` conforme al catálogo actual.
+- `Laboratorios/Laboratorio_02_minimos_cuadrados_y_ajuste.ipynb` y `Entregas/Entrega_03`–`Entrega_04` conforme al catálogo actual.
 - `02_Recursos_digitales/Simuladores/simulador_proyecciones_ajuste.html`.
 
 ## Ejemplo geométrico canónico

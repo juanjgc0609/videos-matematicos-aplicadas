@@ -45,6 +45,15 @@ jobs:
             (cd "$course" && BASE_URL="/${REPOSITORY_NAME}/${course}" myst build --html)
             mkdir -p "_site/${course}"
             cp -a "${course}/_build/html/." "_site/${course}/"
+            mkdir -p "_site/${course}/simuladores"
+            cp -a "${course}/02_Recursos_digitales/Simuladores_y_herramientas/." "_site/${course}/simuladores/"
+            if [ "${course}" = "Matematicas_Aplicadas_I" ]; then
+              mkdir -p "_site/${course}/videos"
+              cp -a "${course}/02_Recursos_digitales/Videos/Finales/V000_final_1080p30.mp4" "_site/${course}/videos/"
+              cp -a "${course}/02_Recursos_digitales/Videos/Finales/V000_reproductor.html" "_site/${course}/videos/"
+              cp -a "${course}/02_Recursos_digitales/Videos/Finales/V001_final_1080p30.mp4" "_site/${course}/videos/"
+              cp -a "${course}/02_Recursos_digitales/Videos/Finales/V001_reproductor.html" "_site/${course}/videos/"
+            fi
           done
       - name: Upload Pages artifact
         uses: actions/upload-pages-artifact@v3

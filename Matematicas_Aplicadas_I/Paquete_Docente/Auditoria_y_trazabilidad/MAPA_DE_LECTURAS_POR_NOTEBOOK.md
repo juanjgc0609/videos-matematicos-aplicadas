@@ -4,13 +4,13 @@
 
 | Entrega | Archivo vigente | Lectura principal |
 |---|---|---|
-| Entrega 1 | `Entregas/Entrega_1_sucesiones_series_convergencia.ipynb` | Sloughter cap. 1; Heath cap. 1; MIT 18.330 conferencias iniciales. |
-| Entrega 2 | `Entregas/Entrega_2_raices_interpolacion.ipynb` | Burden caps. 2–3; Heath caps. 5 y 7; Trefethen caps. 2–3 y 5. |
-| Entrega 3 | `Entregas/Entrega_3_aproximaciones_sucesiones_raices.ipynb` | Sloughter cap. 1; Burden cap. 2; Heath cap. 5. |
-| Entrega 4 | `Entregas/Entrega_4_diferenciacion_optimizacion.ipynb` | Burden cap. 4; Heath caps. 6 y 8. |
-| Entrega 5 | `Entregas/Entrega_5_derivadas_aproximacion_optimizacion.ipynb` | Sloughter cap. 3; Burden cap. 4; Heath caps. 6 y 8. |
-| Entrega 6 | `Entregas/Entrega_6_cuadratura_calibracion_modelos.ipynb` | Burden caps. 4–5; Heath caps. 8–9; Boyce cap. 2; Nocedal y Wright cap. 10. |
-| Entrega 7 | `Entregas/Entrega_7_integracion_modelos_EDO.ipynb` | Burden caps. 4–5; Heath caps. 8–9; Boyce cap. 2. |
+| Entrega 1 | `Entregas/Entrega_01_sucesiones_series_convergencia.ipynb` | Sloughter cap. 1; Heath cap. 1; MIT 18.330 conferencias iniciales. |
+| Entrega 2 | `Entregas/Entrega_02_raices_interpolacion.ipynb` | Burden caps. 2–3; Heath caps. 5 y 7; Trefethen caps. 2–3 y 5. |
+| Entrega 3 | `Entregas/Entrega_03_aproximaciones_sucesiones_raices.ipynb` | Sloughter cap. 1; Burden cap. 2; Heath cap. 5. |
+| Entrega 4 | `Entregas/Entrega_04_diferenciacion_optimizacion.ipynb` | Burden cap. 4; Heath caps. 6 y 8. |
+| Entrega 5 | `Entregas/Entrega_05_derivadas_aproximacion_optimizacion.ipynb` | Sloughter cap. 3; Burden cap. 4; Heath caps. 6 y 8. |
+| Entrega 6 | `Entregas/Entrega_06_cuadratura_calibracion_modelos.ipynb` | Burden caps. 4–5; Heath caps. 8–9; Boyce cap. 2; Nocedal y Wright cap. 10. |
+| Entrega 7 | `Entregas/Entrega_07_integracion_modelos_EDO.ipynb` | Burden caps. 4–5; Heath caps. 8–9; Boyce cap. 2. |
 
 ---
 
@@ -38,7 +38,7 @@ Entregue el cuaderno ejecutado. La conclusión debe comparar la convergencia de 
 
 ## Entrega formativa: Entrega 2. Resolución de raíces e interpolación
 
-Archivo: `Entregas/MA_I-Entrega_2_raices_interpolacion.ipynb`
+Archivo: `Entregas/MA_I-Entrega_02_raices_interpolacion.ipynb`
 
 ## Producto y criterios de valoración
 
@@ -201,7 +201,7 @@ Las fuentes siguientes respaldan los conceptos y procedimientos desarrollados en
 
 ## Laboratorio: Laboratorio 1. Calibración de un sensor e incertidumbre de medición
 
-Archivo: `Laboratorios/Laboratorio_1_calibracion_y_raices.ipynb`
+Archivo: `Laboratorios/Laboratorio_01_calibracion_y_raices.ipynb`
 
 ## Informe y criterios de valoración
 
@@ -217,7 +217,7 @@ Se valoran: formulación del modelo (20 %), reproducibilidad del análisis (25 %
 
 ## Laboratorio: Laboratorio 2. Optimización de un parámetro operativo
 
-Archivo: `Laboratorios/Laboratorio_2_optimizacion_1d.ipynb`
+Archivo: `Laboratorios/Laboratorio_02_optimizacion_1d.ipynb`
 
 ## Informe y criterios de valoración
 
@@ -233,7 +233,7 @@ Se valoran: construcción del modelo (25 %), análisis matemático de convexidad
 
 ## Laboratorio: Laboratorio 3. Acumulación, cuadratura y simulación de un proceso de enfriamiento
 
-Archivo: `Laboratorios/Laboratorio_3_cuadratura_y_EDO.ipynb`
+Archivo: `Laboratorios/Laboratorio_03_cuadratura_y_EDO.ipynb`
 
 ## Informe y criterios de valoración
 

@@ -2,7 +2,7 @@
 
 ## Materiales curriculares primarios consultados
 
-Notebooks/Cuaderno_02_datos_covarianza_sistemas_markov.ipynb; Entregas/MA_II-Entrega_02_sistemas_iterativos_markov.ipynb; Laboratorios/Laboratorio_1_transformaciones_y_Markov.ipynb; 02_Recursos_digitales/Simuladores/simulador_markov.html
+Notebooks/Cuaderno_02_datos_covarianza_sistemas_markov.ipynb; Entregas/Entrega_02_sistemas_iterativos_markov.ipynb; Laboratorios/Laboratorio_01_transformaciones_y_Markov.ipynb; 02_Recursos_digitales/Simuladores/simulador_markov.html
 
 ## Alcance de la correspondencia
 

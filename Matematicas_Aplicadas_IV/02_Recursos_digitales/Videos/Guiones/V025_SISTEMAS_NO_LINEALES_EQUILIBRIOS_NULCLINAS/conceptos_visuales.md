@@ -48,7 +48,7 @@ La visualización debe construir la idea, no decorar la narración. Los siguient
 - **Ancla de voz:** En el Laboratorio 3 podrás cambiar condiciones iniciales y parámetros y observar cómo se mueven las nulclinas, los equilibrios y l
 - **Idea visual:** Montaje de tres vistas sincronizadas: R(t), F(t), retrato de fase y nulclinas. Cambiar un parámetro y mostrar qué cambia y qué permanece. Cierre con la pregunta “¿qué puedes concluir del equilibrio y desde qué región de estados?”
 - **Inferencia matemática:** La exploración útil combina modelo, nulclinas, retrato de fase, condiciones iniciales y límites.
-- **Datos/fórmulas:** RA4; Laboratorio 3; Colab 6; simulador_no_lineal.html.
+- **Datos/fórmulas:** RA4; Laboratorio 3; Entrega 6; simulador_no_lineal.html.
 
 ## Lenguaje técnico
 - Manim para las representaciones matemáticas y cuantitativas.

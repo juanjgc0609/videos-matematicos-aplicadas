@@ -1,13 +1,13 @@
 # V024 — Cuando el método numérico impone un paso imposible
 
-**Curso:** Matemáticas Aplicadas IV · **Unidad:** U2  
-**ID curricular estable:** `VID-MAIV-U2-02`  
-**RA:** RA3  
-**Bloque:** Rigidez y estabilidad numérica: cuándo cambiar el integrador  
-**Material:** Cuaderno 11: estabilidad absoluta, rigidez, A-estabilidad, L-estabilidad y método de líneas  
-**Laboratorio:** Laboratorio 2 — Sistemas lineales, estabilidad y rigidez  
-**Colabs:** Colab 7 — Lyapunov, bifurcaciones y rigidez  
-**Simulador:** simulador_rigidez.html  
+**Curso:** Matemáticas Aplicadas IV · **Unidad:** U2
+**ID curricular estable:** `VID-MAIV-U2-02`
+**RA:** RA3
+**Bloque:** Rigidez y estabilidad numérica: cuándo cambiar el integrador
+**Material:** Cuaderno 11: estabilidad absoluta, rigidez, A-estabilidad, L-estabilidad y método de líneas
+**Laboratorio:** Laboratorio 2 — Sistemas lineales, estabilidad y rigidez
+**Entrega vinculada:** Entrega 7 — Lyapunov, bifurcaciones y rigidez
+**Simulador:** simulador_rigidez.html
 **Estado:** guion escrito; no hay voz, escena animada ni render en esta entrega.
 
 ## Pregunta narrativa
@@ -160,7 +160,7 @@ La elección del integrador es una decisión basada en estabilidad, precisión, 
 
 **Formulación/datos que se mostrarán**
 
-`RA3; Laboratorio 2; Cuaderno 11; Colab 7; simulador_rigidez.html.`
+`RA3; Laboratorio 2; Cuaderno 11; Entrega 7; simulador_rigidez.html.`
 
 ## Duración orientativa
 

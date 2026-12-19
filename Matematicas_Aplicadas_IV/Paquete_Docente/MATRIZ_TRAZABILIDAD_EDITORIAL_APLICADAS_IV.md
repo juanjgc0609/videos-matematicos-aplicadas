@@ -69,5 +69,5 @@ Se conservaron los tres temas originales: (1) RK de segundo orden para sistemas 
 - Índice MyST: añadidos los tres Colab oficiales y movida la entrega de rigidez a la Unidad 2.
 
 - Entrega 9: corregida la clasificación del parámetro crítico `r = 0` en el modelo logístico. Se aclara que el campo vectorial queda idénticamente nulo y que la linealización no permite llamar estable o inestable a las ramas con el criterio hiperbólico; la visualización distingue el punto crítico.
-- Referencia especializada de Lyapunov: incorporado Khalil, *Nonlinear Systems* (3rd ed.), cap. 4, §§4.1–4.3, en el cuaderno 15, Entrega 9, Colab 3, Jornada 3 y el mapa de lecturas.
+- Referencia especializada de Lyapunov: incorporado Khalil, *Nonlinear Systems* (3rd ed.), cap. 4, §§4.1–4.3, en el cuaderno 15, Entrega 9, Entrega 3, Jornada 3 y el mapa de lecturas.
 - Validación de la versión anterior (15 de diciembre): las cifras de ejecución y rutas MyST consignadas en el informe son antecedentes. En el cierre del 17 de diciembre se realizó validación estructural de 154 notebooks activos y análisis sintáctico de 574 celdas Python en los ocho paquetes; no se volvió a ejecutar todo ni se compiló MyST/Jupyter Book.

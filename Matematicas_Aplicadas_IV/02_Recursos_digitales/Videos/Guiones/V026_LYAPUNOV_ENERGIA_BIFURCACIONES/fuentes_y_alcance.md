@@ -1,9 +1,9 @@
 # Fuentes y alcance — V026
 
 ## Materiales primarios
-- `Cuaderno 15: sistemas hamiltonianos, disipativos, Lyapunov, LaSalle, Störmer–Verlet y SINDy como extensión; Colab 7 (bifurcación transcrítica) y simulador pitchfork (bifurcación supercrítica pitchfork)`.
+- `Cuaderno 15: sistemas hamiltonianos, disipativos, Lyapunov, LaSalle, Störmer–Verlet y SINDy como extensión; Entrega 7 (bifurcación transcrítica) y simulador pitchfork (bifurcación supercrítica pitchfork)`.
 - `Laboratorio 3 — Equilibrios no lineales y calibración`.
-- `Colab 7 — Lyapunov, bifurcaciones y rigidez`.
+- `Entrega 7 — Lyapunov, bifurcaciones y rigidez`.
 - `simulador_lyapunov_bifurcaciones.html`.
 - Resultado de aprendizaje: RA5.
 - Catálogo oficial del curso: `02_Recursos_digitales/Videos/README.md`, ID `VID-MAIV-U3-02`.

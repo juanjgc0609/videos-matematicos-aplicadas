@@ -1,15 +1,11 @@
-# Simuladores interactivos — Matemáticas Aplicadas III
+# Simuladores interactivos
 
-Aplicaciones HTML autónomas, sin librerías externas ni conexión de red. Se utilizan para observar relaciones, modificar parámetros y formular interpretaciones; no sustituyen la demostración, la justificación ni la validación del estudiante.
+Estas herramientas permiten explorar conceptos, modificar parámetros y contrastar conjeturas. Úsalas junto con las explicaciones y actividades de los cuadernos.
 
-| Archivo | Uso didáctico |
+| Recurso | Acceso |
 |---|---|
-| [`simulador_condicionamiento.html`](simulador_condicionamiento.html) | Sensibilidad de sistemas lineales ante perturbaciones. |
-| [`simulador_espectro_svd.html`](simulador_espectro_svd.html) | Valores singulares, direcciones principales y transformación de la circunferencia. |
-| [`simulador_pca.html`](simulador_pca.html) | Componentes principales y variabilidad de datos. |
-| [`simulador_proyecciones_ajuste.html`](simulador_proyecciones_ajuste.html) | Proyecciones ortogonales, mínimos cuadrados y residuos. |
-| [`simulador_regularizacion.html`](simulador_regularizacion.html) | Regularización de un problema inverso y compromiso ajuste-estabilidad. |
-
-## Accesibilidad y uso
-
-Los controles tienen etiquetas asociadas, foco visible para teclado y los gráficos incluyen descripciones accesibles. Los archivos no envían datos y no cargan recursos externos. Para consultar el recurso desde un notebook o laboratorio se utiliza una ruta relativa a `02_Recursos_digitales/Simuladores/`.
+| [Condicionamiento de sistemas lineales](https://juanjgc0609.github.io/videos-matematicos-aplicadas/Matematicas_Aplicadas_III/simuladores/simulador_condicionamiento.html) | [Abrir simulador](https://juanjgc0609.github.io/videos-matematicos-aplicadas/Matematicas_Aplicadas_III/simuladores/simulador_condicionamiento.html) |
+| [Valores singulares y SVD](https://juanjgc0609.github.io/videos-matematicos-aplicadas/Matematicas_Aplicadas_III/simuladores/simulador_espectro_svd.html) | [Abrir simulador](https://juanjgc0609.github.io/videos-matematicos-aplicadas/Matematicas_Aplicadas_III/simuladores/simulador_espectro_svd.html) |
+| [Componentes principales](https://juanjgc0609.github.io/videos-matematicos-aplicadas/Matematicas_Aplicadas_III/simuladores/simulador_pca.html) | [Abrir simulador](https://juanjgc0609.github.io/videos-matematicos-aplicadas/Matematicas_Aplicadas_III/simuladores/simulador_pca.html) |
+| [Proyecciones y ajuste de datos](https://juanjgc0609.github.io/videos-matematicos-aplicadas/Matematicas_Aplicadas_III/simuladores/simulador_proyecciones_ajuste.html) | [Abrir simulador](https://juanjgc0609.github.io/videos-matematicos-aplicadas/Matematicas_Aplicadas_III/simuladores/simulador_proyecciones_ajuste.html) |
+| [Regularización de problemas inversos](https://juanjgc0609.github.io/videos-matematicos-aplicadas/Matematicas_Aplicadas_III/simuladores/simulador_regularizacion.html) | [Abrir simulador](https://juanjgc0609.github.io/videos-matematicos-aplicadas/Matematicas_Aplicadas_III/simuladores/simulador_regularizacion.html) |

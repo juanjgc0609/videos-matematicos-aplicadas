@@ -2,7 +2,7 @@
 
 ## Materiales curriculares primarios consultados
 
-Notebooks/Cuaderno_06_extremos_optimizacion_multivariable.ipynb; Notebooks/Cuaderno_07_newton_optimizacion_numerica.ipynb; Entregas/MA_II-Entrega_05_optimizacion_newton.ipynb; Laboratorios/Laboratorio_2_geometria_gradiente_optimizacion.ipynb; 02_Recursos_digitales/Simuladores/simulador_optimizacion_multivariable.html
+Notebooks/Cuaderno_06_extremos_optimizacion_multivariable.ipynb; Notebooks/Cuaderno_07_newton_optimizacion_numerica.ipynb; Entregas/Entrega_05_optimizacion_newton.ipynb; Laboratorios/Laboratorio_02_geometria_gradiente_optimizacion.ipynb; 02_Recursos_digitales/Simuladores/simulador_optimizacion_multivariable.html
 
 ## Alcance de la correspondencia
 

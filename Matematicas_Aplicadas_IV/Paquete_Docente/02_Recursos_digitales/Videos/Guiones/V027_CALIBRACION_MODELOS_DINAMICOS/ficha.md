@@ -7,7 +7,7 @@
 - **Bloque conceptual:** Calibración de modelos dinámicos: parámetros, sensibilidad y validación
 - **Cuadernos:** Cuaderno 16: calibración, Jacobiano de residuos, identificabilidad, sensibilidad, incertidumbre y validación
 - **Laboratorio:** Laboratorio 3 — Equilibrios no lineales y calibración
-- **Colabs:** Colab 5 — Calibración dinámica; Proyecto integrado
+- **Colabs:** Entrega 5 — Calibración dinámica; Proyecto integrado
 - **Simuladores:** simulador_calibracion_dinamica.html
 - **Escenas:** 8
 - **Narración:** 542 palabras; 3.74 min de voz continua; aproximadamente 4.00 min incluyendo 7 % de pausas.

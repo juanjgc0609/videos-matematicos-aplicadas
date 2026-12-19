@@ -1,13 +1,13 @@
 # V027 — Ajustar parámetros no significa descubrir la verdad
 
-**Curso:** Matemáticas Aplicadas IV · **Unidad:** U3  
-**ID curricular estable:** `VID-MAIV-U3-03`  
-**RA:** RA6  
-**Bloque:** Calibración de modelos dinámicos: parámetros, sensibilidad y validación  
-**Material:** Cuaderno 16: calibración, Jacobiano de residuos, identificabilidad, sensibilidad, incertidumbre y validación  
-**Laboratorio:** Laboratorio 3 — Equilibrios no lineales y calibración  
-**Colabs:** Colab 5 — Calibración dinámica; Proyecto integrado  
-**Simulador:** simulador_calibracion_dinamica.html  
+**Curso:** Matemáticas Aplicadas IV · **Unidad:** U3
+**ID curricular estable:** `VID-MAIV-U3-03`
+**RA:** RA6
+**Bloque:** Calibración de modelos dinámicos: parámetros, sensibilidad y validación
+**Material:** Cuaderno 16: calibración, Jacobiano de residuos, identificabilidad, sensibilidad, incertidumbre y validación
+**Laboratorio:** Laboratorio 3 — Equilibrios no lineales y calibración
+**Entrega vinculada:** Entrega 5 — Calibración dinámica; Proyecto integrado
+**Simulador:** simulador_calibracion_dinamica.html
 **Estado:** guion escrito; no hay voz, escena animada ni render en esta entrega.
 
 ## Pregunta narrativa
@@ -160,7 +160,7 @@ La confianza en un modelo requiere estructura, identificabilidad, validación e 
 
 **Formulación/datos que se mostrarán**
 
-`RA6; Laboratorio 3; Cuaderno 16; Colab 5; simulador_calibracion_dinamica.html.`
+`RA6; Laboratorio 3; Cuaderno 16; Entrega 5; simulador_calibracion_dinamica.html.`
 
 ## Duración orientativa
 

@@ -1,13 +1,13 @@
 # V026 — Cuando una energía demuestra estabilidad y un parámetro la cambia
 
-**Curso:** Matemáticas Aplicadas IV · **Unidad:** U3  
-**ID curricular estable:** `VID-MAIV-U3-02`  
-**RA:** RA5  
-**Bloque:** Lyapunov, energía y bifurcaciones: estabilidad más allá de la linealización  
-**Material:** Cuaderno 15: sistemas hamiltonianos, disipativos, Lyapunov, LaSalle, Störmer–Verlet y SINDy como extensión; Colab 7 para bifurcación transcrítica; simulador con bifurcación pitchfork  
-**Laboratorio:** Laboratorio 3 — Equilibrios no lineales y calibración  
-**Colabs:** Colab 7 — Lyapunov, bifurcaciones y rigidez  
-**Simulador:** simulador_lyapunov_bifurcaciones.html  
+**Curso:** Matemáticas Aplicadas IV · **Unidad:** U3
+**ID curricular estable:** `VID-MAIV-U3-02`
+**RA:** RA5
+**Bloque:** Lyapunov, energía y bifurcaciones: estabilidad más allá de la linealización
+**Material:** Cuaderno 15: sistemas hamiltonianos, disipativos, Lyapunov, LaSalle, Störmer–Verlet y SINDy como extensión; Entrega 7 para bifurcación transcrítica; simulador con bifurcación pitchfork
+**Laboratorio:** Laboratorio 3 — Equilibrios no lineales y calibración
+**Entrega vinculada:** Entrega 7 — Lyapunov, bifurcaciones y rigidez
+**Simulador:** simulador_lyapunov_bifurcaciones.html
 **Estado:** guion escrito; no hay voz, escena animada ni render en esta entrega.
 
 ## Pregunta narrativa
@@ -160,7 +160,7 @@ La conclusión de estabilidad debe indicar si es local/global, estable/asintóti
 
 **Formulación/datos que se mostrarán**
 
-`RA5; Cuaderno 15; Colab 7; Laboratorio 3.`
+`RA5; Cuaderno 15; Entrega 7; Laboratorio 3.`
 
 ## Duración orientativa
 

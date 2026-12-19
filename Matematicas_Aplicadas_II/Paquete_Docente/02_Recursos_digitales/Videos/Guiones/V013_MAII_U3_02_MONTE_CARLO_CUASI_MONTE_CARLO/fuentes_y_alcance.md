@@ -2,7 +2,7 @@
 
 ## Materiales curriculares primarios consultados
 
-Notebooks/Cuaderno_11_monte_carlo_integracion_multiple.ipynb; Entregas/MA_II-Entrega_07_integrales_triples_monte_carlo.ipynb; Laboratorios/Laboratorio_3_integracion_multiple_MonteCarlo.ipynb; 02_Recursos_digitales/Simuladores/simulador_integracion_multiple.html
+Notebooks/Cuaderno_11_monte_carlo_integracion_multiple.ipynb; Entregas/Entrega_07_integrales_triples_monte_carlo.ipynb; Laboratorios/Laboratorio_03_integracion_multiple_MonteCarlo.ipynb; 02_Recursos_digitales/Simuladores/simulador_integracion_multiple.html
 
 ## Alcance de la correspondencia
 
