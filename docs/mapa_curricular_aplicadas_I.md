@@ -2,7 +2,7 @@
 
 ## Fuente de alcance
 
-El sílabo oficial de Matemáticas Aplicadas I, periodo 202610, organiza el curso en **tres unidades**. Es la referencia normativa para elegir los contenidos de videos, Cuadernos Colab, laboratorios y documentos de apoyo.
+El sílabo oficial de Matemáticas Aplicadas I, periodo 202610, organiza el curso en **tres unidades**. Es la referencia normativa para elegir los contenidos de videos, Cuadernos Colab, laboratorios y documentos de apoyo de este curso.
 
 Los materiales de presentaciones heredados de otro profesor son referencias complementarias. Sus ejemplos pueden inspirar una narración, pero sus divisiones, cifras y listas de aplicaciones no definen el currículo oficial. Antes de convertir un ejemplo de esos materiales en contenido académico del curso, cotejarlo con el Cuaderno Colab oficial o con el profesor.
 
@@ -34,4 +34,8 @@ Referencias oficiales: [Cuaderno 11](https://icesi-ma.github.io/Matematicas-Apli
 3. Confirmación del profesor para decisiones de alcance o interpretaciones ambiguas.
 4. Material heredado de terceros, solo como referencia y nunca como definición del temario.
 
-No extender este mapa a Matemáticas Aplicadas II, III o IV hasta que el usuario lo solicite y comparta sus sílabos oficiales.
+## Relación con la arquitectura I–IV recibida
+
+La entrega de arquitectura digital del 17 de diciembre de 2026 amplía el repositorio a Matemáticas Aplicadas I, II, III y IV. Los paquetes completos de estudiantes y docentes están organizados en [`../cursos/`](../cursos/), y la documentación fuente, auditorías y cronogramas están en [`arquitectura_digital_i_iv/`](arquitectura_digital_i_iv/).
+
+Este mapa conserva el alcance curricular oficial ya documentado para Aplicadas I. Los cronogramas y mapeos de los cuatro cursos incluidos en la entrega son material de trabajo; sus propios documentos advierten que los sílabos oficiales vigentes no estaban incluidos y que datos institucionales deben cotejarse antes de su adopción administrativa.

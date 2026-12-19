@@ -1,0 +1,21 @@
+﻿grupo,archivo,celdas_codigo,resultado,metodo,observaciones
+Cuaderno troncal,Notebooks/Cuaderno_01_sistemas_lineales_y_matrices.ipynb,5,PASS,nbclient en kernel aislado,
+Cuaderno troncal,Notebooks/Cuaderno_02_independencia_y_subespacios_fundamentales.ipynb,6,PASS,nbclient en kernel aislado,
+Cuaderno troncal,Notebooks/Cuaderno_03_ortogonalidad_proyecciones_QR.ipynb,9,PASS,nbclient en kernel aislado,
+Cuaderno troncal,Notebooks/Cuaderno_04_minimos_cuadrados_y_proyecciones.ipynb,4,PASS,nbclient en kernel aislado,
+Cuaderno troncal,Notebooks/Cuaderno_05_ajuste_de_datos_y_validacion.ipynb,7,PASS,nbclient en kernel aislado,
+Cuaderno troncal,Notebooks/Cuaderno_06_valores_vectores_propios_diagonalizacion.ipynb,4,PASS,nbclient en kernel aislado,
+Cuaderno troncal,Notebooks/Cuaderno_07_diagonalizacion_ortogonal_SVD.ipynb,8,PASS,nbclient en kernel aislado,
+Cuaderno troncal,Notebooks/Cuaderno_08_metodos_numericos_espectrales_Gershgorin.ipynb,5,PASS,nbclient en kernel aislado,
+Cuaderno troncal,Notebooks/Cuaderno_09_problemas_inversos_regularizacion.ipynb,4,PASS,nbclient en kernel aislado,
+Cuaderno troncal,Notebooks/Cuaderno_10_minimos_cuadrados_no_lineales_GN_LM.ipynb,3,PASS,nbclient en kernel aislado,
+Cuaderno troncal,Notebooks/Cuaderno_11_PCA_covarianza_validacion.ipynb,6,PASS,nbclient en kernel aislado,
+Material complementario,Notebooks/Material_complementario_calculo_vectorial_integrales_linea_superficie.ipynb,3,PASS,nbclient en kernel aislado,Recurso opcional; no cuenta como U3 troncal del rediseño v4.
+Entrega,Entregas/Entrega_01.ipynb,1,PASS,nbclient en kernel aislado,Consolidación de nueve fuentes en siete entregas.
+Entrega,Entregas/Entrega_02.ipynb,1,PASS,nbclient en kernel aislado,Consolidación de nueve fuentes en siete entregas.
+Entrega,Entregas/Entrega_03.ipynb,1,PASS,nbclient en kernel aislado,Consolidación de nueve fuentes en siete entregas.
+Entrega,Entregas/Entrega_04.ipynb,2,PASS,nbclient en kernel aislado,Consolidación de nueve fuentes en siete entregas.
+Entrega,Entregas/Entrega_05.ipynb,1,PASS,nbclient en kernel aislado,Consolidación de nueve fuentes en siete entregas.
+Entrega,Entregas/Entrega_06.ipynb,2,PASS,nbclient en kernel aislado,Consolidación de nueve fuentes en siete entregas.
+Entrega,Entregas/Entrega_07.ipynb,1,PASS,nbclient en kernel aislado,Consolidación de nueve fuentes en siete entregas.
+Proyecto,Proyecto/Proyecto_Matematicas_Aplicadas_III.ipynb,0,VALIDACIÓN DOCUMENTAL,nbformat + inspección del contenido,Notebook de propuesta/entregables; no contiene celdas de código.

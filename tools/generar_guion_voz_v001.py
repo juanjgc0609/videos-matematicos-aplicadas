@@ -7,7 +7,7 @@ import re
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
-VIDEO = ROOT / "videos" / "V001_sumas_riemann"
+VIDEO = ROOT / "videos" / "Matematicas_Aplicadas_I" / "V001_sumas_riemann"
 
 PAUSE_MARKER = "[PAUSA REAL]"
 PAUSE_3S = "[PAUSA REAL DE TRES SEGUNDOS]"

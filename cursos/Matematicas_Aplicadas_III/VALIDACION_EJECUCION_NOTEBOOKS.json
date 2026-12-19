@@ -1,0 +1,182 @@
+[
+  {
+    "file": "Notebooks/Cuaderno_01_sistemas_lineales_y_matrices.ipynb",
+    "code_cells": 5,
+    "status": "PASS",
+    "seconds": null,
+    "error": null,
+    "method": "nbclient en kernel aislado",
+    "notes": ""
+  },
+  {
+    "file": "Notebooks/Cuaderno_02_independencia_y_subespacios_fundamentales.ipynb",
+    "code_cells": 6,
+    "status": "PASS",
+    "seconds": null,
+    "error": null,
+    "method": "nbclient en kernel aislado",
+    "notes": ""
+  },
+  {
+    "file": "Notebooks/Cuaderno_03_ortogonalidad_proyecciones_QR.ipynb",
+    "code_cells": 9,
+    "status": "PASS",
+    "seconds": null,
+    "error": null,
+    "method": "nbclient en kernel aislado",
+    "notes": ""
+  },
+  {
+    "file": "Notebooks/Cuaderno_04_minimos_cuadrados_y_proyecciones.ipynb",
+    "code_cells": 4,
+    "status": "PASS",
+    "seconds": null,
+    "error": null,
+    "method": "nbclient en kernel aislado",
+    "notes": ""
+  },
+  {
+    "file": "Notebooks/Cuaderno_05_ajuste_de_datos_y_validacion.ipynb",
+    "code_cells": 7,
+    "status": "PASS",
+    "seconds": null,
+    "error": null,
+    "method": "nbclient en kernel aislado",
+    "notes": ""
+  },
+  {
+    "file": "Notebooks/Cuaderno_06_valores_vectores_propios_diagonalizacion.ipynb",
+    "code_cells": 4,
+    "status": "PASS",
+    "seconds": null,
+    "error": null,
+    "method": "nbclient en kernel aislado",
+    "notes": ""
+  },
+  {
+    "file": "Notebooks/Cuaderno_07_diagonalizacion_ortogonal_SVD.ipynb",
+    "code_cells": 8,
+    "status": "PASS",
+    "seconds": null,
+    "error": null,
+    "method": "nbclient en kernel aislado",
+    "notes": ""
+  },
+  {
+    "file": "Notebooks/Cuaderno_08_metodos_numericos_espectrales_Gershgorin.ipynb",
+    "code_cells": 5,
+    "status": "PASS",
+    "seconds": null,
+    "error": null,
+    "method": "nbclient en kernel aislado",
+    "notes": ""
+  },
+  {
+    "file": "Notebooks/Cuaderno_09_problemas_inversos_regularizacion.ipynb",
+    "code_cells": 4,
+    "status": "PASS",
+    "seconds": null,
+    "error": null,
+    "method": "nbclient en kernel aislado",
+    "notes": ""
+  },
+  {
+    "file": "Notebooks/Cuaderno_10_minimos_cuadrados_no_lineales_GN_LM.ipynb",
+    "code_cells": 3,
+    "status": "PASS",
+    "seconds": null,
+    "error": null,
+    "method": "nbclient en kernel aislado",
+    "notes": ""
+  },
+  {
+    "file": "Notebooks/Cuaderno_11_PCA_covarianza_validacion.ipynb",
+    "code_cells": 6,
+    "status": "PASS",
+    "seconds": null,
+    "error": null,
+    "method": "nbclient en kernel aislado",
+    "notes": ""
+  },
+  {
+    "file": "Notebooks/Material_complementario_calculo_vectorial_integrales_linea_superficie.ipynb",
+    "code_cells": 3,
+    "status": "PASS",
+    "seconds": null,
+    "error": null,
+    "method": "nbclient en kernel aislado",
+    "notes": "Recurso opcional; no cuenta como U3 troncal del rediseño v4."
+  },
+  {
+    "file": "Entregas/Entrega_01.ipynb",
+    "code_cells": 1,
+    "status": "PASS",
+    "seconds": null,
+    "error": null,
+    "method": "nbclient en kernel aislado",
+    "notes": "Consolidación de nueve fuentes en siete entregas."
+  },
+  {
+    "file": "Entregas/Entrega_02.ipynb",
+    "code_cells": 1,
+    "status": "PASS",
+    "seconds": null,
+    "error": null,
+    "method": "nbclient en kernel aislado",
+    "notes": "Consolidación de nueve fuentes en siete entregas."
+  },
+  {
+    "file": "Entregas/Entrega_03.ipynb",
+    "code_cells": 1,
+    "status": "PASS",
+    "seconds": null,
+    "error": null,
+    "method": "nbclient en kernel aislado",
+    "notes": "Consolidación de nueve fuentes en siete entregas."
+  },
+  {
+    "file": "Entregas/Entrega_04.ipynb",
+    "code_cells": 2,
+    "status": "PASS",
+    "seconds": null,
+    "error": null,
+    "method": "nbclient en kernel aislado",
+    "notes": "Consolidación de nueve fuentes en siete entregas."
+  },
+  {
+    "file": "Entregas/Entrega_05.ipynb",
+    "code_cells": 1,
+    "status": "PASS",
+    "seconds": null,
+    "error": null,
+    "method": "nbclient en kernel aislado",
+    "notes": "Consolidación de nueve fuentes en siete entregas."
+  },
+  {
+    "file": "Entregas/Entrega_06.ipynb",
+    "code_cells": 2,
+    "status": "PASS",
+    "seconds": null,
+    "error": null,
+    "method": "nbclient en kernel aislado",
+    "notes": "Consolidación de nueve fuentes en siete entregas."
+  },
+  {
+    "file": "Entregas/Entrega_07.ipynb",
+    "code_cells": 1,
+    "status": "PASS",
+    "seconds": null,
+    "error": null,
+    "method": "nbclient en kernel aislado",
+    "notes": "Consolidación de nueve fuentes en siete entregas."
+  },
+  {
+    "file": "Proyecto/Proyecto_Matematicas_Aplicadas_III.ipynb",
+    "code_cells": 0,
+    "status": "VALIDACIÓN DOCUMENTAL",
+    "seconds": null,
+    "error": null,
+    "method": "nbformat + inspección del contenido",
+    "notes": "Notebook de propuesta/entregables; no contiene celdas de código."
+  }
+]

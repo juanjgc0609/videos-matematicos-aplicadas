@@ -1,0 +1,14 @@
+{
+  "student_notebooks": 20,
+  "student_code_cells": 73,
+  "nbformat_valid": 20,
+  "myst_routes": 22,
+  "myst_missing_routes": 0,
+  "student_journey_files": 0,
+  "teacher_journadas_valid": 3,
+  "local_images_missing": 0,
+  "tikhonov_solution": [
+    0.9900990099009901,
+    0.99009900990099
+  ]
+}

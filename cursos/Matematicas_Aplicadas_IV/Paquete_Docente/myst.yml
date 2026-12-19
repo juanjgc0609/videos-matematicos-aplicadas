@@ -1,0 +1,49 @@
+# See docs at: https://mystmd.org/guide/frontmatter
+version: 1
+project:
+  id: c76d1b0d-663b-4106-8bc4-c7926e2040b4
+  title: Matemáticas Aplicadas IV
+  description: Material interactivo y reproducible para el curso Matemáticas Aplicadas IV de la Universidad Icesi.
+  keywords: [matematicas, aplicadas, jupyter-book, modelacion, python, docencia]
+  authors:
+    - name: 'Editores: Angela Villota y Aníbal Sosa'
+  settings:
+    output_matplotlib_strings: remove
+  github: https://github.com/Icesi-MA/Matematicas-Aplicadas-IV
+  jupyter:
+    binder:
+      repo: Icesi-MA/Matematicas-Aplicadas-IV
+      ref: main
+  toc:
+    - file: README.md
+    - file: DISTRIBUCION_PROPUESTA_16_SEMANAS.md
+    - title: Unidad 1. EDO de primer orden y problemas de valor inicial
+      children:
+        - file: Notebooks/Cuaderno1.ipynb
+        - file: Notebooks/Cuaderno2.ipynb
+        - file: Notebooks/Cuaderno3.ipynb
+        - file: Notebooks/Cuaderno4.ipynb
+        - file: Notebooks/Cuaderno5.ipynb
+        - file: Evaluaciones/Colab_01_EDO_lineales_modelacion.ipynb
+        - file: Evaluaciones/Colab_02_Heun_RK4_convergencia.ipynb
+    - title: Unidad 2. Sistemas lineales de EDO
+      children:
+        - file: Notebooks/Cuaderno6.ipynb
+        - file: Notebooks/Cuaderno7.ipynb
+        - file: Notebooks/Cuaderno8.ipynb
+        - file: Notebooks/Cuaderno9.ipynb
+        - file: Notebooks/Cuaderno10.ipynb
+        - file: Notebooks/Cuaderno14_estabilidad_rigidez_BDF_Radau.ipynb
+        - file: Evaluaciones/Colab_03_sistemas_lineales_espectro.ipynb
+        - file: Evaluaciones/Colab_04_retratos_fase_Euler_sistemas.ipynb
+    - title: Unidad 3. Sistemas no lineales de EDO y calibración dinámica
+      children:
+        - file: Notebooks/Cuaderno11.ipynb
+        - file: Notebooks/Cuaderno12.ipynb
+        - file: Notebooks/Cuaderno13.ipynb
+        - file: Notebooks/Cuaderno15_hamiltonianos_lyapunov_SINDy.ipynb
+        - file: Notebooks/Cuaderno16_calibracion_modelos_dinamicos.ipynb
+        - file: Evaluaciones/Colab_05_calibracion_dinamica.ipynb
+        - file: Evaluaciones/Colab_06_no_linealidad_energia.ipynb
+        - file: Evaluaciones/Colab_07_Lyapunov_bifurcaciones_rigidez.ipynb
+    - file: Proyecto/ProyectoMatematicasAplicadas4.ipynb

@@ -1,0 +1,71 @@
+# See docs at: https://mystmd.org/guide/frontmatter
+version: 1
+project:
+  id: c76d1b0d-663b-4106-8bc4-c7926e2040b4
+  title: Matemáticas Aplicadas IV
+  description: Material interactivo y reproducible para el curso Matemáticas Aplicadas IV de la Universidad Icesi.
+  keywords:
+    - matematicas
+    - aplicadas
+    - jupyter-book
+    - modelacion
+    - python
+    - docencia
+  authors:
+    - name: 'Editores: Angela Villota y Aníbal Sosa'
+  settings:
+    output_matplotlib_strings: remove
+  github: https://github.com/Icesi-MA/Matematicas-Aplicadas-IV
+  jupyter:
+    binder:
+      repo: Icesi-MA/Matematicas-Aplicadas-IV
+      ref: main
+  toc:
+    - file: README.md
+    - title: Unidad 1. EDO de primer orden y problemas de valor inicial
+      children:
+        - file: Notebooks/Cuaderno1.ipynb
+        - file: Notebooks/Cuaderno2.ipynb
+        - file: Notebooks/Cuaderno3.ipynb
+        - file: Notebooks/Cuaderno4.ipynb
+        - file: Notebooks/Cuaderno5.ipynb
+        - file: Notebooks/Cuaderno16_calibracion_modelos_dinamicos.ipynb
+        - file: Entregas/MA_IV-Entrega_01_EDO_lineales_primer_orden.ipynb
+        - file: Entregas/MA_IV-Entrega_02_metodos_Heun_RK4.ipynb
+        - file: Entregas/MA_IV-Entrega_03_calibracion_modelos_EDO.ipynb
+        - file: Jornadas/MA_IV-1raJRP_redisenada.ipynb
+    - title: Unidad 2. Sistemas lineales de EDO
+      children:
+        - file: Notebooks/Cuaderno6.ipynb
+        - file: Notebooks/Cuaderno7.ipynb
+        - file: Notebooks/Cuaderno8.ipynb
+        - file: Notebooks/Cuaderno9.ipynb
+        - file: Notebooks/Cuaderno10.ipynb
+        - file: Notebooks/Cuaderno14_estabilidad_rigidez_BDF_Radau.ipynb
+        - file: Entregas/MA_IV-Entrega_04_sistemas_lineales_matrices.ipynb
+        - file: Entregas/MA_IV-Entrega_05_retratos_fase_estabilidad.ipynb
+        - file: Entregas/MA_IV-Entrega_06_euler_sistemas_rk.ipynb
+        - file: Jornadas/MA_IV-2daJRP_redisenada.ipynb
+    - title: Unidad 3. Sistemas no lineales de EDO
+      children:
+        - file: Notebooks/Cuaderno11.ipynb
+        - file: Notebooks/Cuaderno12.ipynb
+        - file: Notebooks/Cuaderno13.ipynb
+        - file: Notebooks/Cuaderno15_hamiltonianos_lyapunov_SINDy.ipynb
+        - file: Entregas/MA_IV-Entrega_07_sistemas_no_lineales_equilibrios.ipynb
+        - file: Entregas/MA_IV-Entrega_08_hamiltonianos_disipativos.ipynb
+        - file: Entregas/MA_IV-Entrega_09_lyapunov_bifurcaciones_modelos.ipynb
+        - file: Entregas/MA_IV-Entrega_10_rigidez_metodos_implicitos.ipynb
+        - file: Jornadas/MA_IV-3raJRP_redisenada.ipynb
+    - file: Proyecto/ProyectoMatematicasAplicadas4.ipynb
+    - file: ARCHIVO_MATERIAL_ANTERIOR.md
+site:
+  template: book-theme
+  options:
+    logo: _static/icesi-logo.svg
+    logo_dark: _static/icesi-logo-dark.svg
+    logo_text: Matemáticas Aplicadas IV
+    logo_url: https://www.icesi.edu.co/
+    logo_alt: Universidad Icesi
+    style: _static/icesi.css
+    folders: true

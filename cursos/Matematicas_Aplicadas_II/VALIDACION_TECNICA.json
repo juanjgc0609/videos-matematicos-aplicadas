@@ -1,0 +1,35 @@
+{
+  "yaml_valid": true,
+  "toc_file_references": 24,
+  "missing_toc_references": [],
+  "active_notebooks": 19,
+  "active_notebooks_nbformat_valid": 19,
+  "unit_notebook_counts": [
+    3,
+    4,
+    4
+  ],
+  "missing_cell_ids": 0,
+  "duplicate_cell_id_notebooks": 0,
+  "external_geogebra_applets_in_active_content": [],
+  "broken_local_image_links_in_active_content": [],
+  "student_teacher_zip_integrity": [
+    {
+      "file": "Matematicas_Aplicadas_II_Repositorio_Estudiantes_redisenado_v3.zip",
+      "crc_test": true,
+      "file_count": 103,
+      "jornada_named_entries": 0
+    },
+    {
+      "file": "Matematicas_Aplicadas_II_Paquete_Docente_Restringido_v3.zip",
+      "crc_test": true,
+      "file_count": 13,
+      "jornada_named_entries": 12
+    }
+  ],
+  "execution_total": 19,
+  "execution_pass": 19,
+  "execution_fail": 0,
+  "code_cells_executed": 120,
+  "execution_scope": "Ejecución individual en kernels locales limpios; Google Colab visual y compilación MyST/Binder institucional no certificados."
+}

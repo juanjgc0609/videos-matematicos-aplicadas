@@ -112,7 +112,7 @@ El chequeo puede preguntar al final si quieres renderizar otra escena de muestra
 Luego renderiza la escena de ejes, parábola y fórmulas:
 
 ```powershell
-uv run manim -pql videos/V000_piloto/escenas/escena_01.py PrimeraIdea
+uv run manim -pql videos/Matematicas_Aplicadas_I/V000_piloto/escenas/escena_01.py PrimeraIdea
 ```
 
 `-pql` genera una vista previa pequeña y la abre. El archivo se guarda bajo `media/`, excluido de Git. La previsualización completa es nuestra primera puerta de calidad.
@@ -134,4 +134,4 @@ uv run manim -pql videos/V000_piloto/escenas/escena_01.py PrimeraIdea
 
 ## 10. Cierre del piloto
 
-Antes de producir en serie: elegir tema y curso; completar `videos/V000_piloto/ficha.md`; validar guion y fuentes; aprobar storyboard; renderizar una escena corta; revisar matemática, legibilidad, audio y sincronía; después exportar MP4 y subtítulos y archivar fuentes/licencias.
+Antes de producir en serie: elegir tema y curso; completar `videos/Matematicas_Aplicadas_I/V000_piloto/ficha.md`; validar guion y fuentes; aprobar storyboard; renderizar una escena corta; revisar matemática, legibilidad, audio y sincronía; después exportar MP4 y subtítulos y archivar fuentes/licencias.

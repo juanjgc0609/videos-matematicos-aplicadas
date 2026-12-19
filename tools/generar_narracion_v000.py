@@ -14,7 +14,7 @@ from kokoro_onnx import Kokoro
 
 ROOT = Path(__file__).resolve().parents[1]
 MODEL_DIR = ROOT / "models" / "tts" / "kokoro"
-SCRIPT_PATH = ROOT / "videos" / "V000_piloto" / "guion.md"
+SCRIPT_PATH = ROOT / "videos" / "Matematicas_Aplicadas_I" / "V000_piloto" / "guion.md"
 OUTPUT_DIR = ROOT / "media" / "audio" / "V000_Alex"
 VOICE = "em_alex"
 LANG = "es"

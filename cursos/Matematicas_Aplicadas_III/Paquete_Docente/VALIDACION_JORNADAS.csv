@@ -1,0 +1,4 @@
+﻿instrumento,validacion_nbformat,celdas_codigo,correcciones
+Jornada_1_sistemas_subespacios_ortogonalidad.ipynb,PASS,0,J1 ortogonalidad y dimensiones
+Jornada_2_minimos_cuadrados_espectro_SVD.ipynb,PASS,0,J2 rango exacto frente a rango numérico
+Jornada_3_problemas_inversos_regularizacion_datos.ipynb,PASS,0,J1 ortogonalidad/dimensiones; J2 rango numérico; J3 Tikhonov corregido

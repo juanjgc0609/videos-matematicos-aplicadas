@@ -1,0 +1,69 @@
+{
+  "active_delivery_count": 7,
+  "archived_source_count": 11,
+  "notebooks": [
+    {
+      "file": "MA_II-Entrega_01_vectores_matrices_transformaciones.ipynb",
+      "cells": 25,
+      "code_cells": 8,
+      "source_deliveries": [
+        1,
+        2
+      ]
+    },
+    {
+      "file": "MA_II-Entrega_02_sistemas_iterativos_markov.ipynb",
+      "cells": 15,
+      "code_cells": 4,
+      "source_deliveries": [
+        4
+      ]
+    },
+    {
+      "file": "MA_II-Entrega_03_funciones_multivariables.ipynb",
+      "cells": 15,
+      "code_cells": 4,
+      "source_deliveries": [
+        3
+      ]
+    },
+    {
+      "file": "MA_II-Entrega_04_derivadas_parciales_operadores.ipynb",
+      "cells": 25,
+      "code_cells": 8,
+      "source_deliveries": [
+        5,
+        6
+      ]
+    },
+    {
+      "file": "MA_II-Entrega_05_optimizacion_newton.ipynb",
+      "cells": 25,
+      "code_cells": 8,
+      "source_deliveries": [
+        7,
+        8
+      ]
+    },
+    {
+      "file": "MA_II-Entrega_06_integrales_dobles_cambio_variables.ipynb",
+      "cells": 25,
+      "code_cells": 8,
+      "source_deliveries": [
+        9,
+        10
+      ]
+    },
+    {
+      "file": "MA_II-Entrega_07_integrales_triples_monte_carlo.ipynb",
+      "cells": 15,
+      "code_cells": 4,
+      "source_deliveries": [
+        11
+      ]
+    }
+  ],
+  "myst_delivery_routes": 7,
+  "missing_myst_routes": [],
+  "jornadas_in_public_toc": false
+}
