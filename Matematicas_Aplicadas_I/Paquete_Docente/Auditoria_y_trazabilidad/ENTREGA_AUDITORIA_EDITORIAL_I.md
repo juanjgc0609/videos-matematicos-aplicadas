@@ -13,4 +13,4 @@ Documentos principales:
 
 No hubo un informe autónomo “Parte 1”; C1–C3 se revisaron de forma expresa en esta actualización. C18–C20 sí habían recibido auditoría y modificaciones anteriores; su estado se verificó de nuevo y se agregaron ajustes residuales.
 
-La v6 queda lista para revisión docente. No se declara todavía compilación MyST de producción, validación visual en Colab ni armonización institucional final del sílabo/gradebook.
+La v6 queda lista para revisión docente. No se declara todavía compilación MyST de producción, validación visual en Colab ni armonización institucional final del syllabus/gradebook.

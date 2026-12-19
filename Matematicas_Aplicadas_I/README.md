@@ -5,6 +5,10 @@ Fundamentos de cálculo, aproximación y métodos numéricos para problemas de i
 
 Durante el semestre se estudian sucesiones y aproximaciones, métodos para raíces e interpolación, derivadas y optimización, integración y modelos diferenciales. Los veinte cuadernos presentan los contenidos en la secuencia de aprendizaje del curso.
 
+**Editor académico:** Aníbal Sosa
+
+[Licencia y créditos editoriales](LICENCIA_Y_CREDITOS.md)
+
 ## Comienza aquí
 
 - [Resultados de aprendizaje](01_Resultados_de_aprendizaje/README.md)

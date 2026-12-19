@@ -26,6 +26,6 @@ Resolver y comunicar un problema sencillo de ciencias o ingeniería mediante un 
 
 - **Proyecto único:** valor total 10 %, con hitos de avance y producto final.
 - **Dos laboratorios:** dos informes o notebooks, por ejemplo 5 % cada uno.
-- **Tres laboratorios:** cuando el sílabo vigente del grupo lo establezca; el documento de referencia cargado para este curso desglosa 3 % + 3 % + 4 %.
+- **Tres laboratorios:** cuando el syllabus vigente del grupo lo establezca; el documento de referencia cargado para este curso desglosa 3 % + 3 % + 4 %.
 
 El docente comunicará cuál modalidad se aplica. No se deben realizar todas las opciones ni sumar sus porcentajes: son formas alternativas de organizar un único componente del 10 %.

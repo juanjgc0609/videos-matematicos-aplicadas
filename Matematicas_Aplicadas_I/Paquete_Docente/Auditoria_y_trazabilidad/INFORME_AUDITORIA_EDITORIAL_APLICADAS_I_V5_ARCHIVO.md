@@ -12,10 +12,10 @@ Este dictamen no equivale a aprobación institucional definitiva ni a certificac
 
 ## 1. Fuentes utilizadas y jerarquía
 
-1. **Sílabo oficial de Matemáticas Aplicadas I**, código 11354-CFT, periodo 202610, incluido en el paquete original.
+1. **Syllabus oficial de Matemáticas Aplicadas I**, código 11354-CFT, periodo 202610, incluido en el paquete original.
 2. **ZIP canónico del repositorio de Aplicadas I**, fechado 16-12-2026, elegido como versión de trabajo y comparado con sus respaldos.
 3. **Prompt maestro de continuación**, leído completo antes de iniciar la auditoría.
-4. **Propuesta curricular v4 y trazabilidad histórica**, usadas como material de contraste, no como sustituto del sílabo ni como aprobación institucional.
+4. **Propuesta curricular v4 y trazabilidad histórica**, usadas como material de contraste, no como sustituto del syllabus ni como aprobación institucional.
 
 Los ZIP históricos se conservaron como referencia; no se usaron para reemplazar silenciosamente el contenido canónico.
 
@@ -31,15 +31,15 @@ Los ZIP históricos se conservaron como referencia; no se usaron para reemplazar
 
 Los 29 notebooks con código suman 200 celdas de código. El conjunto activo contiene 640 celdas en total.
 
-## 3. Correspondencia con el sílabo
+## 3. Correspondencia con el syllabus
 
-La ponderación del sílabo se mantiene en 100 %:
+La ponderación del syllabus se mantiene en 100 %:
 
 - **Siete entregas calificables:** numeración continua 1–7; el componente completo equivale al 30 % y se distribuye por partes iguales. La versión v5 incorpora rúbricas de 100 puntos en las siete entregas.
 - **Jornadas de Solución de Problemas:** tres instrumentos de 20 % (60 % total), nivel IAG 1: evaluación individual, presencial y sin asistencia digital.
 - **Laboratorios:** 3 %, 3 % y 4 % (10 % total), nivel IAG 3: colaboración con IAG, registro de prompts y modificación crítica.
 
-La organización de calificación v5 suma 100 %: siete entregas con igual ponderación relativa (30 % total) + tres Jornadas (60 % total) + componente aplicado de proyecto/laboratorios (10 %). La diferencia respecto de la tabla del PDF de sílabo queda documentada en la rectificación v5 y requiere formalización institucional.
+La organización de calificación v5 suma 100 %: siete entregas con igual ponderación relativa (30 % total) + tres Jornadas (60 % total) + componente aplicado de proyecto/laboratorios (10 %). La diferencia respecto de la tabla del PDF de syllabus queda documentada en la rectificación v5 y requiere formalización institucional.
 
 Las tres unidades y su secuencia se mantienen. C15–C20 amplían el programa docente; no se afirma que el PDF enumere literalmente todos esos métodos. C16 se conserva ubicado en U1 como capítulo puente de aproximación/interpolación, con sus contenidos de búsqueda de raíces conectados también con U2.
 
@@ -108,7 +108,7 @@ La bibliografía no debe leerse como prueba de que cada edición/capítulo sea i
 2. Instalar `jupyter-book`/MyST y compilar el sitio completo. En este entorno no estaban instalados `mystmd`, `jupyter-book`, `sphinx` ni `myst_parser`; solo se verificó YAML y existencia de las 46 rutas.
 3. Probar Binder/GitHub Pages bajo las credenciales/configuración institucionales.
 4. Aprobar institucionalmente el tiempo, nivel de dificultad, rubricas y cambios de consignas, especialmente las actividades autónomas que reemplazan hojas externas no contenidas en el ZIP.
-5. Confirmar la calendarización de los tres cortes parciales. La ponderación de los mecanismos sí coincide con el sílabo suministrado.
+5. Confirmar la calendarización de los tres cortes parciales. La ponderación de los mecanismos sí coincide con el syllabus suministrado.
 
 ## Dictamen de cierre
 

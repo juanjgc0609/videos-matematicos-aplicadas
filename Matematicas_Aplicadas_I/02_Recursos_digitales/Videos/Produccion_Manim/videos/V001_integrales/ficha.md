@@ -13,7 +13,7 @@
 ## Arco didáctico
 
 1. Tasa constante → rectángulo → total de distancia.
-2. Antes de los rectángulos, un montaje presenta ejemplos narrativos de tasas y cantidades acumuladas. Energía, volumen, desplazamiento, dosis y población son una selección de referencia, no un listado prescrito por el sílabo oficial.
+2. Antes de los rectángulos, un montaje presenta ejemplos narrativos de tasas y cantidades acumuladas. Energía, volumen, desplazamiento, dosis y población son una selección de referencia, no un listado prescrito por el syllabus oficial.
 3. Velocidad variable → intervalos → rectángulos y sumas izquierda/derecha.
 4. Refinamiento visual → brecha que se cierra → integral definida.
 5. Después de definir la integral, se desarrollan los casos de demanda eléctrica (elección de n), tanque (caudal decreciente y condición inicial), y población (tasa no monótona y cambio neto).
@@ -33,4 +33,4 @@
 
 ## Flujo de revisión
 
-El sílabo oficial asigna integración a la Unidad 3. El Cuaderno Colab 12 oficial verifica las sumas de Riemann para `x²+1`; no verifica los datos de demanda, tanque, población, infusión ni vehículo heredados. Por eso los casos de este video se presentan como modelos ilustrativos, no como datos o ejercicios oficiales. La tercera revisión de Claude recomendó conectar visualmente el área de caudal con el incremento del volumen, distinguir `ΔE` de la energía acumulada `E` y usar `Δx` en el laboratorio; esos cambios están en el animatic visual 8. Se comprobó el fotograma final de la escena 5: conserva `b=2` y `D(2)=160/3≈53.33 km`. La escena 7 inicia con el gráfico vacío y lo traza durante la animación; no es un fallo de render. El animatic 8 queda listo para tus comentarios. La voz de Andrés se prepara después de tu revisión; no generar el máster final ni subir cambios a GitHub antes de esa retroalimentación.
+El syllabus oficial asigna integración a la Unidad 3. El Cuaderno Colab 12 oficial verifica las sumas de Riemann para `x²+1`; no verifica los datos de demanda, tanque, población, infusión ni vehículo heredados. Por eso los casos de este video se presentan como modelos ilustrativos, no como datos o ejercicios oficiales. La tercera revisión de Claude recomendó conectar visualmente el área de caudal con el incremento del volumen, distinguir `ΔE` de la energía acumulada `E` y usar `Δx` en el laboratorio; esos cambios están en el animatic visual 8. Se comprobó el fotograma final de la escena 5: conserva `b=2` y `D(2)=160/3≈53.33 km`. La escena 7 inicia con el gráfico vacío y lo traza durante la animación; no es un fallo de render. El animatic 8 queda listo para tus comentarios. La voz de Andrés se prepara después de tu revisión; no generar el máster final ni subir cambios a GitHub antes de esa retroalimentación.

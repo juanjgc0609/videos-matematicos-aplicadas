@@ -1,6 +1,6 @@
 ﻿Resultado de aprendizaje,Formulación,IDs de video conceptual,Simuladores,Laboratorios
-RA1,"Interpreta sucesiones, límites, convergencia y errores para valorar la calidad de aproximaciones numéricas.",VID-MAI-U1-01,simulador_convergencia_error.html,
+RA1,"Interpreta sucesiones, límites, convergencia y errores para valorar la calidad de aproximaciones numéricas.",VID-MAI-U1-01,simulador_sucesiones_series.html; simulador_convergencia_error.html,
 RA2,"Formula problemas de raíces e interpolación y selecciona métodos según sus hipótesis, estabilidad y precisión.",VID-MAI-U1-02,simulador_raices.html; simulador_interpolacion.html,Laboratorio_01_calibracion_y_raices.ipynb
 RA3,"Interpreta la derivada como tasa de cambio y aproximación local, y utiliza esa interpretación para analizar sensibilidad y optimización.",VID-MAI-U2-01; VID-MAI-U2-02,simulador_derivada.html; simulador_optimizacion_1d.html,Laboratorio_02_optimizacion_1d.ipynb
-RA4,Interpreta la integral como acumulación y selecciona reglas de cuadratura según el comportamiento de la función y la precisión requerida.,VID-MAI-U3-01,simulador_integral_cuadratura.html,Laboratorio_03_cuadratura_y_EDO.ipynb
+RA4,Interpreta la integral como acumulación y selecciona reglas de cuadratura según el comportamiento de la función y la precisión requerida.,VID-MAI-U3-01,simulador_cuadratura_comparada.html,Laboratorio_03_cuadratura_y_EDO.ipynb
 RA5,"Formula modelos sencillos mediante ecuaciones diferenciales y condiciones iniciales, interpreta sus soluciones numéricas y valida sus alcances.",VID-MAI-U3-02,simulador_edo_separable.html,Laboratorio_03_cuadratura_y_EDO.ipynb

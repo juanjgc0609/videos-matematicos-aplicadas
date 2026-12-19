@@ -1,5 +1,5 @@
 # Recursos digitales
 
-Los recursos se presentan en el orden en que apoyan el aprendizaje. Cada simulador se abre después de estudiar el concepto y las instrucciones del cuaderno correspondiente. Los videos se integrarán en los temas cuando sus versiones finales estén disponibles.
+Los simuladores se presentan en el orden del curso y cada uno se asocia a un solo cuaderno. Los videos conceptuales se integran directamente en los temas que explican.
 
-[Consultar los simuladores interactivos](Simuladores_y_herramientas/README.md)
+[Consultar simuladores interactivos](Simuladores_y_herramientas/README.md)

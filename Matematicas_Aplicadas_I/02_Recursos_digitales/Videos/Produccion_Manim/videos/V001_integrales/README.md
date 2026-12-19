@@ -27,8 +27,8 @@ El corte hablado de revisión fue aprobado tras corregir la sincronía y el ritm
 - Sin subtítulos ni presentador. Fórmulas en LaTeX real y asociadas a su objeto.
 - Animaciones dinámicas con cambios de composición, procesos y metáforas; nada debe tapar curvas, textos o instrumentos.
 - Sincronizar cada aparición con la palabra correspondiente.
-- El sílabo oficial es la fuente de alcance: V001 corresponde a la Unidad 3, «Operadores integrales, tasas de cambio y condiciones iniciales».
-- Antes de explicar rectángulos, presentar ejemplos de tasas y cantidades acumuladas como motivación; las cinco aplicaciones heredadas son una selección narrativa, no una lista oficial del sílabo.
+- El syllabus oficial es la fuente de alcance: V001 corresponde a la Unidad 3, «Operadores integrales, tasas de cambio y condiciones iniciales».
+- Antes de explicar rectángulos, presentar ejemplos de tasas y cantidades acumuladas como motivación; las cinco aplicaciones heredadas son una selección narrativa, no una lista oficial del syllabus.
 - Después de definir la integral, retomar ejemplos de energía, tanque, movimiento, infusión y población solo como aplicaciones representativas y tras cotejar los valores con el Cuaderno Colab oficial o con el profesor. En las curvas esquemáticas, distinguir los datos comprobados de la forma visual ilustrativa.
 - La cortinilla de dos segundos separa el gancho inicial de la presentación del curso.
 - Claude revisó tres hojas de fotogramas. Sus observaciones sobre el tanque, la energía acumulada, el límite superior `b`, las unidades y la pregunta del laboratorio se incorporaron. El cierre de la escena 5 conserva `b=2` y el resultado `D(2)=160/3≈53.33 km`; la escena del tanque vincula el área bajo `q(t)` con `ΔV≈63.6 m³`.

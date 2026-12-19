@@ -10,6 +10,8 @@ Las entregas se desarrollan a partir de los temas explicados en clase. El ciclo 
 
 La semana indicada en el calendario corresponde al momento de envío, no necesariamente a la semana en que se explica el tema. Las fechas concretas se confirman en el espacio oficial del curso. Las Jornadas se ubican en las semanas 7, 12 y 16 para cerrar cada unidad; U2 empieza en la primera clase de la semana 8 y U3 en la primera clase de la semana 13.
 
+Cada problema integra cuatro evidencias: desarrollo matemático analítico, razonamiento con hipótesis y contexto, una representación gráfica o tabla pertinente, y comprobación numérica con código ejecutado. La respuesta conecta esos elementos; una cifra, una gráfica o una demostración aislada no basta.
+
 ## Secuencia de entregas
 
 | Entrega | Tema | Semana de asignación | Semana de entrega |

@@ -1,6 +1,6 @@
 # Matriz final de trazabilidad — Matemáticas Aplicadas I
 
-**Fuente curricular:** Sílabo oficial de Matemáticas Aplicadas I, código 11354-CFT, periodo 202610, entregado dentro del paquete.  
+**Fuente curricular:** Syllabus oficial de Matemáticas Aplicadas I, código 11354-CFT, periodo 202610, entregado dentro del paquete.  
 **Fuente de materiales:** ZIP canónico de la segunda pasada editorial recibido del usuario.  
 **Fecha de cierre de esta matriz:** 16 de diciembre de 2026.
 
@@ -20,11 +20,11 @@
 
 Las siete entregas son las siete actividades que se enumeran de forma continua en el repositorio de estudiantes. El 30 % del componente se distribuye por partes iguales. No se muestra un porcentaje individual junto al título de cada entrega y no se utilizan las categorías “formativa” ni “Colab 1/2/3” en la secuencia pública.
 
-**Alineación con la fuente curricular:** el PDF de sílabo proporcionado describe tres mecanismos CuadColab de 10 % cada uno. La distribución v5 de siete entregas igualitarias dentro del 30 % responde a la instrucción posterior del responsable del curso y se registra como decisión de organización. Debe reflejarse en el sílabo/gradebook institucional antes de publicar la versión definitiva.
+**Alineación con la fuente curricular:** el PDF de syllabus proporcionado describe tres mecanismos CuadColab de 10 % cada uno. La distribución v5 de siete entregas igualitarias dentro del 30 % responde a la instrucción posterior del responsable del curso y se registra como decisión de organización. Debe reflejarse en el syllabus/gradebook institucional antes de publicar la versión definitiva.
 
 ## 2. Trazabilidad por unidad
 
-| Unidad oficial | Núcleo de saber del sílabo | Cuadernos activos | Entregas / evaluaciones |
+| Unidad oficial | Núcleo de saber del syllabus | Cuadernos activos | Entregas / evaluaciones |
 |---|---|---|---|
 | **U1. Aproximaciones, desigualdades y comportamiento de funciones** | Funciones de variable real, métodos numéricos/gráficos/algorítmicos; error de estimación; continuidad; sucesiones y series. | C1–C6, C15 y C16. | Entregas 1–3 (participan en el 30 % global); Jornada 1 (20 %). |
 | **U2. Operadores diferenciales, tasas de cambio, aproximaciones de primer orden y optimización en una variable** | Derivación, aproximación lineal, optimización, ceros de funciones y solución numérica de ecuaciones no lineales en una variable. | C7–C10, C17 y C18. | Entregas 4–5 (participan en el 30 % global); Jornada 2 (20 %). |
@@ -35,7 +35,7 @@ Las siete entregas son las siete actividades que se enumeran de forma continua e
 
 El Cuaderno 08 integra búsqueda de raíces (relacionada con la interpretación geométrica de la derivada y la solución de ecuaciones no lineales en U2) e interpolación/estimación (articulada con U1). El índice MyST lo ubica en U1 como puente desde aproximación e interpolación. Esta ubicación se conserva y queda documentada como transversal; no se presenta como una clasificación exclusiva e inequívoca del tema de raíces.
 
-Los cuadernos 15–20 amplían la secuencia docente del repositorio. El sílabo describe unidades y resultados de aprendizaje en un nivel general; no se atribuye al PDF una lista literal de todos los algoritmos avanzados incorporados en los capítulos.
+Los cuadernos 15–20 amplían la secuencia docente del repositorio. El syllabus describe unidades y resultados de aprendizaje en un nivel general; no se atribuye al PDF una lista literal de todos los algoritmos avanzados incorporados en los capítulos.
 
 ## 3. Correspondencia de actividades
 
@@ -91,9 +91,9 @@ La siguiente tabla registra los 33 archivos activos. `PASS` indica ejecución lo
 | `Jornadas/MA_I-1raJRP_redisenada.ipynb` | Jornada escrita · Unidad 1 | 7 | 0 | Documento | Evaluación escrita sin código; 50 puntos (15+15+20), centrada en Unidad 1. |
 | `Jornadas/MA_I-2daJRP_redisenada.ipynb` | Jornada escrita · Unidad 2 | 7 | 0 | Documento | Evaluación escrita sin código; 50 puntos (15+15+20), centrada en Unidad 2. |
 | `Jornadas/MA_I-3raJRP_redisenada.ipynb` | Jornada escrita · Unidad 3 | 7 | 0 | Documento | Evaluación escrita sin código; 50 puntos (15+15+20), centrada en Unidad 3; Tarea C se alinea con Euler escalar enseñado en I. |
-| `Laboratorios/Laboratorio_01_calibracion_y_raices.ipynb` | Laboratorio evaluado · Articulación U1–U2 | 11 | 3 | PASS | Laboratorio 1 (3 %); calibración, residuos y raíces; nivel IAG 3 del sílabo. |
-| `Laboratorios/Laboratorio_02_optimizacion_1d.ipynb` | Laboratorio evaluado · Unidad 2 | 10 | 3 | PASS | Laboratorio 2 (3 %); optimización unidimensional; nivel IAG 3 del sílabo. |
-| `Laboratorios/Laboratorio_03_cuadratura_y_EDO.ipynb` | Laboratorio evaluado · Unidad 3 | 9 | 2 | PASS | Laboratorio 3 (4 %); cuadratura y EDO; nivel IAG 3 del sílabo. |
+| `Laboratorios/Laboratorio_01_calibracion_y_raices.ipynb` | Laboratorio evaluado · Articulación U1–U2 | 11 | 3 | PASS | Laboratorio 1 (3 %); calibración, residuos y raíces; nivel IAG 3 del syllabus. |
+| `Laboratorios/Laboratorio_02_optimizacion_1d.ipynb` | Laboratorio evaluado · Unidad 2 | 10 | 3 | PASS | Laboratorio 2 (3 %); optimización unidimensional; nivel IAG 3 del syllabus. |
+| `Laboratorios/Laboratorio_03_cuadratura_y_EDO.ipynb` | Laboratorio evaluado · Unidad 3 | 9 | 2 | PASS | Laboratorio 3 (4 %); cuadratura y EDO; nivel IAG 3 del syllabus. |
 
 ## 5. Cambios de mayor impacto incorporados en la copia de cierre
 
@@ -110,7 +110,7 @@ La siguiente tabla registra los 33 archivos activos. `PASS` indica ejecución lo
 
 ## 6. Límites y aprobación
 
-La trazabilidad es verificable con el sílabo y el ZIP recibidos. La correspondencia curricular no reemplaza la aprobación del docente ni una modificación administrativa del programa. Para esta entrega no se certifica renderizado de Google Colab, compilación de MyST/Jupyter Book, Binder ni publicación institucional. Los detalles constan en `VALIDACION_TECNICA.md`.
+La trazabilidad es verificable con el syllabus y el ZIP recibidos. La correspondencia curricular no reemplaza la aprobación del docente ni una modificación administrativa del programa. Para esta entrega no se certifica renderizado de Google Colab, compilación de MyST/Jupyter Book, Binder ni publicación institucional. Los detalles constan en `VALIDACION_TECNICA.md`.
 
 
 ## 7. Actualización de la numeración de entregas en v5

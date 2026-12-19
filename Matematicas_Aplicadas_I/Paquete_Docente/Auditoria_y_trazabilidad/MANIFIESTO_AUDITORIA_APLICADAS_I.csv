@@ -26,9 +26,9 @@ Entregas/MA_I-Entrega_4_cuadratura_modelos.ipynb,Entrega formativa,Unidad 3,11,3
 Jornadas/MA_I-1raJRP_redisenada.ipynb,Jornada escrita,Unidad 1,7,0,Sin código: revisión documental,"Evaluación escrita sin código; 50 puntos (15+15+20), centrada en Unidad 1."
 Jornadas/MA_I-2daJRP_redisenada.ipynb,Jornada escrita,Unidad 2,7,0,Sin código: revisión documental,"Evaluación escrita sin código; 50 puntos (15+15+20), centrada en Unidad 2."
 Jornadas/MA_I-3raJRP_redisenada.ipynb,Jornada escrita,Unidad 3,7,0,Sin código: revisión documental,"Evaluación escrita sin código; 50 puntos (15+15+20), centrada en Unidad 3; Tarea C se alinea con Euler escalar enseñado en I."
-Laboratorios/Laboratorio_01_calibracion_y_raices.ipynb,Laboratorio evaluado,Articulación U1–U2,11,3,PASS en kernel limpio,"Laboratorio 1 (3 %); calibración, residuos y raíces; nivel IAG 3 del sílabo."
-Laboratorios/Laboratorio_02_optimizacion_1d.ipynb,Laboratorio evaluado,Unidad 2,10,3,PASS en kernel limpio,Laboratorio 2 (3 %); optimización unidimensional; nivel IAG 3 del sílabo.
-Laboratorios/Laboratorio_03_cuadratura_y_EDO.ipynb,Laboratorio evaluado,Unidad 3,9,2,PASS en kernel limpio,Laboratorio 3 (4 %); cuadratura y EDO; nivel IAG 3 del sílabo.
-Evaluaciones/Colab1_Aproximaciones_sucesiones_y_raices.ipynb,Evaluación oficial Colab,Unidad 1,11,3,PASS en kernel limpio,"Colab oficial 1 (10 %); aproximaciones, sucesiones y raíces; nivel IAG 4 del sílabo."
-Evaluaciones/Colab2_Derivadas_aproximacion_y_optimizacion.ipynb,Evaluación oficial Colab,Unidad 2,13,4,PASS en kernel limpio,"Colab oficial 2 (10 %); derivación, aproximación y optimización; nivel IAG 4 del sílabo."
+Laboratorios/Laboratorio_01_calibracion_y_raices.ipynb,Laboratorio evaluado,Articulación U1–U2,11,3,PASS en kernel limpio,"Laboratorio 1 (3 %); calibración, residuos y raíces; nivel IAG 3 del syllabus."
+Laboratorios/Laboratorio_02_optimizacion_1d.ipynb,Laboratorio evaluado,Unidad 2,10,3,PASS en kernel limpio,Laboratorio 2 (3 %); optimización unidimensional; nivel IAG 3 del syllabus.
+Laboratorios/Laboratorio_03_cuadratura_y_EDO.ipynb,Laboratorio evaluado,Unidad 3,9,2,PASS en kernel limpio,Laboratorio 3 (4 %); cuadratura y EDO; nivel IAG 3 del syllabus.
+Evaluaciones/Colab1_Aproximaciones_sucesiones_y_raices.ipynb,Evaluación oficial Colab,Unidad 1,11,3,PASS en kernel limpio,"Colab oficial 1 (10 %); aproximaciones, sucesiones y raíces; nivel IAG 4 del syllabus."
+Evaluaciones/Colab2_Derivadas_aproximacion_y_optimizacion.ipynb,Evaluación oficial Colab,Unidad 2,13,4,PASS en kernel limpio,"Colab oficial 2 (10 %); derivación, aproximación y optimización; nivel IAG 4 del syllabus."
 Evaluaciones/Colab3_Integracion_y_modelos_EDO.ipynb,Evaluación oficial Colab,Unidad 3,13,4,PASS en kernel limpio,"Colab oficial 3 (10 %); integración, modelos y Euler; nivel IAG 4; contiene condición estricta de estabilidad."

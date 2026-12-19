@@ -15,7 +15,7 @@ Claude revisó una hoja de nueve fotogramas del animatic previo. La hoja permit�
 
 ## Verificación de ejemplos y fuente académica
 
-El sílabo oficial organiza Matemáticas Aplicadas I en tres unidades y sitúa operadores integrales, tasas de cambio y condiciones iniciales en la Unidad 3. El Cuaderno Colab 12 verifica el ejemplo de sumas de Riemann (x^2+1) en ([-1,2]), con (n=6): izquierda (5.375), exacta (6), derecha (6.875). Los casos del edificio, el tanque y la población y sus cifras proceden del material complementario heredado y no aparecen verificados en los cuadernos oficiales; el video los identifica como **modelos ilustrativos**, no como cifras oficiales del curso.
+El syllabus oficial organiza Matemáticas Aplicadas I en tres unidades y sitúa operadores integrales, tasas de cambio y condiciones iniciales en la Unidad 3. El Cuaderno Colab 12 verifica el ejemplo de sumas de Riemann (x^2+1) en ([-1,2]), con (n=6): izquierda (5.375), exacta (6), derecha (6.875). Los casos del edificio, el tanque y la población y sus cifras proceden del material complementario heredado y no aparecen verificados en los cuadernos oficiales; el video los identifica como **modelos ilustrativos**, no como cifras oficiales del curso.
 
 ## Estado
 

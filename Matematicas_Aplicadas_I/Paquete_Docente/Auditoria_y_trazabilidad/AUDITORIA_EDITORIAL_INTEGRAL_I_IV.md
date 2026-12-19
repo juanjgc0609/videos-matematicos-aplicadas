@@ -1,8 +1,8 @@
-> **Nota de alcance del paquete final (17 de diciembre de 2026):** este informe es un antecedente de auditoría fechado el 15 de diciembre. El ZIP recibido para este cierre no incluye los cuatro PDFs de sílabo que este documento enumera; las observaciones sobre ellos se preservan como trazabilidad de la revisión previa y deben cotejarse con los archivos institucionales vigentes. Para las fechas y decisiones operativas de esta versión prevalecen el `INFORME_AUDITORIA_TRANSVERSAL_MATEMATICAS_APLICADAS_I_IV.md` y los cuatro cronogramas finales.
+> **Nota de alcance del paquete final (17 de diciembre de 2026):** este informe es un antecedente de auditoría fechado el 15 de diciembre. El ZIP recibido para este cierre no incluye los cuatro PDFs de syllabus que este documento enumera; las observaciones sobre ellos se preservan como trazabilidad de la revisión previa y deben cotejarse con los archivos institucionales vigentes. Para las fechas y decisiones operativas de esta versión prevalecen el `INFORME_AUDITORIA_TRANSVERSAL_MATEMATICAS_APLICADAS_I_IV.md` y los cuatro cronogramas finales.
 
 ## Actualización de cierre del 17 de diciembre de 2026
 
-Esta sección reemplaza, para la versión entregada, los recuentos y tablas anteriores que describían tres Colabs oficiales más Entregas formativas en II–IV. La estructura operativa final de los cuatro cursos queda así: siete Entregas/Colabs calificables que en conjunto representan el 30 % (igual peso relativo entre las siete), tres Jornadas de 20 % cada una (60 %) y un proyecto/componente aplicado de 10 %. Las fuentes antiguas consolidadas se conservan en el archivo y no constituyen notas adicionales. El sílabo institucional y el gradebook vigentes deben formalizar esta distribución antes del registro oficial de notas.
+Esta sección reemplaza, para la versión entregada, los recuentos y tablas anteriores que describían tres Colabs oficiales más Entregas formativas en II–IV. La estructura operativa final de los cuatro cursos queda así: siete Entregas/Colabs calificables que en conjunto representan el 30 % (igual peso relativo entre las siete), tres Jornadas de 20 % cada una (60 %) y un proyecto/componente aplicado de 10 %. Las fuentes antiguas consolidadas se conservan en el archivo y no constituyen notas adicionales. El syllabus institucional y el gradebook vigentes deben formalizar esta distribución antes del registro oficial de notas.
 
 | Curso | Cuadernos de contenido y suplemento | Entregas/Colabs calificables | Jornadas reservadas | Proyecto/componente aplicado | Inventario total del curso* |
 |---|---:|---:|---:|---:|---:|
@@ -17,9 +17,9 @@ La documentación de trazabilidad previa describe esquemas y clasificaciones his
 
 # Informe de auditoría técnico-editorial integral — Matemáticas Aplicadas I–IV
 
-> **Rectificación v5 — alcance exclusivo Matemáticas Aplicadas I:** la organización vigente de I es siete entregas calificables, numeradas 1–7 y con igual participación en el 30 % total; tres Jornadas de 20 % cada una; y un componente aplicado de 10 %. Esta decisión reemplaza la clasificación previa de I en tres entregas de Colab al 10 % y cuatro formativas. Los apartados y ponderaciones de Matemáticas Aplicadas II, III y IV no se modifican. Véase `RECTIFICACION_INTERPRETACION_ENTREGAS_APLICADAS_I_V5.md` en el paquete docente de I. La diferencia respecto del PDF de sílabo recibido debe formalizarse antes de publicación institucional.
+> **Rectificación v5 — alcance exclusivo Matemáticas Aplicadas I:** la organización vigente de I es siete entregas calificables, numeradas 1–7 y con igual participación en el 30 % total; tres Jornadas de 20 % cada una; y un componente aplicado de 10 %. Esta decisión reemplaza la clasificación previa de I en tres entregas de Colab al 10 % y cuatro formativas. Los apartados y ponderaciones de Matemáticas Aplicadas II, III y IV no se modifican. Véase `RECTIFICACION_INTERPRETACION_ENTREGAS_APLICADAS_I_V5.md` en el paquete docente de I. La diferencia respecto del PDF de syllabus recibido debe formalizarse antes de publicación institucional.
 
-**Fecha:** 15 de diciembre de 2026  \  **Alcance:** cuatro repositorios activos, cuatro sílabos institucionales aportados, materiales docentes/evaluativos y documentos de referencias.
+**Fecha:** 15 de diciembre de 2026  \  **Alcance:** cuatro repositorios activos, cuatro syllabus institucionales aportados, materiales docentes/evaluativos y documentos de referencias.
 
 ## Dictamen ejecutivo
 
@@ -65,15 +65,15 @@ Se auditó cada capítulo con estos criterios, adaptados al nivel de estudiantes
 
 No se exige que cada notebook tenga un widget: una introducción al entorno o una prueba teórica puede aprenderse mejor con un ejemplo estático. La interactividad se utiliza cuando variar parámetros ayuda a comprender el comportamiento del método.
 
-## 4. Correspondencia con los sílabos
+## 4. Correspondencia con los syllabus
 
-La matriz exhaustiva de RAA, unidades, material activo y dictámenes se entrega en `TRAZABILIDAD_CURRICULAR_SILABOS_I_IV.md`. Resumen: I y IV conservan la identidad de las unidades oficiales; II y III siguen la redistribución curricular acordada, pero los PDF originales no han sido actualizados.
+La matriz exhaustiva de RAA, unidades, material activo y dictámenes se entrega en `TRAZABILIDAD_CURRICULAR_Syllabus_I_IV.md`. Resumen: I y IV conservan la identidad de las unidades oficiales; II y III siguen la redistribución curricular acordada, pero los PDF originales no han sido actualizados.
 
 ### Condición formal de II y III
 
 - La U1 oficial antigua de II (integración unidimensional y EDO separables) se considera ya desarrollada en I; la nueva U1 de II recibe vectores/matrices y funciones multivariables, la nueva U2 recibe operadores diferenciales y optimización, y la nueva U3 recibe integración múltiple.
 - La U1 oficial antigua de III (integración múltiple) se traslada a II; las antiguas U2/U3 pasan a nuevas U1/U2 y se incorpora una nueva U3 de problemas inversos, PCA y cálculo vectorial aplicado.
-- Estos cambios deben formalizarse en los PDF institucionales de II y III antes de afirmar cumplimiento literal del sílabo vigente. Se entrega una propuesta para trámite: `PROPUESTA_ACTUALIZACION_SILABOS_II_III.md`.
+- Estos cambios deben formalizarse en los PDF institucionales de II y III antes de afirmar cumplimiento literal del syllabus vigente. Se entrega una propuesta para trámite: `PROPUESTA_ACTUALIZACION_Syllabus_II_III.md`.
 
 ## 5. Hallazgos y correcciones
 
@@ -97,7 +97,7 @@ Las correcciones específicas se enumeran en `REGISTRO_CORRECCIONES_EDITORIALES_
 | III | 7 Entregas con igual peso = 30 % | 3 × 20 % = 60 % | Proyecto = 10 % | 100 % |
 | IV | 7 Colabs con igual peso = 30 % | 3 × 20 % = 60 % | Proyecto = 10 % | 100 % |
 
-En la versión final, los cuatro cursos organizan siete Entregas/Colabs calificables dentro del 30 % y con igual peso relativo. Los materiales fuente de versiones anteriores se preservan para trazabilidad, no como notas adicionales. Los niveles máximos de IAG y otros requisitos oficiales deben verificarse con el sílabo institucional vigente, que no está adjunto en el ZIP de este cierre.
+En la versión final, los cuatro cursos organizan siete Entregas/Colabs calificables dentro del 30 % y con igual peso relativo. Los materiales fuente de versiones anteriores se preservan para trazabilidad, no como notas adicionales. Los niveles máximos de IAG y otros requisitos oficiales deben verificarse con el syllabus institucional vigente, que no está adjunto en el ZIP de este cierre.
 
 ## 7. Verificación técnica de la versión final
 
@@ -112,7 +112,7 @@ Las cifras históricas de ejecución de 123 notebooks que aparecen en versiones 
 
 ## 8. Pendientes antes de publicación institucional
 
-1. Actualizar y aprobar formalmente los sílabos II y III para reflejar la nueva distribución.
+1. Actualizar y aprobar formalmente los syllabus II y III para reflejar la nueva distribución.
 2. Revisar y aprobar con los profesores los núcleos obligatorios frente a las extensiones de optimización, regularización, PCA, cálculo vectorial y métodos avanzados de EDO.
 3. Ejecutar la compilación MyST/Binder en CI remoto y revisar el sitio publicado en desktop/móvil.
 4. Abrir en Google Colab los cuadernos activos que contienen controles, widgets o visualizaciones interactivas y comprobar fórmulas, etiquetas, idioma y accesibilidad; la validación estática no sustituye esa comprobación visual.
@@ -121,8 +121,8 @@ Las cifras históricas de ejecución de 123 notebooks que aparecen en versiones 
 
 ## 9. Archivos de soporte
 
-- `TRAZABILIDAD_CURRICULAR_SILABOS_I_IV.md` — mapeo de cada curso, RAA, unidad y evaluación.
-- `PROPUESTA_ACTUALIZACION_SILABOS_II_III.md` — redacción para formalizar el traslado de unidades.
+- `TRAZABILIDAD_CURRICULAR_Syllabus_I_IV.md` — mapeo de cada curso, RAA, unidad y evaluación.
+- `PROPUESTA_ACTUALIZACION_Syllabus_II_III.md` — redacción para formalizar el traslado de unidades.
 - `REGISTRO_CORRECCIONES_EDITORIALES_I_IV.md` — bitácora de correcciones.
 - `BIBLIOGRAFIA_GENERAL_Y_MAPA_LECTURAS_I_IV.md` — mapa conjunto de referencias de los 123 notebooks.
 - `MAPA_DE_LECTURAS_POR_NOTEBOOK.md` — mapa local de cada curso.

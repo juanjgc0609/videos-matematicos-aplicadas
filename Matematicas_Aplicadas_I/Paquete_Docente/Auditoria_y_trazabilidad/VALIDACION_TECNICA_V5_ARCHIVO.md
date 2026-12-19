@@ -10,7 +10,7 @@ La copia de trabajo final pasa las comprobaciones estructurales y de ejecución 
 
 ## Inventario académico de entregas
 
-La versión 5 contiene **siete entregas calificables**, numeradas continuamente de Entrega 1 a Entrega 7 y reunidas en `Entregas/`. Comparten por partes iguales el 30 % total del curso. Las tres Jornadas conservan el 60 % total y el componente aplicado es 10 % como proyecto/laboratorios según modalidad. La diferencia entre la organización v5 y la tabla del PDF de sílabo está registrada en la rectificación v5; debe formalizarse en el documento/gradebook institucional antes de publicación definitiva.
+La versión 5 contiene **siete entregas calificables**, numeradas continuamente de Entrega 1 a Entrega 7 y reunidas en `Entregas/`. Comparten por partes iguales el 30 % total del curso. Las tres Jornadas conservan el 60 % total y el componente aplicado es 10 % como proyecto/laboratorios según modalidad. La diferencia entre la organización v5 y la tabla del PDF de syllabus está registrada en la rectificación v5; debe formalizarse en el documento/gradebook institucional antes de publicación definitiva.
 
 ## Inventario ejecutado
 

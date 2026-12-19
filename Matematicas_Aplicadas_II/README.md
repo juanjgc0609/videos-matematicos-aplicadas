@@ -5,6 +5,10 @@
 
 El curso avanza desde vectores, matrices y datos hasta el cálculo multivariable, la optimización y la integración sobre regiones planas y espaciales. Los doce cuadernos presentan los contenidos en la secuencia de aprendizaje del curso.
 
+**Editor académico:** Aníbal Sosa
+
+[Licencia y créditos editoriales](LICENCIA_Y_CREDITOS.md)
+
 ## Comienza aquí
 
 - [Resultados de aprendizaje](01_Resultados_de_aprendizaje/README.md)

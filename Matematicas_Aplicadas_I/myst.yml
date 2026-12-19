@@ -21,12 +21,13 @@ project:
     - docencia
     - google-colab
   authors:
-    - name: Aníbal Sosa
+    - name: "Aníbal Sosa (editor académico)"
   downloads: []
   settings:
     output_matplotlib_strings: remove
   toc:
     - file: README.md
+    - file: LICENCIA_Y_CREDITOS.md
     - file: 01_Resultados_de_aprendizaje/README.md
     - file: 02_Recursos_digitales/README.md
     - file: 02_Recursos_digitales/Simuladores_y_herramientas/README.md

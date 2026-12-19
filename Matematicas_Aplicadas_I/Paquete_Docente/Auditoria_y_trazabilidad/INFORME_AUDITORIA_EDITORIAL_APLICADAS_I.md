@@ -1,4 +1,4 @@
-> **Nota de alcance del cierre final:** las referencias al PDF de sílabo corresponden a la revisión histórica documentada; el archivo PDF original no está incluido en el ZIP recibido. La estructura operativa final del curso se describe en el cronograma y la guía docente de este paquete. Verificar cualquier diferencia con el sílabo institucional vigente antes del registro oficial.
+> **Nota de alcance del cierre final:** las referencias al PDF de syllabus corresponden a la revisión histórica documentada; el archivo PDF original no está incluido en el ZIP recibido. La estructura operativa final del curso se describe en el cronograma y la guía docente de este paquete. Verificar cualquier diferencia con el syllabus institucional vigente antes del registro oficial.
 
 # Informe final de auditoría y correcciones — Matemáticas Aplicadas I · v6
 
@@ -85,7 +85,7 @@ En Sloughter, *Calculus from Approximation to Theory*, el capítulo 1 cubre prin
 1. **Google Colab y widgets:** la ejecución local verificó el código y sus fallbacks; no se certificó el renderizado/interacción de todos los widgets en una sesión real de Google Colab.
 2. **Compilación MyST/Jupyter Book:** se comprobó el YAML y la existencia de todas las rutas, pero no se hizo build de producción porque `mystmd`/`jupyter-book` no están disponibles en el entorno.
 3. **Videos:** existe una estructura y planificación por semanas, pero aún no hay videos reales ni URLs seleccionadas.
-4. **Sílabo y gradebook:** la versión de trabajo refleja siete entregas calificables que comparten 30 %. El PDF del sílabo proporcionado conserva una clasificación previa diferente; debe armonizarse institucionalmente antes de publicación definitiva.
+4. **Syllabus y gradebook:** la versión de trabajo refleja siete entregas calificables que comparten 30 %. El PDF del syllabus proporcionado conserva una clasificación previa diferente; debe armonizarse institucionalmente antes de publicación definitiva.
 5. **Aprobación docente:** confirmar consignas, rúbricas, duración y modalidad aplicada del 10 % del grupo.
 
 ## Conclusión

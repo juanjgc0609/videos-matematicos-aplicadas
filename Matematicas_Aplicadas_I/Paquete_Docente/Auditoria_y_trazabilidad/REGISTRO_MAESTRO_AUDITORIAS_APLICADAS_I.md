@@ -26,6 +26,6 @@
 
 - Repositorio estudiantil: 30 notebooks activos (20 de contenido + 7 entregas + 3 guías de laboratorio), 29 con código, sin Jornadas.
 - Paquete docente: instrumentos actuales, claves, archivos históricos restringidos, y auditoría.
-- Pendientes externos: validación visual en Colab, compilación MyST de producción, incorporación de videos reales y armonización del sílabo/gradebook con el esquema de siete entregas al 30 %.
+- Pendientes externos: validación visual en Colab, compilación MyST de producción, incorporación de videos reales y armonización del syllabus/gradebook con el esquema de siete entregas al 30 %.
 
 Ver `INFORME_AUDITORIA_EDITORIAL_APLICADAS_I.md` y `VALIDACION_TECNICA.md` dentro del paquete docente.

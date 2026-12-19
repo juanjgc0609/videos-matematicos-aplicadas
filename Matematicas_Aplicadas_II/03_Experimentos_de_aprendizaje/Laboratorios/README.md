@@ -1,5 +1,5 @@
-# Laboratorios de exploración
+# Laboratorios de exploración — Matemáticas Aplicadas II
 
-Estas tres guías ofrecen práctica integrada con transformaciones y Markov, geometría diferencial y optimización, e integración múltiple. Sirven para ensayar ideas, código y simuladores y para llegar preparado al proyecto aplicado.
+Estas guías son actividades aplicadas y formativas, sin calificación sumativa. Cada una parte de una situación de trabajo: mantenimiento de equipos y estados de Markov, ajuste de controles operativos, o estimación de la masa de un tanque.
 
-Los laboratorios son actividades formativas sin calificación sumativa. El proyecto aplicado es el producto integrador del curso. Cada guía indica los conceptos previos necesarios y propone preguntas de análisis; las respuestas deben explicar qué representa la salida computacional y qué límites tiene.
+Se realizan con datos de clase o conjuntos sintéticos incluidos en el cuaderno. El resultado esperado es una comparación reproducible, una visualización pertinente y una decisión contextual. Las fórmulas se usan para resolver el caso, no como preguntas teóricas separadas. El proyecto aplicado es el producto integrador del curso y se propone aparte.

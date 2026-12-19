@@ -9,6 +9,6 @@
 7. El repositorio estudiantil no contiene enunciados ni claves de Jornadas; permanecen en este paquete restringido.
 8. Se revisó la navegación para que las siete entregas aparezcan juntas y no en categorías separadas.
 
-## Alineación con el sílabo
+## Alineación con el syllabus
 
-El PDF aportado en la auditoría describe tres mecanismos CuadColab de 10 % cada uno. La organización v5, por instrucción explícita del responsable del curso, distribuye el 30 % total por igual entre siete entregas. Antes de formalizar la publicación institucional, actualizar/confirmar el sílabo y el registro de notas para que ambos documentos expresen la misma regla.
+El PDF aportado en la auditoría describe tres mecanismos CuadColab de 10 % cada uno. La organización v5, por instrucción explícita del responsable del curso, distribuye el 30 % total por igual entre siete entregas. Antes de formalizar la publicación institucional, actualizar/confirmar el syllabus y el registro de notas para que ambos documentos expresen la misma regla.

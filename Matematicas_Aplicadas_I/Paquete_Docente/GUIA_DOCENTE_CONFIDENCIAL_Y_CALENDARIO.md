@@ -17,11 +17,11 @@
 | Proyecto/laboratorios aplicados | 10 % |
 | **Total** | **100 %** |
 
-El componente aplicado del 10 % se implementa mediante una única modalidad anunciada al grupo: proyecto, laboratorios o la distribución de laboratorios que autorice el sílabo vigente. Las guías disponibles son recursos seleccionables; no implica que se califiquen todas las modalidades.
+El componente aplicado del 10 % se implementa mediante una única modalidad anunciada al grupo: proyecto, laboratorios o la distribución de laboratorios que autorice el syllabus vigente. Las guías disponibles son recursos seleccionables; no implica que se califiquen todas las modalidades.
 
 ## 3. Fronteras de unidad y Jornadas
 
-La secuencia operativa sigue las semanas del sílabo: U1 en semanas 1–5, U2 en semanas 6–10 y U3 en semanas 11–16. Las Jornadas cierran la unidad correspondiente: Jornada 1 en semana 5, Jornada 2 en semana 10 y Jornada 3 en semana 16. Los hitos administrativos de reporte en semanas 8 y 12 se conservan aparte y no cambian el orden de contenidos.
+La secuencia operativa sigue las semanas del syllabus: U1 en semanas 1–5, U2 en semanas 6–10 y U3 en semanas 11–16. Las Jornadas cierran la unidad correspondiente: Jornada 1 en semana 5, Jornada 2 en semana 10 y Jornada 3 en semana 16. Los hitos administrativos de reporte en semanas 8 y 12 se conservan aparte y no cambian el orden de contenidos.
 
 Consulte [Distribución propuesta de 16 semanas](DISTRIBUCION_PROPUESTA_16_SEMANAS.md) para el calendario semanal, entregas y contenidos actualizados.
 
@@ -47,4 +47,4 @@ En cada entrega, los cálculos, definiciones y algoritmos deben ponerse al servi
 
 ## 7. Restricción institucional
 
-La matriz de trazabilidad heredada de la revisión previa registra que el sílabo base de I describía una estructura de tres Cuadernos Colab y laboratorios 3 % + 3 % + 4 % (el PDF original no está incluido en el ZIP de este cierre). La organización de siete entregas y la ubicación de Jornadas descritas aquí son una propuesta operativa del repositorio. Antes de introducir calificaciones oficiales, verificar que el sílabo vigente, el gradebook y la aprobación académica coincidan.
+La matriz de trazabilidad heredada de la revisión previa registra que el syllabus base de I describía una estructura de tres Cuadernos Colab y laboratorios 3 % + 3 % + 4 % (el PDF original no está incluido en el ZIP de este cierre). La organización de siete entregas y la ubicación de Jornadas descritas aquí son una propuesta operativa del repositorio. Antes de introducir calificaciones oficiales, verificar que el syllabus vigente, el gradebook y la aprobación académica coincidan.

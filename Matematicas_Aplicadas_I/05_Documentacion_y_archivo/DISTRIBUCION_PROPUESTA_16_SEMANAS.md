@@ -2,7 +2,7 @@
 
 ## Información académica y evaluación
 
-El curso comprende veinte cuadernos en tres unidades. Se conservan los pesos del sílabo: 30 % en actividades Colab, 60 % en tres Jornadas de Solución de Problemas (20 % cada una) y 10 % en laboratorios o proyecto, según el mecanismo comunicado para el grupo.
+El curso comprende veinte cuadernos en tres unidades. Se conservan los pesos del syllabus: 30 % en actividades Colab, 60 % en tres Jornadas de Solución de Problemas (20 % cada una) y 10 % en laboratorios o proyecto, según el mecanismo comunicado para el grupo.
 
 ## Organización curricular
 

@@ -1,7 +1,7 @@
 video: V001
 titulo: "La integral: sumar lo que cambia"
 curso: "Unidad 3 — Matemáticas Aplicadas I"
-fuente_academica: "El sílabo oficial define el alcance; las diapositivas heredadas son material complementario, no temario normativo"
+fuente_academica: "El syllabus oficial define el alcance; las diapositivas heredadas son material complementario, no temario normativo"
 estado: "guion y animación visual 720p30 revisados; pendiente voz Andrés y ensamblaje del corte hablado"
 duracion_objetivo: "aproximadamente 6 min; se permite una extensión breve para conservar pausas y comprensión"
 formato: {resolucion_revision: "720p para legibilidad matemática", resolucion_final: "1920x1080", fps: 30, subtitulos: false}
@@ -29,7 +29,7 @@ secuencia:
     duracion_aprox: "0:25–1:10"
     objetivo: "Las mediciones disponibles son tasas; el total y su punto de partida son incógnitas"
     accion: [montaje de ejemplos representativos antes de explicar rectángulos: medidor eléctrico kW→energía kWh, tanque m³/h→volumen, velocímetro m/s→desplazamiento, bomba mg/h→dosis mg, población con nacimientos menos muertes→cambio neto; junto a cada tasa aparece el totalizador desconocido; agujas e instrumentos se transforman entre sí; vuelve el auto y la curva creciente]
-    regla: "presentar energía, volumen, movimiento, infusión y población como ejemplos narrativos, no como una lista oficial del sílabo; guardar la explicación matemática de cada caso para después de definir la integral"
+    regla: "presentar energía, volumen, movimiento, infusión y población como ejemplos narrativos, no como una lista oficial del syllabus; guardar la explicación matemática de cada caso para después de definir la integral"
     funcion: "v(t)=20+5t^2, 0≤t≤2; t en horas"
     estimaciones_fallidas: ["20×2=40 km", "40×2=80 km"]
     interaccion: "pausa de 3 s: cuál está más cerca del total real"
@@ -59,7 +59,7 @@ secuencia:
   - id: demanda_electrica
     duracion_aprox: "3:15–4:00"
     objetivo: "La aplicación eléctrica hace visible que elegir n es una decisión de precisión y coste"
-    datos_referencia: {origen: "modelo ilustrativo heredado, no dato oficial del sílabo", periodo: "6:00–12:00", potencia: "40→70 kW", n6_izquierda: "338.9 kWh", n6_derecha: "368.9 kWh", exacto: "354.6 kWh", n_menor_1_por_ciento: 26}
+    datos_referencia: {origen: "modelo ilustrativo heredado, no dato oficial del syllabus", periodo: "6:00–12:00", potencia: "40→70 kW", n6_izquierda: "338.9 kWh", n6_derecha: "368.9 kWh", exacto: "354.6 kWh", n_menor_1_por_ciento: 26}
     accion: [curva se transforma en edificio y medidor, rotular como modelo ilustrativo, cada intervalo aporta energía al totalizador, n aumenta hasta error menor a 1%, regla del trapecio pasa de dos a cuatro tramos y actualiza su aproximación]
     formula_latex: "\\Delta E=\\int_a^bP(t)\\,dt;\\quad\\mathrm{kW}\\cdot\\mathrm h=\\mathrm{kWh}"
     cautela: "el material complementario no imprime P(t); cotejar curva y cifra de n=26 con el Cuaderno Colab oficial antes de presentarlas como datos del curso"
@@ -87,7 +87,7 @@ secuencia:
     duracion_minima_voz: "45 s; mantener cadencia clara y permitir una extensión breve sobre 6 min si la explicación lo requiere"
 verificacion:
   nucleo: "v(t)=20+5t²; L4=48.75 km; R4=58.75 km; integral=160/3 km"
-  curso_fuentes: "El sílabo oficial define el alcance; el Cuaderno Colab debe confirmar los ejemplos y valores antes del render final"
+  curso_fuentes: "El syllabus oficial define el alcance; el Cuaderno Colab debe confirmar los ejemplos y valores antes del render final"
   curva_demanda: "si se valida el ejemplo, graficar una curva esquemática con extremos 40→70 kW y sin atribuirle fórmula exacta"
   curva_tanque: "si se valida el ejemplo, animar un esquema decreciente sin atribuirle fórmula exacta"
   audio: "Andrés, Fish Audio Drama 3 Creative, velocidad 1x; frase nueva generada con énfasis; tempo postprocesado 0.97 y sincronía comprobada con el render"
