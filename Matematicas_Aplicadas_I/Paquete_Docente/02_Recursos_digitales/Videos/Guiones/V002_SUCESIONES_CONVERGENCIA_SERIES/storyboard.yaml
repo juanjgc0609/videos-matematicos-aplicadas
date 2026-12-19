@@ -100,9 +100,9 @@ escenas:
   ancla_de_narracion: Error de Herón en escala logarítmica.
   estado_visual_inicial: Secuencia de errores de √2.
   accion_y_transformacion: Los errores caen de 0.4142 a 0.0858, 2.45e−3, 2.12e−6, 1.59e−12.
-  que_debe_inferir_el_espectador: Herón presenta convergencia cuadrática local en este problema; es Newton aplicado
+  que_debe_inferir_el_espectador: Herón presenta convergencia cuadrática local en este problema
     a x²−2.
-  camara_y_composicion: Gráfico log de error y transición de recurrencia de Herón a fórmula de Newton.
+  camara_y_composicion: Gráfico logarítmico del error y recurrencia de Herón.
   tecnica_candidata:
   - Manim
   - Gráfico logarítmico

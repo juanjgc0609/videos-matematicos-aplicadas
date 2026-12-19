@@ -1,10 +1,10 @@
 # V005 — El mejor punto: encontrar un mínimo bajo restricciones
 
-**Curso:** Matemáticas Aplicadas I  
-**Unidad:** 2  
-**ID curricular:** `VID-MAI-U2-02`  
-**Resultado de aprendizaje:** RA3  
-**Material base:** Cuadernos 9, 10 y 18; Laboratorio 2.  
+**Curso:** Matemáticas Aplicadas I
+**Unidad:** 2
+**ID curricular:** `VID-MAI-U2-02`
+**Resultado de aprendizaje:** RA3
+**Material base:** Cuadernos 15, 10 y 18; Laboratorio 2.
 **Estado:** revisión de pares adicional adjudicada v1.5; pendiente de aprobación editorial.
 
 > Solo los párrafos bajo **Narración** se pronuncian. El modelo de bomba es simplificado e ilustrativo; no representa una recomendación de operación para una planta real.
@@ -113,7 +113,7 @@ El Cuaderno dieciocho también estudia sección áurea de forma explícita y des
 
 Comparar tres piezas claramente separadas: candidato analítico; método acotado del laboratorio; métodos conceptuales del cuaderno (sección áurea y descenso por gradiente). En descenso por gradiente, mostrar el tamaño de paso: demasiado pequeño avanza lentamente; demasiado grande puede oscilar o divergir. No llamar sección áurea al solver `bounded`.
 
-**Fidelidad**: `q*=3.9685026299`, `J(q*)≈18.8988157484`, `J(1)=50.4`, `J(10)=45`. El Laboratorio 2 usa `minimize_scalar(..., method="bounded")`. En SciPy 1.17.0, la implementación acotada combina pasos de sección áurea con interpolación parabólica. El Cuaderno 18 presenta además una implementación didáctica manual de sección áurea y descenso por gradiente en una cuadrática. No identificar las dos implementaciones como si fueran el mismo código.
+**Fidelidad**: `q*=3.9685026299`, `J(q*)≈18.8988157484`, `J(1)=50.4`, `J(10)=45`. El Laboratorio 2 usa `minimize_scalar(..., method="bounded")`. En SciPy 1.17.0, la implementación acotada combina pasos de sección áurea con interpolación parabólica. El Cuaderno 14 presenta además una implementación didáctica manual de sección áurea y descenso por gradiente en una cuadrática. No identificar las dos implementaciones como si fueran el mismo código.
 
 ### Escena 8 — Un tamaño de paso también es una decisión
 
@@ -125,7 +125,7 @@ En una función cuadrática sencilla, el comportamiento se puede describir con u
 
 **Dirección visual**
 
-Usar el ejemplo cuadrático del Cuaderno 18, con coeficiente `c` —no `a`, para no confundirlo con el parámetro del costo— y mostrar tres trayectorias: paso pequeño, paso cercano al límite estable y paso excesivo. Fórmula visible `x_(k+1)=(1−αc)x_k`.
+Usar el ejemplo cuadrático del Cuaderno 14, con coeficiente `c` —no `a`, para no confundirlo con el parámetro del costo— y mostrar tres trayectorias: paso pequeño, paso cercano al límite estable y paso excesivo. Fórmula visible `x_(k+1)=(1−αc)x_k`.
 
 **Fidelidad**: en `F(x)=0.5 c x²`, `c>0`, descenso por gradiente converge a 0 si `0<α<2/c`; cerca del límite superior las iteraciones pueden oscilar y fuera de la región estable pueden divergir. Es el ejemplo cuadrático del cuaderno, no el solver utilizado en Lab2.
 

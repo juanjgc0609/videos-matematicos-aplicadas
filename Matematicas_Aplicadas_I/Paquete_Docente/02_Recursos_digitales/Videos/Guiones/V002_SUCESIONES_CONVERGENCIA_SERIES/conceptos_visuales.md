@@ -40,7 +40,7 @@ La iteración de Herón para √2 es el objeto persistente. Cada escena debe res
 
 ### Escena 6 — Convergencia cuadrática
 - **Operación:** volver a Herón y hacer visible su rapidez local.
-- **Acción:** gráfica del error en escala logarítmica; conectar la recurrencia de Herón con Newton para `x²−2`.
+- **Acción:** gráfica del error en escala logarítmica; mostrar la recurrencia de Herón para aproximar `√2`.
 - **Técnica:** Manim + tipografía.
 - **Control:** el orden cuadrático es local y específico de esta iteración; no universalizar.
 

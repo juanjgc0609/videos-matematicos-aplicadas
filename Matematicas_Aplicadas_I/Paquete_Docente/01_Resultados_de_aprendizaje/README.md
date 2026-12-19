@@ -4,7 +4,7 @@ Esta carpeta organiza los resultados de aprendizaje operativos que orientan el d
 
 ## Organización por unidades
 
-### U1. Aproximación, precisión numérica, raíces, interpolación y cuadratura
+### U1. Aproximación, sucesiones, raíces e interpolación
 
 Semanas 1–6; Jornada 1 al cierre de la unidad en semana 7.
 ### U2. Operadores diferenciales, sensibilidad y optimización en una variable

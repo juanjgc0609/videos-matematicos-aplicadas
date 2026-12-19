@@ -1,10 +1,10 @@
 # V006 — Enfriamiento: una regla de cambio y su trayectoria
 
-**Curso:** Matemáticas Aplicadas I  
-**Unidad operativa del catálogo:** 3; el mapa general de Manim también ubica «solución numérica de EDO» en Unidad 2. La discrepancia se registra sin mover el ID ni el bloque.  
-**ID curricular:** `VID-MAI-U3-01`  
-**Resultado de aprendizaje:** RA5  
-**Material base:** Cuadernos 14, 15 y 20; Laboratorio 3.  
+**Curso:** Matemáticas Aplicadas I
+**Unidad operativa del catálogo:** 3; el mapa general de Manim también ubica «solución numérica de EDO» en Unidad 2. La discrepancia se registra sin mover el ID ni el bloque.
+**ID curricular:** `VID-MAI-U3-02`
+**Resultado de aprendizaje:** RA5
+**Material base:** Cuadernos 10, 15 y 20; Laboratorio 3.
 **Estado:** revisión de pares adicional adjudicada v1.5; pendiente de aprobación editorial.
 
 > Solo los párrafos bajo **Narración** se pronuncian. Los datos de calibración del Cuaderno 20 son sintéticos. No asignar minutos ni horas a la variable temporal del Laboratorio 3, porque el material no especifica esa unidad.

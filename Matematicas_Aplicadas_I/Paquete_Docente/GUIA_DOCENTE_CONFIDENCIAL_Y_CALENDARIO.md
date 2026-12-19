@@ -21,38 +21,25 @@ El componente aplicado del 10 % se implementa mediante una única modalidad anun
 
 ## 3. Fronteras de unidad y Jornadas
 
-La propuesta operativa ubica las Jornadas en las semanas **7, 12 y 16**. La Jornada 1 cierra U1 (semanas 1–6) y la clase siguiente, semana 8, inicia U2. La Jornada 2 cierra U2 (semanas 8–11) y la clase siguiente, semana 13, inicia U3. La Jornada 3 cierra U3 (semanas 13–15). Las semanas 8, 12 y 16 son referencias habituales para parciales, pero no son fechas obligatorias: las Jornadas se ubican al cerrar el contenido de cada unidad. Cualquier corte administrativo de notas debe confirmarse por separado con coordinación.
+La secuencia operativa sigue las semanas del sílabo: U1 en semanas 1–5, U2 en semanas 6–10 y U3 en semanas 11–16. Las Jornadas cierran la unidad correspondiente: Jornada 1 en semana 5, Jornada 2 en semana 10 y Jornada 3 en semana 16. Los hitos administrativos de reporte en semanas 8 y 12 se conservan aparte y no cambian el orden de contenidos.
 
-Las Jornadas evalúan exclusivamente contenidos enseñados antes de cada una. No se adelantan temas de la unidad siguiente en el repaso o el instrumento.
+Consulte [Distribución propuesta de 16 semanas](DISTRIBUCION_PROPUESTA_16_SEMANAS.md) para el calendario semanal, entregas y contenidos actualizados.
 
-## 4. Ciclo de trabajo de las siete entregas
+Las Jornadas evalúan únicamente contenidos enseñados antes de cada instrumento. La Jornada 1 no incluye derivadas; la Jornada 2 no incluye integración; la Jornada 3 evalúa los contenidos de U3.
 
-| Entrega | Actividad | Se asigna | Se entrega |
-|---:|---|---:|---:|
-| 1 | Sucesiones, series y convergencia | Semana 1 | Semana 2 |
-| 2 | Raíces e interpolación | Semana 3 | Semana 4 |
-| 3 | Aproximaciones, error y confiabilidad numérica | Semana 5 | Semana 6 |
-| 4 | Diferenciación numérica y sensibilidad | Semana 8 | Semana 9 |
-| 5 | Optimización en una variable | Semana 9 | Semana 11 |
-| 6 | Acumulación, cuadratura y calibración escalar | Semana 13 | Semana 14 |
-| 7 | EDO separables, Euler y validación de trayectorias | Semana 14 | Semana 15 |
+## 4. Ciclo de trabajo de las siete Entregas
 
-La consigna se deja después de introducir el contenido; los encuentros siguientes se reservan para continuar la clase y acompañar el trabajo. No se exige entregar en la misma sesión de asignación. Las semanas 7, 12 y 16 se reservan para Jornadas.
-
-## 5. Calendario abreviado
-
-| Semana | Foco | Hito |
+| Entrega | Unidad | Tema |
 |---:|---|---|
-| 1–2 | U1: sucesiones, funciones, error | Entrega 1 |
-| 3–4 | U1: raíces e interpolación | Entrega 2 |
-| 5–6 | U1: cuadratura y confiabilidad | Entrega 3 |
-| 7 | Cierre U1 | Jornada 1 |
-| 8–9 | U2: derivación, sensibilidad y diferencias finitas | Entrega 4 |
-| 10–11 | U2: optimización unidimensional | Entrega 5 |
-| 12 | Cierre U2 | Jornada 2 |
-| 13–14 | U3: acumulación, integración y calibración escalar | Entrega 6 |
-| 14–15 | U3: EDO separables, Euler y modelos | Entrega 7 y componente aplicado |
-| 16 | Cierre U3 | Jornada 3 |
+| 1 | U1 | Sucesiones, series y convergencia. |
+| 2 | U1 | Búsqueda de raíces e interpolación con métodos sin derivadas. |
+| 3 | U2 | Aproximaciones, iteraciones y método de Newton después de introducir derivadas. |
+| 4 | U2 | Diferenciación numérica y optimización. |
+| 5 | U3 | Integral definida y cuadratura. |
+| 6 | U3 | Integración y calibración de modelos. |
+| 7 | U3 | EDO separables, Euler y validación de trayectorias. |
+
+La asignación se realiza después de introducir los prerrequisitos; la semana de cierre es la indicada en el cronograma docente.
 
 ## 6. Aplicación y documentación
 

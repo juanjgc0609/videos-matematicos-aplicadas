@@ -5,12 +5,12 @@ Los episodios se organizan por bloques conceptuales y apoyan laboratorios. Los g
 | Producción | ID curricular | Unidad | Bloque conceptual | Laboratorio relacionado | Estado |
 |---|---|---|---|---|---|
 | `V000` | `VID-MAI-U2-01` | U2 | Derivadas y tasa de cambio | Lab2 | Corte final integrado; ubicación curricular validada en U2 |
-| `V001` | `VID-MAI-U1-04` | U3 | Integrales y acumulación | Lab3 | Corte final integrado; ID curricular legado pendiente de migración coordinada |
+| `V001` | `VID-MAI-U3-01` | U3 | Integrales y acumulación | Lab3 | Corte final integrado; ID curricular alineado con U3 |
 | `V002` | `VID-MAI-U1-01` | U1 | Sucesiones, convergencia, series y error | Lab1 | Guion y storyboard listos; revisión de narración pendiente |
 | `V003` | `VID-MAI-U1-02` | U1 | Búsqueda de raíces | Lab1 | Guion y storyboard listos; revisión de narración pendiente |
 | `V004` | `VID-MAI-U1-03` | U1 | Interpolación | Lab1 | Guion y storyboard listos; revisión de narración pendiente |
 | `V005` | `VID-MAI-U2-02` | U2 | Optimización | Lab2 | Guion y storyboard listos; revisión de narración pendiente |
-| `V006` | `VID-MAI-U3-01` | U3 | EDO separables y modelo de enfriamiento | Lab3 | Guion y storyboard listos; revisión de narración pendiente |
+| `V006` | `VID-MAI-U3-02` | U3 | EDO separables y modelo de enfriamiento | Lab3 | Guion y storyboard listos; revisión de narración pendiente |
 
 ## Cortes finales disponibles
 

@@ -2,9 +2,9 @@
 
 - **Título:** Enfriamiento: una regla de cambio y su trayectoria.
 - **Unidad operativa del catálogo:** 3; el mapa general Manim también menciona solución numérica de EDO en Unidad 2. La tensión se registra, no se resuelve aquí.
-- **ID curricular:** `VID-MAI-U3-01` · **RA:** RA5.
+- **ID curricular:** `VID-MAI-U3-02` · **RA:** RA5.
 - **Bloque:** EDO separable, equilibrio, condición inicial, solución exacta de enfriamiento, Euler, error absoluto/relativo, orden uno, estabilidad y ajuste/validación.
-- **Material base:** Cuadernos 14, 15 y 20; Laboratorio 3.
+- **Material base:** Cuadernos 10, 15 y 20; Laboratorio 3.
 - **Narrativa:** una extrapolación lineal absurda de la rapidez inicial motiva una ley dependiente del estado; el exceso `T−T_a` se mantiene como objeto persistente.
 - **Escenas:** 9.
 - **Duración estimada:** 968 palabras habladas en 9 escenas; 6:41 de locución a 145 ppm y aproximadamente 7:13 con una reserva editorial del 8 % para pausas. Es estimación de lectura, no timestamp ni duración de montaje.

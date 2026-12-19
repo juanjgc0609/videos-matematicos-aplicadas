@@ -2,7 +2,7 @@
 
 ## Fuentes curriculares primarias
 
-- Cuadernos 14, 15 y 20; Laboratorio 3.
+- Cuadernos 10, 15 y 20; Laboratorio 3.
 - Laboratorio 3 — EDO de enfriamiento; Cuaderno 20 para ajuste y validación.
 - Catálogo de videos y matriz de resultados de aprendizaje del repositorio de Matemáticas Aplicadas I.
 

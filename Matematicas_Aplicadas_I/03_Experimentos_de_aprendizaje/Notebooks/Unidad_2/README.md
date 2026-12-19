@@ -1,10 +1,12 @@
-# Matemáticas Aplicadas I — Unidad 2
+# Unidad 2. Derivadas, aproximación y optimización
 
-Cuadernos de contenido de esta unidad, según la secuencia curricular del curso.
+La unidad introduce la derivada antes de los métodos que dependen de ella. Desarrolla aproximación local, Newton, derivación implícita, diferencias finitas y optimización.
 
-- [Aplicadas1_Cuad10](Cuaderno_17_optimizacion.ipynb)
-- [Aplicadas1_Cuad17_diferenciacion_numerica](Cuaderno_16_diferenciacion_numerica.ipynb)
-- [Aplicadas1_Cuad18_optimizacion_numerica_1d](Cuaderno_18_optimizacion_numerica_1d.ipynb)
-- [Aplicadas1_Cuad7](Cuaderno_13_la_derivada.ipynb)
-- [Aplicadas1_Cuad8](Cuaderno_15_derivacion_implicita.ipynb)
-- [Aplicadas1_Cuad9](Cuaderno_14_aproximaciones_de_primer_orden.ipynb)
+## Cuadernos
+
+- [Cuaderno 9. La derivada](Cuaderno_09_la_derivada.ipynb)
+- [Cuaderno 10. Aproximaciones de primer orden y método de Newton](Cuaderno_10_aproximaciones_de_primer_orden_y_newton.ipynb)
+- [Cuaderno 11. Derivación implícita](Cuaderno_11_derivacion_implicita.ipynb)
+- [Cuaderno 12. Diferenciación numérica](Cuaderno_12_diferenciacion_numerica.ipynb)
+- [Cuaderno 13. Optimización](Cuaderno_13_optimizacion.ipynb)
+- [Cuaderno 14. Optimización numérica en una variable](Cuaderno_14_optimizacion_numerica_1d.ipynb)

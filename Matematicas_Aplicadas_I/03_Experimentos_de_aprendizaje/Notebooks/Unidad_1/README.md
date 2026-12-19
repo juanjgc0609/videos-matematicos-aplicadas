@@ -1,16 +1,14 @@
-# Matemáticas Aplicadas I — Unidad 1
+# Unidad 1. Fundamentos, error, raíces e interpolación
 
-Cuadernos de contenido de esta unidad, según la secuencia curricular del curso.
+Esta unidad desarrolla los prerrequisitos y métodos de aproximación que no requieren derivadas: sucesiones, funciones, límites, error, búsqueda de raíces acotada e interpolación.
 
-- [Aplicadas1_Cuad1](Cuaderno_01_celdas_de_texto_y_markdown.ipynb)
-- [Aplicadas1_Cuad11](Cuaderno_09_la_integral_definida.ipynb)
-- [Aplicadas1_Cuad12](Cuaderno_10_sumas_de_riemann.ipynb)
-- [Aplicadas1_Cuad13](Cuaderno_11_aproximacion_numerica_de_integrales.ipynb)
-- [Aplicadas1_Cuad15_error_convergencia_estabilidad](Cuaderno_07_error_convergencia_estabilidad.ipynb)
-- [Aplicadas1_Cuad16_raices_interpolacion](Cuaderno_08_raices_interpolacion.ipynb)
-- [Aplicadas1_Cuad19_cuadratura_avanzada](Cuaderno_12_cuadratura_avanzada.ipynb)
-- [Aplicadas1_Cuad2](Cuaderno_02_celdas_de_codigo_y_primeros_pasos_con_python.ipynb)
-- [Aplicadas1_Cuad3](Cuaderno_03_sucesiones_y_limites_de_sucesiones.ipynb)
-- [Aplicadas1_Cuad4](Cuaderno_04_funciones.ipynb)
-- [Aplicadas1_Cuad5](Cuaderno_05_limites_y_continuidad_de_funciones.ipynb)
-- [Aplicadas1_Cuad6](Cuaderno_06_teoremas_sobre_limites.ipynb)
+## Cuadernos
+
+- [Cuaderno 1. Celdas de texto y Markdown](Cuaderno_01_celdas_de_texto_y_markdown.ipynb)
+- [Cuaderno 2. Celdas de código y primeros pasos con Python](Cuaderno_02_celdas_de_codigo_y_primeros_pasos_con_python.ipynb)
+- [Cuaderno 3. Sucesiones y límites de sucesiones](Cuaderno_03_sucesiones_y_limites_de_sucesiones.ipynb)
+- [Cuaderno 4. Funciones](Cuaderno_04_funciones.ipynb)
+- [Cuaderno 5. Límites y continuidad de funciones](Cuaderno_05_limites_y_continuidad_de_funciones.ipynb)
+- [Cuaderno 6. Teoremas sobre límites](Cuaderno_06_teoremas_sobre_limites.ipynb)
+- [Cuaderno 7. Error, convergencia y estabilidad numérica](Cuaderno_07_error_convergencia_estabilidad.ipynb)
+- [Cuaderno 8. Búsqueda de raíces e interpolación](Cuaderno_08_raices_interpolacion.ipynb)

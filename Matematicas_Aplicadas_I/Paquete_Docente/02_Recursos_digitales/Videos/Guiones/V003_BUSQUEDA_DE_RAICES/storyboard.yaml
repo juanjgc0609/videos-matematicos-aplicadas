@@ -1,148 +1,29 @@
-video: V003
-titulo: 'Encontrar una raíz: cómo decide una calculadora'
-estado: revision_pares_adjudicada_v1.5; pendiente_de_aprobacion_editorial
+version: 1
+id: V003
+id_curricular: VID-MAI-U1-02
 curso: Matemáticas Aplicadas I
 unidad: 1
-id_curricular: VID-MAI-U1-02
-resultado_aprendizaje: RA2
-duracion: por estimar a partir del texto hablado; sin timestamps ni producción en esta fase
-fps: 30
-resolucion:
-- 1920
-- 1080
-principio_visual: Una ecuación cúbica de referencia y una raíz son el caso persistente; los métodos se comparan
-  por garantías, fallos y costo, no por ranking.
+cuaderno: 8
+titulo: "Encontrar una raíz: cómo decide una calculadora"
+principio_editorial: "Presentar métodos sin derivadas; Newton y otros métodos diferenciales corresponden a Unidad 2."
 escenas:
-- id: 01_calculadora_raiz
-  funcion_narrativa: Crear una pregunta sobre cómo un algoritmo encuentra un cero.
-  ancla_de_narracion: Calculadora que devuelve 1.3247… para x³−x−1=0.
-  estado_visual_inicial: Pantalla de calculadora sin desarrollo visible.
-  accion_y_transformacion: Revelar el resultado, ocultar los pasos y conectar con Herón de V002.
-  que_debe_inferir_el_espectador: Una raíz numérica se obtiene mediante una secuencia de reglas, no por una pantalla
-    mágica.
-  camara_y_composicion: Macro del resultado, transformación de dígitos en una curva.
-  tecnica_candidata:
-  - Manim
-  - Motion graphics
-  controles_de_fidelidad:
-  - No afirmar que el cúbico carece de solución cerrada.
-  transicion: La ecuación se convierte en función.
-  formula_o_datos: f(x)=x³−x−1.
-- id: 02_cero_y_residuo
-  funcion_narrativa: Definir raíz como cero y diferenciarla del residuo.
-  ancla_de_narracion: Curva y=f(x) cruzando el eje horizontal.
-  estado_visual_inicial: Eje x y curva cúbica.
-  accion_y_transformacion: Marcar la intersección y el valor |f(x)| como distancia vertical.
-  que_debe_inferir_el_espectador: La raíz hace f(x)=0; un candidato tiene un residuo cuantificable.
-  camara_y_composicion: Seguimiento de la curva hasta el cruce.
-  tecnica_candidata:
-  - Manim
-  - MathTex
-  controles_de_fidelidad:
-  - Raíz aproximada ≈1.3247179572.
-  transicion: El punto de cruce queda encerrado en [1,2].
-  formula_o_datos: f(x*)=0.
-- id: 03_existencia_y_unicidad
-  funcion_narrativa: Separar existencia por IVT de unicidad por monotonía.
-  ancla_de_narracion: f(1)=-1, f(2)=5.
-  estado_visual_inicial: Curva en el intervalo [1,2].
-  accion_y_transformacion: Mostrar el cambio de signo y después f′>0 en todo el intervalo.
-  que_debe_inferir_el_espectador: El cambio de signo garantiza al menos una raíz; la monotonía creciente, a lo sumo
-    una.
-  camara_y_composicion: Cámara sobre el intervalo y recorrido de derivada positiva.
-  tecnica_candidata:
-  - Manim
-  - MathTex
-  controles_de_fidelidad:
-  - f(1)=-1; f(2)=5; f′=3x²−1>0 en [1,2].
-  transicion: El intervalo se divide a la mitad.
-  formula_o_datos: Continuidad + cambio de signo; f′(x)>0.
-- id: 04_biseccion
-  funcion_narrativa: Mostrar la garantía de encerrar la raíz en cada paso.
-  ancla_de_narracion: Intervalo [a,b] con signos opuestos.
-  estado_visual_inicial: Pasillo numérico.
-  accion_y_transformacion: Calcular punto medio; conservar la mitad con cambio de signo, sea [a,m] o [m,b].
-  que_debe_inferir_el_espectador: Cada iteración conserva la raíz y reduce longitud a la mitad.
-  camara_y_composicion: Cenital del intervalo; signos visibles después de cada paso.
-  tecnica_candidata:
-  - Manim procedural
-  controles_de_fidelidad:
-  - Siempre conservar el subintervalo con cambio de signo.
-  transicion: La recurrencia de intervalos se transforma en y=g(x).
-  formula_o_datos: m=(a+b)/2.
-- id: 05_punto_fijo_dos_reescrituras
-  funcion_narrativa: Contrastar una transformación contractiva con otra divergente para la misma ecuación.
-  ancla_de_narracion: y=x, y=g1(x), y=g2(x), x0=1.5.
-  estado_visual_inicial: Gráfica de punto fijo.
-  accion_y_transformacion: Telaraña g1 converge; telaraña g2 se dispara.
-  que_debe_inferir_el_espectador: Equivalencia algebraica no implica convergencia de la iteración.
-  camara_y_composicion: Dos paneles con misma escala al comienzo; el divergente sale de marco con corte justificado.
-  tecnica_candidata:
-  - Manim
-  controles_de_fidelidad:
-  - g1=(x+1)^(1/3), |g1′|≤0.210 en [1,2].
-  - g2=x³−1; |g2′(r)|≈5.26>1.
-  - No confundir condición suficiente con necesaria.
-  transicion: La telaraña converge y se transforma en tangente.
-  formula_o_datos: Punto fijo x_(n+1)=g(x_n).
-- id: 06_newton_y_fallo
-  funcion_narrativa: Mostrar la rapidez local de Newton y un fallo reproducible.
-  ancla_de_narracion: Tangente en x0=1.5 y punto donde f′=0.
-  estado_visual_inicial: Curva cúbica y aproximación inicial.
-  accion_y_transformacion: Cinco pasos desde 1.5; luego ubicar x0=1/√3 con tangente horizontal; nota secundaria
-    de x0=.5 tarda21.
-  que_debe_inferir_el_espectador: La rapidez de Newton depende de la semilla; f′=0 hace indefinido el paso.
-  camara_y_composicion: Seguimiento de tangente, luego pausa total en tangente horizontal.
-  tecnica_candidata:
-  - Manim
-  - Cámara virtual
-  controles_de_fidelidad:
-  - 'x0=1.5: 5 iteraciones a tolerancia 1e−10.'
-  - 'x0=1/√3: f′=0.'
-  - 'x0=.5: 21 iteraciones en la implementación de referencia.'
-  transicion: Dos puntos generan una secante.
-  formula_o_datos: x_(n+1)=x_n−f(x_n)/f′(x_n).
-- id: 07_secante_y_brent
-  funcion_narrativa: Explicar cómo usan información secante y método híbrido.
-  ancla_de_narracion: Dos aproximaciones; intervalo con cambio de signo.
-  estado_visual_inicial: Dos puntos unidos por recta secante.
-  accion_y_transformacion: Secante extrapola; Brent salvaguarda el intervalo alternando bisección, secante e interpolación
-    cuadrática inversa.
-  que_debe_inferir_el_espectador: 'Brent no es solo rápido: conserva garantías por salvaguardas cuando existe bracket.'
-  camara_y_composicion: Panel doble; no utilizar barras de ranking.
-  tecnica_candidata:
-  - Manim
-  controles_de_fidelidad:
-  - Brent es para raíces con bracket; no confundir con Brent de minimización.
-  transicion: La comparación cambia iteraciones por evaluaciones.
-  formula_o_datos: Secante sin f′ explícita; Brent híbrido.
-- id: 08_evaluaciones_no_ranking
-  funcion_narrativa: Comparar costo de una ejecución con tolerancia fija.
-  ancla_de_narracion: Tabla de métodos y llamadas a funciones.
-  estado_visual_inicial: Tabla vacía.
-  accion_y_transformacion: Revelar iteraciones y evaluaciones de f; separar f′ de Newton.
-  que_debe_inferir_el_espectador: Iteraciones no son costo total; conteos dependen de tolerancias e implementación.
-  camara_y_composicion: Vista frontal de tabla; resaltar tolerancia y versión de SciPy.
-  tecnica_candidata:
-  - Motion graphics 2D
-  controles_de_fidelidad:
-  - SciPy 1.17.0; xtol=1e−10; valores de una ejecución.
-  - Newton 10 llamadas incluye derivadas.
-  transicion: La tabla se reordena en un árbol de decisión conceptual.
-  formula_o_datos: Bisección 34/36; Brent 8/9; secante 8/9; Newton 5/10.
-- id: 09_conexion_heron_y_calibracion
-  funcion_narrativa: Cerrar con transferencia entre episodios y el uso de métodos sencillos cuando bastan.
-  ancla_de_narracion: Fórmula Herón y recta de calibración lineal.
-  estado_visual_inicial: Raíz cúbica marcada.
-  accion_y_transformacion: Relacionar Herón con Newton; mostrar despeje de calibración lineal como contraste.
-  que_debe_inferir_el_espectador: La elección correcta puede ser una inversión algebraica simple o un método numérico,
-    según modelo.
-  camara_y_composicion: Composición que enlaza V002 y luego vuelve al sensor del Lab1.
-  tecnica_candidata:
-  - Manim
-  - Motion graphics
-  controles_de_fidelidad:
-  - T estimada reportada como 34.9±0.6°C; u solo por lectura.
-  - No decir que el Lab1 necesita raíz no lineal.
-  transicion: Cierre hacia simulador de raíces.
-  formula_o_datos: Herón es Newton aplicado a x²−2.
+  - numero: 1
+    titulo: "¿Qué significa encontrar una raíz?"
+    concepto: "Cero de la función, residuo y aproximación."
+    visual: "Gráfica de x^3-x-1 y aproximación de su intersección con el eje."
+  - numero: 2
+    titulo: "Bisección conserva un intervalo"
+    concepto: "Continuidad, cambio de signo y reducción a la mitad."
+    visual: "Intervalo [1,2] que se divide conservando signos opuestos."
+  - numero: 3
+    titulo: "Secante usa dos aproximaciones"
+    concepto: "Intersección de una recta secante con el eje horizontal."
+    visual: "Dos evaluaciones y una nueva aproximación; residuo visible."
+  - numero: 4
+    titulo: "Brent combina rapidez y resguardo"
+    concepto: "Pasos interpolados con retorno a bisección cuando hace falta."
+    visual: "Propuesta interpolada dentro de un intervalo de seguridad."
+  - numero: 5
+    titulo: "Elegir según la información disponible"
+    concepto: "Comparación de hipótesis, costo y garantías."
+    visual: "Resumen de métodos y cierre con tolerancia."

@@ -2,7 +2,7 @@
 
 ## Fuentes curriculares primarias
 
-- Cuadernos 9, 10 y 18; Laboratorio 2.
+- Cuadernos 15, 10 y 18; Laboratorio 2.
 - Laboratorio 2 — optimización de un parámetro operativo.
 - Catálogo de videos y matriz de resultados de aprendizaje del repositorio de Matemáticas Aplicadas I.
 

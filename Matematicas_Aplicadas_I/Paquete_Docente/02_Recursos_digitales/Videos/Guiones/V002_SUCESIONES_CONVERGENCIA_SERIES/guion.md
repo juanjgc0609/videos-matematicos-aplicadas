@@ -106,11 +106,11 @@ Regresemos a √2. Las aproximaciones no solo se acercan: cada corrección utili
 
 Esa es la convergencia cuadrática de la iteración de Herón, que es un caso particular del método de Newton. No significa que cualquier iteración sea así de rápida ni que cualquier punto inicial funcione.
 
-En el siguiente video veremos cómo la misma idea de Newton se utiliza para encontrar raíces de otras ecuaciones.
+En el siguiente video compararemos métodos de búsqueda de raíces que utilizan valores de la función, sin derivadas.
 
 **Dirección visual**
 
-Mostrar la secuencia de errores en escala logarítmica: aproximadamente `4.14×10⁻¹`, `8.58×10⁻²`, `2.45×10⁻³`, `2.12×10⁻⁶`, `1.59×10⁻¹²`. Los dígitos correctos se fijan progresivamente. Conectar la recurrencia de Herón con la fórmula general de Newton que aparecerá en V003.
+Mostrar la secuencia de errores en escala logarítmica: aproximadamente `4.14×10⁻¹`, `8.58×10⁻²`, `2.45×10⁻³`, `2.12×10⁻⁶`, `1.59×10⁻¹²`. Los dígitos correctos se fijan progresivamente. Describir únicamente el comportamiento de la recurrencia de Herón.
 
 **Fidelidad**: el orden cuadrático es local y corresponde a esta iteración aplicada a √2. No presentar la velocidad como garantía global para cualquier semilla o función.
 

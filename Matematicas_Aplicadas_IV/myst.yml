@@ -74,7 +74,7 @@ site:
     logo: _static/icesi-logo.svg
     logo_dark: _static/icesi-logo-dark.svg
     logo_text: Matemáticas Aplicadas IV
-    logo_url: https://www.icesi.edu.co/
+    logo_url: https://juanjgc0609.github.io/videos-matematicos-aplicadas/
     logo_alt: Universidad Icesi
     style: _static/icesi.css
     folders: true

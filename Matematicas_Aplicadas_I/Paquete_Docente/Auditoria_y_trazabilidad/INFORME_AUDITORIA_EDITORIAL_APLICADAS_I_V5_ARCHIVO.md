@@ -58,7 +58,7 @@ Se revisó la secuencia original y se conservó su contenido base. Las actividad
 - C11 y C12: se reemplazaron referencias a hojas externas ausentes por actividades autónomas de Darboux y sumas de Riemann.
 - C14: se corrigió notación/explicación del Teorema Fundamental del Cálculo y se agregó una visualización de $G(x)=\int_0^x e^{-t}\,dt=1-e^{-x}$, con salida estática alternativa.
 
-### Cuadernos 15–20
+### Cuadernos 11–20
 
 - **C15 — error, convergencia y estabilidad:** se fortaleció la distinción entre error, residuo, condicionamiento, convergencia y estabilidad. La demostración de suma compensada ahora sí produce pérdida de unidades pequeñas en suma secuencial y la contrasta con Kahan y `math.fsum`. El análisis de Euler para $y'=-ky$ se alinea con el factor $1-kh$ y su región de estabilidad.
 - **C16 — raíces e interpolación:** Newton solo declara convergencia cuando paso y residuo son pequeños; se incluyen métodos de raíz, comparación de interpolación equiespaciada/Chebyshev y spline cúbico, además de una tabla numérica de calibración autónoma. La cota de bisección usa el número real de iteraciones.

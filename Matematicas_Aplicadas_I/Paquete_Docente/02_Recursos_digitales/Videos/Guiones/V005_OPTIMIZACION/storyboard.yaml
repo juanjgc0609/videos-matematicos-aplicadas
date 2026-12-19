@@ -104,7 +104,7 @@ escenas:
   estado_visual_inicial: Intervalo acotado con subintervalos.
   accion_y_transformacion: Mostrar la rutina `bounded` del Laboratorio 2 como método acotado de SciPy; anotar que
     su implementación combina pasos de sección áurea e interpolación parabólica. Separarla del algoritmo manual
-    del Cuaderno 18.
+    del Cuaderno 14.
   que_debe_inferir_el_espectador: Solucionador numérico y algoritmo manual son estrategias distintas.
   camara_y_composicion: Dos paneles etiquetados, sin mezclarlos ni adjudicar internals no documentados.
   tecnica_candidata:

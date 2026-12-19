@@ -1,24 +1,24 @@
 # Calendario académico
 
-Secuencia semanal de contenidos, actividades y entregas de Matemáticas Aplicadas I. La organización puede ajustarse de acuerdo con el desarrollo del curso.
+La secuencia sigue el sílabo y el orden de aprendizaje de los veinte cuadernos. La Unidad 1 desarrolla aproximación, sucesiones, límites, error, raíces e interpolación; la Unidad 2 introduce cálculo diferencial y optimización; la Unidad 3 aborda integración, cuadratura y modelos diferenciales.
 
 | Semana | Unidad y cuadernos | Contenidos y actividades | Entregas y evaluaciones |
 |---:|---|---|---|
-| 1 | U1 — Cuadernos 1–3 | Presentación del curso, acuerdos, equipos y uso de cuadernos. Python/Colab y sucesiones. Límites de sucesiones, aproximaciones y lectura de errores | Asignación de Entrega 1. |
-| 2 | U1 — Cuadernos 4–7 | Funciones, dominios, límites y continuidad. Leyes de límites, valor intermedio, error absoluto/relativo y convergencia. Cierre de **Entrega 1** | **Entrega 1**. |
-| 3 | U1 — Cuadernos 5–6 y 8 | Existencia de raíces y método de bisección. Punto fijo y Newton: condiciones de convergencia, tolerancias y fallos | Asignación de Entrega 2. |
-| 4 | U1 — Cuaderno 8 | Secante y Brent. Garantías, costo y criterios de uso. Interpolación de Lagrange, nodos de Chebyshev y fenómeno de Runge. Cierre de **Entrega 2** | **Entrega 2**. |
-| 5 | U1 — Cuadernos 8–10 | Splines cúbicos y diferencia entre interpolación y ajuste. Integral definida, particiones y sumas de Riemann | Asignación de Entrega 3. |
-| 6 | U1 — Cuadernos 9–12 | Reglas de punto medio, trapecio y Simpson. Gauss–Legendre, Romberg y cuadratura adaptativa. Cierre de **Entrega 3** y síntesis de U1 | **Entrega 3**. |
-| 7 | Cierre de U1 | Síntesis de aproximación, error, raíces, interpolación y cuadratura. **Jornada 1** | **Jornada 1 (20 %)** |
-| 8 | U2 — Cuaderno 13 y Cuaderno 14 | Derivada como tasa de cambio, tangente y aproximación afín. Derivación implícita y sensibilidad local | Asignación de Entrega 4. Inicio de U2. |
-| 9 | U2 — Cuaderno 15, Cuaderno 14 y Cuaderno 16 | Taylor y aproximación de primer orden. Diferencias finitas. Cierre de **Entrega 4** y asignación de **Entrega 5** | **Entrega 4**. Asignación de Entrega 5. |
-| 10 | U2 — Cuaderno 16, Cuaderno 17 y Cuaderno 18 | Diferencias hacia adelante, atrás y centradas. Truncamiento y redondeo. Richardson, optimización unidimensional y búsqueda acotada. Trabajo de Entrega 5 | Trabajo de Entrega 5. |
-| 11 | U2 — Cuaderno 17, Cuaderno 18 y Cuaderno 16 | Descenso de gradiente en una variable, tamaño de paso y convergencia. Sección áurea, revisión de extremos y cierre de **Entrega 5** | **Entrega 5**. |
-| 12 | Cierre de U2 | Síntesis de derivación, sensibilidad, aproximación local y optimización. **Jornada 2** | **Jornada 2 (20 %)** |
-| 13 | U3 — Cuaderno 19 | Teorema Fundamental del Cálculo e interpretación de acumulación. Técnicas básicas de integración y conexión con problemas de valor inicial | Asignación de Entrega 6. Inicio de U3. |
-| 14 | U3 — Cuaderno 19 y Cuaderno 20 | EDO de primer orden y ecuaciones separables. Crecimiento, enfriamiento o vaciado. Calibración de parámetros, interpretación de residuos y condición inicial. Cierre de **Entrega 6** y asignación de **Entrega 7** | **Entrega 6**. Asignación de Entrega 7. Avance del proyecto/laboratorio. |
-| 15 | U3 — Cuaderno 20 | Método de Euler escalar, tamaño de paso, error y comparación con solución exacta cuando exista. Aplicaciones integradoras. Cierre de **Entrega 7** y del componente aplicado | **Entrega 7** y entrega del proyecto/laboratorios. |
-| 16 | Cierre de U3 | Síntesis de TFC, EDO separables, Euler y modelos. **Jornada 3** | **Jornada 3 (20 %)**. |
+| 1 | U1 · Cuadernos 1–3 | Uso de notebooks, Python y Colab; sucesiones, sumas parciales y límites de sucesiones. | Asignación de Entrega 1. |
+| 2 | U1 · Cuadernos 4–5 | Funciones, límites y continuidad. | Trabajo de Entrega 1. |
+| 3 | U1 · Cuadernos 6–7 | Teoremas sobre límites; error, convergencia y estabilidad. | Entrega 1; asignación de Entrega 2. |
+| 4 | U1 · Cuaderno 8 | Existencia de raíces, bisección, secante y Brent. Se justifican métodos sin derivadas. | Trabajo de Entrega 2. |
+| 5 | U1 · Cuaderno 8 | Interpolación y confiabilidad de aproximaciones. Jornada 1. | Entrega 2; Jornada 1 (20 %). |
+| 6 | U2 · Cuadernos 9–10 | Derivada, aproximación local y método de Newton después de estudiar la derivada. | Inicio de U2; asignación de Entrega 3. |
+| 7 | U2 · Cuadernos 11–12 | Derivación implícita y diferenciación numérica. | Entrega 3. |
+| 8 | U2 · Cuadernos 12–13 | Error de diferencias finitas, sensibilidad, extremos y optimización. | Asignación de Entrega 4. |
+| 9 | U2 · Cuadernos 13–14 | Optimización en una variable, sección áurea y descenso por gradiente. | Trabajo de Entrega 4. |
+| 10 | Cierre de U2 · Cuaderno 14 | Síntesis de derivadas, aproximación, optimización y selección de métodos. Jornada 2. | Entrega 4; Jornada 2 (20 %). |
+| 11 | U3 · Cuadernos 15–16 | Integral definida como acumulación, particiones y sumas de Riemann. | Inicio de U3; asignación de Entrega 5. |
+| 12 | U3 · Cuadernos 16–17 | Sumas de Riemann y cuadraturas compuestas. | Trabajo de Entrega 5. |
+| 13 | U3 · Cuadernos 17–18 | Error de cuadratura, Gauss–Legendre, Romberg y métodos adaptativos. | Entrega 5; asignación de Entrega 6. |
+| 14 | U3 · Cuadernos 18–19 | Cuadratura y Teorema Fundamental del Cálculo. | Trabajo de Entrega 6. |
+| 15 | U3 · Cuadernos 19–20 | Antiderivadas, ecuaciones separables, calibración y Euler. | Entrega 6; asignación de Entrega 7; avance aplicado. |
+| 16 | Cierre de U3 · Cuaderno 20 | Síntesis de integración y modelos con condición inicial. Jornada 3. | Entrega 7 y Jornada 3 (20 %). |
 
-Las entregas se identifican por su función académica. Google Colab es el entorno de trabajo cuando una actividad requiere ejecución computacional.
+Google Colab es el entorno de ejecución cuando una actividad lo requiere; no sustituye el nombre académico de la Entrega.

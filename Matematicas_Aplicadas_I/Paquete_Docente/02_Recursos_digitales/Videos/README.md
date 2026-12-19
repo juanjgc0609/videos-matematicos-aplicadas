@@ -11,9 +11,8 @@ La carpeta permanece reservada para la integración posterior del repositorio au
 | Identificador | Bloque conceptual | Alcance de la pieza | Estado |
 |---|---|---|---|
 | `VID-MAI-U1-01` | Sucesiones, límites, convergencia y error | Qué significa que una aproximación converja; sucesiones y series; límites; error absoluto/relativo; precisión y lectura crítica de resultados. | Pendiente de integrar desde Manim |
-| `VID-MAI-U1-02` | Búsqueda de raíces: resolver ecuaciones con sentido | Interpretación de una raíz; intervalos y cambio de signo; bisección, punto fijo, Newton, secante y selección del método según garantías, datos y costo. | Pendiente de integrar desde Manim |
+| `VID-MAI-U1-02` | Búsqueda de raíces: resolver ecuaciones con sentido | Interpretación de una raíz; cambio de signo y bisección; secante y Brent. Newton se estudia en la Unidad 2, después de introducir la derivada. | Pendiente de integrar desde Manim |
 | `VID-MAI-U1-03` | Interpolación: reconstruir una función a partir de datos | Interpolación de Lagrange, elección de nodos, Chebyshev, fenómeno de Runge, splines y diferencia entre interpolar y ajustar. | Pendiente de integrar desde Manim |
-| `VID-MAI-U1-04` | La integral como acumulación: área, distancia y cuadratura | Integral definida como acumulación; caso lineal y caso curvo; distancia y energía acumulada; sumas de Riemann; extremos izquierdo/derecho; punto medio, trapecio y Simpson; lectura del error y conexión con el Teorema Fundamental. | Pendiente de integrar desde Manim |
 
 ### U2
 
@@ -26,8 +25,7 @@ La carpeta permanece reservada para la integración posterior del repositorio au
 
 | Identificador | Bloque conceptual | Alcance de la pieza | Estado |
 |---|---|---|---|
-| `VID-MAI-U1-04` | La integral como acumulación: área, distancia y cuadratura | Integral definida como acumulación; caso lineal y caso curvo; distancia y energía acumulada; sumas de Riemann; extremos izquierdo/derecho; punto medio, trapecio y Simpson; lectura del error y conexión con el Teorema Fundamental. | Pendiente de integrar desde Manim |
-| `VID-MAI-U3-01` | EDO separables: modelar cambios a partir de una condición inicial | Variable de estado, tasa de cambio, separación de variables, equilibrio, condición inicial y aplicaciones como enfriamiento/crecimiento; conexión con Euler escalar y validación de trayectoria. | Pendiente de integrar desde Manim |
+| `VID-MAI-U3-02` | EDO separables: modelar cambios a partir de una condición inicial | Variable de estado, tasa de cambio, separación de variables, equilibrio, condición inicial y aplicaciones como enfriamiento/crecimiento; conexión con Euler escalar y validación de trayectoria. | Pendiente de integrar desde Manim |
 
 ## Uso pedagógico
 
