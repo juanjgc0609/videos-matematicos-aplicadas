@@ -8,7 +8,7 @@ Se fusionaron actividades con continuidad temática. No se eliminó ningún note
 
 | Entrega nueva | Fuentes | Contenido |
 |---:|---|---|
-| 1 | 1 + 2 | Vectores, normas, representación de datos, covarianza, matrices y transformaciones. |
+| 1 | 1 + 2 | Vectores, normas, representación de datos, covarianza, matrices, determinantes y transformaciones. |
 | 2 | 4 | Sistemas iterativos y cadenas de Markov. |
 | 3 | 3 | Funciones de varias variables y geometría de nivel. |
 | 4 | 5 + 6 | Derivadas parciales, gradiente, Jacobiano, regla de la cadena y Hessiano. |

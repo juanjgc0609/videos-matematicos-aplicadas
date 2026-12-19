@@ -1,5 +1,5 @@
 # Recursos digitales
 
-Explora los conceptos del curso mediante aplicaciones interactivas. Los videos disponibles acompañan los cuadernos en los que se estudia cada tema.
+Los recursos se presentan en el orden en que apoyan el aprendizaje. Cada simulador se abre después de estudiar el concepto y las instrucciones del cuaderno correspondiente. Los videos se integrarán en los temas cuando sus versiones finales estén disponibles.
 
-- [Abrir simuladores interactivos](Simuladores_y_herramientas/README.md)
+[Consultar los simuladores interactivos](Simuladores_y_herramientas/README.md)

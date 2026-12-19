@@ -12,6 +12,11 @@ html {
   scroll-behavior: smooth;
 }
 
+/* El material se consulta desde las páginas del curso. */
+.myst-fm-downloads-dropdown {
+  display: none !important;
+}
+
 body {
   color: var(--icesi-ink);
   background: var(--icesi-surface);

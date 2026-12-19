@@ -1,3 +1,5 @@
-# Laboratorios — Matemáticas Aplicadas II
+# Laboratorios de exploración
 
-Cada guía integra preparación conceptual por bloques (videos compartidos), exploración mediante simuladores y aplicación a un problema. Los videos se referencian desde estas guías; no se asigna un video por Colab o por cuaderno. Consulte cada laboratorio para identificar los recursos que necesita antes de comenzar.
+Estas tres guías ofrecen práctica integrada con transformaciones y Markov, geometría diferencial y optimización, e integración múltiple. Sirven para ensayar ideas, código y simuladores y para llegar preparado al proyecto aplicado.
+
+Los laboratorios son actividades formativas sin calificación sumativa. El proyecto aplicado es el producto integrador del curso. Cada guía indica los conceptos previos necesarios y propone preguntas de análisis; las respuestas deben explicar qué representa la salida computacional y qué límites tiene.

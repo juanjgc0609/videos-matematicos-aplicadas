@@ -17,7 +17,7 @@
 - **Escena 07:** I=(1−e⁻¹)^6≈0.063796887676. Semilla 2026, N=65536: MC≈0.064272643892; SE≈0.000195741530; Sobol scrambled≈0.063797103868.
   - Límite o hipótesis: No tratar el SE de MC como intervalo formal del resultado Sobol. Una sola corrida Sobol no proporciona por sí sola una estimación convencional de incertidumbre.
 - **Escena 08:** p(x,y)=x+y, 0≤x,y≤1; p_X(x)=x+1/2; p_Y(y)=y+1/2; E[X]=E[Y]=7/12.
-  - Límite o hipótesis: La densidad integra uno. No confundir este ejemplo probabilístico con la matriz de covarianza del Cuaderno 2.
+  - Límite o hipótesis: La densidad integra uno. No confundir este ejemplo probabilístico con la matriz de covarianza del Cuaderno 3.
 - **Escena 09:** Comparar costo, regularidad, dimensión, error y presupuesto de evaluaciones.
   - Límite o hipótesis: No dar una regla universal por dimensión sin considerar integrando y dominio.
 

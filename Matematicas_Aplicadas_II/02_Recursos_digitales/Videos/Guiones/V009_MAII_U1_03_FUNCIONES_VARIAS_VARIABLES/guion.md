@@ -2,7 +2,7 @@
 
 **Identificador curricular:** `VID-MAII-U1-03`  
 **Curso:** Matemáticas Aplicadas II · Unidad 1  
-**Cuadernos:** Cuaderno 3 — Funciones de varias variables  
+**Cuadernos:** Cuaderno 4 — Funciones de varias variables<br>
 **Laboratorio de preparación:** Laboratorio 2 — Geometría, gradiente y optimización  
 **Simulador asociado:** `simulador_gradiente_superficies.html`  
 **Resultado de aprendizaje:** RA3

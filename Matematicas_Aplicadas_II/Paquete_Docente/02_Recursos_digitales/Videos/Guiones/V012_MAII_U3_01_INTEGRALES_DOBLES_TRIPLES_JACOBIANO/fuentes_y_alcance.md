@@ -2,7 +2,7 @@
 
 ## Materiales curriculares primarios consultados
 
-Notebooks/Cuaderno_08_integrales_dobles_rectangulos.ipynb; Notebooks/Cuaderno_09_integrales_dobles_regiones_generales.ipynb; Notebooks/Cuaderno_10_integrales_triples_mapeos_geometricos.ipynb; Entregas/Entrega_06_integrales_dobles_cambio_variables.ipynb; Laboratorios/Laboratorio_03_integracion_multiple_MonteCarlo.ipynb
+Notebooks/Cuaderno_09_integrales_dobles_rectangulos.ipynb; Notebooks/Cuaderno_10_integrales_dobles_regiones_generales.ipynb; Notebooks/Cuaderno_11_integrales_triples_mapeos_geometricos.ipynb; Entregas/Entrega_06_integrales_dobles_cambio_variables.ipynb; Laboratorios/Laboratorio_03_integracion_multiple_MonteCarlo.ipynb
 
 ## Alcance de la correspondencia
 

@@ -2,7 +2,7 @@
 
 **Identificador curricular:** `VID-MAII-U3-02`  
 **Curso:** Matemáticas Aplicadas II · Unidad 3  
-**Cuadernos:** Cuaderno 11 — Monte Carlo, cuasi-Monte Carlo, densidades y esperanzas  
+**Cuadernos:** Cuaderno 12 — Monte Carlo, cuasi-Monte Carlo, densidades y esperanzas<br>
 **Laboratorio de preparación:** Laboratorio 3 — Integración múltiple y Monte Carlo  
 **Simulador asociado:** `simulador_integracion_multiple.html`  
 **Resultado de aprendizaje:** RA5
@@ -140,7 +140,7 @@ Sobol no debe llamarse simplemente “más uniforme en todo caso”; la ventaja 
 
 ### Escena 07. Una comparación reproducible en seis dimensiones
 
-**Intención narrativa:** Mostrar el resultado del Cuaderno 11 con cautela estadística.
+**Intención narrativa:** Mostrar el resultado del Cuaderno 12 con cautela estadística.
 
 **Narración:**
 
@@ -176,7 +176,7 @@ p(x,y)=x+y, 0≤x,y≤1; p_X(x)=x+1/2; p_Y(y)=y+1/2; E[X]=E[Y]=7/12.
 
 **Fidelidad y límites:**
 
-La densidad integra uno. No confundir este ejemplo probabilístico con la matriz de covarianza del Cuaderno 2.
+La densidad integra uno. No confundir este ejemplo probabilístico con la matriz de covarianza del Cuaderno 3.
 
 ### Escena 09. Elegir entre cuadratura, Monte Carlo y cuasi-Monte Carlo
 

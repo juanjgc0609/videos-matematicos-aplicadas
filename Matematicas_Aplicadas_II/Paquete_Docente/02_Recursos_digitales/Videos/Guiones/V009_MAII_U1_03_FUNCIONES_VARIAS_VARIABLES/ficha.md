@@ -5,7 +5,7 @@
 - **Unidad:** Unidad 1
 - **Bloque:** Interpretar funciones escalares y vectoriales de varias variables a través de dominios, superficies, curvas de nivel, campos y límites dependientes de la trayectoria.
 - **Pregunta narrativa:** ¿Cómo reconstruimos el comportamiento de un sistema cuando su salida depende de más de una entrada, y qué puede ocultar una gráfica?
-- **Cuadernos fuente:** Cuaderno 3 — Funciones de varias variables
+- **Cuadernos fuente:** Cuaderno 4 — Funciones de varias variables
 - **Laboratorio relacionado:** Laboratorio 2 — Geometría, gradiente y optimización
 - **Simulador:** `simulador_gradiente_superficies.html`
 - **RA:** RA3

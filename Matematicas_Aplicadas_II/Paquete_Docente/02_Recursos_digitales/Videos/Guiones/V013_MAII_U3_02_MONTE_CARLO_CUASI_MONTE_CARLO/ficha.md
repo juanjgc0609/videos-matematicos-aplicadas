@@ -5,7 +5,7 @@
 - **Unidad:** Unidad 3
 - **Bloque:** Interpretar la integral como esperanza, construir estimadores Monte Carlo, cuantificar variabilidad, comprender la escala N⁻¹ᐟ² y comparar con cuasi-Monte Carlo/Sobol bajo presupuestos equivalentes.
 - **Pregunta narrativa:** ¿Cómo estimamos una integral cuando una malla regular se vuelve demasiado costosa, y qué evidencia necesitamos para confiar en el promedio?
-- **Cuadernos fuente:** Cuaderno 11 — Monte Carlo, cuasi-Monte Carlo, densidades y esperanzas
+- **Cuadernos fuente:** Cuaderno 12 — Monte Carlo, cuasi-Monte Carlo, densidades y esperanzas
 - **Laboratorio relacionado:** Laboratorio 3 — Integración múltiple y Monte Carlo
 - **Simulador:** `simulador_integracion_multiple.html`
 - **RA:** RA5

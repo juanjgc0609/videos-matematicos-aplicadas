@@ -32,7 +32,7 @@ La visualización debe demostrar una relación matemática, no decorar una expli
 - **Estado inicial:** La matriz S de la escena anterior permanece.
 - **Acción:** Los mismos puntos se reescalan a una vista normalizada. Una nube ascendente se contrasta con el coeficiente r. Se resalta que las unidades desaparecen del valor de correlación, pero no aparece ninguna flecha causal entre variables.
 - **Qué debe inferirse:** La correlación facilita comparar fuerza y signo de asociaciones lineales; no identifica mecanismos causales.
-- **Fidelidad:** Valores reproducibles con la matriz sintética del Cuaderno 2. No inferir causalidad ni generalizar a población.
+- **Fidelidad:** Valores reproducibles con la matriz sintética del Cuaderno 3. No inferir causalidad ni generalizar a población.
 
 ### Escena 05 — Otra matriz: un balance que debe cerrarse
 

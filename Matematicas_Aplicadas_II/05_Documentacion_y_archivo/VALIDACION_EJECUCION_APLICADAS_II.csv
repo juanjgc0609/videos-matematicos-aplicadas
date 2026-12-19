@@ -1,20 +1,23 @@
-ruta,resultado,celdas_codigo,segundos,observacion
-03_Experimentos_de_aprendizaje/Notebooks/Cuaderno_01_vectores_matrices_transformaciones.ipynb,PASS,5,2.72,Re-ejecutado tras acotar combinaciones lineales; sin excepciones.
-03_Experimentos_de_aprendizaje/Notebooks/Cuaderno_02_datos_covarianza_sistemas_markov.ipynb,PASS,6,2.97,Re-ejecutado tras renumerar secciones; covarianza y correlación verificadas frente a NumPy.
-03_Experimentos_de_aprendizaje/Notebooks/Cuaderno_03_funciones_varias_variables.ipynb,PASS,4,3.26,Kernel limpio; sin excepciones.
-03_Experimentos_de_aprendizaje/Notebooks/Cuaderno_04_derivadas_parciales_diferenciabilidad_gradiente.ipynb,PASS,3,3.08,Kernel limpio; sin excepciones.
-03_Experimentos_de_aprendizaje/Notebooks/Cuaderno_05_jacobiano_regla_cadena_hessiano.ipynb,PASS,4,3.39,Kernel limpio; sin excepciones.
-03_Experimentos_de_aprendizaje/Notebooks/Cuaderno_06_extremos_optimizacion_multivariable.ipynb,PASS,3,2.68,Kernel limpio; sin excepciones.
-03_Experimentos_de_aprendizaje/Notebooks/Cuaderno_07_newton_optimizacion_numerica.ipynb,PASS,4,5.34,Kernel limpio; sin excepciones.
-03_Experimentos_de_aprendizaje/Notebooks/Cuaderno_08_integrales_dobles_rectangulos.ipynb,PASS,6,4.14,Kernel limpio; figuras locales de Cavalieri/Riemann ejecutan; referencia exacta verificada.
-03_Experimentos_de_aprendizaje/Notebooks/Cuaderno_09_integrales_dobles_regiones_generales.ipynb,PASS,7,3.27,Kernel limpio; figura local del tetraedro ejecuta.
-03_Experimentos_de_aprendizaje/Notebooks/Cuaderno_10_integrales_triples_mapeos_geometricos.ipynb,PASS,8,3.56,"Kernel limpio; figuras locales de caja, cilindro, malla polar y esfera ejecutan."
-03_Experimentos_de_aprendizaje/Notebooks/Cuaderno_11_monte_carlo_integracion_multiple.ipynb,PASS,5,3.6,Rerun aislado tras fallo de comunicación en lote; sin excepciones de celda.
-04_Evaluacion_de_resultados/Entregas/Entrega_01_vectores_matrices_transformaciones.ipynb,PASS,8,2.12,Kernel limpio; sin excepciones.
-04_Evaluacion_de_resultados/Entregas/Entrega_02_sistemas_iterativos_markov.ipynb,PASS,4,2.29,Kernel limpio; contenido verificado: sistemas iterativos y cadenas de Markov.
-04_Evaluacion_de_resultados/Entregas/Entrega_03_funciones_multivariables.ipynb,PASS,4,2.45,Kernel limpio; contenido verificado: funciones multivariables y geometría de nivel.
-04_Evaluacion_de_resultados/Entregas/Entrega_04_derivadas_parciales_operadores.ipynb,PASS,8,2.39,Kernel limpio; sin excepciones.
-04_Evaluacion_de_resultados/Entregas/Entrega_05_optimizacion_newton.ipynb,PASS,8,2.16,Kernel limpio; sin excepciones.
-04_Evaluacion_de_resultados/Entregas/Entrega_06_integrales_dobles_cambio_variables.ipynb,PASS,8,2.74,Kernel limpio; sin excepciones.
-04_Evaluacion_de_resultados/Entregas/Entrega_07_integrales_triples_monte_carlo.ipynb,PASS,4,2.59,Kernel limpio; sin excepciones.
-04_Evaluacion_de_resultados/Proyecto/MA_II-Proyecto_nb-est.ipynb,PASS,21,2.43,Kernel limpio; sin excepciones.
+ruta,resultado,celdas_codigo,celdas_con_salida,errores,observacion
+03_Experimentos_de_aprendizaje/Laboratorios/Laboratorio_01_transformaciones_y_Markov.ipynb,PASS,1,0,0,Ejecutado en kernel limpio; sin celdas de error.
+03_Experimentos_de_aprendizaje/Laboratorios/Laboratorio_02_geometria_gradiente_optimizacion.ipynb,PASS,1,0,0,Ejecutado en kernel limpio; sin celdas de error.
+03_Experimentos_de_aprendizaje/Laboratorios/Laboratorio_03_integracion_multiple_MonteCarlo.ipynb,PASS,1,0,0,Ejecutado en kernel limpio; sin celdas de error.
+03_Experimentos_de_aprendizaje/Notebooks/Unidad_1/Cuaderno_01_vectores_operaciones.ipynb,PASS,1,1,0,Ejecutado en kernel limpio; sin celdas de error.
+03_Experimentos_de_aprendizaje/Notebooks/Unidad_1/Cuaderno_02_matrices_transformaciones_determinantes.ipynb,PASS,3,3,0,Ejecutado en kernel limpio; sin celdas de error.
+03_Experimentos_de_aprendizaje/Notebooks/Unidad_1/Cuaderno_03_datos_covarianza_sistemas_markov.ipynb,PASS,6,6,0,Ejecutado en kernel limpio; sin celdas de error.
+03_Experimentos_de_aprendizaje/Notebooks/Unidad_1/Cuaderno_04_funciones_varias_variables.ipynb,PASS,4,4,0,Ejecutado en kernel limpio; sin celdas de error.
+03_Experimentos_de_aprendizaje/Notebooks/Unidad_2/Cuaderno_05_derivadas_parciales_diferenciabilidad_gradiente.ipynb,PASS,3,3,0,Ejecutado en kernel limpio; sin celdas de error.
+03_Experimentos_de_aprendizaje/Notebooks/Unidad_2/Cuaderno_06_jacobiano_regla_cadena_hessiano.ipynb,PASS,4,4,0,Ejecutado en kernel limpio; sin celdas de error.
+03_Experimentos_de_aprendizaje/Notebooks/Unidad_2/Cuaderno_07_extremos_optimizacion_multivariable.ipynb,PASS,3,3,0,Ejecutado en kernel limpio; sin celdas de error.
+03_Experimentos_de_aprendizaje/Notebooks/Unidad_2/Cuaderno_08_newton_optimizacion_numerica.ipynb,PASS,4,4,0,Ejecutado en kernel limpio; sin celdas de error.
+03_Experimentos_de_aprendizaje/Notebooks/Unidad_3/Cuaderno_09_integrales_dobles_rectangulos.ipynb,PASS,6,6,0,Ejecutado en kernel limpio; sin celdas de error.
+03_Experimentos_de_aprendizaje/Notebooks/Unidad_3/Cuaderno_10_integrales_dobles_regiones_generales.ipynb,PASS,7,7,0,Ejecutado en kernel limpio; sin celdas de error.
+03_Experimentos_de_aprendizaje/Notebooks/Unidad_3/Cuaderno_11_integrales_triples_mapeos_geometricos.ipynb,PASS,8,8,0,Ejecutado en kernel limpio; sin celdas de error.
+03_Experimentos_de_aprendizaje/Notebooks/Unidad_3/Cuaderno_12_monte_carlo_integracion_multiple.ipynb,PASS,5,5,0,Ejecutado en kernel limpio; sin celdas de error.
+04_Evaluacion_de_resultados/Entregas/Entrega_01_vectores_matrices_transformaciones.ipynb,PASS,8,4,0,Ejecutado en kernel limpio; sin celdas de error.
+04_Evaluacion_de_resultados/Entregas/Entrega_02_sistemas_iterativos_markov.ipynb,PASS,4,3,0,Ejecutado en kernel limpio; sin celdas de error.
+04_Evaluacion_de_resultados/Entregas/Entrega_03_funciones_multivariables.ipynb,PASS,4,1,0,Ejecutado en kernel limpio; sin celdas de error.
+04_Evaluacion_de_resultados/Entregas/Entrega_04_derivadas_parciales_operadores.ipynb,PASS,8,3,0,Ejecutado en kernel limpio; sin celdas de error.
+04_Evaluacion_de_resultados/Entregas/Entrega_05_optimizacion_newton.ipynb,PASS,8,3,0,Ejecutado en kernel limpio; sin celdas de error.
+04_Evaluacion_de_resultados/Entregas/Entrega_06_integrales_dobles_cambio_variables.ipynb,PASS,8,2,0,Ejecutado en kernel limpio; sin celdas de error.
+04_Evaluacion_de_resultados/Entregas/Entrega_07_integrales_triples_monte_carlo.ipynb,PASS,4,1,0,Ejecutado en kernel limpio; sin celdas de error.

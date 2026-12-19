@@ -30,3 +30,7 @@ El traslado elimina la duplicación en la secuencia activa, no el contenido: los
 
 - `README_original.md`
 - `myst_original.yml`
+
+## Proyecto anterior
+
+El notebook anterior de optimización para clasificación de satisfacción de pasajeros se conserva en `_archivo/` como antecedente. El proyecto vigente se define como una actividad abierta en `04_Evaluacion_de_resultados/Proyecto/README.md`; no impone ese único caso de aprendizaje supervisado.

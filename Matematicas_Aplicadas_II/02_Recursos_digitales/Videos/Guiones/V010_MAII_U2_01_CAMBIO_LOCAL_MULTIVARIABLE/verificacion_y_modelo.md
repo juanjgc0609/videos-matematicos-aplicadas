@@ -19,7 +19,7 @@
 - **Escena 08:** H_f=[[f_xx,f_xy],[f_yx,f_yy]]. Para f=x²+2y²: H=diag(2,4).
   - Límite o hipótesis: Para una función C², las derivadas mixtas coinciden bajo las hipótesis usuales; Hessiano simétrico. No concluir mínimo solo por “curvatura positiva” en un corte.
 - **Escena 09:** F(u,v)=(u²+v²−1, u−v−0.2); J=[[2u,2v],[1,−1]]; J_F(x_k)s_k=−F(x_k); x_(k+1)=x_k+s_k.
-  - Límite o hipótesis: Cuaderno 7. Para x0=(0.8,0.4), el método converge a la raíz (0.8,0.6) con el sistema del ejemplo. No confundir este algoritmo con Newton de optimización, que usa gradiente y Hessiano.
+  - Límite o hipótesis: Cuaderno 8. Para x0=(0.8,0.4), el método converge a la raíz (0.8,0.6) con el sistema del ejemplo. No confundir este algoritmo con Newton de optimización, que usa gradiente y Hessiano.
 - **Escena 10:** Σ_y≈JΣ_xJᵀ. Ejemplo del cuaderno: μ=(2,3), Σ=[[.04,.01],[.01,.09]], J=[[1,2],[3,2]], Σ_y=[[.44,.56],[.56,.84]].
   - Límite o hipótesis: Propagación de primer orden; no asumir normalidad ni equivalencia entre elipse y región de confianza sin hipótesis adicionales.
 - **Escena 11:** Primer orden: ∇f. Segundo orden: H_f. Aproximación: f(x+h)≈f(x)+∇fᵀh+½hᵀH_fh.

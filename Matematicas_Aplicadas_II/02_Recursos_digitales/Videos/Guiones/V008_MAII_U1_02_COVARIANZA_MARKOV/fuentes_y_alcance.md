@@ -2,16 +2,16 @@
 
 ## Materiales curriculares primarios consultados
 
-Notebooks/Cuaderno_02_datos_covarianza_sistemas_markov.ipynb; Entregas/Entrega_02_sistemas_iterativos_markov.ipynb; Laboratorios/Laboratorio_01_transformaciones_y_Markov.ipynb; 02_Recursos_digitales/Simuladores/simulador_markov.html
+Notebooks/Cuaderno_03_datos_covarianza_sistemas_markov.ipynb; Entregas/Entrega_02_sistemas_iterativos_markov.ipynb; Laboratorios/Laboratorio_01_transformaciones_y_Markov.ipynb; 02_Recursos_digitales/Simuladores/simulador_markov.html
 
 ## Alcance de la correspondencia
 
-Cuaderno 2 organiza datos centrados, covarianza/correlación muestral, sistemas iterativos y cadenas de Markov. El conjunto de seis equipos es sintético. El ejemplo Markov del cuaderno tiene tres estados; el simulador disponible modela dos estados, por lo que no se presentan como el mismo sistema.
+Cuaderno 3 organiza datos centrados, covarianza/correlación muestral, sistemas iterativos y cadenas de Markov. El conjunto de seis equipos es sintético. El ejemplo Markov del cuaderno tiene tres estados; el simulador disponible modela dos estados, por lo que no se presentan como el mismo sistema.
 
 ## Bibliografía de apoyo indicada en los materiales del curso
 
 - Norris, J. R. (1997). *Markov Chains*. Cambridge University Press. Capítulo 1, §§1.1, 1.7 y 1.8.
-- Salgado, A. J., & Wise, S. M. (2022). *Classical Numerical Analysis: A Comprehensive Course*. Cambridge University Press. Capítulos 3, 4 y 6.
+- Salgado, A. J., & Wise, S. M. (2023). *Classical Numerical Analysis: A Comprehensive Course*. Cambridge University Press. Capítulos 3, 4 y 6.
 
 ## Límites y exclusiones
 

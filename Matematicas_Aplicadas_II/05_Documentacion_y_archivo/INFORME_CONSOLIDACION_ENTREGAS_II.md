@@ -1,4 +1,4 @@
-> **Actualización final (17 de diciembre de 2026):** esta nota consolida la estructura operativa que prevalece en la versión entregada. Las siete Entregas activas conforman el 30 % del curso con igual peso relativo; las tres Jornadas suman 60 % y el proyecto 10 %. Cualquier referencia más abajo a que las Entregas son formativas o no calificables describe una configuración anterior y queda sustituida por esta actualización. El sílabo vigente y el gradebook deben confirmar formalmente la distribución. Los resultados de ejecución de versiones previas no certifican runtime de la versión final.
+> **Actualización de la versión activa:** esta nota consolida la estructura de entregas que se presenta en el sitio del curso. Las siete Entregas activas conforman el 30 % del curso con igual peso relativo; las tres Jornadas suman 60 % y el proyecto 10 %. Cualquier referencia más abajo a que las Entregas son formativas o no calificables describe una configuración anterior y queda sustituida por esta actualización. El sílabo vigente y el gradebook deben confirmar formalmente la distribución. Las celdas de las siete entregas se ejecutaron en la versión activa; el resumen técnico está en `VALIDACION_TECNICA.md`.
 
 # Informe de consolidación de Entregas — Matemáticas Aplicadas II
 
@@ -10,7 +10,7 @@ Se redujo la secuencia activa de once a siete entregas mediante cuatro fusiones 
 
 | Entrega activa | Fuentes fusionadas | Contenidos |
 |---:|---|---|
-| 1 | 1 + 2 | Vectores y normas, datos, covarianza/correlación, estandarización, matrices, composición de transformaciones, núcleo, imagen, rango e invertibilidad/condicionamiento. |
+| 1 | 1 + 2 | Vectores y normas, datos, covarianza/correlación, estandarización, matrices, composición, determinantes, invertibilidad y sensibilidad. |
 | 2 | 4 | Métodos iterativos de sistemas lineales, residuo, criterios de convergencia y cadenas de Markov. |
 | 3 | 3 | Funciones escalares y vectoriales, dominios, superficies, curvas de nivel, continuidad y trayectorias. |
 | 4 | 5 + 6 | Derivadas parciales, gradiente, derivadas direccionales, plano tangente, diferenciabilidad, Jacobiano, regla de la cadena, Hessiano y Taylor. |
@@ -42,7 +42,7 @@ Los instrumentos de las tres Jornadas y sus versiones históricas fueron excluid
 
 ## Pendiente de certificación
 
-No se certificó una compilación final de MyST/Binder ni el renderizado visual de Google Colab en el entorno institucional.
+El sitio de Aplicadas II compila localmente con MyST. No se certifica aquí el renderizado visual de cada notebook en Google Colab.
 
 
 **Ajuste de numeración de la secuencia activa:** después de ordenar los cuadernos por el flujo de la nueva Unidad 1 (vectores/matrices → sistemas/covarianza/Markov → funciones multivariables), las actividades consolidadas de sistemas y funciones también se numeraron como Entregas 2 y 3, respectivamente. El contenido de ambas actividades se mantuvo; las fuentes editoriales originales siguen identificadas por su número anterior en el archivo histórico.

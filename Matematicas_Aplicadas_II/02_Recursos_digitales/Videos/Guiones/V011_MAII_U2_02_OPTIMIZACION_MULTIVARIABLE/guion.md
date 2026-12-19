@@ -36,7 +36,7 @@ f=4(x−1)²+(y+1)². f(2.8,1.7)=20.25. α=.12: x₁=(1.072,1.052), f=4.23144. �
 
 **Fidelidad y límites:**
 
-Ejemplo exacto del Cuaderno 6. Ambos pasos parten del mismo punto y utilizan el mismo gradiente inicial.
+Ejemplo exacto del Cuaderno 7. Ambos pasos parten del mismo punto y utilizan el mismo gradiente inicial.
 
 ### Escena 02. El gradiente indica hacia dónde bajar
 
@@ -156,7 +156,7 @@ f(x,y)=100(y−x²)²+(1−x)²; BFGS aproxima la matriz Hessiana inversa a part
 
 **Fidelidad y límites:**
 
-Rosenbrock del Cuaderno 7. No mostrar cifras de iteraciones como ranking sin fijar tolerancias e implementaciones.
+Rosenbrock del Cuaderno 8. No mostrar cifras de iteraciones como ranking sin fijar tolerancias e implementaciones.
 
 ### Escena 08. ¿De dónde salen los multiplicadores de Lagrange?
 
@@ -180,7 +180,7 @@ Ejemplo geométrico ilustrativo. La condición exige regularidad ∇g≠0 y es n
 
 ### Escena 09. Con desigualdades, importa qué borde está activo
 
-**Intención narrativa:** Introducir KKT, complementariedad y el ejemplo SLSQP del Cuaderno 7.
+**Intención narrativa:** Introducir KKT, complementariedad y el ejemplo SLSQP del Cuaderno 8.
 
 **Narración:**
 
@@ -196,7 +196,7 @@ Minimizar (x−2)²+(y−1)², sujeto a x+y=1, x≥0, y≥0. Solución (1,0). KK
 
 **Fidelidad y límites:**
 
-Ejemplo de SLSQP en Cuaderno 7. KKT requiere hipótesis de regularidad; en problemas convexos las condiciones adecuadas pueden certificar optimalidad global.
+Ejemplo de SLSQP en Cuaderno 8. KKT requiere hipótesis de regularidad; en problemas convexos las condiciones adecuadas pueden certificar optimalidad global.
 
 ### Escena 10. El algoritmo propone; el modelo y las condiciones justifican
 

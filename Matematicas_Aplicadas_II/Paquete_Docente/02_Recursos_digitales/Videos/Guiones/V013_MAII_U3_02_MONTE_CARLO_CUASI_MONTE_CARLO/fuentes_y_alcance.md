@@ -2,11 +2,11 @@
 
 ## Materiales curriculares primarios consultados
 
-Notebooks/Cuaderno_11_monte_carlo_integracion_multiple.ipynb; Entregas/Entrega_07_integrales_triples_monte_carlo.ipynb; Laboratorios/Laboratorio_03_integracion_multiple_MonteCarlo.ipynb; 02_Recursos_digitales/Simuladores/simulador_integracion_multiple.html
+Notebooks/Cuaderno_12_monte_carlo_integracion_multiple.ipynb; Entregas/Entrega_07_integrales_triples_monte_carlo.ipynb; Laboratorios/Laboratorio_03_integracion_multiple_MonteCarlo.ipynb; 02_Recursos_digitales/Simuladores/simulador_integracion_multiple.html
 
 ## Alcance de la correspondencia
 
-Cuaderno 11 cubre integral como esperanza, estimador Monte Carlo, error estándar, tasa N^-1/2, cuasi-Monte Carlo/Sobol, densidades conjuntas/marginales y esperanzas. Se conservan los presupuestos de evaluación y semillas de los ejemplos reproducibles.
+Cuaderno 12 cubre integral como esperanza, estimador Monte Carlo, error estándar, tasa N^-1/2, cuasi-Monte Carlo/Sobol, densidades conjuntas/marginales y esperanzas. Se conservan los presupuestos de evaluación y semillas de los ejemplos reproducibles.
 
 ## Bibliografía de apoyo indicada en los materiales del curso
 

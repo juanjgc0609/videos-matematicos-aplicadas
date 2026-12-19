@@ -22,13 +22,9 @@ project:
     - docencia
   authors:
     - name: 'Editores: Angela Villota y Aníbal Sosa'
+  downloads: []
   settings:
     output_matplotlib_strings: remove
-  github: https://github.com/Icesi-MA/Matematicas-Aplicadas-II
-  jupyter:
-    binder:
-      repo: Icesi-MA/Matematicas-Aplicadas-II
-      ref: main
   toc:
     - file: README.md
     - file: 01_Resultados_de_aprendizaje/README.md
@@ -40,28 +36,29 @@ project:
         - file: 05_Documentacion_y_archivo/BIBLIOGRAFIA_Y_MAPA_DE_LECTURAS.md
     - title: Unidad 1. Vectores, matrices, datos y funciones de varias variables
       children:
-        - file: 03_Experimentos_de_aprendizaje/Notebooks/Unidad_1/Cuaderno_01_vectores_matrices_transformaciones.ipynb
+        - file: 03_Experimentos_de_aprendizaje/Notebooks/Unidad_1/Cuaderno_01_vectores_operaciones.ipynb
+        - file: 03_Experimentos_de_aprendizaje/Notebooks/Unidad_1/Cuaderno_02_matrices_transformaciones_determinantes.ipynb
         - file: 04_Evaluacion_de_resultados/Entregas/Entrega_01_vectores_matrices_transformaciones.ipynb
-        - file: 03_Experimentos_de_aprendizaje/Notebooks/Unidad_1/Cuaderno_02_datos_covarianza_sistemas_markov.ipynb
+        - file: 03_Experimentos_de_aprendizaje/Notebooks/Unidad_1/Cuaderno_03_datos_covarianza_sistemas_markov.ipynb
         - file: 04_Evaluacion_de_resultados/Entregas/Entrega_02_sistemas_iterativos_markov.ipynb
-        - file: 03_Experimentos_de_aprendizaje/Notebooks/Unidad_1/Cuaderno_03_funciones_varias_variables.ipynb
+        - file: 03_Experimentos_de_aprendizaje/Notebooks/Unidad_1/Cuaderno_04_funciones_varias_variables.ipynb
         - file: 04_Evaluacion_de_resultados/Entregas/Entrega_03_funciones_multivariables.ipynb
     - title: Unidad 2. Operadores diferenciales y optimización multivariable
       children:
-        - file: 03_Experimentos_de_aprendizaje/Notebooks/Unidad_2/Cuaderno_04_derivadas_parciales_diferenciabilidad_gradiente.ipynb
+        - file: 03_Experimentos_de_aprendizaje/Notebooks/Unidad_2/Cuaderno_05_derivadas_parciales_diferenciabilidad_gradiente.ipynb
         - file: 04_Evaluacion_de_resultados/Entregas/Entrega_04_derivadas_parciales_operadores.ipynb
-        - file: 03_Experimentos_de_aprendizaje/Notebooks/Unidad_2/Cuaderno_05_jacobiano_regla_cadena_hessiano.ipynb
-        - file: 03_Experimentos_de_aprendizaje/Notebooks/Unidad_2/Cuaderno_06_extremos_optimizacion_multivariable.ipynb
+        - file: 03_Experimentos_de_aprendizaje/Notebooks/Unidad_2/Cuaderno_06_jacobiano_regla_cadena_hessiano.ipynb
+        - file: 03_Experimentos_de_aprendizaje/Notebooks/Unidad_2/Cuaderno_07_extremos_optimizacion_multivariable.ipynb
         - file: 04_Evaluacion_de_resultados/Entregas/Entrega_05_optimizacion_newton.ipynb
-        - file: 03_Experimentos_de_aprendizaje/Notebooks/Unidad_2/Cuaderno_07_newton_optimizacion_numerica.ipynb
+        - file: 03_Experimentos_de_aprendizaje/Notebooks/Unidad_2/Cuaderno_08_newton_optimizacion_numerica.ipynb
     - title: Unidad 3. Integración en varias variables
       children:
-        - file: 03_Experimentos_de_aprendizaje/Notebooks/Unidad_3/Cuaderno_08_integrales_dobles_rectangulos.ipynb
+        - file: 03_Experimentos_de_aprendizaje/Notebooks/Unidad_3/Cuaderno_09_integrales_dobles_rectangulos.ipynb
         - file: 04_Evaluacion_de_resultados/Entregas/Entrega_06_integrales_dobles_cambio_variables.ipynb
-        - file: 03_Experimentos_de_aprendizaje/Notebooks/Unidad_3/Cuaderno_09_integrales_dobles_regiones_generales.ipynb
-        - file: 03_Experimentos_de_aprendizaje/Notebooks/Unidad_3/Cuaderno_10_integrales_triples_mapeos_geometricos.ipynb
+        - file: 03_Experimentos_de_aprendizaje/Notebooks/Unidad_3/Cuaderno_10_integrales_dobles_regiones_generales.ipynb
+        - file: 03_Experimentos_de_aprendizaje/Notebooks/Unidad_3/Cuaderno_11_integrales_triples_mapeos_geometricos.ipynb
+        - file: 03_Experimentos_de_aprendizaje/Notebooks/Unidad_3/Cuaderno_12_monte_carlo_integracion_multiple.ipynb
         - file: 04_Evaluacion_de_resultados/Entregas/Entrega_07_integrales_triples_monte_carlo.ipynb
-        - file: 03_Experimentos_de_aprendizaje/Notebooks/Unidad_3/Cuaderno_11_monte_carlo_integracion_multiple.ipynb
     - file: 04_Evaluacion_de_resultados/Proyecto/README.md
     - title: Laboratorios
       children:

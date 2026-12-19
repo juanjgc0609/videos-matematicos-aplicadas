@@ -67,7 +67,7 @@ La visualización debe demostrar una relación matemática, no decorar una expli
 - **Estado inicial:** La matriz Jacobiana de la escena anterior permanece.
 - **Acción:** Se dibuja la intersección de una circunferencia con una recta. El punto inicial genera dos residuos; el Jacobiano aproxima ambas curvas por sus tangentes y el sistema lineal determina un desplazamiento hacia una intersección. Se muestra el residuo decreciendo y se etiqueta el objetivo F(x)=0.
 - **Qué debe inferirse:** El Jacobiano convierte un problema no lineal local en una corrección lineal; el residuo indica qué tan satisfecha está la ecuación.
-- **Fidelidad:** Cuaderno 7. Para x0=(0.8,0.4), el método converge a la raíz (0.8,0.6) con el sistema del ejemplo. No confundir este algoritmo con Newton de optimización, que usa gradiente y Hessiano.
+- **Fidelidad:** Cuaderno 8. Para x0=(0.8,0.4), el método converge a la raíz (0.8,0.6) con el sistema del ejemplo. No confundir este algoritmo con Newton de optimización, que usa gradiente y Hessiano.
 
 ### Escena 10 — La incertidumbre también se transforma
 

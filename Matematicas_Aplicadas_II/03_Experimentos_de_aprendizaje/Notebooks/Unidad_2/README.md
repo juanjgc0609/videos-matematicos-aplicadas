@@ -2,7 +2,7 @@
 
 Cuadernos de contenido de esta unidad, según la secuencia curricular del curso.
 
-- [MA_II_Cuaderno_04_Derivadas_parciales_diferenciabilidad_gradiente](Cuaderno_04_derivadas_parciales_diferenciabilidad_gradiente.ipynb)
-- [MA_II_Cuaderno_05_Jacobiano_regla_cadena_Hessiano](Cuaderno_05_jacobiano_regla_cadena_hessiano.ipynb)
-- [MA_II_Cuaderno_06_Extremos_optimizacion_multivariable](Cuaderno_06_extremos_optimizacion_multivariable.ipynb)
-- [MA_II_Cuaderno_07_Newton_optimizacion_numerica](Cuaderno_07_newton_optimizacion_numerica.ipynb)
+- [MA_II_Cuaderno_05_Derivadas_parciales_diferenciabilidad_gradiente](Cuaderno_05_derivadas_parciales_diferenciabilidad_gradiente.ipynb)
+- [MA_II_Cuaderno_06_Jacobiano_regla_cadena_Hessiano](Cuaderno_06_jacobiano_regla_cadena_hessiano.ipynb)
+- [MA_II_Cuaderno_07_Extremos_optimizacion_multivariable](Cuaderno_07_extremos_optimizacion_multivariable.ipynb)
+- [MA_II_Cuaderno_08_Newton_optimizacion_numerica](Cuaderno_08_newton_optimizacion_numerica.ipynb)

@@ -2,7 +2,7 @@
 
 **Identificador curricular:** `VID-MAII-U1-02`  
 **Curso:** Matemáticas Aplicadas II · Unidad 1  
-**Cuadernos:** Cuaderno 2 — Datos, covarianza, sistemas lineales y cadenas de Markov  
+**Cuadernos:** Cuaderno 3 — Datos, covarianza, sistemas lineales y cadenas de Markov<br>
 **Laboratorio de preparación:** Laboratorio 1 — Transformaciones y Markov  
 **Simulador asociado:** `simulador_markov.html`  
 **Resultado de aprendizaje:** RA2
@@ -96,7 +96,7 @@ R_ij=S_ij/(s_i s_j). r(T,vib)=0.9717; r(T,consumo)=0.9926.
 
 **Fidelidad y límites:**
 
-Valores reproducibles con la matriz sintética del Cuaderno 2. No inferir causalidad ni generalizar a población.
+Valores reproducibles con la matriz sintética del Cuaderno 3. No inferir causalidad ni generalizar a población.
 
 ### Escena 05. Otra matriz: un balance que debe cerrarse
 

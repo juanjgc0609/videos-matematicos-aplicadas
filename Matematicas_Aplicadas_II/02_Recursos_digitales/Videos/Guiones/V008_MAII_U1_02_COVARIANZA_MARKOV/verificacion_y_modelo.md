@@ -9,7 +9,7 @@
 - **Escena 03:** S=(X_cᵀX_c)/(n−1). S=[[24.4,3.84,96.6],[3.84,0.64,15.5],[96.6,15.5,388.1667]].
   - Límite o hipótesis: Covarianza muestral con ddof=1. Las unidades de cada entrada son el producto de las unidades de sus dos variables.
 - **Escena 04:** R_ij=S_ij/(s_i s_j). r(T,vib)=0.9717; r(T,consumo)=0.9926.
-  - Límite o hipótesis: Valores reproducibles con la matriz sintética del Cuaderno 2. No inferir causalidad ni generalizar a población.
+  - Límite o hipótesis: Valores reproducibles con la matriz sintética del Cuaderno 3. No inferir causalidad ni generalizar a población.
 - **Escena 05:** A=[[4,−1,0],[−1,4,−1],[0,−1,3]], b=(15,10,10)ᵀ, solución x=(5,5,5)ᵀ.
   - Límite o hipótesis: Ejemplo algebraico de sistema lineal del material. No atribuir unidades físicas que no están definidas.
 - **Escena 06:** x^(k+1)=D⁻¹(b−(L+U)x^k) para Jacobi; r=b−Ax. Para el ejemplo, Jacobi desde 0: iteración 1=(3.75,2.5,3.3333); iteración 5≈(4.9734,4.9468,4.9646), ||r||₂≈0.1684.

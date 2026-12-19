@@ -60,7 +60,7 @@ La visualización debe demostrar una relación matemática, no decorar una expli
 - **Estado inicial:** Superficie no normalizada que se eleva desde el cuadrado.
 - **Acción:** Una superficie de densidad aparece sobre el cuadrado unidad. Se integra en una dirección y la proyección forma una marginal; se repite en la otra. Finalmente se representa el centro de masa probabilístico como esperanza.
 - **Qué debe inferirse:** Las integrales múltiples pueden producir probabilidades y esperanzas.
-- **Fidelidad:** La densidad integra uno. No confundir este ejemplo probabilístico con la matriz de covarianza del Cuaderno 2.
+- **Fidelidad:** La densidad integra uno. No confundir este ejemplo probabilístico con la matriz de covarianza del Cuaderno 3.
 
 ### Escena 09 — Elegir entre cuadratura, Monte Carlo y cuasi-Monte Carlo
 

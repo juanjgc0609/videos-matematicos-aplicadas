@@ -11,7 +11,7 @@ La visualización debe demostrar una relación matemática, no decorar una expli
 - **Estado inicial:** Contornos elípticos y punto inicial sin trayectoria.
 - **Acción:** Se ve un mapa de curvas de nivel de f(x,y)=4(x−1)²+(y+1)². El punto inicial (2.8,1.7) se ilumina. Dos trayectorias salen de él: paso α=.12 llega a (1.072,1.052), paso α=.28 salta a (−1.232,.188) y cae en una curva de nivel de mayor valor. Los números aparecen al final, tras ver las trayectorias.
 - **Qué debe inferirse:** Un tamaño de paso razonable puede reducir la función; uno demasiado grande puede aumentarla.
-- **Fidelidad:** Ejemplo exacto del Cuaderno 6. Ambos pasos parten del mismo punto y utilizan el mismo gradiente inicial.
+- **Fidelidad:** Ejemplo exacto del Cuaderno 7. Ambos pasos parten del mismo punto y utilizan el mismo gradiente inicial.
 
 ### Escena 02 — El gradiente indica hacia dónde bajar
 
@@ -53,7 +53,7 @@ La visualización debe demostrar una relación matemática, no decorar una expli
 - **Estado inicial:** Contornos de un valle estrecho y una trayectoria inicial.
 - **Acción:** Se muestra el valle de Rosenbrock. Una trayectoria de BFGS aprende el giro del valle con pasos sucesivos; el camino no se compara con una carrera universal, sino con una línea base de descenso simple bajo las mismas condiciones.
 - **Qué debe inferirse:** BFGS aproxima curvatura a partir de información de primer orden.
-- **Fidelidad:** Rosenbrock del Cuaderno 7. No mostrar cifras de iteraciones como ranking sin fijar tolerancias e implementaciones.
+- **Fidelidad:** Rosenbrock del Cuaderno 8. No mostrar cifras de iteraciones como ranking sin fijar tolerancias e implementaciones.
 
 ### Escena 08 — ¿De dónde salen los multiplicadores de Lagrange?
 
@@ -67,7 +67,7 @@ La visualización debe demostrar una relación matemática, no decorar una expli
 - **Estado inicial:** El punto (2,1), segmento factible y curvas de distancia.
 - **Acción:** Se dibuja el segmento factible entre (0,1) y (1,0), el punto objetivo (2,1) y círculos de distancia creciente. El primer contacto ocurre en (1,0), donde una cota está activa. Se ilumina la complementariedad como “holgura × multiplicador = 0”.
 - **Qué debe inferirse:** Las restricciones no son un pie de página: pueden determinar que el óptimo se encuentre en un borde.
-- **Fidelidad:** Ejemplo de SLSQP en Cuaderno 7. KKT requiere hipótesis de regularidad; en problemas convexos las condiciones adecuadas pueden certificar optimalidad global.
+- **Fidelidad:** Ejemplo de SLSQP en Cuaderno 8. KKT requiere hipótesis de regularidad; en problemas convexos las condiciones adecuadas pueden certificar optimalidad global.
 
 ### Escena 10 — El algoritmo propone; el modelo y las condiciones justifican
 

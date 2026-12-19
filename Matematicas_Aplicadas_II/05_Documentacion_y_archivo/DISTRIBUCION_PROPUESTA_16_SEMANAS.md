@@ -42,19 +42,19 @@ La secuencia sigue el rediseño v4: los fundamentos de vectores, matrices, datos
 |---:|---|---|---|---|
 | 1 | U1 · Cuaderno 1 | Vectores, componentes, operaciones, normas y producto punto. | Combinaciones lineales, matrices y transformaciones. Se asigna **Entrega 1**. | Asignación de Entrega 1. |
 | 2 | U1 · Cuadernos 1–2 | Producto matricial, composición de transformaciones y sistemas básicos. | Datos como matrices, centrado, covarianza y correlación; cierre de **Entrega 1** y asignación de **Entrega 2**. | **Entrega 1**; asignación de Entrega 2. |
-| 3 | U1 · Cuaderno 2 | Sistemas lineales, formulación $Ax=b$, eliminación y LU/PLU. | Condicionamiento introductorio, Jacobi/Gauss–Seidel y cadenas de Markov; cierre de **Entrega 2** y asignación de **Entrega 3**. | **Entrega 2**; asignación de Entrega 3. |
-| 4 | U1 · Cuaderno 3 | Funciones escalares y vectoriales de varias variables; dominios y niveles. | Superficies, curvas de nivel, límites y continuidad multivariable; cierre de **Entrega 3**. | **Entrega 3**. |
+| 3 | U1 · Cuaderno 3 | Sistemas lineales, formulación $Ax=b$, eliminación y LU/PLU. | Condicionamiento introductorio, Jacobi/Gauss–Seidel y cadenas de Markov; cierre de **Entrega 2** y asignación de **Entrega 3**. | **Entrega 2**; asignación de Entrega 3. |
+| 4 | U1 · Cuaderno 4 | Funciones escalares y vectoriales de varias variables; dominios y niveles. | Superficies, curvas de nivel, límites y continuidad multivariable; cierre de **Entrega 3**. | **Entrega 3**. |
 | 5 | Cierre de U1 | Síntesis de vectores, matrices, sistemas, datos y geometría multivariable. | **Jornada 1** (instrumento reservado). | **Jornada 1 (20 %)**. Sin contenidos de U2 ni entrega ordinaria. |
-| 6 | U2 · Cuaderno 4 | Derivadas parciales y diferenciabilidad. | Gradiente, plano tangente y aproximación lineal; se asigna **Entrega 4**. | Asignación de Entrega 4; inicio de U2. |
-| 7 | U2 · Cuaderno 5 | Jacobiano y regla de la cadena. | Derivadas de orden superior, Hessiano, Taylor y propagación de incertidumbre; cierre de **Entrega 4**. | **Entrega 4**. |
-| 8 | U2 · Cuaderno 6 | Puntos críticos y clasificación mediante el Hessiano. | Restricciones y multiplicadores de Lagrange; se asigna **Entrega 5**. | Asignación de Entrega 5. |
-| 9 | U2 · Cuaderno 7 | Newton multivariable para sistemas no lineales. | Búsqueda lineal, criterios de parada y selección del método según la geometría del problema; cierre de **Entrega 5**. | **Entrega 5**. |
+| 6 | U2 · Cuaderno 5 | Derivadas parciales y diferenciabilidad. | Gradiente, plano tangente y aproximación lineal; se asigna **Entrega 4**. | Asignación de Entrega 4; inicio de U2. |
+| 7 | U2 · Cuaderno 6 | Jacobiano y regla de la cadena. | Derivadas de orden superior, Hessiano, Taylor y propagación de incertidumbre; cierre de **Entrega 4**. | **Entrega 4**. |
+| 8 | U2 · Cuaderno 7 | Puntos críticos y clasificación mediante el Hessiano. | Restricciones y multiplicadores de Lagrange; se asigna **Entrega 5**. | Asignación de Entrega 5. |
+| 9 | U2 · Cuaderno 8 | Newton multivariable para sistemas no lineales. | Búsqueda lineal, criterios de parada y selección del método según la geometría del problema; cierre de **Entrega 5**. | **Entrega 5**. |
 | 10 | Cierre de U2 | Síntesis de Jacobiano, Hessiano, optimización restringida y Newton. | **Jornada 2** (instrumento reservado). | **Jornada 2 (20 %)**. Sin contenidos de U3 ni entrega ordinaria. |
-| 11 | U3 · Cuaderno 8 | Integral doble sobre rectángulos; interpretación como volumen o acumulación. | Sumas bidimensionales y cálculo iterado; se asigna **Entrega 6**. | Asignación de Entrega 6; inicio de U3. |
-| 12 | U3 · Cuaderno 9 | Regiones generales, límites de integración y teorema de Fubini. | Cambio de orden y visualización de dominios; cierre de **Entrega 6**. | **Entrega 6**. |
-| 13 | U3 · Cuaderno 10 | Integrales triples y regiones espaciales. | Coordenadas cilíndricas/esféricas y Jacobiano de transformaciones; se asigna **Entrega 7**. | Asignación de Entrega 7. |
-| 14 | U3 · Cuaderno 11 | Monte Carlo y cuasi-Monte Carlo; secuencias de Sobol. | Integración adaptativa y estimación de error; avance de Entrega 7 y del proyecto. | Trabajo de Entrega 7; avance del proyecto. |
-| 15 | U3 · Cuaderno 11 | Densidades conjuntas y marginales; esperanza como integral. | Aplicaciones de integración múltiple a masa, volumen y probabilidad; cierre de **Entrega 7** y del proyecto. | **Entrega 7** y entrega del proyecto integrador. |
+| 11 | U3 · Cuaderno 9 | Integral doble sobre rectángulos; interpretación como volumen o acumulación. | Sumas bidimensionales y cálculo iterado; se asigna **Entrega 6**. | Asignación de Entrega 6; inicio de U3. |
+| 12 | U3 · Cuaderno 10 | Regiones generales, límites de integración y teorema de Fubini. | Cambio de orden y visualización de dominios; cierre de **Entrega 6**. | **Entrega 6**. |
+| 13 | U3 · Cuaderno 11 | Integrales triples y regiones espaciales. | Coordenadas cilíndricas/esféricas y Jacobiano de transformaciones; se asigna **Entrega 7**. | Asignación de Entrega 7. |
+| 14 | U3 · Cuaderno 12 | Monte Carlo y cuasi-Monte Carlo; secuencias de Sobol. | Integración adaptativa y estimación de error; avance de Entrega 7 y del proyecto. | Trabajo de Entrega 7; avance del proyecto. |
+| 15 | U3 · Cuaderno 12 | Densidades conjuntas y marginales; esperanza como integral. | Aplicaciones de integración múltiple a masa, volumen y probabilidad; cierre de **Entrega 7** y del proyecto. | **Entrega 7** y entrega del proyecto integrador. |
 | 16 | Cierre de U3 | Síntesis de integración doble/triple y aplicaciones. | **Jornada 3** (instrumento reservado). | **Jornada 3 (20 %)**. |
 
 ## Calendario de entregas
