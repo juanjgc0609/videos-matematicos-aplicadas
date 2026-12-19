@@ -60,8 +60,8 @@ Se conservaron los tres temas originales: (1) RK de segundo orden para sistemas 
 
 - Cuaderno 1: corregida la condición $P(t_0)=0$ en el modelo $P'=kP$, explicitada la solución de equilibrio $P\equiv0$, diferenciada solución particular de solución general y aclarada la familia de soluciones de $y'=y^2$ y su intervalo máximo.
 - Cuaderno 6: corregida la definición de equilibrio, calculados los equilibrios de los dos modelos depredador–presa y añadida interpretación de coexistencia y nulclinas.
-- Cuaderno 12: corregido el salto de línea matricial en la expresión del vector de perturbación y homogeneizada la terminología de punto de equilibrio.
-- Cuaderno 14: precisadas las definiciones de estabilidad absoluta, A-estabilidad y L-estabilidad; diferenciado el comportamiento de Radau IIA de la familia BDF de orden variable.
+- Cuaderno 13: corregido el salto de línea matricial en la expresión del vector de perturbación y homogeneizada la terminología de punto de equilibrio.
+- Cuaderno 11: precisadas las definiciones de estabilidad absoluta, A-estabilidad y L-estabilidad; diferenciado el comportamiento de Radau IIA de la familia BDF de orden variable.
 - Cuaderno 15: explicitadas hipótesis locales y globales del teorema directo de Lyapunov y el papel de LaSalle.
 - Referencias: reemplazada la lista genérica repetida por lecturas dirigidas según el tema real de cada cuaderno, entrega, Jornada y evaluación. Se añadieron como textos recomendados por el sílabo Blanchard–Devaney–Hall, Strang y Edwards–Penney–Calvis.
 - **Registro histórico de evaluación (15 de diciembre):** en esa versión se describían tres Colabs de 10 % y diez Entregas formativas. **Este desglose quedó reemplazado**: para la versión final se consolidaron siete Colabs calificables en `Evaluaciones/`, que comparten el 30 % del curso por partes iguales.

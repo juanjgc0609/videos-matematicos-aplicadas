@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Material interactivo para los cuatro cursos de Matemáticas Aplicadas de la Universidad Icesi.">
+  <title>Matemáticas Aplicadas I–IV</title>
+  <style>
+    :root { color-scheme: light; --ink:#172033; --muted:#58647b; --blue:#153e75; --teal:#087f8c; --paper:#f4f7fb; --line:#d8e1ed; }
+    * { box-sizing:border-box; }
+    body { margin:0; background:var(--paper); color:var(--ink); font:16px/1.6 system-ui,-apple-system,"Segoe UI",sans-serif; }
+    header { padding:4rem max(1.25rem,calc((100vw - 1100px)/2)); background:linear-gradient(120deg,#102f57,#176b87); color:white; }
+    header p { max-width:720px; color:#e0edf6; }
+    main { max-width:1100px; margin:2.5rem auto; padding:0 1.25rem; }
+    .grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(235px,1fr)); gap:1rem; }
+    article { background:white; border:1px solid var(--line); border-radius:14px; padding:1.35rem; box-shadow:0 6px 24px #17385b0c; }
+    article h2 { margin-top:0; color:var(--blue); font-size:1.2rem; }
+    article p { color:var(--muted); min-height:5rem; }
+    a.button { display:inline-block; padding:.55rem .9rem; border-radius:8px; color:white; background:var(--teal); text-decoration:none; font-weight:650; }
+    a.button:focus-visible { outline:3px solid #f3b43f; outline-offset:3px; }
+    footer { max-width:1100px; margin:3rem auto 0; padding:1.25rem; color:var(--muted); border-top:1px solid var(--line); }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Matemáticas Aplicadas I–IV</h1>
+    <p>Recursos académicos para estudiar cálculo, métodos numéricos, álgebra lineal, optimización y sistemas dinámicos. Cada curso reúne cuadernos, laboratorios, simuladores, evaluación y videos conceptuales finales cuando están disponibles.</p>
+  </header>
+  <main>
+    <h2>Selecciona un curso</h2>
+    <section class="grid" aria-label="Cursos de Matemáticas Aplicadas">
+      <article><h2>Matemáticas Aplicadas I</h2><p>Cálculo, aproximación, raíces, optimización, integración y ecuaciones diferenciales.</p><a class="button" href="./Matematicas_Aplicadas_I/">Abrir curso</a></article>
+      <article><h2>Matemáticas Aplicadas II</h2><p>Álgebra lineal, cálculo multivariable, optimización e integración múltiple.</p><a class="button" href="./Matematicas_Aplicadas_II/">Abrir curso</a></article>
+      <article><h2>Matemáticas Aplicadas III</h2><p>Álgebra lineal numérica, problemas inversos, regularización y análisis de datos.</p><a class="button" href="./Matematicas_Aplicadas_III/">Abrir curso</a></article>
+      <article><h2>Matemáticas Aplicadas IV</h2><p>Ecuaciones diferenciales, estabilidad, rigidez y calibración de modelos dinámicos.</p><a class="button" href="./Matematicas_Aplicadas_IV/">Abrir curso</a></article>
+    </section>
+  </main>
+  <footer>Universidad Icesi · Colección de cursos Matemáticas Aplicadas</footer>
+</body>
+</html>

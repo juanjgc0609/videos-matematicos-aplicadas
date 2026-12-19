@@ -33,7 +33,7 @@ Las siete entregas son las siete actividades que se enumeran de forma continua e
 
 ### Nota de clasificación transversal
 
-El Cuaderno 16 integra búsqueda de raíces (relacionada con la interpretación geométrica de la derivada y la solución de ecuaciones no lineales en U2) e interpolación/estimación (articulada con U1). El índice MyST lo ubica en U1 como puente desde aproximación e interpolación. Esta ubicación se conserva y queda documentada como transversal; no se presenta como una clasificación exclusiva e inequívoca del tema de raíces.
+El Cuaderno 08 integra búsqueda de raíces (relacionada con la interpretación geométrica de la derivada y la solución de ecuaciones no lineales en U2) e interpolación/estimación (articulada con U1). El índice MyST lo ubica en U1 como puente desde aproximación e interpolación. Esta ubicación se conserva y queda documentada como transversal; no se presenta como una clasificación exclusiva e inequívoca del tema de raíces.
 
 Los cuadernos 15–20 amplían la secuencia docente del repositorio. El sílabo describe unidades y resultados de aprendizaje en un nivel general; no se atribuye al PDF una lista literal de todos los algoritmos avanzados incorporados en los capítulos.
 
@@ -61,26 +61,26 @@ La siguiente tabla registra los 33 archivos activos. `PASS` indica ejecución lo
 
 | Archivo | Tipo / unidad | Celdas | Código | Estado | Resultado editorial / curricular |
 |---|---|---:|---:|---|---|
-| `Notebooks/Aplicadas1_Cuad1.ipynb` | Cuaderno de contenido · Unidad 1 | 10 | 0 | Documento | Cuaderno de entrada al trabajo matemático y computacional; no contiene código y no se cuenta como fallo de ejecución. |
-| `Notebooks/Aplicadas1_Cuad10.ipynb` | Cuaderno de contenido · Unidad 2 | 48 | 15 | PASS | Optimización clásica; se explicita la comparación de candidatos y extremos del intervalo; se añadió gráfica local. |
-| `Notebooks/Aplicadas1_Cuad11.ipynb` | Cuaderno de contenido · Unidad 3 | 25 | 2 | PASS | Integral definida, sumas inferiores/superiores y criterio de Darboux; actividad autocontenida. |
-| `Notebooks/Aplicadas1_Cuad12.ipynb` | Cuaderno de contenido · Unidad 3 | 12 | 3 | PASS | Sumas de Riemann izquierda, derecha y punto medio; actividad cuantitativa autocontenida. |
-| `Notebooks/Aplicadas1_Cuad13.ipynb` | Cuaderno de contenido · Unidad 3 | 16 | 4 | PASS | Cuadraturas elementales y análisis de error; ejecución limpia aprobada. |
-| `Notebooks/Aplicadas1_Cuad14.ipynb` | Cuaderno de contenido · Unidad 3 | 21 | 6 | PASS | Teorema Fundamental del Cálculo; incluye visualización de acumulación G(x)=integral desde 0 hasta x de e^(-t) dt, con fallback estático. |
-| `Notebooks/Aplicadas1_Cuad15_error_convergencia_estabilidad.ipynb` | Cuaderno de contenido · Unidad 1 | 17 | 6 | PASS | Error, convergencia y estabilidad; el ejemplo de Kahan ahora demuestra pérdida real de unidades en suma secuencial. |
-| `Notebooks/Aplicadas1_Cuad16_raices_interpolacion.ipynb` | Cuaderno de contenido · Unidad 1 | 16 | 6 | PASS | Bisección, Newton, Brent e interpolación; Newton controla paso y residuo, se incluye tabla de calibración y spline cúbico. |
-| `Notebooks/Aplicadas1_Cuad17_diferenciacion_numerica.ipynb` | Cuaderno de contenido · Unidad 2 | 18 | 8 | PASS | Diferenciación finita, Richardson, Savitzky–Golay y paso complejo; compara las tres direcciones y reporta RMSE. |
-| `Notebooks/Aplicadas1_Cuad18_optimizacion_numerica_1d.ipynb` | Cuaderno de contenido · Unidad 2 | 14 | 5 | PASS | Optimización acotada, sección áurea/Brent y descenso de gradiente; distingue convergencia lenta, marginal y divergencia. |
-| `Notebooks/Aplicadas1_Cuad19_cuadratura_avanzada.ipynb` | Cuaderno de contenido · Unidad 3 | 16 | 5 | PASS | Gauss–Legendre, Romberg, cuadratura adaptativa, trapecio periódico y Monte Carlo; valida entradas e informa error estándar. |
-| `Notebooks/Aplicadas1_Cuad2.ipynb` | Cuaderno de contenido · Unidad 1 | 49 | 21 | PASS | Herramientas de representación y exploración con Python; ejecución limpia aprobada. |
-| `Notebooks/Aplicadas1_Cuad20_calibracion_modelos_separables.ipynb` | Cuaderno de contenido · Unidad 3 | 15 | 5 | PASS | Calibración de enfriamiento y modelo separable; conserva conjuntos distintos de ajuste y validación y advierte muestra didáctica pequeña. |
-| `Notebooks/Aplicadas1_Cuad3.ipynb` | Cuaderno de contenido · Unidad 1 | 67 | 25 | PASS | Sucesiones, series, aproximación y convergencia; ejecución limpia aprobada. |
-| `Notebooks/Aplicadas1_Cuad4.ipynb` | Cuaderno de contenido · Unidad 1 | 30 | 13 | PASS | Transformaciones de funciones; el applet remoto se sustituyó por gráfica local reproducible. |
-| `Notebooks/Aplicadas1_Cuad5.ipynb` | Cuaderno de contenido · Unidad 1 | 76 | 27 | PASS | Límites y continuidad; se completaron ejemplos de discontinuidad y se eliminó dependencia de applet remoto; bisección con verificación de cambio de signo. |
-| `Notebooks/Aplicadas1_Cuad6.ipynb` | Cuaderno de contenido · Unidad 1 | 7 | 1 | PASS | Cálculo y propiedades de límites; ejecución limpia aprobada. |
-| `Notebooks/Aplicadas1_Cuad7.ipynb` | Cuaderno de contenido · Unidad 2 | 11 | 2 | PASS | Definición geométrica de derivada; secantes y tangente ahora se visualizan localmente. |
-| `Notebooks/Aplicadas1_Cuad8.ipynb` | Cuaderno de contenido · Unidad 2 | 7 | 1 | PASS | Derivación implícita y condición local de despeje; ejecución limpia aprobada. |
-| `Notebooks/Aplicadas1_Cuad9.ipynb` | Cuaderno de contenido · Unidad 2 | 37 | 15 | PASS | Aproximación de primer orden, Newton y diferencias finitas; las visualizaciones externas se hicieron locales. |
+| `Notebooks/Cuaderno_01_celdas_de_texto_y_markdown.ipynb` | Cuaderno de contenido · Unidad 1 | 10 | 0 | Documento | Cuaderno de entrada al trabajo matemático y computacional; no contiene código y no se cuenta como fallo de ejecución. |
+| `Notebooks/Cuaderno_17_optimizacion.ipynb` | Cuaderno de contenido · Unidad 2 | 48 | 15 | PASS | Optimización clásica; se explicita la comparación de candidatos y extremos del intervalo; se añadió gráfica local. |
+| `Notebooks/Cuaderno_09_la_integral_definida.ipynb` | Cuaderno de contenido · Unidad 3 | 25 | 2 | PASS | Integral definida, sumas inferiores/superiores y criterio de Darboux; actividad autocontenida. |
+| `Notebooks/Cuaderno_10_sumas_de_riemann.ipynb` | Cuaderno de contenido · Unidad 3 | 12 | 3 | PASS | Sumas de Riemann izquierda, derecha y punto medio; actividad cuantitativa autocontenida. |
+| `Notebooks/Cuaderno_11_aproximacion_numerica_de_integrales.ipynb` | Cuaderno de contenido · Unidad 3 | 16 | 4 | PASS | Cuadraturas elementales y análisis de error; ejecución limpia aprobada. |
+| `Notebooks/Cuaderno_19_teorema_fundamental_del_calculo.ipynb` | Cuaderno de contenido · Unidad 3 | 21 | 6 | PASS | Teorema Fundamental del Cálculo; incluye visualización de acumulación G(x)=integral desde 0 hasta x de e^(-t) dt, con fallback estático. |
+| `Notebooks/Cuaderno_07_error_convergencia_estabilidad.ipynb` | Cuaderno de contenido · Unidad 1 | 17 | 6 | PASS | Error, convergencia y estabilidad; el ejemplo de Kahan ahora demuestra pérdida real de unidades en suma secuencial. |
+| `Notebooks/Cuaderno_08_raices_interpolacion.ipynb` | Cuaderno de contenido · Unidad 1 | 16 | 6 | PASS | Bisección, Newton, Brent e interpolación; Newton controla paso y residuo, se incluye tabla de calibración y spline cúbico. |
+| `Notebooks/Cuaderno_16_diferenciacion_numerica.ipynb` | Cuaderno de contenido · Unidad 2 | 18 | 8 | PASS | Diferenciación finita, Richardson, Savitzky–Golay y paso complejo; compara las tres direcciones y reporta RMSE. |
+| `Notebooks/Cuaderno_18_optimizacion_numerica_1d.ipynb` | Cuaderno de contenido · Unidad 2 | 14 | 5 | PASS | Optimización acotada, sección áurea/Brent y descenso de gradiente; distingue convergencia lenta, marginal y divergencia. |
+| `Notebooks/Cuaderno_12_cuadratura_avanzada.ipynb` | Cuaderno de contenido · Unidad 3 | 16 | 5 | PASS | Gauss–Legendre, Romberg, cuadratura adaptativa, trapecio periódico y Monte Carlo; valida entradas e informa error estándar. |
+| `Notebooks/Cuaderno_02_celdas_de_codigo_y_primeros_pasos_con_python.ipynb` | Cuaderno de contenido · Unidad 1 | 49 | 21 | PASS | Herramientas de representación y exploración con Python; ejecución limpia aprobada. |
+| `Notebooks/Cuaderno_20_calibracion_modelos_separables.ipynb` | Cuaderno de contenido · Unidad 3 | 15 | 5 | PASS | Calibración de enfriamiento y modelo separable; conserva conjuntos distintos de ajuste y validación y advierte muestra didáctica pequeña. |
+| `Notebooks/Cuaderno_03_sucesiones_y_limites_de_sucesiones.ipynb` | Cuaderno de contenido · Unidad 1 | 67 | 25 | PASS | Sucesiones, series, aproximación y convergencia; ejecución limpia aprobada. |
+| `Notebooks/Cuaderno_04_funciones.ipynb` | Cuaderno de contenido · Unidad 1 | 30 | 13 | PASS | Transformaciones de funciones; el applet remoto se sustituyó por gráfica local reproducible. |
+| `Notebooks/Cuaderno_05_limites_y_continuidad_de_funciones.ipynb` | Cuaderno de contenido · Unidad 1 | 76 | 27 | PASS | Límites y continuidad; se completaron ejemplos de discontinuidad y se eliminó dependencia de applet remoto; bisección con verificación de cambio de signo. |
+| `Notebooks/Cuaderno_06_teoremas_sobre_limites.ipynb` | Cuaderno de contenido · Unidad 1 | 7 | 1 | PASS | Cálculo y propiedades de límites; ejecución limpia aprobada. |
+| `Notebooks/Cuaderno_13_la_derivada.ipynb` | Cuaderno de contenido · Unidad 2 | 11 | 2 | PASS | Definición geométrica de derivada; secantes y tangente ahora se visualizan localmente. |
+| `Notebooks/Cuaderno_15_derivacion_implicita.ipynb` | Cuaderno de contenido · Unidad 2 | 7 | 1 | PASS | Derivación implícita y condición local de despeje; ejecución limpia aprobada. |
+| `Notebooks/Cuaderno_14_aproximaciones_de_primer_orden.ipynb` | Cuaderno de contenido · Unidad 2 | 37 | 15 | PASS | Aproximación de primer orden, Newton y diferencias finitas; las visualizaciones externas se hicieron locales. |
 | `Entregas/Entrega_1_sucesiones_series_convergencia.ipynb` | Entrega 1 · Unidad 1 | 11 | 3 | PASS | Entrega calificable de sucesiones, series, convergencia, error y métodos iterativos; rúbrica de 100 puntos. |
 | `Entregas/Entrega_2_raices_interpolacion.ipynb` | Entrega 2 · Unidad 1 | 8 | 2 | PASS | Entrega calificable de raíces e interpolación; rúbrica de 100 puntos. |
 | `Entregas/Entrega_4_diferenciacion_optimizacion.ipynb` | Entrega 4 · Unidad 2 | 10 | 3 | PASS | Entrega calificable de diferencias finitas, Richardson y optimización; rúbrica de 100 puntos. |

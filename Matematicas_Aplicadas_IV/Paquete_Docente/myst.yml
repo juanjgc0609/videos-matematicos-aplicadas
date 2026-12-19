@@ -19,30 +19,30 @@ project:
     - file: DISTRIBUCION_PROPUESTA_16_SEMANAS.md
     - title: Unidad 1. EDO de primer orden y problemas de valor inicial
       children:
-        - file: Notebooks/Cuaderno1.ipynb
-        - file: Notebooks/Cuaderno2.ipynb
-        - file: Notebooks/Cuaderno3.ipynb
-        - file: Notebooks/Cuaderno4.ipynb
-        - file: Notebooks/Cuaderno5.ipynb
+        - file: Notebooks/Cuaderno_01_introduccion_a_las_ecuaciones_diferenciales_ordinarias.ipynb
+        - file: Notebooks/Cuaderno_02_modelos_de_edo_de_primer_orden_y_problemas_de_valor_inicial.ipynb
+        - file: Notebooks/Cuaderno_03_campos_de_direcciones.ipynb
+        - file: Notebooks/Cuaderno_04_ecuaciones_diferenciales_lineales_de_primer_orden.ipynb
+        - file: Notebooks/Cuaderno_05_aplicaciones_de_edo_y_metodos_de_orden_superior.ipynb
         - file: Evaluaciones/Colab_01_EDO_lineales_modelacion.ipynb
         - file: Evaluaciones/Colab_02_Heun_RK4_convergencia.ipynb
     - title: Unidad 2. Sistemas lineales de EDO
       children:
-        - file: Notebooks/Cuaderno6.ipynb
-        - file: Notebooks/Cuaderno7.ipynb
-        - file: Notebooks/Cuaderno8.ipynb
-        - file: Notebooks/Cuaderno9.ipynb
-        - file: Notebooks/Cuaderno10.ipynb
-        - file: Notebooks/Cuaderno14_estabilidad_rigidez_BDF_Radau.ipynb
+        - file: Notebooks/Cuaderno_06_sistemas_de_ecuaciones_diferenciales_de_primer_orden.ipynb
+        - file: Notebooks/Cuaderno_07_sistemas_lineales_planos.ipynb
+        - file: Notebooks/Cuaderno_08_metodo_de_euler_para_sistemas_de_ecuaciones_diferenciales.ipynb
+        - file: Notebooks/Cuaderno_09_estabilidad_de_sistemas_lineales_canonicos.ipynb
+        - file: Notebooks/Cuaderno_10_sistemas_masa_resorte.ipynb
+        - file: Notebooks/Cuaderno_11_estabilidad_rigidez_bdf_radau.ipynb
         - file: Evaluaciones/Colab_03_sistemas_lineales_espectro.ipynb
         - file: Evaluaciones/Colab_04_retratos_fase_Euler_sistemas.ipynb
     - title: Unidad 3. Sistemas no lineales de EDO y calibración dinámica
       children:
-        - file: Notebooks/Cuaderno11.ipynb
-        - file: Notebooks/Cuaderno12.ipynb
-        - file: Notebooks/Cuaderno13.ipynb
-        - file: Notebooks/Cuaderno15_hamiltonianos_lyapunov_SINDy.ipynb
-        - file: Notebooks/Cuaderno16_calibracion_modelos_dinamicos.ipynb
+        - file: Notebooks/Cuaderno_12_sistemas_de_ecuaciones_diferenciales_no_lineales.ipynb
+        - file: Notebooks/Cuaderno_13_linealizacion_de_sistemas_no_lineales_planos.ipynb
+        - file: Notebooks/Cuaderno_14_modelos_poblacionales_no_lineales.ipynb
+        - file: Notebooks/Cuaderno_15_hamiltonianos_lyapunov_sindy.ipynb
+        - file: Notebooks/Cuaderno_16_calibracion_modelos_dinamicos.ipynb
         - file: Evaluaciones/Colab_05_calibracion_dinamica.ipynb
         - file: Evaluaciones/Colab_06_no_linealidad_energia.ipynb
         - file: Evaluaciones/Colab_07_Lyapunov_bifurcaciones_rigidez.ipynb

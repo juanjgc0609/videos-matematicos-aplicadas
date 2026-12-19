@@ -34,3 +34,12 @@ Thumbs.db
 
 # Publish only approved final course videos; keep other MP4 renders out of Git.
 !**/02_Recursos_digitales/Videos/Finales/*.mp4
+
+# Generated MyST websites and deployment artifacts
+**/_build/
+_site/
+node_modules/
+
+
+# Locally generated release ZIPs
+Documentacion_transversal/paquetes_finales/

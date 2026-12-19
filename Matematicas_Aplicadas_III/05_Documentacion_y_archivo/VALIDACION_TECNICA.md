@@ -10,10 +10,10 @@
 
 | Material | Cantidad | Ubicación |
 |---|---:|---|
-| Cuadernos troncales activos | 11 | `03_Experimentos_de_aprendizaje/Notebooks/Cuaderno_01` a `Cuaderno_11` |
-| Material complementario | 1 | `03_Experimentos_de_aprendizaje/Notebooks/Material_complementario_...` |
-| Entregas activas | 7 | `04_Evaluacion_de_resultados/Entregas/Entrega_01` a `Entrega_07` |
-| Proyecto integrador | 1 | `04_Evaluacion_de_resultados/Proyecto/` |
+| Cuadernos troncales activos | 11 | `Notebooks/Cuaderno_01` a `Cuaderno_11` |
+| Material complementario | 1 | `Notebooks/Material_complementario_...` |
+| Entregas activas | 7 | `Entregas/Entrega_01` a `Entrega_07` |
+| Proyecto integrador | 1 | `Proyecto/` |
 | Jornadas actuales | 3 | Paquete docente restringido, no en repositorio público |
 | Entregas fuente archivadas | 9 | `_archivo/Entregas_originales_9/` |
 

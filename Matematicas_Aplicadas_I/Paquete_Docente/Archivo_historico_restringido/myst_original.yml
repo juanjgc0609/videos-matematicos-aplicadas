@@ -29,32 +29,32 @@ project:
     - file: README.md
     - title: "Unidad 1: Aproximaciones, desigualdades y comportamiento de funciones"
       children:
-        - file: Notebooks/Aplicadas1_Cuad1.ipynb
-        - file: Notebooks/Aplicadas1_Cuad2.ipynb
+        - file: Notebooks/Cuaderno_01_celdas_de_texto_y_markdown.ipynb
+        - file: Notebooks/Cuaderno_02_celdas_de_codigo_y_primeros_pasos_con_python.ipynb
         - file: Entregas/MA_I-Entrega_1.ipynb
-        - file: Notebooks/Aplicadas1_Cuad3.ipynb
-        - file: Notebooks/Aplicadas1_Cuad4.ipynb
+        - file: Notebooks/Cuaderno_03_sucesiones_y_limites_de_sucesiones.ipynb
+        - file: Notebooks/Cuaderno_04_funciones.ipynb
         - file: Entregas/MA_I-Entrega_2.ipynb
-        - file: Notebooks/Aplicadas1_Cuad5.ipynb
-        - file: Notebooks/Aplicadas1_Cuad6.ipynb
+        - file: Notebooks/Cuaderno_05_limites_y_continuidad_de_funciones.ipynb
+        - file: Notebooks/Cuaderno_06_teoremas_sobre_limites.ipynb
         - file: Entregas/MA_I-Entrega_3.ipynb
         - file: Jornadas/MA_I-1raJRP.ipynb
     - title: "Unidad 2: Operadores diferenciales, tasas de cambio, aproximaciones de primer orden y optimización en una variable"
       children:
-        - file: Notebooks/Aplicadas1_Cuad7.ipynb
-        - file: Notebooks/Aplicadas1_Cuad8.ipynb
+        - file: Notebooks/Cuaderno_13_la_derivada.ipynb
+        - file: Notebooks/Cuaderno_15_derivacion_implicita.ipynb
         - file: Entregas/MA_I-Entrega_4.ipynb
-        - file: Notebooks/Aplicadas1_Cuad9.ipynb
-        - file: Notebooks/Aplicadas1_Cuad10.ipynb
+        - file: Notebooks/Cuaderno_14_aproximaciones_de_primer_orden.ipynb
+        - file: Notebooks/Cuaderno_17_optimizacion.ipynb
         - file: Entregas/MA_I-Entrega_5.ipynb
         - file: Jornadas/MA_I-2daJRP.ipynb
     - title: "Unidad 3: Operadores integrales, tasas de cambio y condiciones iniciales"
       children:
-        - file: Notebooks/Aplicadas1_Cuad11.ipynb
-        - file: Notebooks/Aplicadas1_Cuad12.ipynb
+        - file: Notebooks/Cuaderno_09_la_integral_definida.ipynb
+        - file: Notebooks/Cuaderno_10_sumas_de_riemann.ipynb
         - file: Entregas/MA_I-Entrega_6.ipynb
-        - file: Notebooks/Aplicadas1_Cuad13.ipynb
-        - file: Notebooks/Aplicadas1_Cuad14.ipynb
+        - file: Notebooks/Cuaderno_11_aproximacion_numerica_de_integrales.ipynb
+        - file: Notebooks/Cuaderno_19_teorema_fundamental_del_calculo.ipynb
         - file: Entregas/MA_I-Entrega_7.ipynb
         - file: Jornadas/MA_I-3raJRP.ipynb
 site:

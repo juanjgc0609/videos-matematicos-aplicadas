@@ -1,0 +1,153 @@
+video: V006
+titulo: 'Enfriamiento: una regla de cambio y su trayectoria'
+estado: revision_pares_adjudicada_v1.5; pendiente_de_aprobacion_editorial
+curso: Matemáticas Aplicadas I
+unidad: 3
+id_curricular: VID-MAI-U3-01
+resultado_aprendizaje: RA5
+duracion: por estimar a partir del texto hablado; sin timestamps ni producción en esta fase
+fps: 30
+resolucion:
+- 1920
+- 1080
+principio_visual: El exceso térmico T−Ta es el objeto persistente. La tangente inicial absurda motiva la EDO; Euler
+  camina sobre el campo de pendientes y el ajuste final muestra identificabilidad y validación.
+escenas:
+- id: 01_extrapolacion_absurda
+  funcion_narrativa: Abrir con una predicción imposible derivada de una tasa inicial constante.
+  ancla_de_narracion: T0=80°C, Ta=22°C, T′(0)=−20.3°C/unidad.
+  estado_visual_inicial: Termómetro y tangente inicial.
+  accion_y_transformacion: Prolongar la tangente a t=12 y mostrar −163.6°C con rótulo de extrapolación inválida.
+  que_debe_inferir_el_espectador: La rapidez no puede mantenerse constante; debe depender del estado.
+  camara_y_composicion: Macro termómetro; recta se prolonga; pausa en el absurdo.
+  tecnica_candidata:
+  - Motion graphics 2D
+  controles_de_fidelidad:
+  - No presentar −163.6 como predicción real del modelo.
+  transicion: La diferencia con el ambiente controla una flecha.
+  formula_o_datos: T′(0)=−.35(80−22)=−20.3.
+- id: 02_ley_enfriamiento
+  funcion_narrativa: Introducir la ley de enfriamiento de Newton.
+  ancla_de_narracion: Diferencia T−Ta.
+  estado_visual_inicial: Barra vertical que representa exceso térmico.
+  accion_y_transformacion: La flecha de cambio se acorta al reducirse diferencia.
+  que_debe_inferir_el_espectador: La rapidez depende de estado y se frena al acercarse al ambiente.
+  camara_y_composicion: Cámara fija y vínculo proporcional entre barra y flecha.
+  tecnica_candidata:
+  - Manim
+  - MathTex
+  controles_de_fidelidad:
+  - k>0; unidades inversas al tiempo.
+  transicion: La condición inicial selecciona una trayectoria.
+  formula_o_datos: T′=−k(T−Ta).
+- id: 03_condicion_inicial_unicidad
+  funcion_narrativa: Mostrar campo de pendientes y unicidad del problema inicial.
+  ancla_de_narracion: T(0)=80°C, Ta=22°C.
+  estado_visual_inicial: Campo de pendientes y múltiples curvas.
+  accion_y_transformacion: Iluminar la trayectoria que pasa por (0,80); mostrar la solución equilibrio.
+  que_debe_inferir_el_espectador: La ecuación y la condición inicial determinan una única trayectoria en este modelo
+    lineal.
+  camara_y_composicion: Zoom al punto inicial; luego seguimiento de trayectoria.
+  tecnica_candidata:
+  - Manim
+  controles_de_fidelidad:
+  - RHS lineal/Lipschitz en T.
+  - No decir que cualquier EDO tiene unicidad.
+  transicion: La curva seleccionada lleva a separación de variables.
+  formula_o_datos: T(0)=80; Ta=22.
+- id: 04_separacion_y_equilibrio
+  funcion_narrativa: Derivar la solución separable sin perder la rama de equilibrio.
+  ancla_de_narracion: T=Ta frente a T0≠Ta.
+  estado_visual_inicial: Bifurcación entre solución constante y no estacionaria.
+  accion_y_transformacion: Identificar rama T(t)=Ta; en rama distinta separar e integrar.
+  que_debe_inferir_el_espectador: Dividir por T−Ta exige T≠Ta; el equilibrio debe conservarse aparte.
+  camara_y_composicion: Cámara en la bifurcación; luego MathTex paso a paso.
+  tecnica_candidata:
+  - Manim
+  - MathTex
+  controles_de_fidelidad:
+  - T(t)=Ta es solución.
+  - T0≠Ta para separar.
+  - k,Ta constantes.
+  transicion: La exponencial da una predicción del laboratorio.
+  formula_o_datos: T(t)=Ta+(T0−Ta)e^(−kt).
+- id: 05_prediccion_exacta
+  funcion_narrativa: Evaluar la solución del caso de laboratorio.
+  ancla_de_narracion: T0=80,Ta=22,k=.35,t=12.
+  estado_visual_inicial: Curva exacta.
+  accion_y_transformacion: Mover marcador a t=12; mostrar 22.869743°C.
+  que_debe_inferir_el_espectador: La caída se aplana porque disminuye el exceso térmico.
+  camara_y_composicion: Dolly sobre el marcador, con exceso final aparte.
+  tecnica_candidata:
+  - Manim
+  controles_de_fidelidad:
+  - Tiempo sin unidad especificada.
+  transicion: La curva se convierte en una aproximación poligonal.
+  formula_o_datos: T(12)=22.869743°C; exceso=.869743°C.
+- id: 06_euler_error_relativo
+  funcion_narrativa: Mostrar Euler como pasos sobre el campo y el error relativo al exceso restante.
+  ancla_de_narracion: Solución exacta y poligonal de Euler con varios h.
+  estado_visual_inicial: Campo de pendientes con punto inicial.
+  accion_y_transformacion: Caminar sobre el campo de pendientes con pasos h; comparar error absoluto y exceso final.
+    Una barra muestra que error 0.82746 °C equivale al 95 % del exceso final 0.869743 °C; con h=0.25, error 0.15425
+    °C. Cerrar con la conexión restringida Euler/Riemann.
+  que_debe_inferir_el_espectador: Error aparentemente pequeño puede dominar la magnitud restante.
+  camara_y_composicion: Comparación de curvas, luego barra error/exceso en mismo contexto.
+  tecnica_candidata:
+  - Manim
+  controles_de_fidelidad:
+  - No duplicar el puente con V001 en la narración.
+  - Euler explícito es de orden global uno.
+  - Error relativo se compara con el exceso final sobre Ta, no con la caída inicial.
+  - La conexión Euler/Riemann solo aplica directamente cuando la tasa depende solo de t.
+  transicion: Conectar con V001 mediante el caso particular en que la tasa depende solo del tiempo; mantener visible
+    que el enfriamiento actual depende del estado.
+  formula_o_datos: h=2,1,.5,.25; errores .82746,.53984,.29652,.15425.
+- id: 07_orden_uno
+  funcion_narrativa: Explicar el orden global de Euler mediante cocientes de errores.
+  ancla_de_narracion: Error vs paso h.
+  estado_visual_inicial: Gráfico log-log.
+  accion_y_transformacion: Reducir h a la mitad y mostrar ratios 1.53,1.82,1.92 que tienden a2.
+  que_debe_inferir_el_espectador: Error global proporcional a h en régimen asintótico.
+  camara_y_composicion: Eje log-log con línea de pendiente uno; no sobreajustar los datos.
+  tecnica_candidata:
+  - Manim
+  controles_de_fidelidad:
+  - Cocientes de la tabla del Laboratorio3.
+  - No prometer razón exacta en cada paso.
+  transicion: El factor 1−hk abre el análisis de estabilidad.
+  formula_o_datos: Orden global 1.
+- id: 08_estabilidad_euler
+  funcion_narrativa: Mostrar regímenes de estabilidad del factor 1−hk.
+  ancla_de_narracion: Exceso térmico multiplicado por factor.
+  estado_visual_inicial: Recta del exceso respecto a Ta.
+  accion_y_transformacion: Factor positivo contrae monótono; negativo alterna; magnitud>1 crece.
+  que_debe_inferir_el_espectador: Estabilidad del método no es comportamiento físico del objeto.
+  camara_y_composicion: Tres trayectorias, con casos Lab3 separados de pruebas diagnósticas.
+  tecnica_candidata:
+  - Manim
+  controles_de_fidelidad:
+  - Estable 0<hk<2; monótono 0<hk≤1.
+  - Lab3 h*k=.7,.35,.175,.0875.
+  transicion: El método numérico pasa a una calibración con datos sintéticos.
+  formula_o_datos: T_(n+1)−Ta=(1−hk)(T_n−Ta).
+- id: 09_ajuste_identificabilidad_validacion
+  funcion_narrativa: Cerrar distinguiendo parámetros generadores, estimados y prueba temporal.
+  ancla_de_narracion: 8 datos sintéticos; cinco entrenamiento, tres validación.
+  estado_visual_inicial: Nube de puntos con curva oculta.
+  accion_y_transformacion: Mostrar cinco puntos de ajuste y tres puntos temporales posteriores. Etiquetar el estimador
+    de Ta≈20.4 °C frente al valor generador 22 °C, y revelar los residuos temporales ≈+0.05, −0.95 y −2.10 °C; mostrar
+    RMSE entrenamiento ≈0.21 y validación ≈1.33 °C.
+  que_debe_inferir_el_espectador: Ajuste y validación difieren; pocos datos y parámetros correlacionados producen
+    incertidumbre.
+  camara_y_composicion: Primero ocultar validación; después revelarla; cifras redondeadas.
+  tecnica_candidata:
+  - Manim
+  - Gráfico
+  controles_de_fidelidad:
+  - Datos sintéticos, semilla 7; generadores T0=85, k=.32, Ta=22, σ=.8.
+  - Se estiman los tres parámetros T0, k y Ta; no solo k.
+  - Cinco datos de ajuste y tres posteriores de validación temporal.
+  - No presentar el ajuste pequeño como validación robusta.
+  transicion: 'Cierre conceptual: regla, condición, aproximación y límites.'
+  formula_o_datos: Cinco datos de ajuste; tres de validación temporal.

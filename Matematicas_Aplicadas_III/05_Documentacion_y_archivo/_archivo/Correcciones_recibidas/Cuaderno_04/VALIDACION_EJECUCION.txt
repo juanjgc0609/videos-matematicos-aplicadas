@@ -1,0 +1,9 @@
+VALIDACIÓN — CUADERNO 4, MATEMÁTICAS APLICADAS III
+
+Notebook: Cuaderno_04_minimos_cuadrados_y_proyecciones.ipynb
+Ejecución: nbclient, kernel Python; 12 celdas procesadas (4 código), sin excepción.
+SHA-256: 004551ec4cda71618e0e2b9caaf529ea1dc149493d96190bc01214abac55e1ab
+
+Resultados: x_hat=[1,0]; p=[1,1,1]; r=b-p=[1,-2,1]; A.T@r=[-4.4408921e-16,0]; ||r||₂=sqrt(6)=2.44948974278; RSS=6; rango(A)=2; forma(A)=(3,2).
+
+QR y numpy.linalg.lstsq coinciden dentro de error de redondeo.

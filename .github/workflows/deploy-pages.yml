@@ -1,0 +1,65 @@
+name: Build and deploy course sites
+
+on:
+  push:
+    branches: [master]
+    paths:
+      - 'Matematicas_Aplicadas_I/**'
+      - 'Matematicas_Aplicadas_II/**'
+      - 'Matematicas_Aplicadas_III/**'
+      - 'Matematicas_Aplicadas_IV/**'
+      - 'Documentacion_transversal/sitio/**'
+      - '.github/workflows/deploy-pages.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+      - name: Configure Pages
+        uses: actions/configure-pages@v5
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 24
+      - name: Install MyST
+        run: npm install --global mystmd
+      - name: Build four student sites
+        env:
+          REPOSITORY_NAME: ${{ github.event.repository.name }}
+        run: |
+          set -euo pipefail
+          mkdir -p _site
+          cp Documentacion_transversal/sitio/index.html _site/index.html
+          for course in Matematicas_Aplicadas_I Matematicas_Aplicadas_II Matematicas_Aplicadas_III Matematicas_Aplicadas_IV; do
+            echo "Building ${course}"
+            (cd "$course" && BASE_URL="/${REPOSITORY_NAME}/${course}" myst build --html)
+            mkdir -p "_site/${course}"
+            cp -a "${course}/_build/html/." "_site/${course}/"
+          done
+      - name: Upload Pages artifact
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+
+  deploy:
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    runs-on: ubuntu-latest
+    needs: build
+    steps:
+      - name: Deploy to Pages
+        id: deployment
+        uses: actions/deploy-pages@v4

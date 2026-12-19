@@ -1,15 +1,15 @@
 ruta,resultado,celdas_codigo,segundos,observacion
-03_Experimentos_de_aprendizaje/Notebooks/MA_II_Cuaderno_01_Vectores_matrices_transformaciones.ipynb,PASS,5,2.72,Re-ejecutado tras acotar combinaciones lineales; sin excepciones.
-03_Experimentos_de_aprendizaje/Notebooks/MA_II_Cuaderno_02_Datos_covarianza_sistemas_Markov.ipynb,PASS,6,2.97,Re-ejecutado tras renumerar secciones; covarianza y correlación verificadas frente a NumPy.
-03_Experimentos_de_aprendizaje/Notebooks/MA_II_Cuaderno_03_Funciones_varias_variables.ipynb,PASS,4,3.26,Kernel limpio; sin excepciones.
-03_Experimentos_de_aprendizaje/Notebooks/MA_II_Cuaderno_04_Derivadas_parciales_diferenciabilidad_gradiente.ipynb,PASS,3,3.08,Kernel limpio; sin excepciones.
-03_Experimentos_de_aprendizaje/Notebooks/MA_II_Cuaderno_05_Jacobiano_regla_cadena_Hessiano.ipynb,PASS,4,3.39,Kernel limpio; sin excepciones.
-03_Experimentos_de_aprendizaje/Notebooks/MA_II_Cuaderno_06_Extremos_optimizacion_multivariable.ipynb,PASS,3,2.68,Kernel limpio; sin excepciones.
-03_Experimentos_de_aprendizaje/Notebooks/MA_II_Cuaderno_07_Newton_optimizacion_numerica.ipynb,PASS,4,5.34,Kernel limpio; sin excepciones.
-03_Experimentos_de_aprendizaje/Notebooks/MA_II_Cuaderno_08_Integrales_dobles_rectangulos.ipynb,PASS,6,4.14,Kernel limpio; figuras locales de Cavalieri/Riemann ejecutan; referencia exacta verificada.
-03_Experimentos_de_aprendizaje/Notebooks/MA_II_Cuaderno_09_Integrales_dobles_regiones_generales.ipynb,PASS,7,3.27,Kernel limpio; figura local del tetraedro ejecuta.
-03_Experimentos_de_aprendizaje/Notebooks/MA_II_Cuaderno_10_Integrales_triples_mapeos_geometricos.ipynb,PASS,8,3.56,"Kernel limpio; figuras locales de caja, cilindro, malla polar y esfera ejecutan."
-03_Experimentos_de_aprendizaje/Notebooks/MA_II_Cuaderno_11_Monte_Carlo_integracion_multiple.ipynb,PASS,5,3.6,Rerun aislado tras fallo de comunicación en lote; sin excepciones de celda.
+03_Experimentos_de_aprendizaje/Notebooks/Cuaderno_01_vectores_matrices_transformaciones.ipynb,PASS,5,2.72,Re-ejecutado tras acotar combinaciones lineales; sin excepciones.
+03_Experimentos_de_aprendizaje/Notebooks/Cuaderno_02_datos_covarianza_sistemas_markov.ipynb,PASS,6,2.97,Re-ejecutado tras renumerar secciones; covarianza y correlación verificadas frente a NumPy.
+03_Experimentos_de_aprendizaje/Notebooks/Cuaderno_03_funciones_varias_variables.ipynb,PASS,4,3.26,Kernel limpio; sin excepciones.
+03_Experimentos_de_aprendizaje/Notebooks/Cuaderno_04_derivadas_parciales_diferenciabilidad_gradiente.ipynb,PASS,3,3.08,Kernel limpio; sin excepciones.
+03_Experimentos_de_aprendizaje/Notebooks/Cuaderno_05_jacobiano_regla_cadena_hessiano.ipynb,PASS,4,3.39,Kernel limpio; sin excepciones.
+03_Experimentos_de_aprendizaje/Notebooks/Cuaderno_06_extremos_optimizacion_multivariable.ipynb,PASS,3,2.68,Kernel limpio; sin excepciones.
+03_Experimentos_de_aprendizaje/Notebooks/Cuaderno_07_newton_optimizacion_numerica.ipynb,PASS,4,5.34,Kernel limpio; sin excepciones.
+03_Experimentos_de_aprendizaje/Notebooks/Cuaderno_08_integrales_dobles_rectangulos.ipynb,PASS,6,4.14,Kernel limpio; figuras locales de Cavalieri/Riemann ejecutan; referencia exacta verificada.
+03_Experimentos_de_aprendizaje/Notebooks/Cuaderno_09_integrales_dobles_regiones_generales.ipynb,PASS,7,3.27,Kernel limpio; figura local del tetraedro ejecuta.
+03_Experimentos_de_aprendizaje/Notebooks/Cuaderno_10_integrales_triples_mapeos_geometricos.ipynb,PASS,8,3.56,"Kernel limpio; figuras locales de caja, cilindro, malla polar y esfera ejecutan."
+03_Experimentos_de_aprendizaje/Notebooks/Cuaderno_11_monte_carlo_integracion_multiple.ipynb,PASS,5,3.6,Rerun aislado tras fallo de comunicación en lote; sin excepciones de celda.
 04_Evaluacion_de_resultados/Entregas/MA_II-Entrega_01_vectores_matrices_transformaciones.ipynb,PASS,8,2.12,Kernel limpio; sin excepciones.
 04_Evaluacion_de_resultados/Entregas/MA_II-Entrega_02_sistemas_iterativos_markov.ipynb,PASS,4,2.29,Kernel limpio; contenido verificado: sistemas iterativos y cadenas de Markov.
 04_Evaluacion_de_resultados/Entregas/MA_II-Entrega_03_funciones_multivariables.ipynb,PASS,4,2.45,Kernel limpio; contenido verificado: funciones multivariables y geometría de nivel.

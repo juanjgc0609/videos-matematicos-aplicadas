@@ -62,9 +62,9 @@ La estructura del repositorio debe mantenerse asi:
 
 ```text
 Jornadas/
-03_Experimentos_de_aprendizaje/Notebooks/
-04_Evaluacion_de_resultados/Entregas/
-04_Evaluacion_de_resultados/Proyecto/
+Notebooks/
+Entregas/
+Proyecto/
 plantillas/
 _static/
 ```
@@ -72,9 +72,9 @@ _static/
 Usa cada carpeta con este criterio:
 
 - `Jornadas/`: planeacion, sesiones, semanas o modulos del curso.
-- `03_Experimentos_de_aprendizaje/Notebooks/`: cuadernos computacionales publicados en el libro.
-- `04_Evaluacion_de_resultados/Entregas/`: talleres, tareas, seguimientos, reportes y rubricas.
-- `04_Evaluacion_de_resultados/Proyecto/`: descripcion, avances, entregables y rubrica del proyecto aplicado.
+- `Notebooks/`: cuadernos computacionales publicados en el libro.
+- `Entregas/`: talleres, tareas, seguimientos, reportes y rubricas.
+- `Proyecto/`: descripcion, avances, entregables y rubrica del proyecto aplicado.
 - `plantillas/`: archivos de referencia para crear nuevos contenidos.
 - `_static/`: estilos, logos, imagenes y archivos estaticos del libro.
 
@@ -85,7 +85,7 @@ No agregues `plantillas/` como seccion visible de la tabla de contenido. Es una 
 Para crear una nueva seccion en Markdown:
 
 1. Duplica `plantillas/seccion_base.md`.
-2. Renombra el archivo y ubicalo en `Jornadas/`, `04_Evaluacion_de_resultados/Entregas/` o `04_Evaluacion_de_resultados/Proyecto/`.
+2. Renombra el archivo y ubicalo en `Jornadas/`, `Entregas/` o `Proyecto/`.
 3. Ajusta titulo, objetivos, instrucciones y recursos.
 4. Agrega la pagina a la tabla de contenido si debe aparecer publicada.
 
@@ -93,18 +93,18 @@ Para crear un nuevo Notebook:
 
 1. Duplica `plantillas/cuaderno_base.ipynb`.
 2. Renombra el archivo con una convencion clara.
-3. Ubicalo en `03_Experimentos_de_aprendizaje/Notebooks/`.
+3. Ubicalo en `Notebooks/`.
 4. Edita titulo, objetivos, explicaciones, codigo y ejercicios.
 5. Limpia salidas pesadas antes de confirmar cambios.
 
 Convenciones sugeridas:
 
 ```text
-03_Experimentos_de_aprendizaje/Notebooks/ma3_00_introduccion.ipynb
-03_Experimentos_de_aprendizaje/Notebooks/ma3_01_integrales_dobles.ipynb
+Notebooks/ma3_00_introduccion.ipynb
+Notebooks/ma3_01_integrales_dobles.ipynb
 Jornadas/jornada_01_integracion_multiple.md
-04_Evaluacion_de_resultados/Entregas/taller_01_integrales_dobles.md
-04_Evaluacion_de_resultados/Proyecto/proyecto_aplicado.md
+Entregas/taller_01_integrales_dobles.md
+Proyecto/proyecto_aplicado.md
 ```
 
 ## 6. Protocolo para imagenes
@@ -160,13 +160,13 @@ Desde `README.md`, que esta en la raiz:
 ![Descripcion de la imagen](_static/images/nombre_imagen.png)
 ```
 
-Desde archivos dentro de `Jornadas/`, `04_Evaluacion_de_resultados/Entregas/`, `04_Evaluacion_de_resultados/Proyecto/` o `03_Experimentos_de_aprendizaje/Notebooks/`:
+Desde archivos dentro de `Jornadas/`, `Entregas/`, `Proyecto/` o `Notebooks/`:
 
 ```md
 ![Descripcion de la imagen](../_static/images/nombre_imagen.png)
 ```
 
-Ejemplo desde un Notebook en `03_Experimentos_de_aprendizaje/Notebooks/`:
+Ejemplo desde un Notebook en `Notebooks/`:
 
 ```md
 ![Region de integracion](../_static/images/notebooks/integral_doble_region.png)
@@ -185,7 +185,7 @@ Ejemplo:
 fig.savefig("../_static/images/notebooks/integral_doble_region.png", dpi=150, bbox_inches="tight")
 ```
 
-Si el Notebook esta en `03_Experimentos_de_aprendizaje/Notebooks/`, la ruta anterior guarda la imagen en la carpeta compartida `_static/images/notebooks/`.
+Si el Notebook esta en `Notebooks/`, la ruta anterior guarda la imagen en la carpeta compartida `_static/images/notebooks/`.
 
 ### Que evitar
 
@@ -261,7 +261,7 @@ https://icesi-ma.github.io/NOMBRE-DEL-REPO/
 - `myst.yml` tiene el titulo real del curso.
 - `myst.yml` tiene el repositorio real en `github` y `binder.repo`.
 - `README.md` no contiene marcadores sin reemplazar.
-- `03_Experimentos_de_aprendizaje/Notebooks/` contiene solo cuadernos que deben publicarse.
+- `Notebooks/` contiene solo cuadernos que deben publicarse.
 - `plantillas/` no aparece en la tabla de contenido.
 - Las imagenes estan en `_static/images/`.
 - Las rutas de imagenes son relativas.

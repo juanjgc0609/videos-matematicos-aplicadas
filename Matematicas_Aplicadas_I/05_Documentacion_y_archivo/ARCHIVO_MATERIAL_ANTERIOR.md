@@ -11,7 +11,7 @@ Este índice conserva material original de cuadernos y entregas que fue traslada
 - `_archivo/Entregas_originales/MA_I-Entrega_5.ipynb`
 - `_archivo/Entregas_originales/MA_I-Entrega_6.ipynb`
 - `_archivo/Entregas_originales/MA_I-Entrega_7.ipynb`
-- `_archivo/Notebooks_originales/Aplicadas1_Cuad1.ipynb` a `_archivo/Notebooks_originales/Aplicadas1_Cuad14.ipynb` (versiones fuente preservadas antes de la revisión editorial).
+- `_archivo/Notebooks_originales/Cuaderno_01_celdas_de_texto_y_markdown.ipynb` a `_archivo/Notebooks_originales/Cuaderno_19_teorema_fundamental_del_calculo.ipynb` (versiones fuente preservadas antes de la revisión editorial).
 - `_archivo/README_original.md`
 
 La configuración `myst_original.yml` y las Jornadas históricas se conservan únicamente en el paquete docente restringido.

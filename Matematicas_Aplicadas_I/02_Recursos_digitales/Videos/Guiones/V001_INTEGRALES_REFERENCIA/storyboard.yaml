@@ -1,0 +1,227 @@
+video: V001
+titulo: 'La integral: sumar lo que cambia'
+curso: Unidad 3 — Matemáticas Aplicadas I
+fuente_academica: El sílabo oficial define el alcance; las diapositivas heredadas son material complementario, no
+  temario normativo
+estado: master_final_y_narracion_aprobada; texto_canonico_alineado_en_guion_md
+duracion_objetivo: aproximadamente 6 min; se permite una extensión breve para conservar pausas y comprensión
+formato:
+  resolucion_revision: 720p para legibilidad matemática
+  resolucion_final: 1920x1080
+  fps: 30
+  subtitulos: false
+voz:
+  servicio: Fish Audio
+  nombre: Andrés
+  estilo: curioso, interpretativo, expresivo y claro; enérgico sin correr ni susurrar
+  regla: Sin subtítulos ni presentador; las ecuaciones y rótulos son objetos visuales
+estilo_visual: animación narrativa vectorial; ejemplos representativos de aplicación; MathTex anclado al fenómeno;
+  encuadre despejado
+convenciones:
+  suma_izquierda: azul
+  suma_derecha: naranja
+  totalizador: la tasa aporta franjas al objeto que acumula
+  decimal: punto en fórmulas y cifras renderizadas; voz lee coma
+  fuente_datos: usar las funciones explícitas documentadas desde el código Manim de V001; distinguir modelos ilustrativos
+    de contenido normativo del sílabo
+secuencia:
+- id: viaje_constante
+  duracion_aprox: 0:00–0:25
+  objetivo: Una tasa constante por tiempo forma un rectángulo y da un total
+  narracion: 40 km/h durante 2 h = 80 km
+  accion:
+  - auto en carretera
+  - reloj avanza dos horas
+  - dibujar v=40
+  - un límite móvil llena el área gradualmente mientras avanza el odómetro
+  formula_latex: 40\,\frac{\mathrm{km}}{\mathrm h}\times2\,\mathrm h=80\,\mathrm{km}
+  transicion: rectángulo se curva cuando la velocidad empieza a cambiar
+- id: tasas_no_totales
+  duracion_aprox: 0:25–1:10
+  objetivo: Las mediciones disponibles son tasas; el total y su punto de partida son incógnitas
+  accion:
+  - montaje de ejemplos representativos antes de explicar rectángulos: medidor eléctrico kW→energía kWh
+  - tanque m³/h→volumen
+  - velocímetro m/s→desplazamiento
+  - bomba mg/h→dosis mg
+  - población con nacimientos menos muertes→cambio neto; junto a cada tasa aparece el totalizador desconocido; agujas
+    e instrumentos se transforman entre sí; vuelve el auto y la curva creciente
+  regla: no mostrar integral ni área sombreada antes de construir rectángulos
+  funcion: v(t)=20+5t^2, 0≤t≤2; t en horas
+  estimaciones_fallidas:
+  - 20×2=40 km
+  - 40×2=80 km
+  interaccion: 'pausa de 3 s: cuál está más cerca del total real'
+- id: particion_rectangulos
+  duracion_aprox: 1:10–2:00
+  objetivo: La partición reduce el intervalo grande a tramos que la tasa puede representar
+  accion:
+  - regla temporal se divide en cuatro mitades de hora
+  - cortes se pliegan a la gráfica
+  - rectángulos izquierdos y derechos se construyen uno por uno
+  - la pregunta final transforma las alturas a los puntos medios
+  - resaltar faltantes y sobrantes
+  formula_latex: \Delta t=0.5\,\mathrm h;\quad20\,\frac{\mathrm{km}}{\mathrm h}\times0.5\,\mathrm h=10\,\mathrm{km}
+  estimaciones:
+    izquierda_n4: 48.75 km
+    derecha_n4: 58.75 km
+  punto_medio:
+    n4: 53.125 km
+    muestras: centro de cada subintervalo
+  interaccion: pausa 2 s antes de revelar las sumas
+- id: brecha_y_refinamiento
+  duracion_aprox: 2:00–2:35
+  objetivo: En una función creciente la diferencia de las dos sumas da una cota que se estrecha
+  accion:
+  - franjas derecha menos izquierda se apilan en una columna
+  - columna adelgaza al duplicar n de 4 a 8 a 16 a 32
+  - recta numérica estrecha el rango del total
+  formula_latex: R_n-L_n=\Delta t\,[v(2)-v(0)]
+  brechas:
+    n4: 10 km
+    n8: 5 km
+    n16: 2.5 km
+    n32: 1.25 km
+  advertencia: no presentar esta cota como regla universal para curvas no monótonas
+- id: integral_definida
+  duracion_aprox: 2:35–3:15
+  objetivo: Nombrar la acumulación como el límite de las sumas ya motivadas
+  accion:
+  - sigma se transforma en símbolo integral
+  - el eje muestra 0 y el límite móvil b recorre hasta b=2
+  - el área bajo la curva crece junto con D(b)
+  - el valor exacto aparece al terminar; el resultado lleva una sola unidad visible
+  formula_latex: \int_0^2v(t)\,dt=\lim_{n\to\infty}\sum_{i=1}^{n}v(\xi_i)\,\Delta t
+  valor_exacto: 160/3 ≈ 53.333 km
+  regla: la palabra integral se oye cuando Σ se transforma en ∫; aquí llamarlo distancia, no desplazamiento
+- id: demanda_electrica
+  duracion_aprox: 3:15–4:00
+  objetivo: La aplicación eléctrica hace visible que elegir n es una decisión de precisión y coste
+  datos_referencia:
+    origen: modelo ilustrativo heredado, no dato oficial del sílabo
+    periodo: 6:00–12:00
+    potencia: 40→70 kW
+    n6_izquierda: 338.9 kWh
+    n6_derecha: 368.9 kWh
+    exacto: 354.6 kWh
+    funcion_local: P(s)=40+5s+(41/60)s(6−s), 0≤s≤6; s=t−6 h
+    n_menor_1_por_ciento: 26
+    Simpson_simple: (6/6)[P(0)+4P(3)+P(6)]=354.6 kWh
+    Simpson_muestras: P(0)=40 kW; P(3)=61.15 kW; P(6)=70 kW
+  accion:
+  - curva se transforma en edificio y medidor
+  - rotular como modelo ilustrativo
+  - cada intervalo aporta energía al totalizador
+  - n aumenta hasta error menor a 1%
+  - mostrar explícitamente P(s)=40+5s+(41/60)s(6−s) como modelo ilustrativo recuperado del código Manim
+  - en Simpson simple, destacar las tres lecturas s=0,3,6 y evaluar la fórmula; no decir «exacto» sin mostrar que
+    el modelo es cuadrático
+  - las tres lecturas son P(0)=40 kW, P(3)=61.15 kW y P(6)=70 kW; con h=3 h, S₂=(h/3)[P(0)+4P(3)+P(6)]=354.6 kWh
+  - en Simpson compuesto, mostrar la partición uniforme y el ajuste parabólico por grupos de tres puntos
+  formula_latex: \Delta E=\int_a^bP(t)\,dt;\quad\mathrm{kW}\cdot\mathrm h=\mathrm{kWh}
+  cautela: la función y sus cifras pertenecen al modelo ilustrativo definido en el código fuente Manim. No presentarlas
+    como mediciones reales ni como datos normativos del sílabo. Reutilizar la misma función al regenerar la gráfica
+    y los cálculos.
+- id: tanque_condicion_inicial
+  duracion_aprox: 4:00–4:40
+  objetivo: Un caudal decreciente invierte las cotas; Q₀ determina el nivel final sin cambiar el incremento
+  datos_referencia:
+    origen: función explícita del modelo ilustrativo definido en el código fuente Manim
+    funcion: q(t)=14−(6583/3885)t+(554/3885)t²−t⁴/7770
+    caudal: 14→8.8 m³/h
+    intervalo: 6 h
+    incremento_exacto: 63.6 m³
+    inicial:
+    - 20 m³
+    - 50 m³
+    - 80 m³
+    final:
+    - 83.6 m³
+    - 113.6 m³
+    - 143.6 m³
+    sumas_incremento_izquierda_n6: 66.3 m³
+    sumas_incremento_derecha_n6: 61.1 m³
+    cotas_finales_para_V0_50:
+    - 111.1 m³
+    - 116.3 m³
+  accion:
+  - tres tanques muestran niveles iniciales y reciben el mismo incremento proporcional
+  - curva q positiva decreciente con área acumulada verde y rótulo ΔV≈63.6 m³ se vincula a un tanque cuyo nivel
+    sigue subiendo
+  - marcar V₀=50 m³ y V(6)=113.6 m³
+  - indicar ΔV_L>ΔV_R porque q decrece
+  - etiquetar como modelo ilustrativo con unidades y dominio 0–6 h
+  formula_latex: V(6)=V_0+\int_0^6q(t)\,dt
+  cautela: usar la función q(t) documentada desde el código fuente Manim. Identificar el ejemplo como modelo ilustrativo;
+    no atribuirlo a mediciones reales ni al temario normativo del sílabo.
+- id: poblacion_no_monotona
+  duracion_aprox: 4:40–5:15
+  objetivo: Si la tasa sube y baja, ambas sumas pueden quedar al mismo lado del exacto
+  datos_referencia:
+    origen: modelo ilustrativo definido en la escena Manim del máster
+    tasa: 30·t·e^(−t/2) ind./año
+    periodo: 0–8 años
+    exacto: 109 ind.
+    izquierda_n6: '101.5'
+    derecha_n6: '107.4'
+  accion:
+  - curva crece y cae
+  - huecos y excesos se rayan
+  - recta numérica amplia compara L6≈101.5
+  - R6≈107.4 y exacto≈109
+  - marcar t=0 y t=8
+  - sumar a N₀=250 para llegar a N(8)≈359
+  regla: refutar explícitamente la idea de que izquierda y derecha siempre encierran el valor
+- id: transferencias_y_laboratorio
+  duracion_aprox: aprox. 55 s; extensión breve aceptable si mantiene el ritmo explicativo
+  objetivo: Sintetizar tres aplicaciones con tasa, acumulación y condición inicial; conectar con laboratorio y Colab
+    12
+  accion:
+  - mostrar tres tarjetas consistentes de electricidad
+  - tanque y población; unirlas con Q(b)=Q(a)+integral y Q₀=Q(a); instanciar la estructura con E(12)=E(6)+ΔE=E(6)+354.6
+    kWh
+  - V(6)=50+63.6=113.6 m³ y N(8)=250+109≈359; narrar izquierda
+  - derecha y punto medio mientras cada regla se construye en el gráfico; revelar las tres sumas y Colab 12
+  formula_latex: Q(b)=Q(a)+\int_a^br(t)\,dt;\quad Q_0=Q(a)
+  colab12: 'f(x)=x²+1 en [−1,2], n=6, Δx=0.5: izquierda 5.375; punto medio 5.9375; exacto 6; derecha 6.875'
+  interaccion: si duplicas n, ¿qué pasa con la brecha Rₙ−Lₙ?; el ancho de los subintervalos es Δx=(b−a)/n
+  cierre_visual: MEDIMOS → PARTIMOS → SUMAMOS → DECIDIMOS
+  duracion_minima_voz: 45 s; mantener cadencia clara y permitir una extensión breve sobre 6 min si la explicación
+    lo requiere
+verificacion:
+  nucleo: v(t)=20+5t²; L4=48.75 km; R4=58.75 km; integral=160/3 km
+  curso_fuentes: El sílabo oficial define el alcance curricular. Las curvas de potencia, caudal y población son
+    modelos ilustrativos explícitos del código Manim del máster, no datos normativos del sílabo. El guion hablado
+    aprobado permanece idéntico al texto canónico; las fórmulas se explican visualmente.
+  curva_demanda: graficar P(s)=40+5s+(41/60)s(6−s) en 0≤s≤6 h; la forma y los valores deben salir de esa función.
+  curva_tanque: graficar q(t)=14−(6583/3885)t+(554/3885)t²−t⁴/7770 en 0≤t≤6 h; la curva debe salir de esa función.
+  audio: Andrés, Fish Audio Drama 3 Creative, velocidad 1x; frase nueva generada con énfasis; tempo postprocesado
+    0.97 y sincronía comprobada con el render
+modelos_explicitos_desde_codigo_manim:
+  demanda_electrica:
+    variable: s=t−6, horas desde 6:00
+    funcion: P(s)=40+5s+(41/60)s(6−s)
+    dominio: 0≤s≤6
+    integral_exacta_kWh: 354.6
+    n6_izquierda_kWh: 338.9166666667
+    n6_derecha_kWh: 368.9166666667
+    n26_izquierda_kWh: 351.1020710059
+    n26_derecha_kWh: 358.025147929
+    valores_simpson: P(0)=40; P(3)=61.15; P(6)=70 kW
+    formula_simpson_simple: (6/6)[40+4(61.15)+70]=354.6 kWh
+    nota: P es cuadrática; Simpson simple (n=2, tres nodos uniformes) integra exactamente esta función. Simpson
+      compuesto con número par de subintervalos también es exacto para el polinomio cuadrático en aritmética exacta.
+  tanque:
+    funcion: q(t)=14−(6583/3885)t+(554/3885)t²−t⁴/7770
+    dominio: 0≤t≤6
+    incremento_exacto_m3: 63.5666409266
+    q0_m3_h: 14.0
+    q6_m3_h: 8.8
+    n6_L_m3_incremento: 66.3
+    n6_R_m3_incremento: 61.1
+    V0_m3: 50.0
+    V6_exact_m3: 113.5666409266
+    V6_left_m3: 116.3
+    V6_right_m3: 111.1
+    nota: Las sumas L/R son incrementos de volumen; tras sumar V0 se obtienen niveles finales. Esta función sí está
+      declarada en el código fuente Manim.

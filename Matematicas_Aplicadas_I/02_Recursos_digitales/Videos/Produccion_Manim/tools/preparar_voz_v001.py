@@ -8,7 +8,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 DOWNLOADS = Path.home() / "Downloads"
-VIDEO = ROOT / "V001_sumas_riemann"
+VIDEO = ROOT / "videos" / "V001_integrales"
 OUT = ROOT / "media" / "audio" / "V001_Andres_revision_ritmo"
 SOURCE_DIR = OUT / "fuente_mp3"
 RATE = 24_000

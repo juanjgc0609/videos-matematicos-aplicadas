@@ -1,37 +1,31 @@
 # Videos conceptuales — Matemáticas Aplicadas III
 
-**Los videos se planifican para los laboratorios y se agrupan por bloques conceptuales de unidad.** No se asigna un video a cada Colab ni a cada cuaderno. Una pieza puede apoyar más de un laboratorio o retomarse cuando un concepto se profundiza en otra unidad.
+**Los videos se organizan por bloques conceptuales y preparan los laboratorios.** No se asigna un video a cada notebook o Entrega. V017 se estudia en U2 y puede retomarse como preparación transversal opcional en el Laboratorio 3 por sus conceptos de valores singulares.
 
-La carpeta permanece reservada para la integración posterior del repositorio audiovisual del equipo docente (Manim). En esta versión se incluyen únicamente el catálogo y los identificadores estables: no se incluyen MP4, proyectos Manim, scripts ni dependencias audiovisuales.
+La carpeta contiene únicamente el catálogo y los identificadores; no incluye MP4 ni proyectos Manim.
 
-## Catálogo organizado por unidad
-
-### U1
-
-| Identificador | Bloque conceptual | Alcance de la pieza | Estado |
+## U1
+| Identificador | Bloque conceptual | Alcance | Estado |
 |---|---|---|---|
-| `VID-MAIII-U1-01` | Sistemas lineales: rango, solución y sensibilidad | Formulación Ax=b; existencia y unicidad; rango; factorizaciones; interpretación geométrica; condicionamiento y propagación de perturbaciones. | Pendiente de integrar desde Manim |
-| `VID-MAIII-U1-02` | Subespacios, bases y ortogonalidad: organizar el espacio | Espacio columna y núcleo; independencia; bases; ortogonalidad; proyección; QR y significado geométrico de los subespacios. | Pendiente de integrar desde Manim |
+| `VID-MAIII-U1-01` | Sistemas lineales, rango y sensibilidad | Ax=b, existencia, unicidad, rango, factorizaciones, condicionamiento y perturbaciones. | Guion escrito; audiovisual pendiente |
+| `VID-MAIII-U1-02` | Subespacios, bases y ortogonalidad | Espacios fundamentales, independencia, proyección, Gram–Schmidt y QR. | Guion escrito; audiovisual pendiente |
 
-### U2
-
-| Identificador | Bloque conceptual | Alcance de la pieza | Estado |
+## U2
+| Identificador | Bloque conceptual | Alcance | Estado |
 |---|---|---|---|
-| `VID-MAIII-U2-01` | Mínimos cuadrados: proyección, residuo y ajuste de datos | Ajuste como proyección; ecuaciones normales y QR; residuo ortogonal; interpretación de parámetros; validación y límites del ajuste. | Pendiente de integrar desde Manim |
+| `VID-MAIII-U2-01` | Mínimos cuadrados como proyección | Espacio columna, proyección, residuo, ecuaciones normales, QR, ajuste y validación. | Guion escrito; audiovisual pendiente |
+| `VID-MAIII-U2-02` | Espectro, diagonalización y SVD | Valores propios, formas cuadráticas, SVD, aproximación de bajo rango y métodos espectrales. Este ID ya figura en RA4 y se incorpora al catálogo. | Guion escrito; audiovisual pendiente |
 
-### U3
-
-| Identificador | Bloque conceptual | Alcance de la pieza | Estado |
+## U3
+| Identificador | Bloque conceptual | Alcance | Estado |
 |---|---|---|---|
-| `VID-MAIII-U3-01` | Herramientas espectrales, problemas inversos y regularización | Valores singulares y direcciones principales como diagnóstico; problemas mal planteados; sensibilidad; regularización de Tikhonov; parámetro de regularización; compromiso entre ajuste, estabilidad y complejidad. | Pendiente de integrar desde Manim |
-| `VID-MAIII-U3-02` | Ajuste no lineal: calibración e identificabilidad | Modelos paramétricos no lineales; residuos; Gauss–Newton y Levenberg–Marquardt desde su interpretación; identificabilidad, sensibilidad y validación. | Pendiente de integrar desde Manim |
-| `VID-MAIII-U3-03` | PCA: variabilidad, componentes principales y validación | Centrado y escalado; covarianza; autovectores; varianza explicada; reducción de dimensión; interpretación de componentes y validación. | Pendiente de integrar desde Manim |
+| `VID-MAIII-U3-01` | Problemas inversos y regularización | Valores singulares pequeños, Tikhonov, elección de λ y estabilidad. | Guion escrito; audiovisual pendiente |
+| `VID-MAIII-U3-02` | Ajuste no lineal e identificabilidad | Jacobiano, Gauss–Newton, Levenberg–Marquardt, residuos y sensibilidad. | Guion escrito; audiovisual pendiente |
+| `VID-MAIII-U3-03` | PCA y validación | Covarianza, componentes, varianza explicada, reconstrucción, Mahalanobis y validación. | Guion escrito; audiovisual pendiente |
 
-## Uso pedagógico
+## Uso en laboratorios
+- Laboratorio 1: V014.
+- Laboratorio 2: V015 y V016.
+- Laboratorio 3: V018, V019 y V020 como piezas propias de U3. V017 (U2) se ofrece como preparación transversal opcional para recordar SVD/direcciones débiles; no cambia de unidad ni añade evaluación.
 
-- El video se asigna como preparación de un laboratorio o como apoyo de uno de sus bloques conceptuales.
-- Los laboratorios son los únicos materiales que contienen referencias a identificadores de video.
-- Las Colabs/Entregas y los cuadernos mantienen enlaces a simuladores cuando estos aportan exploración, pero no tienen videos individuales.
-- Los identificadores son estables y no dependen del nombre de archivo o del motor audiovisual.
-
-Para vincular posteriormente los archivos de producción, consultar `GUIA_INTEGRACION_REPOSITORIO_MANIM.md` en el ZIP maestro.
+**Estado de producción:** únicamente guiones escritos. No hay voz ni renders publicados.

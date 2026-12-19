@@ -1,21 +1,31 @@
 # Matemáticas Aplicadas I–IV
 
-Repositorio unificado de los cuatro cursos, con sus recursos de aprendizaje y producción audiovisual integrada en el curso correspondiente.
+Repositorio unificado de los cuatro cursos, sus recursos didácticos y la producción audiovisual que los acompaña.
 
 ## Cursos
 
-- [Matemáticas Aplicadas I](Matematicas_Aplicadas_I/): resultados, recursos digitales, simuladores, experiencias, evaluación, producción Manim y cortes finales V000/V001.
-- [Matemáticas Aplicadas II](Matematicas_Aplicadas_II/)
-- [Matemáticas Aplicadas III](Matematicas_Aplicadas_III/)
-- [Matemáticas Aplicadas IV](Matematicas_Aplicadas_IV/)
+| Curso | Área principal | Material activo |
+|---|---|---|
+| [Matemáticas Aplicadas I](Matematicas_Aplicadas_I/README.md) | Cálculo y métodos numéricos | 20 cuadernos, 3 laboratorios, 7 Entregas |
+| [Matemáticas Aplicadas II](Matematicas_Aplicadas_II/README.md) | Álgebra lineal y cálculo multivariable | 11 cuadernos, 3 laboratorios, 7 Entregas |
+| [Matemáticas Aplicadas III](Matematicas_Aplicadas_III/README.md) | Álgebra lineal numérica y análisis de datos | 11 cuadernos troncales, 3 laboratorios, 7 Entregas |
+| [Matemáticas Aplicadas IV](Matematicas_Aplicadas_IV/README.md) | Ecuaciones diferenciales y sistemas dinámicos | 16 cuadernos, 3 laboratorios, 7 Colabs |
 
-## Arquitectura dentro de cada curso
+## Arquitectura de cada curso
 
 1. `01_Resultados_de_aprendizaje/`
 2. `02_Recursos_digitales/` — `Videos/` y `Simuladores_y_herramientas/`
-3. `03_Experimentos_de_aprendizaje/` — `Laboratorios/` y `Notebooks/Unidad_1..3/`
-4. `04_Evaluacion_de_resultados/` — `Entregas/`, `Evaluaciones/` cuando aplica, y `Proyecto/`
+3. `03_Experimentos_de_aprendizaje/` — laboratorios y cuadernos ordenados por unidad
+4. `04_Evaluacion_de_resultados/` — Entregas, evaluaciones y proyecto cuando aplica
 5. `05_Documentacion_y_archivo/`
-6. `Paquete_Docente/` — separado del material estudiantil y de circulación restringida.
+6. `Paquete_Docente/` — distribución separada de acceso docente
 
-Cada curso conserva en su raíz los archivos de configuración de su sitio. La documentación transversal y los ZIP fuente originales están en [`Documentacion_transversal/`](Documentacion_transversal/). La producción Manim y sus herramientas ya no están en la raíz: viven en `Matematicas_Aplicadas_I/02_Recursos_digitales/Videos/Produccion_Manim/`.
+Los cuadernos activos se enumeran según el orden temático del cronograma. El [mapa de renumeración](Documentacion_transversal/MAPA_RENUMERACION_CUADERNOS.csv) conserva la correspondencia con los números heredados.
+
+## Producción audiovisual
+
+El catálogo contempla 28 producciones, V000–V027, siete por curso. V000 corresponde a derivadas y V001 a integrales. Actualmente están integrados los cortes finales V000 y V001 en Aplicadas I; los otros 26 episodios tienen guion y storyboard en revisión o desarrollo, sin MP4 final. El código de Manim permanece dentro de los recursos digitales audiovisuales de Aplicadas I y las distribuciones docentes conservan copias autónomas de los finales disponibles.
+
+Los sitios estudiantiles se construyen con MyST y GitHub Actions. El flujo excluye los paquetes docentes, los guiones en revisión, los archivos fuente y el histórico; solo publica las páginas estudiantiles y los videos finales.
+
+La documentación transversal y las fuentes recibidas están en [`Documentacion_transversal/`](Documentacion_transversal/README.md).

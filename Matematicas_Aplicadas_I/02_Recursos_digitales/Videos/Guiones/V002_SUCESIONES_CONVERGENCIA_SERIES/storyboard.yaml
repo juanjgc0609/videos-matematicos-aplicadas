@@ -1,0 +1,128 @@
+video: V002
+titulo: ¿Cuándo podemos confiar en una aproximación?
+estado: revision_pares_adjudicada_v1.5; pendiente_de_aprobacion_editorial
+curso: Matemáticas Aplicadas I
+unidad: 1
+id_curricular: VID-MAI-U1-01
+resultado_aprendizaje: RA1
+duracion: por estimar a partir del texto hablado; sin timestamps ni producción en esta fase
+fps: 30
+resolucion:
+- 1920
+- 1080
+principio_visual: √2 y la iteración de Herón permanecen como objeto narrativo. La serie geométrica es una transferencia
+  breve, y el residuo/error produce la sorpresa central.
+escenas:
+- id: 01_heron_pregunta_parada
+  funcion_narrativa: Abrir una aproximación que se estabiliza y preguntar cuándo detenerla.
+  ancla_de_narracion: x0=1 para aproximar √2.
+  estado_visual_inicial: Pantalla oscura y regla numérica.
+  accion_y_transformacion: Iteraciones de Herón producen 1, 1.5, 1.41667, 1.41421569; no revelar aún la respuesta
+    exacta.
+  que_debe_inferir_el_espectador: Más decimales visibles no constituyen por sí solos una garantía.
+  camara_y_composicion: Macro tipográfico y seguimiento de dígitos; pausa antes del límite.
+  tecnica_candidata:
+  - Manim
+  - Motion graphics tipográfico
+  controles_de_fidelidad:
+  - Usar recurrencia de Herón x_(n+1)=0.5(x_n+2/x_n).
+  transicion: Los dígitos pasan a ser puntos de una sucesión.
+  formula_o_datos: x0=1; √2 como referencia aún oculta.
+- id: 02_sucesion_discreta
+  funcion_narrativa: Dar nombre a la lista generada por la iteración sin abrir ejemplos desconectados.
+  ancla_de_narracion: Términos x0,x1,x2,… indexados.
+  estado_visual_inicial: Puntos discretos alineados por índice.
+  accion_y_transformacion: Cada aproximación se coloca en la regla y conserva su etiqueta de iteración.
+  que_debe_inferir_el_espectador: Una sucesión es una lista ordenada; no es una curva continua.
+  camara_y_composicion: Vista lateral por índices; no unir puntos con líneas de función.
+  tecnica_candidata:
+  - Manim
+  controles_de_fidelidad:
+  - No dibujar curva continua entre índices.
+  - El índice cuenta iteraciones, no tiempo físico.
+  transicion: Los puntos se acercan a un L y aparece una banda ε.
+  formula_o_datos: x0,x1,x2,…
+- id: 03_epsilon_N_en_heron
+  funcion_narrativa: Aplicar la definición formal a la misma raíz que abrió el episodio.
+  ancla_de_narracion: Banda de tolerancia ε alrededor de √2.
+  estado_visual_inicial: Puntos de Herón y una banda simétrica.
+  accion_y_transformacion: Estrechar a ε=1e−5; x2 queda fuera, x3 dentro; todos posteriores quedan dentro por la
+    monotonía desde x1.
+  que_debe_inferir_el_espectador: Convergencia significa que todos los términos suficientemente avanzados quedan
+    dentro de cualquier banda elegida.
+  camara_y_composicion: Zoom en la banda; desplazamiento al índice N=2; iluminar n≥3.
+  tecnica_candidata:
+  - Manim
+  - MathTex
+  controles_de_fidelidad:
+  - x2 error≈2.4531e−3; x3 error≈2.1239e−6.
+  - Con la convención n>N, elegir N=2.
+  transicion: La garantía de cercanía abre la pregunta sobre cómo medimos el error.
+  formula_o_datos: '∀ε>0 ∃N: n>N ⇒ |x_n−√2|<ε.'
+- id: 04_residuo_no_es_error
+  funcion_narrativa: Responder la pregunta inicial con el contraejemplo de residuo pequeño y error grande.
+  ancla_de_narracion: Dos ecuaciones con la misma raíz aproximada y residuo comparable.
+  estado_visual_inicial: Dos ecuaciones diferentes con el mismo residuo absoluto de 10⁻⁹ y raíces conocidas.
+  accion_y_transformacion: En x²−2 usar x=√(2+10⁻⁹); en (x−1)³ usar x=1.001. Mantener idéntico el residuo rotulado
+    y revelar distancias reales 3.54×10⁻¹⁰ y 10⁻³.
+  que_debe_inferir_el_espectador: Un mismo residuo puede esconder errores verdaderos separados por casi 2.83 millones;
+    la relación depende del comportamiento local de la función.
+  camara_y_composicion: Paneles con escalas propias y rótulos de residuo/error separados.
+  tecnica_candidata:
+  - Manim
+  - MathTex
+  controles_de_fidelidad:
+  - Ambos residuos son 10⁻⁹ salvo redondeo de coma flotante.
+  - No usar escala común sin explicar la ampliación de distancias.
+  - No afirmar que el residuo carezca siempre de utilidad.
+  transicion: La idea de error pasa de una aproximación a una suma acumulada.
+  formula_o_datos: 'x=√(2+10⁻⁹): error≈3.5355×10⁻¹⁰; x=1.001 en (x−1)³: error=10⁻³.'
+- id: 05_serie_geometrica_y_armonica
+  funcion_narrativa: Distinguir serie y sucesión de sumas parciales; introducir una condición necesaria no suficiente.
+  ancla_de_narracion: Bloques geométricos y sus acumulados.
+  estado_visual_inicial: Bloques de longitudes 1,1/3,1/9,…
+  accion_y_transformacion: Acumular nueve términos hacia 3/2, mostrar resto; luego contraste breve con sumas de
+    1/n que siguen creciendo.
+  que_debe_inferir_el_espectador: La razón geométrica fija permite controlar la cola; que los términos tiendan a
+    cero no basta para converger.
+  camara_y_composicion: Vista de bloques; cámara pasa a puntos S_N; insertar contraste armónico en un panel breve.
+  tecnica_candidata:
+  - Manim
+  - Geometría procedural
+  controles_de_fidelidad:
+  - S8 tiene nueve términos k=0..8.
+  - R8=1/(2·3^8)≈0.00007621.
+  - Σ1/n diverge pese a 1/n→0.
+  transicion: Las sumas parciales vuelven a la iteración de √2.
+  formula_o_datos: Σ(1/3)^k=3/2; R8=7.62e−5.
+- id: 06_orden_cuadratico_y_newton
+  funcion_narrativa: Mostrar que no solo importa converger sino la velocidad; preparar V003.
+  ancla_de_narracion: Error de Herón en escala logarítmica.
+  estado_visual_inicial: Secuencia de errores de √2.
+  accion_y_transformacion: Los errores caen de 0.4142 a 0.0858, 2.45e−3, 2.12e−6, 1.59e−12.
+  que_debe_inferir_el_espectador: Herón presenta convergencia cuadrática local en este problema; es Newton aplicado
+    a x²−2.
+  camara_y_composicion: Gráfico log de error y transición de recurrencia de Herón a fórmula de Newton.
+  tecnica_candidata:
+  - Manim
+  - Gráfico logarítmico
+  controles_de_fidelidad:
+  - No generalizar orden cuadrático a todas las iteraciones.
+  transicion: La pantalla de la calculadora vuelve y plantea el uso de los datos.
+  formula_o_datos: e_(n+1)≈C e_n², localmente.
+- id: 07_detenerse_y_datos
+  funcion_narrativa: Cerrar con la diferencia entre precisión numérica y dispersión de mediciones.
+  ancla_de_narracion: Iteración detenida dentro de ε y nube sintética de calibración.
+  estado_visual_inicial: Pantalla con √2 y banda de error.
+  accion_y_transformacion: Congelar aproximación y separar visualmente nube de datos del error de aproximación.
+  que_debe_inferir_el_espectador: La convergencia del algoritmo no elimina la variabilidad de los datos ni valida
+    el modelo.
+  camara_y_composicion: Plano dividido con dos escalas independientes; volver al número inicial para cerrar.
+  tecnica_candidata:
+  - Manim
+  - Composición 2D
+  controles_de_fidelidad:
+  - Datos de calibración rotulados sintéticos.
+  - No introducir nuevos conceptos de estabilidad.
+  transicion: Puente al Laboratorio 1.
+  formula_o_datos: Tolerancia de iteración ≠ dispersión de mediciones.

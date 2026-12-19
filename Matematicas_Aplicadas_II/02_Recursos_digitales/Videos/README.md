@@ -1,43 +1,21 @@
 # Videos conceptuales — Matemáticas Aplicadas II
 
-**Los videos se planifican para los laboratorios y se agrupan por bloques conceptuales de unidad.** No se asigna un video a cada Colab ni a cada cuaderno. Una pieza puede apoyar más de un laboratorio o retomarse cuando un concepto se profundiza en otra unidad.
+Los episodios se organizan por bloques conceptuales y apoyan laboratorios. Los guiones y storyboards están en revisión editorial; el sitio del curso publica únicamente los cortes finales disponibles.
 
-La carpeta permanece reservada para la integración posterior del repositorio audiovisual del equipo docente (Manim). En esta versión se incluyen únicamente el catálogo y los identificadores estables: no se incluyen MP4, proyectos Manim, scripts ni dependencias audiovisuales.
+| Producción | ID curricular | Unidad | Bloque conceptual | Laboratorio relacionado | Estado |
+|---|---|---|---|---|---|
+| `V007` | `VID-MAII-U1-01` | U1 | Vectores, matrices y transformaciones lineales | Lab1 | Guion y storyboard listos; revisión de narración pendiente |
+| `V008` | `VID-MAII-U1-02` | U1 | Covarianza, correlación y cadenas de Markov | Lab1 | Guion y storyboard listos; revisión de narración pendiente |
+| `V009` | `VID-MAII-U1-03` | U1 | Funciones multivariables, superficies y curvas de nivel | Lab2 | Guion y storyboard listos; revisión de narración pendiente |
+| `V010` | `VID-MAII-U2-01` | U2 | Derivadas parciales, diferenciabilidad, gradiente, Jacobiano y Hessiano | Lab2 | Guion y storyboard listos; revisión de narración pendiente |
+| `V011` | `VID-MAII-U2-02` | U2 | Optimización multivariable | Lab2 | Guion y storyboard listos; revisión de narración pendiente |
+| `V012` | `VID-MAII-U3-01` | U3 | Integrales dobles y triples, Fubini y Jacobiano | Lab3 | Guion y storyboard listos; revisión de narración pendiente |
+| `V013` | `VID-MAII-U3-02` | U3 | Monte Carlo y cuasi-Monte Carlo | Lab3 | Guion y storyboard listos; revisión de narración pendiente |
 
-## Catálogo organizado por unidad
+## Cortes finales disponibles
 
-### U1
+Todavía no hay MP4 finales para esta asignatura. Los siete guiones están disponibles para revisión editorial dentro del repositorio; esta etapa no incluye locución ni animación.
 
-| Identificador | Bloque conceptual | Alcance de la pieza | Estado |
-|---|---|---|---|
-| `VID-MAII-U1-01` | Vectores, matrices y transformaciones lineales en el plano | Vectores y bases; matriz como transformación; imágenes de vectores base; rotación, escala, reflexión, deformación, composición y sentido geométrico del determinante. | Pendiente de integrar desde Manim |
-| `VID-MAII-U1-02` | Matrices como datos: covarianza, correlación y cadenas de Markov | Organización de datos en matrices; centrado; covarianza y correlación; lectura de estados y transiciones; distribución estacionaria y límites de la convergencia en cadenas. | Pendiente de integrar desde Manim |
-| `VID-MAII-U1-03` | Funciones de varias variables: superficies y curvas de nivel | Dominio, superficie z=f(x,y), curvas de nivel, cortes, interpretación de pendientes y lectura de modelos con varias entradas. | Pendiente de integrar desde Manim |
+## Producción
 
-### U2
-
-| Identificador | Bloque conceptual | Alcance de la pieza | Estado |
-|---|---|---|---|
-| `VID-MAII-U2-01` | Cambio local multivariable: parciales, gradiente y Jacobiano | Derivadas parciales, diferenciabilidad, plano tangente, gradiente, Jacobiano, Hessiano, regla de la cadena y propagación de incertidumbre. | Pendiente de integrar desde Manim |
-| `VID-MAII-U2-02` | Optimización multivariable: extremos, restricciones y decisiones | Puntos críticos; clasificación con Hessiano; restricciones y multiplicadores de Lagrange; Newton multivariable y búsqueda lineal; interpretación del óptimo y límites del modelo. | Pendiente de integrar desde Manim |
-
-### U3
-
-| Identificador | Bloque conceptual | Alcance de la pieza | Estado |
-|---|---|---|---|
-| `VID-MAII-U3-01` | Integrales dobles y triples: volumen, masa y cambio de variables | Regiones; sumas múltiples; integrales dobles/triples; Fubini; cambio de orden; coordenadas cilíndricas/esféricas y Jacobiano como factor de escala. | Pendiente de integrar desde Manim |
-| `VID-MAII-U3-02` | Monte Carlo y cuasi-Monte Carlo para integrar en varias variables | Interpretación probabilística de la integral; muestreo; estimación; variabilidad e incertidumbre; secuencias de Sobol y costo/precisión de la aproximación. | Pendiente de integrar desde Manim |
-
-## Uso pedagógico
-
-- El video se asigna como preparación de un laboratorio o como apoyo de uno de sus bloques conceptuales.
-- Los laboratorios son los únicos materiales que contienen referencias a identificadores de video.
-- Las Colabs/Entregas y los cuadernos mantienen enlaces a simuladores cuando estos aportan exploración, pero no tienen videos individuales.
-- Los identificadores son estables y no dependen del nombre de archivo o del motor audiovisual.
-
-Para vincular posteriormente los archivos de producción, consultar `GUIA_INTEGRACION_REPOSITORIO_MANIM.md` en el ZIP maestro.
-
-
-## Producción audiovisual en este repositorio
-
-Este curso conserva su catálogo de IDs conceptuales. Todavía no hay proyectos Manim de Aplicadas II integrados en el repositorio.
+Los 7 guiones de V007–013 están organizados en `Guiones/` dentro del repositorio. La etapa actual verifica narración y trazabilidad curricular; las escenas y la integración de audio se desarrollarán después de cerrar los guiones.

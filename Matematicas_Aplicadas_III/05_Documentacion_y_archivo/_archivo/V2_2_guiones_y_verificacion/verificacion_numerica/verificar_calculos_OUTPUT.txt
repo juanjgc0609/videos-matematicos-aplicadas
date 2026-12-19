@@ -1,0 +1,233 @@
+VERIFICACIÓN NUMÉRICA — MATEMÁTICAS APLICADAS III
+
+V014 · PLU y matriz de Hilbert
+{
+  "b_3x3": [
+    3.0,
+    3.0,
+    1.0
+  ],
+  "x_resuelta": [
+    1.0,
+    2.0,
+    -1.0
+  ],
+  "PLU_reconstruye_A": true,
+  "hilbert12_kappa2": 1.6425917529444498e+16,
+  "hilbert12_residuo_relativo": 1.1461298080228935e-16,
+  "hilbert12_error_hacia_delante": 0.12894168858735128
+}
+
+V015 · cuatro subespacios
+{
+  "rank": 1,
+  "dim_col": 1,
+  "dim_row": 1,
+  "dim_null": 2,
+  "dim_left_null": 1,
+  "A_times_null_basis": [
+    [
+      0.0,
+      0.0
+    ],
+    [
+      0.0,
+      0.0
+    ]
+  ],
+  "left_null_times_A": [
+    0.0,
+    0.0,
+    0.0
+  ]
+}
+
+V016 · Cuaderno 4: proyección canónica y Cuaderno 5: validación separada
+{
+  "A": [
+    [
+      1.0,
+      1.0
+    ],
+    [
+      1.0,
+      0.0
+    ],
+    [
+      1.0,
+      -1.0
+    ]
+  ],
+  "b": [
+    2.0,
+    -1.0,
+    2.0
+  ],
+  "theta_hat": [
+    1.0000000000000002,
+    0.0
+  ],
+  "p": [
+    1.0000000000000002,
+    1.0000000000000002,
+    1.0000000000000002
+  ],
+  "r=b-p": [
+    0.9999999999999998,
+    -2.0,
+    0.9999999999999998
+  ],
+  "A_transpose_r": [
+    -4.440892098500626e-16,
+    0.0
+  ],
+  "normal_vector": [
+    -1.0,
+    2.0,
+    -1.0
+  ],
+  "RSS": 6.0,
+  "distance": 2.449489742783178,
+  "A_transpose_A": [
+    [
+      3.0,
+      0.0
+    ],
+    [
+      0.0,
+      2.0
+    ]
+  ],
+  "A_transpose_b": [
+    3.0,
+    0.0
+  ],
+  "MSE_by_degree_Cuaderno5": {
+    "1": {
+      "train": 0.15687635272436937,
+      "validation": 0.15123886075669246
+    },
+    "3": {
+      "train": 0.014532583850835857,
+      "validation": 0.011702217658874173,
+      "test_once": 0.020681339285898083
+    },
+    "8": {
+      "train": 0.01243440786551143,
+      "validation": 0.013335439106030123
+    }
+  },
+  "validation_choice": 3
+}
+
+V017 · espectro
+{
+  "eigenvalues_S": [
+    3.0,
+    1.0
+  ],
+  "nilpotent_algebraic_mult_zero": 2,
+  "nilpotent_rank": 1,
+  "tridiagonal_eigenvalues": [
+    1.2679491924311228,
+    3.000000000000001,
+    4.732050807568877
+  ]
+}
+
+V018 · Tikhonov
+{
+  "b_observed": [
+    1.0,
+    0.015
+  ],
+  "x_direct": [
+    1.0,
+    1.5
+  ],
+  "x_lambda_0_005": [
+    0.9999750006249845,
+    1.2
+  ],
+  "x_lambda_0_02": [
+    0.9996001599360256,
+    0.3
+  ]
+}
+
+V019 · GN, LM e identificabilidad
+{
+  "fit_5_points": [
+    4.702738060478044,
+    0.512038078103131,
+    0.29430466123599375
+  ],
+  "residual_norm_5": 0.02213676691950725,
+  "jacobian_singular_values_5": [
+    6.247545294033024,
+    1.37357130016229,
+    0.2990212806871198
+  ],
+  "seed13_cost_initial": 4.588119990299751,
+  "cost_after_full_GN_step": 52.920105635542605,
+  "cost_after_LM_mu_0_1": 2.7440255586035693,
+  "cost_after_LM_mu_1": 0.5445273223940811,
+  "fit_35_seed13": [
+    2.40388716074679,
+    0.7383136557579237,
+    0.34961469791351435
+  ],
+  "final_cost_35": 0.033581426061394457
+}
+
+V020 · PCA, SVD y validación
+{
+  "sample_mean": [
+    0.8894659279725065,
+    -1.0261537082501597
+  ],
+  "sample_covariance": [
+    [
+      2.2320910273962156,
+      1.468689372957493
+    ],
+    [
+      1.468689372957493,
+      1.3356734720503376
+    ]
+  ],
+  "correlation": 0.8505970092122541,
+  "eigenvalues": [
+    3.319440644126219,
+    0.24832385532033352
+  ],
+  "variance_explained": [
+    0.9303979129343165,
+    0.06960208706568345
+  ],
+  "PC1": [
+    -0.8037059499796859,
+    -0.5950266766853824
+  ],
+  "SVD_variance_explained": [
+    0.9303979129343165,
+    0.06960208706568348
+  ],
+  "rank1_relative_reconstruction_error": 0.2638220746368345,
+  "standardized_variance_explained": [
+    0.9252985046061272,
+    0.07470149539387284
+  ],
+  "train_val_test_sizes": [
+    144,
+    48,
+    48
+  ],
+  "train_only_PCA_two_component_variance": [
+    0.3892606564234977,
+    0.2723578769953372
+  ]
+}
+
+ESTADO: todas las aserciones ejecutadas pasaron. Estas pruebas verifican los ejemplos y valores declarados; no equivalen a una ejecución integral de los notebooks ni a validación experimental de aplicaciones.
+

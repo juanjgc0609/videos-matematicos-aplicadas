@@ -14,9 +14,9 @@ El repositorio resultante contiene 16 cuadernos de contenido, 10 entregas format
 
 - **Cuaderno 1:** se completó la discusión de las soluciones de equilibrio en ecuaciones separables. En el modelo `P' = kP`, el estado inicial nulo produce la solución `P(t) = 0`; no se afirma que la derivada sea distinta de cero cuando la población se anula. También se distingue la solución de equilibrio `y = 0` que se pierde al dividir por `y` en `y' = y²`, y se precisa el intervalo máximo de la solución particular.
 - **Cuaderno 6:** se corrigió la definición de equilibrio en sistemas depredador–presa y se revisaron los equilibrios de los modelos incluidos.
-- **Cuaderno 11:** se corrigió una etiqueta matemática de la gráfica del péndulo amortiguado para que el eje angular se renderice correctamente.
-- **Cuaderno 12:** se corrigió la representación de la perturbación vectorial en el desarrollo de Taylor de la linealización.
-- **Cuaderno 14:** se diferenciaron estabilidad absoluta, A-estabilidad y L-estabilidad. Se explicó que la familia BDF de orden variable no tiene una propiedad de A-estabilidad uniforme para todos sus órdenes; se separó ese comportamiento del método Radau IIA.
+- **Cuaderno 12:** se corrigió una etiqueta matemática de la gráfica del péndulo amortiguado para que el eje angular se renderice correctamente.
+- **Cuaderno 13:** se corrigió la representación de la perturbación vectorial en el desarrollo de Taylor de la linealización.
+- **Cuaderno 11:** se diferenciaron estabilidad absoluta, A-estabilidad y L-estabilidad. Se explicó que la familia BDF de orden variable no tiene una propiedad de A-estabilidad uniforme para todos sus órdenes; se separó ese comportamiento del método Radau IIA.
 - **Cuaderno 15:** se hicieron explícitas las hipótesis locales y globales de los argumentos de Lyapunov y el uso del principio de invariancia de LaSalle.
 - **Entrega 9:** se precisó el valor crítico `r = 0` del modelo logístico. En ese valor el campo vectorial se anula para todo estado y no es correcto clasificar las ramas con el criterio lineal hiperbólico; la visualización ahora marca ese caso como no hiperbólico.
 

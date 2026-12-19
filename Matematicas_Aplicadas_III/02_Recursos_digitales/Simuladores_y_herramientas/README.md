@@ -12,4 +12,4 @@ Aplicaciones HTML autónomas, sin librerías externas ni conexión de red. Se ut
 
 ## Accesibilidad y uso
 
-Los controles tienen etiquetas asociadas, foco visible para teclado y los gráficos incluyen descripciones accesibles. Los archivos no envían datos y no cargan recursos externos. Para consultar el recurso desde un notebook o laboratorio se utiliza una ruta relativa a `02_Recursos_digitales/Simuladores_y_herramientas/`.
+Los controles tienen etiquetas asociadas, foco visible para teclado y los gráficos incluyen descripciones accesibles. Los archivos no envían datos y no cargan recursos externos. Para consultar el recurso desde un notebook o laboratorio se utiliza una ruta relativa a `02_Recursos_digitales/Simuladores/`.

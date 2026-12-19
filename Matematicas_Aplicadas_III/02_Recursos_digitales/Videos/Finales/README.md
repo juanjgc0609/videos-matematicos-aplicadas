@@ -1,3 +1,3 @@
-# Videos finales
+# Cortes finales — Matemáticas Aplicadas III
 
-Los videos finales aprobados de este curso se agregarán aquí cuando se produzcan.
+- No hay cortes finales en este curso; los guiones disponibles se encuentran en revisión de narración.

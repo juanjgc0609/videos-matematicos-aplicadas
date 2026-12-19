@@ -1,0 +1,2 @@
+PASS V016 projection geometry: theta, p, r, perpendicularity, normal, RSS=distance² and nearest-point checks
+PASS V018 L-curve: 9 lambda values; residual and solution norms reproduced from script

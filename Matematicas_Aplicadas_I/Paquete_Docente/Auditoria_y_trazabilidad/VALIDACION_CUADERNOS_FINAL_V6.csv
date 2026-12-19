@@ -1,21 +1,21 @@
 notebook,code_cells,status,note
-Aplicadas1_Cuad1.ipynb,0,DOCUMENTO,"C1: material de inducción en Markdown, sin Python; revisado documentalmente."
-Aplicadas1_Cuad2.ipynb,21,PASS,Ejecución local en kernel limpio registrada; no equivale a renderizado en Colab ni a compilación MyST.
-Aplicadas1_Cuad3.ipynb,25,PASS,Ejecución local en kernel limpio registrada; no equivale a renderizado en Colab ni a compilación MyST.
-Aplicadas1_Cuad4.ipynb,13,PASS,Ejecución local en kernel limpio registrada; no equivale a renderizado en Colab ni a compilación MyST.
-Aplicadas1_Cuad5.ipynb,27,PASS,Ejecución local en kernel limpio registrada; no equivale a renderizado en Colab ni a compilación MyST.
-Aplicadas1_Cuad6.ipynb,1,PASS,Ejecución local en kernel limpio registrada; no equivale a renderizado en Colab ni a compilación MyST.
-Aplicadas1_Cuad7.ipynb,2,PASS,Ejecución local en kernel limpio registrada; no equivale a renderizado en Colab ni a compilación MyST.
-Aplicadas1_Cuad8.ipynb,1,PASS,Ejecución local en kernel limpio registrada; no equivale a renderizado en Colab ni a compilación MyST.
-Aplicadas1_Cuad9.ipynb,15,PASS,Ejecución local en kernel limpio registrada; no equivale a renderizado en Colab ni a compilación MyST.
-Aplicadas1_Cuad10.ipynb,15,PASS,Ejecución local en kernel limpio registrada; no equivale a renderizado en Colab ni a compilación MyST.
-Aplicadas1_Cuad11.ipynb,2,PASS,Ejecución local en kernel limpio registrada; no equivale a renderizado en Colab ni a compilación MyST.
-Aplicadas1_Cuad12.ipynb,3,PASS,Ejecución local en kernel limpio registrada; no equivale a renderizado en Colab ni a compilación MyST.
-Aplicadas1_Cuad13.ipynb,4,PASS,Ejecución local en kernel limpio registrada; no equivale a renderizado en Colab ni a compilación MyST.
-Aplicadas1_Cuad14.ipynb,6,PASS,Ejecución local en kernel limpio registrada; no equivale a renderizado en Colab ni a compilación MyST.
-Aplicadas1_Cuad15_error_convergencia_estabilidad.ipynb,7,PASS,Ejecución local en kernel limpio registrada; no equivale a renderizado en Colab ni a compilación MyST.
-Aplicadas1_Cuad16_raices_interpolacion.ipynb,7,PASS,Ejecución local en kernel limpio registrada; no equivale a renderizado en Colab ni a compilación MyST.
-Aplicadas1_Cuad17_diferenciacion_numerica.ipynb,8,PASS,Ejecución local en kernel limpio registrada; no equivale a renderizado en Colab ni a compilación MyST.
-Aplicadas1_Cuad18_optimizacion_numerica_1d.ipynb,5,PASS,Ejecución local en kernel limpio registrada; no equivale a renderizado en Colab ni a compilación MyST.
-Aplicadas1_Cuad19_cuadratura_avanzada.ipynb,5,PASS,Ejecución local en kernel limpio registrada; no equivale a renderizado en Colab ni a compilación MyST.
-Aplicadas1_Cuad20_calibracion_modelos_separables.ipynb,5,PASS,Ejecución local en kernel limpio registrada; no equivale a renderizado en Colab ni a compilación MyST.
+Cuaderno_01_celdas_de_texto_y_markdown.ipynb,0,DOCUMENTO,"C1: material de inducción en Markdown, sin Python; revisado documentalmente."
+Cuaderno_02_celdas_de_codigo_y_primeros_pasos_con_python.ipynb,21,PASS,Ejecución local en kernel limpio registrada; no equivale a renderizado en Colab ni a compilación MyST.
+Cuaderno_03_sucesiones_y_limites_de_sucesiones.ipynb,25,PASS,Ejecución local en kernel limpio registrada; no equivale a renderizado en Colab ni a compilación MyST.
+Cuaderno_04_funciones.ipynb,13,PASS,Ejecución local en kernel limpio registrada; no equivale a renderizado en Colab ni a compilación MyST.
+Cuaderno_05_limites_y_continuidad_de_funciones.ipynb,27,PASS,Ejecución local en kernel limpio registrada; no equivale a renderizado en Colab ni a compilación MyST.
+Cuaderno_06_teoremas_sobre_limites.ipynb,1,PASS,Ejecución local en kernel limpio registrada; no equivale a renderizado en Colab ni a compilación MyST.
+Cuaderno_13_la_derivada.ipynb,2,PASS,Ejecución local en kernel limpio registrada; no equivale a renderizado en Colab ni a compilación MyST.
+Cuaderno_15_derivacion_implicita.ipynb,1,PASS,Ejecución local en kernel limpio registrada; no equivale a renderizado en Colab ni a compilación MyST.
+Cuaderno_14_aproximaciones_de_primer_orden.ipynb,15,PASS,Ejecución local en kernel limpio registrada; no equivale a renderizado en Colab ni a compilación MyST.
+Cuaderno_17_optimizacion.ipynb,15,PASS,Ejecución local en kernel limpio registrada; no equivale a renderizado en Colab ni a compilación MyST.
+Cuaderno_09_la_integral_definida.ipynb,2,PASS,Ejecución local en kernel limpio registrada; no equivale a renderizado en Colab ni a compilación MyST.
+Cuaderno_10_sumas_de_riemann.ipynb,3,PASS,Ejecución local en kernel limpio registrada; no equivale a renderizado en Colab ni a compilación MyST.
+Cuaderno_11_aproximacion_numerica_de_integrales.ipynb,4,PASS,Ejecución local en kernel limpio registrada; no equivale a renderizado en Colab ni a compilación MyST.
+Cuaderno_19_teorema_fundamental_del_calculo.ipynb,6,PASS,Ejecución local en kernel limpio registrada; no equivale a renderizado en Colab ni a compilación MyST.
+Cuaderno_07_error_convergencia_estabilidad.ipynb,7,PASS,Ejecución local en kernel limpio registrada; no equivale a renderizado en Colab ni a compilación MyST.
+Cuaderno_08_raices_interpolacion.ipynb,7,PASS,Ejecución local en kernel limpio registrada; no equivale a renderizado en Colab ni a compilación MyST.
+Cuaderno_16_diferenciacion_numerica.ipynb,8,PASS,Ejecución local en kernel limpio registrada; no equivale a renderizado en Colab ni a compilación MyST.
+Cuaderno_18_optimizacion_numerica_1d.ipynb,5,PASS,Ejecución local en kernel limpio registrada; no equivale a renderizado en Colab ni a compilación MyST.
+Cuaderno_12_cuadratura_avanzada.ipynb,5,PASS,Ejecución local en kernel limpio registrada; no equivale a renderizado en Colab ni a compilación MyST.
+Cuaderno_20_calibracion_modelos_separables.ipynb,5,PASS,Ejecución local en kernel limpio registrada; no equivale a renderizado en Colab ni a compilación MyST.

@@ -11,7 +11,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 VIDEO_DIR = ROOT / "media" / "videos" / "v001_revision" / "720p30"
 VIDEO_DIR_REVISED = ROOT / "media" / "videos" / "v001_revision" / "videos" / "v001_revision" / "1080p30"
-TEXTS = ROOT / "V001_sumas_riemann" / "voz_textos_revision.json"
+TEXTS = ROOT / "videos" / "V001_integrales" / "voz_textos_revision.json"
 OUT = ROOT / "media" / "videos" / "v001_revision" / "V001_animatic_visual_sin_voz_revision8_720p30.mp4"
 STAGING = ROOT / "media" / "videos" / "v001_revision" / "staging_revision8"
 SCENES = [

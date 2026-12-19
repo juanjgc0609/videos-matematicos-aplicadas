@@ -1,0 +1,151 @@
+video: V004
+titulo: 'Interpolar: construir lo que falta entre los datos'
+estado: revision_pares_adjudicada_v1.5; pendiente_de_aprobacion_editorial
+curso: Matemáticas Aplicadas I
+unidad: 1
+id_curricular: VID-MAI-U1-03
+resultado_aprendizaje: RA2
+duracion: por estimar a partir del texto hablado; sin timestamps ni producción en esta fase
+fps: 30
+resolucion:
+- 1920
+- 1080
+principio_visual: La tabla académica y la función de Runge sostienen el hilo. La sorpresa es que más nodos pueden
+  empeorar; la elección de nodos y familia modifica el resultado.
+escenas:
+- id: 01_dato_que_falta
+  funcion_narrativa: Plantear una estimación intermedia a partir de una tabla de siete datos.
+  ancla_de_narracion: Tabla académica con siete nodos y consulta V=2.5.
+  estado_visual_inicial: Puntos discretos sin curva.
+  accion_y_transformacion: Marcar el hueco entre nodos y ofrecer distintas curvas candidatas.
+  que_debe_inferir_el_espectador: Los datos no determinan por sí solos el comportamiento entre puntos.
+  camara_y_composicion: Macro al punto faltante; cámara lateral sobre la tabla.
+  tecnica_candidata:
+  - Manim
+  controles_de_fidelidad:
+  - Rotular ejercicio académico.
+  - No atribuir a sensor comercial.
+  transicion: Las curvas candidatas se comparan.
+  formula_o_datos: x=[0..6], y=[0.2,1.5,3.8,6.3,8.9,11.7,14.8].
+- id: 02_unicidad_polynomial
+  funcion_narrativa: Limitar el problema a un polinomio de grado ≤6.
+  ancla_de_narracion: Varias curvas que pasan por los mismos siete nodos.
+  estado_visual_inicial: Puntos con trayectorias candidatas.
+  accion_y_transformacion: Aplicar la condición de polinomio grado máximo seis y dejar el único interpolante.
+  que_debe_inferir_el_espectador: Unicidad aplica dentro de esa familia polinómica, no entre todas las funciones.
+  camara_y_composicion: Cámara fija; las curvas se desvanecen excepto un único polinomio.
+  tecnica_candidata:
+  - Manim
+  controles_de_fidelidad:
+  - Siete abscisas distintas; grado ≤6.
+  transicion: El polinomio se descompone en bases.
+  formula_o_datos: Polinomio interpolante único.
+- id: 03_bases_lagrange
+  funcion_narrativa: Construir Lagrange mediante funciones cardinales.
+  ancla_de_narracion: Bases L_i sobre los nodos.
+  estado_visual_inicial: Bases apagadas.
+  accion_y_transformacion: Encender una base por vez y sumar yiLi.
+  que_debe_inferir_el_espectador: Cada base aporta un dato y se anula en los demás nodos.
+  camara_y_composicion: Plano cartesiano frontal; zoom por base, luego vista total.
+  tecnica_candidata:
+  - Manim
+  - MathTex
+  controles_de_fidelidad:
+  - L_i(x_j)=δ_ij.
+  transicion: La curva global empieza a oscilar entre nodos.
+  formula_o_datos: p(x)=Σ y_i L_i(x).
+- id: 04_fenomeno_runge
+  funcion_narrativa: 'Presentar la sorpresa: más nodos equiespaciados empeoran el interpolante.'
+  ancla_de_narracion: f(x)=1/(1+25x²), nodos equiespaciados n=11 y21.
+  estado_visual_inicial: Función suave de referencia.
+  accion_y_transformacion: Construir 11 y luego21 nodos; oscilaciones crecen en extremos.
+  que_debe_inferir_el_espectador: Más puntos no garantizan mejor interpolación global con nodos equiespaciados.
+  camara_y_composicion: Escala fija y panel separado de error.
+  tecnica_candidata:
+  - Manim
+  controles_de_fidelidad:
+  - Maximos sobre malla, no cotas exactas.
+  transicion: Se revela factor nodal que explica el error.
+  formula_o_datos: Runge, intervalo [-1,1].
+- id: 05_chebyshev_y_factor_nodal
+  funcion_narrativa: Explicar la causa y mostrar el efecto cuantitativo de Chebyshev-Lobatto.
+  ancla_de_narracion: Polinomio de error y nodos equiespaciados/Chebyshev.
+  estado_visual_inicial: Producto nodal en una franja inferior.
+  accion_y_transformacion: Reubicar nodos hacia extremos y mostrar máximos muestreados 1.91566→.13220 y59.82231→.01774.
+  que_debe_inferir_el_espectador: La distribución de nodos reduce el máximo del factor nodal y las oscilaciones
+    de Runge.
+  camara_y_composicion: Transición de puntos uniformes a proyección de semicircunferencia; escalas comparables.
+  tecnica_candidata:
+  - Manim
+  controles_de_fidelidad:
+  - Usar `chebpts2` exacto del notebook.
+  - Malla de 200001 puntos; no llamar máximos exactos.
+  transicion: Cambia la familia de funciones, no los nodos.
+  formula_o_datos: ω(x)=∏(x−x_i); error con f^(n+1)(ξ)/(n+1)!.
+- id: 06_splines_y_bordes
+  funcion_narrativa: Presentar splines por tramos y sensibilidad a condiciones de borde.
+  ancla_de_narracion: CubicSpline not-a-knot y natural.
+  estado_visual_inicial: Tramos cúbicos conectados.
+  accion_y_transformacion: Mostrar continuidad C2 interior; comparar las dos condiciones de borde en x=2.5 y4.5.
+  que_debe_inferir_el_espectador: Una interpolación por tramos depende también de condiciones en los extremos.
+  camara_y_composicion: Zoom en unión entre tramos; panel ampliado para pequeñas diferencias en valores.
+  tecnica_candidata:
+  - Manim
+  controles_de_fidelidad:
+  - Notebook usa not-a-knot por defecto.
+  - Natural es contraste, no método del notebook.
+  transicion: Valores interpolados se comparan con una función desconocida.
+  formula_o_datos: Not-a-knot vs natural.
+- id: 07_modelos_cercanos_no_error
+  funcion_narrativa: Evitar llamar error verdadero a diferencia entre interpolantes.
+  ancla_de_narracion: Tabla de siete datos y dos modelos.
+  estado_visual_inicial: Lagrange y spline superpuestos.
+  accion_y_transformacion: Resaltar estimaciones en 2.5 y4.5; ampliar diferencias sin distorsionar eje.
+  que_debe_inferir_el_espectador: Comparar métodos no revela el error verdadero si no se conoce la función generadora.
+  camara_y_composicion: Zoom en puntos de consulta y etiqueta persistente de estimación.
+  tecnica_candidata:
+  - Manim
+  controles_de_fidelidad:
+  - Usar valores del Cuaderno16.
+  - No inventar función generadora.
+  transicion: La cámara cruza el último nodo para mostrar extrapolación.
+  formula_o_datos: P(2.5)=5.040332; S=5.042522; P(4.5)=10.268457; S=10.268638.
+- id: 08_extrapolacion_modelos_separados
+  funcion_narrativa: Mostrar que fuera del intervalo las curvas divergen.
+  ancla_de_narracion: x=7.5 y x=−0.5 fuera de [0,6].
+  estado_visual_inicial: Tres curvas que coinciden en los nodos.
+  accion_y_transformacion: Extender todas y mostrar valores separados.
+  que_debe_inferir_el_espectador: Extrapolación depende fuertemente de hipótesis del modelo.
+  camara_y_composicion: Travelling fuera de los nodos; no mantener apariencia de datos observados.
+  tecnica_candidata:
+  - Manim
+  controles_de_fidelidad:
+  - Valores son salidas de modelos, no datos reales.
+  transicion: 'La extrapolación lleva a otra pregunta: ajustar con ruido.'
+  formula_o_datos: '7.5: 20.57/20.23/19.32; −0.5: 0.557/0.229/−0.354.'
+- id: 09_interpolar_vs_ajustar
+  funcion_narrativa: Distinguir reproducir todos los puntos de estimar una tendencia.
+  ancla_de_narracion: Nube sintética con punto atípico.
+  estado_visual_inicial: Puntos con ruido.
+  accion_y_transformacion: Interpolante atraviesa cada nodo; recta de mínimos cuadrados sigue tendencia.
+  que_debe_inferir_el_espectador: Interpolación exacta y ajuste son preguntas diferentes.
+  camara_y_composicion: Dos paneles simétricos, punto atípico visible sin borrarlo.
+  tecnica_candidata:
+  - Manim
+  controles_de_fidelidad:
+  - Datos Lab1 sintéticos; no confundir con tabla Cuaderno16.
+  transicion: Ambas estrategias se reúnen en el cierre.
+  formula_o_datos: Interpolación vs mínimos cuadrados.
+- id: 10_cierre_evidencia
+  funcion_narrativa: Cerrar sobre qué significa elegir una curva responsablemente.
+  ancla_de_narracion: Polinomio, spline y ajuste.
+  estado_visual_inicial: Cuatro curvas en una composición.
+  accion_y_transformacion: Reunir métodos y condiciones; destacar intervalo y supuestos.
+  que_debe_inferir_el_espectador: La curva es una hipótesis entre datos, no verdad automática.
+  camara_y_composicion: Plano general que termina con pregunta sobre comportamiento entre puntos y fuera del intervalo.
+  tecnica_candidata:
+  - Manim
+  controles_de_fidelidad:
+  - No mostrar función verdadera salvo Runge sintético.
+  transicion: Transición al simulador de interpolación.
+  formula_o_datos: Datos, nodos, familia y extrapolación.

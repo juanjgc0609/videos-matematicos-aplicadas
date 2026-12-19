@@ -16,9 +16,9 @@ Los materiales de presentaciones heredados de otro profesor son referencias comp
 
 ## Material oficial de la Unidad 3
 
-El libro oficial del curso publica el Cuaderno 11 (integral definida), el 12 (sumas de Riemann), el 13 (aproximaciones por trapecio, punto medio y Simpson) y el 14 (teorema fundamental del cálculo). El Colab 12 verifica el ejemplo de `x²+1` en `[-1,2]`, con `n=6`, suma izquierda `5.375` y derecha `6.875`. Esto valida ese ejemplo y esos métodos, pero no valida las cifras heredadas de demanda eléctrica, tanque, población, infusión o vehículo que aparecen como contexto en el borrador V001.
+El libro oficial del curso publica el Cuaderno 09 (integral definida), el 12 (sumas de Riemann), el 13 (aproximaciones por trapecio, punto medio y Simpson) y el 14 (teorema fundamental del cálculo). El Colab 12 verifica el ejemplo de `x²+1` en `[-1,2]`, con `n=6`, suma izquierda `5.375` y derecha `6.875`. Esto valida ese ejemplo y esos métodos, pero no valida las cifras heredadas de demanda eléctrica, tanque, población, infusión o vehículo que aparecen como contexto en el borrador V001.
 
-Referencias oficiales: [Cuaderno 11](https://icesi-ma.github.io/Matematicas-Aplicadas-I/notebooks/aplicadas1-cuad11/), [Cuaderno 12](https://icesi-ma.github.io/Matematicas-Aplicadas-I/notebooks/aplicadas1-cuad12/), [Cuaderno 13](https://icesi-ma.github.io/Matematicas-Aplicadas-I/notebooks/aplicadas1-cuad13/) y [Cuaderno 14](https://icesi-ma.github.io/Matematicas-Aplicadas-I/notebooks/aplicadas1-cuad14/).
+Referencias oficiales: [Cuaderno 09](https://icesi-ma.github.io/Matematicas-Aplicadas-I/notebooks/aplicadas1-cuad11/), [Cuaderno 10](https://icesi-ma.github.io/Matematicas-Aplicadas-I/notebooks/aplicadas1-cuad12/), [Cuaderno 11](https://icesi-ma.github.io/Matematicas-Aplicadas-I/notebooks/aplicadas1-cuad13/) y [Cuaderno 19](https://icesi-ma.github.io/Matematicas-Aplicadas-I/notebooks/aplicadas1-cuad14/).
 
 ## Criterios para los entregables de cada unidad
 

@@ -1,5 +1,7 @@
 # Paquete docente — Matemáticas Aplicadas I
 
-Este paquete contiene materiales reservados para el equipo docente, incluidos instrumentos de evaluación cuando corresponda.
+Material de preparación y acompañamiento reservado al equipo docente. Incluye cuadernos de referencia, laboratorios, entregas y evaluaciones con soluciones cuando estén presentes, junto con documentación de auditoría y trazabilidad.
 
-El cronograma operativo propuesto de 16 semanas se encuentra en `DISTRIBUCION_PROPUESTA_16_SEMANAS.md`. Los datos de créditos e intensidad se conservan según la documentación fuente disponible; las semanas de Jornada y las fechas de entrega son una propuesta de organización y requieren aprobación de coordinación. No se modificó el sílabo oficial.
+Los materiales estudiantiles permanecen en la raíz del curso, en sus cinco carpetas de arquitectura. Los ZIP de origen, correcciones y archivos editoriales se preservan en `../05_Documentacion_y_archivo/`; no forman parte del sitio estudiantil.
+
+Los cuadernos activos usan el patrón `Cuaderno_01_tema.ipynb`, con numeración en la secuencia de enseñanza del cronograma. Los archivos históricos se conservan separados y no cambian esa secuencia.

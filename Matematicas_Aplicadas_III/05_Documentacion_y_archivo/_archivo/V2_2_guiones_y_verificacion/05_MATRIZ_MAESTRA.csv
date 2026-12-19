@@ -1,0 +1,8 @@
+﻿v_id,id_curricular,unidad,bloque_conceptual,cuadernos,laboratorios,entregas,simulador,numero_escenas,estado
+V014,VID-MAIII-U1-01,1,"Sistemas lineales, rango, solución y sensibilidad",Cuaderno 1,Laboratorio 1,Entrega 1,simulador_condicionamiento.html,8,Escrito
+V015,VID-MAIII-U1-02,1,"Subespacios, bases, independencia, ortogonalidad, proyecciones y QR",Cuadernos 2–3,Laboratorio 2,Entregas 2–3,simulador_proyecciones_ajuste.html,8,Escrito
+V016,VID-MAIII-U2-01,2,"Mínimos cuadrados, proyección, residuo, ajuste y validación",Cuadernos 4–5,Laboratorio 2,Entregas 3–4,simulador_proyecciones_ajuste.html,8,Escrito
+V017,VID-MAIII-U2-02,2,"Valores propios, diagonalización, formas cuadráticas, SVD y métodos espectrales",Cuadernos 6–8,"Laboratorio 3 como apoyo transversal de espectro/SVD, sujeto a coordinación",Entrega 5,simulador_espectro_svd.html,8,Escrito; ID RA4 omitido del catálogo original
+V018,VID-MAIII-U3-01,3,"Problemas inversos, valores singulares pequeños y regularización",Cuaderno 9,Laboratorio 3,Entrega 6,simulador_regularizacion.html,8,Escrito
+V019,VID-MAIII-U3-02,3,"Mínimos cuadrados no lineales, Jacobiano, Gauss–Newton, Levenberg–Marquardt e identificabilidad",Cuaderno 10,Laboratorio 3 (plantilla general),Entrega 6,Sin simulador específico; no asociar simulador_pca.html,8,Escrito
+V020,VID-MAIII-U3-03,3,"Covarianza, correlación, PCA, SVD, validación y Mahalanobis",Cuaderno 11,Laboratorio 3,Entrega 7,simulador_pca.html,8,Escrito

@@ -40,21 +40,21 @@ La integral definida y la cuadratura unidimensional se introducen en U1 como her
 
 | Semana | Unidad y cuadernos | Encuentro A | Encuentro B | Entrega / evaluación |
 |---:|---|---|---|---|
-| 1 | U1 · C1–C3 | Presentación del curso, acuerdos, equipos y uso de notebooks; Python/Colab y sucesiones. | Límites de sucesiones, aproximaciones y lectura de errores. Se asigna **Entrega 1**. | Asignación de Entrega 1. |
-| 2 | U1 · C4–C6 y C15 | Funciones, dominios, límites y continuidad. | Leyes de límites, valor intermedio, error absoluto/relativo y convergencia; cierre de **Entrega 1**. | **Entrega 1**. |
-| 3 | U1 · C16 y C5–C6 | Existencia de raíces y método de bisección. | Punto fijo y Newton: condiciones de convergencia, tolerancias y fallos. Se asigna **Entrega 2**. | Asignación de Entrega 2. |
-| 4 | U1 · C16 | Secante y Brent; garantías, costo y criterios de uso. | Interpolación de Lagrange, nodos de Chebyshev y fenómeno de Runge; cierre de **Entrega 2**. | **Entrega 2**. |
-| 5 | U1 · C16, C11–C12 | Splines cúbicos y diferencia entre interpolación y ajuste. | Integral definida, particiones y sumas de Riemann. Se asigna **Entrega 3**. | Asignación de Entrega 3. |
-| 6 | U1 · C11–C13 y C19 | Reglas de punto medio, trapecio y Simpson. | Gauss–Legendre, Romberg y cuadratura adaptativa; cierre de **Entrega 3** y síntesis de U1. | **Entrega 3**. |
+| 1 | U1 · Cuadernos 1–3 | Presentación del curso, acuerdos, equipos y uso de notebooks; Python/Colab y sucesiones. | Límites de sucesiones, aproximaciones y lectura de errores. Se asigna **Entrega 1**. | Asignación de Entrega 1. |
+| 2 | U1 · Cuaderno 4–Cuaderno 6 y Cuaderno 7 | Funciones, dominios, límites y continuidad. | Leyes de límites, valor intermedio, error absoluto/relativo y convergencia; cierre de **Entrega 1**. | **Entrega 1**. |
+| 3 | U1 · Cuaderno 8 y Cuaderno 5–Cuaderno 6 | Existencia de raíces y método de bisección. | Punto fijo y Newton: condiciones de convergencia, tolerancias y fallos. Se asigna **Entrega 2**. | Asignación de Entrega 2. |
+| 4 | U1 · Cuaderno 8 | Secante y Brent; garantías, costo y criterios de uso. | Interpolación de Lagrange, nodos de Chebyshev y fenómeno de Runge; cierre de **Entrega 2**. | **Entrega 2**. |
+| 5 | U1 · Cuaderno 8, Cuaderno 9–Cuaderno 10 | Splines cúbicos y diferencia entre interpolación y ajuste. | Integral definida, particiones y sumas de Riemann. Se asigna **Entrega 3**. | Asignación de Entrega 3. |
+| 6 | U1 · Cuaderno 9–Cuaderno 11 y Cuaderno 12 | Reglas de punto medio, trapecio y Simpson. | Gauss–Legendre, Romberg y cuadratura adaptativa; cierre de **Entrega 3** y síntesis de U1. | **Entrega 3**. |
 | 7 | Cierre de U1 | Síntesis de aproximación, error, raíces, interpolación y cuadratura. | **Jornada 1** (instrumento reservado). | **Jornada 1 (20 %)**. Sin contenidos de U2 ni entrega ordinaria. |
-| 8 | U2 · C7 y C9 | Derivada como tasa de cambio, tangente y aproximación afín. | Derivación implícita y sensibilidad local. Se asigna **Entrega 4**. | Asignación de Entrega 4; inicio de U2. |
-| 9 | U2 · C8, C9 y C17 | Taylor y aproximación de primer orden. | Diferencias finitas; cierre de **Entrega 4** y asignación de **Entrega 5**. | **Entrega 4**; asignación de Entrega 5. |
-| 10 | U2 · C17, C10 y C18 | Diferencias hacia adelante, atrás y centradas; truncamiento y redondeo. | Richardson, optimización unidimensional y búsqueda acotada; trabajo de Entrega 5. | Trabajo de Entrega 5. |
-| 11 | U2 · C10, C18 y C17 | Descenso de gradiente en una variable, tamaño de paso y convergencia. | Sección áurea, revisión de extremos y cierre de **Entrega 5**. | **Entrega 5**. |
+| 8 | U2 · Cuaderno 13 y Cuaderno 14 | Derivada como tasa de cambio, tangente y aproximación afín. | Derivación implícita y sensibilidad local. Se asigna **Entrega 4**. | Asignación de Entrega 4; inicio de U2. |
+| 9 | U2 · Cuaderno 15, Cuaderno 14 y Cuaderno 16 | Taylor y aproximación de primer orden. | Diferencias finitas; cierre de **Entrega 4** y asignación de **Entrega 5**. | **Entrega 4**; asignación de Entrega 5. |
+| 10 | U2 · Cuaderno 16, Cuaderno 17 y Cuaderno 18 | Diferencias hacia adelante, atrás y centradas; truncamiento y redondeo. | Richardson, optimización unidimensional y búsqueda acotada; trabajo de Entrega 5. | Trabajo de Entrega 5. |
+| 11 | U2 · Cuaderno 17, Cuaderno 18 y Cuaderno 16 | Descenso de gradiente en una variable, tamaño de paso y convergencia. | Sección áurea, revisión de extremos y cierre de **Entrega 5**. | **Entrega 5**. |
 | 12 | Cierre de U2 | Síntesis de derivación, sensibilidad, aproximación local y optimización. | **Jornada 2** (instrumento reservado). | **Jornada 2 (20 %)**. Sin contenidos de U3 ni entrega ordinaria. |
-| 13 | U3 · C14 | Teorema Fundamental del Cálculo e interpretación de acumulación. | Técnicas básicas de integración y conexión con problemas de valor inicial. Se asigna **Entrega 6** y se presenta el componente aplicado. | Asignación de Entrega 6; inicio de U3. |
-| 14 | U3 · C14 y C20 | EDO de primer orden y ecuaciones separables; crecimiento, enfriamiento o vaciado. | Calibración de parámetros, interpretación de residuos y condición inicial; cierre de **Entrega 6** y asignación de **Entrega 7**. | **Entrega 6**; asignación de Entrega 7; avance del proyecto/laboratorio. |
-| 15 | U3 · C20 | Método de Euler escalar, tamaño de paso, error y comparación con solución exacta cuando exista. | Aplicaciones integradoras; cierre de **Entrega 7** y del componente aplicado. | **Entrega 7** y entrega del proyecto/laboratorios. |
+| 13 | U3 · Cuaderno 19 | Teorema Fundamental del Cálculo e interpretación de acumulación. | Técnicas básicas de integración y conexión con problemas de valor inicial. Se asigna **Entrega 6** y se presenta el componente aplicado. | Asignación de Entrega 6; inicio de U3. |
+| 14 | U3 · Cuaderno 19 y Cuaderno 20 | EDO de primer orden y ecuaciones separables; crecimiento, enfriamiento o vaciado. | Calibración de parámetros, interpretación de residuos y condición inicial; cierre de **Entrega 6** y asignación de **Entrega 7**. | **Entrega 6**; asignación de Entrega 7; avance del proyecto/laboratorio. |
+| 15 | U3 · Cuaderno 20 | Método de Euler escalar, tamaño de paso, error y comparación con solución exacta cuando exista. | Aplicaciones integradoras; cierre de **Entrega 7** y del componente aplicado. | **Entrega 7** y entrega del proyecto/laboratorios. |
 | 16 | Cierre de U3 | Síntesis de TFC, EDO separables, Euler y modelos. | **Jornada 3** (instrumento reservado). | **Jornada 3 (20 %)**. |
 
 ## Calendario de entregas
