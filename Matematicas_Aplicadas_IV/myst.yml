@@ -1,0 +1,63 @@
+# See docs at: https://mystmd.org/guide/frontmatter
+version: 1
+project:
+  id: c76d1b0d-663b-4106-8bc4-c7926e2040b4
+  title: Matemáticas Aplicadas IV
+  description: Material interactivo y reproducible para el curso Matemáticas Aplicadas IV de la Universidad Icesi.
+  static_files:
+    - "02_Recursos_digitales/Simuladores_y_herramientas"
+    - "02_Recursos_digitales/Videos/Finales"
+  keywords: [matematicas, aplicadas, jupyter-book, modelacion, python, docencia]
+  authors:
+    - name: 'Editores: Angela Villota y Aníbal Sosa'
+  settings:
+    output_matplotlib_strings: remove
+  github: https://github.com/Icesi-MA/Matematicas-Aplicadas-IV
+  jupyter:
+    binder:
+      repo: Icesi-MA/Matematicas-Aplicadas-IV
+      ref: main
+  toc:
+    - file: README.md
+    - file: 01_Resultados_de_aprendizaje/README.md
+    - file: 02_Recursos_digitales/README.md
+    - file: 02_Recursos_digitales/Videos/README.md
+    - file: 02_Recursos_digitales/Simuladores_y_herramientas/README.md
+    - file: DISTRIBUCION_PROPUESTA_16_SEMANAS.md
+    - title: Unidad 1. EDO de primer orden y problemas de valor inicial
+      children:
+        - file: 03_Experimentos_de_aprendizaje/Notebooks/Unidad_1/Cuaderno1.ipynb
+        - file: 03_Experimentos_de_aprendizaje/Notebooks/Unidad_1/Cuaderno2.ipynb
+        - file: 03_Experimentos_de_aprendizaje/Notebooks/Unidad_1/Cuaderno3.ipynb
+        - file: 03_Experimentos_de_aprendizaje/Notebooks/Unidad_1/Cuaderno4.ipynb
+        - file: 03_Experimentos_de_aprendizaje/Notebooks/Unidad_1/Cuaderno5.ipynb
+        - file: 04_Evaluacion_de_resultados/Evaluaciones/Colab_01_EDO_lineales_modelacion.ipynb
+        - file: 04_Evaluacion_de_resultados/Evaluaciones/Colab_02_Heun_RK4_convergencia.ipynb
+    - title: Unidad 2. Sistemas lineales de EDO
+      children:
+        - file: 03_Experimentos_de_aprendizaje/Notebooks/Unidad_2/Cuaderno6.ipynb
+        - file: 03_Experimentos_de_aprendizaje/Notebooks/Unidad_2/Cuaderno7.ipynb
+        - file: 03_Experimentos_de_aprendizaje/Notebooks/Unidad_2/Cuaderno8.ipynb
+        - file: 03_Experimentos_de_aprendizaje/Notebooks/Unidad_2/Cuaderno9.ipynb
+        - file: 03_Experimentos_de_aprendizaje/Notebooks/Unidad_2/Cuaderno10.ipynb
+        - file: 03_Experimentos_de_aprendizaje/Notebooks/Unidad_2/Cuaderno14_estabilidad_rigidez_BDF_Radau.ipynb
+        - file: 04_Evaluacion_de_resultados/Evaluaciones/Colab_03_sistemas_lineales_espectro.ipynb
+        - file: 04_Evaluacion_de_resultados/Evaluaciones/Colab_04_retratos_fase_Euler_sistemas.ipynb
+    - title: Unidad 3. Sistemas no lineales de EDO y calibración dinámica
+      children:
+        - file: 03_Experimentos_de_aprendizaje/Notebooks/Unidad_3/Cuaderno11.ipynb
+        - file: 03_Experimentos_de_aprendizaje/Notebooks/Unidad_3/Cuaderno12.ipynb
+        - file: 03_Experimentos_de_aprendizaje/Notebooks/Unidad_3/Cuaderno13.ipynb
+        - file: 03_Experimentos_de_aprendizaje/Notebooks/Unidad_3/Cuaderno15_hamiltonianos_lyapunov_SINDy.ipynb
+        - file: 03_Experimentos_de_aprendizaje/Notebooks/Unidad_3/Cuaderno16_calibracion_modelos_dinamicos.ipynb
+        - file: 04_Evaluacion_de_resultados/Evaluaciones/Colab_05_calibracion_dinamica.ipynb
+        - file: 04_Evaluacion_de_resultados/Evaluaciones/Colab_06_no_linealidad_energia.ipynb
+        - file: 04_Evaluacion_de_resultados/Evaluaciones/Colab_07_Lyapunov_bifurcaciones_rigidez.ipynb
+    - file: 04_Evaluacion_de_resultados/Proyecto/ProyectoMatematicasAplicadas4.ipynb
+
+    - title: Laboratorios guiados
+      children:
+        - file: 03_Experimentos_de_aprendizaje/Laboratorios/README.md
+        - file: 03_Experimentos_de_aprendizaje/Laboratorios/Laboratorio_1_EDO_y_metodos_de_orden_superior.ipynb
+        - file: 03_Experimentos_de_aprendizaje/Laboratorios/Laboratorio_2_sistemas_lineales_estabilidad_rigidez.ipynb
+        - file: 03_Experimentos_de_aprendizaje/Laboratorios/Laboratorio_3_equilibrios_no_lineales_calibracion.ipynb

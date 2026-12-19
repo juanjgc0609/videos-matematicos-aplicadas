@@ -1,0 +1,8 @@
+# Matematicas Aplicadas II — Unidad 2
+
+Cuadernos de contenido de esta unidad, según la secuencia curricular del curso.
+
+- [MA_II_Cuaderno_04_Derivadas_parciales_diferenciabilidad_gradiente](MA_II_Cuaderno_04_Derivadas_parciales_diferenciabilidad_gradiente.ipynb)
+- [MA_II_Cuaderno_05_Jacobiano_regla_cadena_Hessiano](MA_II_Cuaderno_05_Jacobiano_regla_cadena_Hessiano.ipynb)
+- [MA_II_Cuaderno_06_Extremos_optimizacion_multivariable](MA_II_Cuaderno_06_Extremos_optimizacion_multivariable.ipynb)
+- [MA_II_Cuaderno_07_Newton_optimizacion_numerica](MA_II_Cuaderno_07_Newton_optimizacion_numerica.ipynb)

@@ -28,3 +28,9 @@ OptimizedMedia/
 # OS files
 Thumbs.db
 .DS_Store
+
+# Local render/review folders are ignored at any course depth.
+**/tmp/
+
+# Publish only approved final course videos; keep other MP4 renders out of Git.
+!**/02_Recursos_digitales/Videos/Finales/*.mp4

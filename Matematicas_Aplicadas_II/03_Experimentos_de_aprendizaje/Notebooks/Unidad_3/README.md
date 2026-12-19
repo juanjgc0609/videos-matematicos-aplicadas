@@ -1,0 +1,8 @@
+# Matematicas Aplicadas II — Unidad 3
+
+Cuadernos de contenido de esta unidad, según la secuencia curricular del curso.
+
+- [MA_II_Cuaderno_08_Integrales_dobles_rectangulos](MA_II_Cuaderno_08_Integrales_dobles_rectangulos.ipynb)
+- [MA_II_Cuaderno_09_Integrales_dobles_regiones_generales](MA_II_Cuaderno_09_Integrales_dobles_regiones_generales.ipynb)
+- [MA_II_Cuaderno_10_Integrales_triples_mapeos_geometricos](MA_II_Cuaderno_10_Integrales_triples_mapeos_geometricos.ipynb)
+- [MA_II_Cuaderno_11_Monte_Carlo_integracion_multiple](MA_II_Cuaderno_11_Monte_Carlo_integracion_multiple.ipynb)
