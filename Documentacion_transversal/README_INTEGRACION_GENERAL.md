@@ -13,7 +13,7 @@ Este repositorio reúne los cuatro cursos bajo una arquitectura uniforme. Cada c
 
 ## Distribución
 
-`paquetes_finales/` se genera localmente con ocho ZIP separados (estudiantes/docentes por curso), el maestro integrado y el proyecto Manim. Los ZIP de salida se excluyen del control de versiones para evitar duplicar el repositorio. Los materiales docentes, los guiones en revisión, el histórico, los paquetes fuente y Manim están excluidos del sitio estudiantil.
+`paquetes_finales/` se genera localmente con ocho ZIP separados (estudiantes/docentes por curso), el maestro integrado y el proyecto Manim. Los ZIP de salida se excluyen del control de versiones para evitar duplicar el repositorio. Los materiales docentes, los guiones en revisión, el histórico, los paquetes fuente y Manim están excluidos del sitio estudiantil. Pages no pudo habilitarse porque el plan actual no permite publicarlo desde el repositorio privado; el workflow solo despliega si Pages queda habilitado y se define la variable `ENABLE_GITHUB_PAGES=true`.
 
 ## Uso
 
