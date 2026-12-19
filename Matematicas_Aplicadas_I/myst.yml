@@ -21,14 +21,10 @@ project:
     - docencia
     - google-colab
   authors:
-    - name: 'Editores: Angela Villota y Aníbal Sosa'
+    - name: Aníbal Sosa
+  downloads: []
   settings:
     output_matplotlib_strings: remove
-  github: https://github.com/Icesi-MA/Matematicas-Aplicadas-I
-  jupyter:
-    binder:
-      repo: Icesi-MA/Matematicas-Aplicadas-I
-      ref: main
   toc:
     - file: README.md
     - file: 01_Resultados_de_aprendizaje/README.md
@@ -57,9 +53,9 @@ project:
         - file: 04_Evaluacion_de_resultados/Entregas/Entrega_03_aproximaciones_sucesiones_raices.ipynb
         - file: 03_Experimentos_de_aprendizaje/Notebooks/Unidad_2/Cuaderno_11_derivacion_implicita.ipynb
         - file: 03_Experimentos_de_aprendizaje/Notebooks/Unidad_2/Cuaderno_12_diferenciacion_numerica.ipynb
+        - file: 04_Evaluacion_de_resultados/Entregas/Entrega_04_diferenciacion_optimizacion.ipynb
         - file: 03_Experimentos_de_aprendizaje/Notebooks/Unidad_2/Cuaderno_13_optimizacion.ipynb
         - file: 03_Experimentos_de_aprendizaje/Notebooks/Unidad_2/Cuaderno_14_optimizacion_numerica_1d.ipynb
-        - file: 04_Evaluacion_de_resultados/Entregas/Entrega_04_diferenciacion_optimizacion.ipynb
         - file: 04_Evaluacion_de_resultados/Entregas/Entrega_05_derivadas_aproximacion_optimizacion.ipynb
     - title: Unidad 3. Integración, cuadratura y modelos diferenciales
       children:
@@ -67,9 +63,9 @@ project:
         - file: 03_Experimentos_de_aprendizaje/Notebooks/Unidad_3/Cuaderno_16_sumas_de_riemann.ipynb
         - file: 03_Experimentos_de_aprendizaje/Notebooks/Unidad_3/Cuaderno_17_aproximacion_numerica_de_integrales.ipynb
         - file: 03_Experimentos_de_aprendizaje/Notebooks/Unidad_3/Cuaderno_18_cuadratura_avanzada.ipynb
+        - file: 04_Evaluacion_de_resultados/Entregas/Entrega_06_cuadratura_calibracion_modelos.ipynb
         - file: 03_Experimentos_de_aprendizaje/Notebooks/Unidad_3/Cuaderno_19_teorema_fundamental_del_calculo.ipynb
         - file: 03_Experimentos_de_aprendizaje/Notebooks/Unidad_3/Cuaderno_20_calibracion_modelos_separables.ipynb
-        - file: 04_Evaluacion_de_resultados/Entregas/Entrega_06_cuadratura_calibracion_modelos.ipynb
         - file: 04_Evaluacion_de_resultados/Entregas/Entrega_07_integracion_modelos_EDO.ipynb
     - title: Laboratorios
       children:

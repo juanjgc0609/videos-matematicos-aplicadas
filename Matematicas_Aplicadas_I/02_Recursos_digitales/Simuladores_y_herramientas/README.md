@@ -1,13 +1,15 @@
 # Simuladores interactivos
 
-Estas herramientas permiten explorar conceptos, modificar parámetros y contrastar conjeturas. Úsalas junto con las explicaciones y actividades de los cuadernos.
+Los simuladores permiten variar parámetros y observar su efecto en métodos y modelos del curso. Se recomienda utilizarlos después de estudiar la explicación correspondiente en el cuaderno.
 
-| Recurso | Acceso |
-|---|---|
-| [Convergencia y error de aproximaciones](https://juanjgc0609.github.io/videos-matematicos-aplicadas/Matematicas_Aplicadas_I/simuladores/simulador_convergencia_error.html) | [Abrir simulador](https://juanjgc0609.github.io/videos-matematicos-aplicadas/Matematicas_Aplicadas_I/simuladores/simulador_convergencia_error.html) |
-| [Derivada y aproximación local](https://juanjgc0609.github.io/videos-matematicos-aplicadas/Matematicas_Aplicadas_I/simuladores/simulador_derivada.html) | [Abrir simulador](https://juanjgc0609.github.io/videos-matematicos-aplicadas/Matematicas_Aplicadas_I/simuladores/simulador_derivada.html) |
-| [Ecuaciones diferenciales separables](https://juanjgc0609.github.io/videos-matematicos-aplicadas/Matematicas_Aplicadas_I/simuladores/simulador_edo_separable.html) | [Abrir simulador](https://juanjgc0609.github.io/videos-matematicos-aplicadas/Matematicas_Aplicadas_I/simuladores/simulador_edo_separable.html) |
-| [Integración y cuadratura](https://juanjgc0609.github.io/videos-matematicos-aplicadas/Matematicas_Aplicadas_I/simuladores/simulador_integral_cuadratura.html) | [Abrir simulador](https://juanjgc0609.github.io/videos-matematicos-aplicadas/Matematicas_Aplicadas_I/simuladores/simulador_integral_cuadratura.html) |
-| [Interpolación de funciones](https://juanjgc0609.github.io/videos-matematicos-aplicadas/Matematicas_Aplicadas_I/simuladores/simulador_interpolacion.html) | [Abrir simulador](https://juanjgc0609.github.io/videos-matematicos-aplicadas/Matematicas_Aplicadas_I/simuladores/simulador_interpolacion.html) |
-| [Optimización en una variable](https://juanjgc0609.github.io/videos-matematicos-aplicadas/Matematicas_Aplicadas_I/simuladores/simulador_optimizacion_1d.html) | [Abrir simulador](https://juanjgc0609.github.io/videos-matematicos-aplicadas/Matematicas_Aplicadas_I/simuladores/simulador_optimizacion_1d.html) |
-| [Búsqueda de raíces](https://juanjgc0609.github.io/videos-matematicos-aplicadas/Matematicas_Aplicadas_I/simuladores/simulador_raices.html) | [Abrir simulador](https://juanjgc0609.github.io/videos-matematicos-aplicadas/Matematicas_Aplicadas_I/simuladores/simulador_raices.html) |
+| Secuencia | Recurso | Cuaderno |
+|---:|---|---:|
+| 1 | [Convergencia y error de aproximaciones](simulador_convergencia_error.html) | 3 y 7 |
+| 2 | [Búsqueda de raíces](simulador_raices.html) | 8 |
+| 3 | [Interpolación de funciones](simulador_interpolacion.html) | 8 |
+| 4 | [Derivada y aproximación local](simulador_derivada.html) | 9–12 |
+| 5 | [Optimización en una variable](simulador_optimizacion_1d.html) | 13–14 |
+| 6 | [Integral definida y cuadratura](simulador_integral_cuadratura.html) | 16–18 |
+| 7 | [Ecuaciones diferenciales separables](simulador_edo_separable.html) | 20 |
+
+Cada herramienta acompaña el análisis; sus gráficas ilustran una exploración y no sustituyen la justificación matemática.

@@ -1,10 +1,122 @@
-<!DOCTYPE html>
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Explora la existencia de raíces y compara bisección y secante en una función continua.">
+<title>Búsqueda de raíces | Matemáticas Aplicadas I</title>
+<style>
+:root{color-scheme:light;--ink:#182334;--muted:#52647a;--line:#d8e0e9;--panel:#f4f7fb;--blue:#2463a6;--teal:#0c8a73;--orange:#c15a28;font-family:Inter,system-ui,-apple-system,"Segoe UI",sans-serif}
+*{box-sizing:border-box}body{margin:0;background:#f7f9fc;color:var(--ink);line-height:1.5}.app{max-width:1160px;margin:auto;padding:24px}.head h1{font-size:clamp(1.5rem,3vw,2rem);margin:0 0 6px}.head p{max-width:75ch;color:var(--muted);margin:0 0 20px}.layout{display:grid;grid-template-columns:minmax(250px,320px) minmax(0,1fr);gap:16px}.panel,.viz{background:#fff;border:1px solid var(--line);border-radius:14px;padding:18px;box-shadow:0 2px 8px #1b355008}.panel h2,.viz h2{font-size:1rem;margin:0 0 12px}.control{margin:14px 0}.control label{display:flex;justify-content:space-between;gap:8px;font-weight:650;font-size:.9rem}.control input[type=range],select{width:100%;margin-top:6px}select{border:1px solid var(--line);border-radius:8px;padding:9px;background:#fff;color:var(--ink)}input[type=range]{accent-color:var(--blue)}.note{background:#f1f7fb;border-left:4px solid var(--blue);padding:12px;border-radius:6px;margin-top:14px;font-size:.9rem}.canvas-wrap{border:1px solid var(--line);border-radius:10px;overflow:hidden;background:#fff}canvas{display:block;width:100%;height:390px}.metrics{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:8px;margin:12px 0}.metric{background:var(--panel);padding:10px;border-radius:9px;min-width:0}.metric span{display:block;color:var(--muted);font-size:.78rem}.metric strong{font-size:1.05rem;overflow-wrap:anywhere}.result{color:var(--muted);font-size:.9rem;min-height:2.4em}.legend{display:flex;gap:18px;flex-wrap:wrap;margin-top:10px;color:var(--muted);font-size:.82rem}.swatch{display:inline-block;width:13px;height:3px;vertical-align:middle;margin-right:5px;background:var(--blue)}.swatch.root{background:var(--orange);width:10px;height:10px;border-radius:50%}:focus-visible{outline:3px solid #e18b35;outline-offset:2px}@media(max-width:760px){.app{padding:12px}.layout{grid-template-columns:1fr}canvas{height:320px}}
+</style>
+</head>
+<body>
+<main class="app">
+<header class="head"><h1>Búsqueda de raíces</h1><p>Explora cómo una función continua puede cambiar de signo en un intervalo y compara dos estrategias para aproximar su raíz. La gráfica conserva el mismo dominio mientras cambias los datos iniciales.</p></header>
+<div class="layout">
+<section class="panel" aria-labelledby="controls-title">
+<h2 id="controls-title">Parámetros de exploración</h2>
+<div class="control"><label for="method">Método</label><select id="method"><option value="bis">Bisección</option><option value="sec">Secante</option></select></div>
+<div class="control"><label for="a"><span id="alabel">Extremo izquierdo a</span><b id="av">1.00</b></label><input id="a" type="range" min="0.50" max="1.20" step="0.01" value="1.00"></div>
+<div class="control"><label for="b"><span id="blabel">Extremo derecho b</span><b id="bv">2.00</b></label><input id="b" type="range" min="1.40" max="2.50" step="0.01" value="2.00"></div>
+<div class="control"><label for="it">Máximo de iteraciones <b id="iv">12</b></label><input id="it" type="range" min="2" max="30" step="1" value="12"></div>
+<div class="note"><strong>Función de referencia:</strong> $f(x)=x^3-x-1$. Su raíz está aproximadamente en $1.3247$. Bisección necesita un intervalo con cambio de signo; la secante parte de dos aproximaciones. ¿Qué ocurre cuando modificas esos datos?</div>
+</section>
+<section class="viz" aria-labelledby="graph-title">
+<h2 id="graph-title">Función y aproximación</h2>
+<div class="canvas-wrap"><canvas id="graph" width="900" height="430" role="img" aria-label="Gráfica de la función x al cubo menos x menos uno, con su raíz aproximada"></canvas></div>
+<div class="legend"><span><i class="swatch"></i>Función $f(x)$</span><span><i class="swatch root"></i>Aproximación de la raíz</span></div>
+<div class="metrics" aria-live="polite">
+<div class="metric"><span>Raíz aproximada</span><strong id="answer">—</strong></div>
+<div class="metric"><span>Residuo |f(x)|</span><strong id="residual">—</strong></div>
+<div class="metric"><span>Iteraciones</span><strong id="count">—</strong></div>
+</div>
+<p class="result" id="message" aria-live="polite"></p>
+</section>
+</div>
+</main>
+<script>
+(() => {
+  const byId = (id) => document.getElementById(id);
+  const canvas = byId("graph");
+  const ctx = canvas.getContext("2d");
+  const f = (x) => x * x * x - x - 1;
+  const xmin = 0.5, xmax = 2.0, ymin = -2.0, ymax = 5.0;
+  const fmt = (x, digits = 6) => Number.isFinite(x) ? x.toFixed(digits) : "—";
 
-<html lang="es"><head><meta charset="utf-8"/><meta content="width=device-width,initial-scale=1" name="viewport"/><meta content="Compara bisección y secante y examina las condiciones de uso de cada método." name="description"/><title>Búsqueda de raíces</title><style>
-:root{color-scheme:light;--ink:#182334;--muted:#607086;--line:#d8e0e9;--panel:#f4f7fb;--accent:#2463a6;--accent2:#0c8a73;--warn:#a85c18;font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,sans-serif}
-*{box-sizing:border-box}body{margin:0;background:#f7f9fc;color:var(--ink);line-height:1.45}.app{max-width:1120px;margin:0 auto;padding:22px}.head h1{font-size:clamp(1.35rem,3vw,2rem);margin:0 0 6px}.head p{color:var(--muted);margin:0 0 18px}.layout{display:grid;grid-template-columns:minmax(250px,330px) 1fr;gap:16px}.panel,.viz{background:white;border:1px solid var(--line);border-radius:14px;padding:16px;box-shadow:0 2px 8px #1b355008}.panel h2,.viz h2{font-size:1rem;margin:0 0 12px}.control{margin:12px 0}.control label{display:flex;justify-content:space-between;gap:8px;font-weight:600;font-size:.9rem}.control input[type=range]{width:100%;accent-color:var(--accent)}select,input[type=number]{border:1px solid var(--line);border-radius:8px;padding:7px;width:100%;background:white;color:var(--ink)}.small{font-size:.82rem;color:var(--muted)}.metrics{display:grid;grid-template-columns:repeat(auto-fit,minmax(125px,1fr));gap:8px;margin:12px 0}.metric{background:var(--panel);padding:10px;border-radius:9px}.metric span{display:block;color:var(--muted);font-size:.76rem}.metric strong{font-size:1.06rem;overflow-wrap:anywhere}.canvasWrap{border:1px solid var(--line);border-radius:10px;overflow:hidden;background:#fff}canvas{width:100%;height:380px;display:block}.actions{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px}button{border:0;border-radius:8px;padding:9px 12px;background:var(--accent);color:white;font-weight:650;cursor:pointer}button.secondary{background:#eaf0f7;color:var(--ink)}.note{background:#f1f7fb;border-left:4px solid var(--accent);padding:10px 12px;border-radius:6px;margin-top:12px;font-size:.88rem}.result{font-size:.9rem;color:var(--muted);min-height:2.2em}table{border-collapse:collapse;width:100%;font-size:.82rem;margin-top:8px}td,th{padding:6px;border-bottom:1px solid var(--line);text-align:right}td:first-child,th:first-child{text-align:left}.full{grid-column:1/-1}@media(max-width:760px){.app{padding:12px}.layout{grid-template-columns:1fr}canvas{height:320px}}
+  function drawCurve(root) {
+    const w = canvas.width, h = canvas.height;
+    const pad = {left: 58, right: 20, top: 18, bottom: 42};
+    const X = (x) => pad.left + (x - xmin) / (xmax - xmin) * (w - pad.left - pad.right);
+    const Y = (y) => h - pad.bottom - (y - ymin) / (ymax - ymin) * (h - pad.top - pad.bottom);
+    ctx.clearRect(0, 0, w, h);
+    ctx.fillStyle = "#fff"; ctx.fillRect(0, 0, w, h);
+    ctx.font = "13px system-ui, sans-serif"; ctx.lineWidth = 1; ctx.strokeStyle = "#e7edf3"; ctx.fillStyle = "#52647a";
+    for (let i = 0; i <= 6; i++) {
+      const x = xmin + i * (xmax - xmin) / 6, px = X(x);
+      ctx.beginPath(); ctx.moveTo(px, pad.top); ctx.lineTo(px, h - pad.bottom); ctx.stroke();
+      ctx.textAlign = "center"; ctx.fillText(x.toFixed(1), px, h - 17);
+    }
+    for (let i = 0; i <= 7; i++) {
+      const y = ymin + i * (ymax - ymin) / 7, py = Y(y);
+      ctx.beginPath(); ctx.moveTo(pad.left, py); ctx.lineTo(w - pad.right, py); ctx.stroke();
+      ctx.textAlign = "right"; ctx.fillText(y.toFixed(0), pad.left - 9, py + 4);
+    }
+    ctx.strokeStyle = "#758398"; ctx.lineWidth = 1.4;
+    ctx.beginPath(); ctx.moveTo(pad.left, Y(0)); ctx.lineTo(w - pad.right, Y(0)); ctx.stroke();
+    ctx.beginPath(); ctx.moveTo(X(xmin), pad.top); ctx.lineTo(X(xmin), h - pad.bottom); ctx.stroke();
+    ctx.save(); ctx.beginPath(); ctx.rect(pad.left, pad.top, w - pad.left - pad.right, h - pad.top - pad.bottom); ctx.clip();
+    ctx.strokeStyle = "#2463a6"; ctx.lineWidth = 3; ctx.beginPath();
+    for (let i = 0; i <= 600; i++) {
+      const x = xmin + i * (xmax - xmin) / 600, y = f(x);
+      if (i === 0) ctx.moveTo(X(x), Y(y)); else ctx.lineTo(X(x), Y(y));
+    }
+    ctx.stroke();
+    if (Number.isFinite(root)) { ctx.fillStyle = "#c15a28"; ctx.beginPath(); ctx.arc(X(root), Y(0), 7, 0, 2 * Math.PI); ctx.fill(); }
+    ctx.restore();
+    ctx.fillStyle = "#182334"; ctx.textAlign = "left"; ctx.font = "14px system-ui, sans-serif"; ctx.fillText("f(x) = x³ − x − 1", pad.left + 10, pad.top + 18);
+  }
 
-:focus-visible{outline:3px solid #e18b35;outline-offset:2px}
-</style></head><body><main class="app"><header class="head"><h1>Búsqueda de raíces</h1><p>Compara bisección y secante y examina las condiciones de uso de cada método.</p></header><div class="layout"><section class="panel"><h2>Controles</h2><div class="control"><label for="method">Método</label><select id="method"><option value="bis">Bisección</option><option value="sec">Secante</option></select></div><div class="control"><label for="a">Extremo/inicio a <b id="av">1</b></label><input id="a" max="2" min="0" step="0.05" type="range" value="1"/></div><div class="control"><label for="b">Extremo/inicio b <b id="bv">2</b></label><input id="b" max="3" min="1" step="0.05" type="range" value="2"/></div><div class="control"><label for="it">Máximo de iteraciones <b id="iv">12</b></label><input id="it" max="30" min="2" type="range" value="12"/></div><div class="note">Función de ejemplo: f(x) = x³ − x − 2. Cambia el método y los datos iniciales. ¿Qué método necesita un intervalo con cambio de signo? ¿Cuál depende de la aproximación inicial?</div></section><section class="viz"><h2>Función y aproximación</h2><div class="canvasWrap"><canvas aria-label="Función y aproximación" height="400" id="g" role="img" width="850"></canvas></div><div class="metrics"><div class="metric"><span>Raíz aproximada</span><strong id="ans">—</strong></div><div class="metric"><span>Residuo |f(x)|</span><strong id="res">—</strong></div><div class="metric"><span>Iteraciones</span><strong id="cnt">—</strong></div></div><p class="result" id="msg"></p></section></div></main><script>const $=id=>document.getElementById(id);const fmt=(x,n=4)=>Number.isFinite(x)?x.toFixed(n):'—';function axes(ctx,w,h,xmin,xmax,ymin,ymax){ctx.clearRect(0,0,w,h);ctx.fillStyle='#fff';ctx.fillRect(0,0,w,h);const X=x=>40+(x-xmin)/(xmax-xmin)*(w-55),Y=y=>h-32-(y-ymin)/(ymax-ymin)*(h-55);ctx.strokeStyle='#e8edf3';ctx.lineWidth=1;for(let i=0;i<=8;i++){let x=40+i*(w-55)/8;ctx.beginPath();ctx.moveTo(x,12);ctx.lineTo(x,h-32);ctx.stroke()}for(let i=0;i<=6;i++){let y=12+i*(h-55)/6;ctx.beginPath();ctx.moveTo(40,y);ctx.lineTo(w-15,y);ctx.stroke()}ctx.strokeStyle='#6d7b8c';ctx.beginPath();if(xmin<=0&&xmax>=0){ctx.moveTo(X(0),12);ctx.lineTo(X(0),h-32)}if(ymin<=0&&ymax>=0){ctx.moveTo(40,Y(0));ctx.lineTo(w-15,Y(0))}ctx.stroke();return {X,Y}}
-function plot(ctx,w,h,fn,xmin,xmax,ymin,ymax,color='#2463a6',lw=2){const m=axes(ctx,w,h,xmin,xmax,ymin,ymax);ctx.strokeStyle=color;ctx.lineWidth=lw;ctx.beginPath();let started=false;for(let i=0;i<=500;i++){let x=xmin+(xmax-xmin)*i/500,y=fn(x);if(!Number.isFinite(y)||y<ymin-1e3||y>ymax+1e3){started=false;continue}if(!started){ctx.moveTo(m.X(x),m.Y(y));started=true}else ctx.lineTo(m.X(x),m.Y(y))}ctx.stroke();return m}
-const cv=$('g'),ctx=cv.getContext('2d'),f=x=>x*x*x-x-2,function calc(){let method=$('method').value,a=+$('a').value,b=+$('b').value,n=+$('it').value;let rows=[],x=NaN,msg='';if(method==='bis'){let lo=Math.min(a,b),hi=Math.max(a,b);if(f(lo)*f(hi)>0){msg='El intervalo no presenta cambio de signo: bisección no tiene garantía en este intervalo.'}else{for(let k=0;k<n;k++){x=(lo+hi)/2;rows.push(x);if(Math.abs(f(x))<1e-10)break;if(f(lo)*f(x)<=0)hi=x;else lo=x}}}else{let x0=a,x1=b;for(let k=0;k<n;k++){rows.push(x1);let den=f(x1)-f(x0);if(Math.abs(den)<1e-12){msg='Diferencia de funciones demasiado pequeña para continuar.';break}let xn=x1-f(x1)*(x1-x0)/den;x0=x1;x1=xn;if(!Number.isFinite(x1)||Math.abs(x1)>1e4){msg='La iteración diverge.';break}if(Math.abs(f(x1))<1e-10){rows.push(x1);break}}x=x1}let m=plot(ctx,cv.width,cv.height,f,-.5,2.8,-4,5);if(Number.isFinite(x)){ctx.fillStyle='#c15a28';ctx.beginPath();ctx.arc(m.X(x),m.Y(f(x)),7,0,2*Math.PI);ctx.fill()}$('av').textContent=a.toFixed(2);$('bv').textContent=b.toFixed(2);$('iv').textContent=n;$('ans').textContent=Number.isFinite(x)?fmt(x,8):'—';$('res').textContent=Number.isFinite(x)?Math.abs(f(x)).toExponential(2):'—';$('cnt').textContent=rows.length;$('msg').textContent=msg||'Interpreta el residuo junto con la aproximación: un número de iteraciones pequeño no garantiza por sí solo una solución adecuada.'}['method','a','b','it'].forEach(id=>$(id).addEventListener('input',calc));calc();</script></body></html>
+  function calculate() {
+    const method = byId("method").value;
+    const a = Number(byId("a").value), b = Number(byId("b").value), maxIter = Number(byId("it").value);
+    byId("alabel").textContent = method === "bis" ? "Extremo izquierdo a" : "Inicio x₀";
+    byId("blabel").textContent = method === "bis" ? "Extremo derecho b" : "Inicio x₁";
+    byId("av").textContent = a.toFixed(2); byId("bv").textContent = b.toFixed(2); byId("iv").textContent = String(maxIter);
+    let root = NaN, iterations = 0, message = "";
+    if (method === "bis") {
+      let lo = Math.min(a, b), hi = Math.max(a, b), flo = f(lo), fhi = f(hi);
+      if (flo === 0) { root = lo; }
+      else if (fhi === 0) { root = hi; }
+      else if (flo * fhi > 0) { message = "Este intervalo no presenta cambio de signo; no se puede aplicar la garantía de bisección."; }
+      else {
+        for (let k = 0; k < maxIter; k++) {
+          root = (lo + hi) / 2; const fm = f(root); iterations = k + 1;
+          if (Math.abs(fm) < 1e-12) break;
+          if (flo * fm < 0) { hi = root; fhi = fm; } else { lo = root; flo = fm; }
+        }
+      }
+    } else {
+      let x0 = a, x1 = b;
+      for (let k = 0; k < maxIter; k++) {
+        const f0 = f(x0), f1 = f(x1), denominator = f1 - f0;
+        iterations = k + 1;
+        if (Math.abs(denominator) < 1e-14) { message = "Las evaluaciones son demasiado parecidas para calcular el siguiente paso de secante."; break; }
+        const next = x1 - f1 * (x1 - x0) / denominator;
+        x0 = x1; x1 = next; root = x1;
+        if (!Number.isFinite(root) || Math.abs(root) > 1e4) { root = NaN; message = "La sucesión dejó de producir una aproximación finita."; break; }
+        if (Math.abs(f(root)) < 1e-12) break;
+      }
+    }
+    drawCurve(root);
+    byId("answer").textContent = fmt(root, 8);
+    byId("residual").textContent = Number.isFinite(root) ? Math.abs(f(root)).toExponential(2) : "—";
+    byId("count").textContent = String(iterations);
+    byId("message").textContent = message || "Compara la aproximación y el residuo con las hipótesis del método. El residuo no es, por sí solo, una cota del error verdadero.";
+  }
+  ["method", "a", "b", "it"].forEach((id) => byId(id).addEventListener("input", calculate));
+  calculate();
+})();
+</script>
+</body>
+</html>

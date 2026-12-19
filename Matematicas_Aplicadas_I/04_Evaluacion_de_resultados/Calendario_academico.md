@@ -1,24 +1,67 @@
 # Calendario académico
 
-La secuencia sigue el sílabo y el orden de aprendizaje de los veinte cuadernos. La Unidad 1 desarrolla aproximación, sucesiones, límites, error, raíces e interpolación; la Unidad 2 introduce cálculo diferencial y optimización; la Unidad 3 aborda integración, cuadratura y modelos diferenciales.
+## Distribución del trabajo
 
-| Semana | Unidad y cuadernos | Contenidos y actividades | Entregas y evaluaciones |
-|---:|---|---|---|
-| 1 | U1 · Cuadernos 1–3 | Uso de notebooks, Python y Colab; sucesiones, sumas parciales y límites de sucesiones. | Asignación de Entrega 1. |
-| 2 | U1 · Cuadernos 4–5 | Funciones, límites y continuidad. | Trabajo de Entrega 1. |
-| 3 | U1 · Cuadernos 6–7 | Teoremas sobre límites; error, convergencia y estabilidad. | Entrega 1; asignación de Entrega 2. |
-| 4 | U1 · Cuaderno 8 | Existencia de raíces, bisección, secante y Brent. Se justifican métodos sin derivadas. | Trabajo de Entrega 2. |
-| 5 | U1 · Cuaderno 8 | Interpolación y confiabilidad de aproximaciones. Jornada 1. | Entrega 2; Jornada 1 (20 %). |
-| 6 | U2 · Cuadernos 9–10 | Derivada, aproximación local y método de Newton después de estudiar la derivada. | Inicio de U2; asignación de Entrega 3. |
-| 7 | U2 · Cuadernos 11–12 | Derivación implícita y diferenciación numérica. | Entrega 3. |
-| 8 | U2 · Cuadernos 12–13 | Error de diferencias finitas, sensibilidad, extremos y optimización. | Asignación de Entrega 4. |
-| 9 | U2 · Cuadernos 13–14 | Optimización en una variable, sección áurea y descenso por gradiente. | Trabajo de Entrega 4. |
-| 10 | Cierre de U2 · Cuaderno 14 | Síntesis de derivadas, aproximación, optimización y selección de métodos. Jornada 2. | Entrega 4; Jornada 2 (20 %). |
-| 11 | U3 · Cuadernos 15–16 | Integral definida como acumulación, particiones y sumas de Riemann. | Inicio de U3; asignación de Entrega 5. |
-| 12 | U3 · Cuadernos 16–17 | Sumas de Riemann y cuadraturas compuestas. | Trabajo de Entrega 5. |
-| 13 | U3 · Cuadernos 17–18 | Error de cuadratura, Gauss–Legendre, Romberg y métodos adaptativos. | Entrega 5; asignación de Entrega 6. |
-| 14 | U3 · Cuadernos 18–19 | Cuadratura y Teorema Fundamental del Cálculo. | Trabajo de Entrega 6. |
-| 15 | U3 · Cuadernos 19–20 | Antiderivadas, ecuaciones separables, calibración y Euler. | Entrega 6; asignación de Entrega 7; avance aplicado. |
-| 16 | Cierre de U3 · Cuaderno 20 | Síntesis de integración y modelos con condición inicial. Jornada 3. | Entrega 7 y Jornada 3 (20 %). |
+El semestre se organiza en 16 semanas, con cinco horas de trabajo académico por semana. La siguiente secuencia distribuye los contenidos entre dos clases semanales; no asigna una duración particular a cada clase. El horario institucional determina la duración de cada encuentro.
 
-Google Colab es el entorno de ejecución cuando una actividad lo requiere; no sustituye el nombre académico de la Entrega.
+| Semana | Clase | Contenidos y actividades | Material de estudio |
+|---:|---:|---|---|
+| 1 | 1 | Presentación del curso, lectura de notebooks y uso de Markdown. | Cuaderno 1. |
+| 1 | 2 | Celdas de código, variables, operaciones y representaciones iniciales en Python. | Cuaderno 2. |
+| 2 | 3 | Sucesiones como modelos discretos de aproximación; notación y ejemplos. | Cuaderno 3. |
+| 2 | 4 | Límites de sucesiones, sumas parciales, series geométricas y criterios de convergencia. | Cuaderno 3; Entrega 1. |
+| 3 | 5 | Funciones reales, dominio, rango y transformaciones. | Cuaderno 4. |
+| 3 | 6 | Límite de una función y continuidad. | Cuaderno 5. |
+| 4 | 7 | Teoremas y propiedades de límites; indeterminaciones. | Cuaderno 6. |
+| 4 | 8 | Error absoluto y relativo, convergencia, estabilidad y precisión. | Cuaderno 7. |
+| 5 | 9 | Existencia de raíces, cambio de signo y método de bisección. | Cuaderno 8; simulador de raíces. |
+| 5 | 10 | Secante, Brent e interpolación; síntesis de la Unidad 1. | Cuaderno 8; Entrega 2; Jornada 1. |
+| 6 | 11 | Derivada como tasa de cambio y pendiente de la tangente. | Cuaderno 9; video Derivadas y tasa de cambio. |
+| 6 | 12 | Aproximación afín y método de Newton después de definir la derivada. | Cuaderno 10; Entrega 3. |
+| 7 | 13 | Derivación implícita e interpretación de curvas definidas por relaciones. | Cuaderno 11. |
+| 7 | 14 | Diferencias finitas y estimación de tasas a partir de valores de una función. | Cuaderno 12. |
+| 8 | 15 | Error de truncamiento y redondeo; tamaño de paso y extrapolación de Richardson. | Cuaderno 12; Entrega 4. |
+| 8 | 16 | Extremos locales, puntos críticos y formulación de problemas de optimización. | Cuaderno 13. |
+| 9 | 17 | Optimización en una variable; interpretación de restricciones y extremos del dominio. | Cuaderno 13. |
+| 9 | 18 | Sección áurea, búsqueda acotada y descenso de gradiente en una dimensión. | Cuaderno 14; Entrega 5. |
+| 10 | 19 | Integración de métodos y discusión de errores de aproximación. | Cuadernos 9–14; guía de repaso. |
+| 10 | 20 | Síntesis y evaluación de la Unidad 2. | Jornada 2. |
+| 11 | 21 | Acumulación con signo y construcción de la integral definida. | Cuaderno 15. |
+| 11 | 22 | Particiones, cotas inferiores y superiores; criterio de Darboux. | Cuaderno 15. |
+| 12 | 23 | Sumas de Riemann y elección de puntos de muestra. | Cuaderno 16; video Integrales y acumulación. |
+| 12 | 24 | Reglas izquierda, derecha y punto medio; interpretación del error. | Cuaderno 16. |
+| 13 | 25 | Cuadraturas compuestas de trapecio y Simpson. | Cuaderno 17; simulador de cuadratura. |
+| 13 | 26 | Orden de convergencia y selección de regla según suavidad e información. | Cuaderno 17; Entrega 6. |
+| 14 | 27 | Cuadratura de Gauss–Legendre y cambio de intervalo. | Cuaderno 18. |
+| 14 | 28 | Romberg, cuadratura adaptativa y comparación de costo y precisión. | Cuaderno 18. |
+| 15 | 29 | Función acumulada, Teorema Fundamental del Cálculo y antiderivadas. | Cuaderno 19. |
+| 15 | 30 | Ecuaciones separables, calibración y validación de un modelo. | Cuaderno 20; simulador de EDO. |
+| 16 | 31 | Método de Euler, tamaño de paso e interpretación de la trayectoria. | Cuaderno 20; Entrega 7. |
+| 16 | 32 | Síntesis y evaluación de la Unidad 3. | Jornada 3. |
+
+## Organización curricular
+
+| Unidad | Semanas | Cuadernos | Núcleo temático |
+|---|---:|---:|---|
+| 1 | 1–5 | 1–8 | Fundamentos, sucesiones, funciones, límites, error, búsqueda de raíces e interpolación. |
+| 2 | 6–10 | 9–14 | Derivadas, aproximación local, Newton, diferenciación numérica y optimización. |
+| 3 | 11–16 | 15–20 | Integral definida, sumas de Riemann, cuadratura, Teorema Fundamental del Cálculo y EDO. |
+
+Las integrales se estudian en la Unidad 3 de Matemáticas Aplicadas I, de acuerdo con el rediseño curricular. El sitio presenta los cuadernos y las entregas en su orden de trabajo; las evaluaciones de cada unidad se realizan al cierre indicado en el calendario.
+
+## Entregas y evaluaciones
+
+| Actividad | Unidad | Contenido |
+|---|---:|---|
+| Entrega 1 | 1 | Series, sumas parciales, convergencia y error. |
+| Entrega 2 | 1 | Bisección, secante, Brent e interpolación. |
+| Entrega 3 | 2 | Aproximaciones de primer orden, sucesiones iterativas y Newton. |
+| Entrega 4 | 2 | Diferenciación numérica, tamaño de paso, Richardson y optimización. |
+| Entrega 5 | 2 | Derivadas, aproximación local y optimización en una variable. |
+| Entrega 6 | 3 | Cuadratura, calibración y problemas de valor inicial. |
+| Entrega 7 | 3 | Integración, cuadratura y modelos con condición inicial. |
+| Jornada 1 | 1 | Evaluación de cierre de la Unidad 1. |
+| Jornada 2 | 2 | Evaluación de cierre de la Unidad 2. |
+| Jornada 3 | 3 | Evaluación de cierre de la Unidad 3. |
+
+La ejecución de código se realiza en las actividades indicadas por cada cuaderno. Los resultados que requieren análisis se presentan con las unidades, gráficas y argumentos solicitados.
