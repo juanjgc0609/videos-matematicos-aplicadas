@@ -1,25 +1,15 @@
 # Estado del repositorio — Matemáticas Aplicadas I–IV
 
-## Estructura
+Los cuatro cursos están en la raíz con la arquitectura acordada: `01_Resultados_de_aprendizaje/`, `02_Recursos_digitales/`, `03_Experimentos_de_aprendizaje/`, `04_Evaluacion_de_resultados/` y `05_Documentacion_y_archivo/`. Los materiales docentes se separan en `Paquete_Docente/`. Videos y simuladores están anidados dentro de Recursos digitales.
 
-Los cuatro cursos están directamente en la raíz. En cada curso, la secuencia es: `01_Resultados_de_aprendizaje/`, `02_Recursos_digitales/`, `03_Experimentos_de_aprendizaje/`, `04_Evaluacion_de_resultados/`, `05_Documentacion_y_archivo/` y `Paquete_Docente/`. Los notebooks están agrupados por unidad; los paquetes docentes y sus instrumentos se mantienen separados.
+La serie audiovisual tiene 28 entradas V000–V027. V000 es derivadas (U2) y V001 integrales (U3); ambos MP4 aprobados están publicados. V002–V027 son guiones y storyboards en revisión narrativa. V2.2 es la fuente activa de guiones de Aplicadas III.
 
-La producción Manim está dentro de `Matematicas_Aplicadas_I/02_Recursos_digitales/Videos/Produccion_Manim/`. Los dos cortes finales aprobados, V000 y V001, están en `Matematicas_Aplicadas_I/02_Recursos_digitales/Videos/Finales/`. No hay una carpeta `videos/`, `tools/` o `src/` de producción en la raíz.
+Los notebooks estudiantiles siguen el orden didáctico del cronograma y el [mapa de renumeración](MAPA_RENUMERACION_CUADERNOS.csv) conserva la equivalencia histórica. Las correcciones de Cuaderno 4 de Aplicadas III y Colab 7 de Aplicadas IV están integradas.
 
-## Inventario educativo
+## Publicación
 
-- 21 resultados de aprendizaje.
-- 24 simuladores HTML autocontenidos (I: 7, II: 5, III: 5, IV: 7).
-- 12 laboratorios, tres por curso.
-- 59 notebooks de contenido organizados por unidad, además de laboratorios y 28 entregas/evaluaciones.
-- 27 IDs de videos conceptuales previstos; están producidos y disponibles los cortes V000 (derivadas) y V001 (sumas de Riemann) de Aplicadas I. Los demás permanecen planificados.
+GitHub Pages está disponible en [Matemáticas Aplicadas I–IV](https://juanjgc0609.github.io/videos-matematicos-aplicadas/). El workflow despliega el portal y los cuatro sitios MyST; paquetes docentes, guiones editoriales, archivos fuente y producción Manim están excluidos.
 
-Los ZIP originales y sus informes fuente se conservan en [`arquitectura_digital_i_iv/`](arquitectura_digital_i_iv/). Las auditorías que allí se incluyen describen la revisión de los simuladores y notebooks anterior a esta reorganización; no afirman ejecución exhaustiva de los notebooks ni compilación completa del sitio MyST.
+## Límites curriculares
 
-## Pendientes documentados
-
-- V000 conserva en algunos archivos rótulos heredados de Unidad 1, aunque derivadas corresponde a Unidad 2; corregir antes de una nueva exportación.
-- Reconciliar los códigos históricos V000/V001 con los IDs estables del catálogo, sin cambiar identificadores hasta verificar la matriz.
-- Los sílabos oficiales vigentes de II–IV no venían dentro del ZIP; cotejar las propuestas de calendario y evaluación con la institución antes de adoptarlas administrativamente.
-
-El prompt maestro y las demás instrucciones recibidas se conservan dentro de la carpeta fuente como documentos de referencia; no se ejecutaron etapas que no hayan sido solicitadas por el usuario.
+Los cronogramas y ponderaciones incluidos son propuestas/documentos fuente y no sustituyen los sílabos oficiales ni la aprobación de coordinación. Se conserva el ID curricular legado de V001 hasta una migración coordinada.
