@@ -8,6 +8,7 @@
 - Colab 7 Aplicadas IV ejecutado: 20 celdas (2 de código), sin errores.
 - Compilación MyST: I 38, II 33, III 31, IV 34 páginas. No se reportaron errores/advertencias de contenido en los logs finales.
 - Material docente/editorial encontrado en los HTML de salida: 0.
+- Verificación externa posterior al despliegue: HTTP 200 en el portal, cuatro portadas/catálogos y los dos MP4 finales.
 - V000/V001 verificados con ffprobe: H.264/AAC, 1920×1080, 30 fps; duración 363.301 s y 361.168 s.
 
 ## Paquetes de distribución

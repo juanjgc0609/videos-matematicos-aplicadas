@@ -8,5 +8,5 @@
 - Integrada la biblia de guiones Aplicadas III V2.2 como fuente activa, reemplazando la versión V2.1; preservada la V2.1 original como antecedente.
 - Integradas correcciones recibidas de Cuaderno 4 Aplicadas III y Colab 7 Aplicadas IV en carpetas estudiantiles y docentes.
 - Normalizadas las configuraciones MyST para que los cuatro cursos construyan sitios estáticos con tema y rutas base.
-- Añadido workflow de GitHub Pages y portal de selección de curso.
+- Añadido workflow de GitHub Pages y portal de selección de curso; sitio habilitado y publicado en https://juanjgc0609.github.io/videos-matematicos-aplicadas/.
 - Generados los ocho ZIP separados, el maestro integrado y el ZIP de fuentes Manim.
