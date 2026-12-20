@@ -3,7 +3,7 @@
 **Actualizado:** 2026-12-20
 **Base:** rama `master`; barrido editorial global de contenido completado localmente.
 
-## Fase actual: notebooks, entregas y laboratorios I–IV
+## Fase actual: simuladores I–IV
 
 Se revisaron los notebooks activos, evaluaciones y laboratorios de los cuatro cursos. Se eliminaron títulos duplicados con inicial perdida, se retiraron notas editoriales estudiantiles, se corrigieron fórmulas de matrices y fracciones, se completaron explicaciones puntuales y se sincronizó el orden de las entregas con sus prerrequisitos. En Aplicadas II, Entrega 5 está después del Cuaderno 8; en Aplicadas IV, Entregas 5 y 6 aparecen en ese orden. Los bloques computacionales de IV se presentan como casos aplicados o integradores.
 
@@ -19,9 +19,13 @@ Se ejecutaron y guardaron salidas demostrativas completas de Aplicadas I (Cuader
 - NotebookClient: celdas demostrativas completas ejecutadas; no se usó para rellenar celdas de respuesta.
 - El paquete local de la skill se regeneró con `python .agents/skills/matematicas-aplicadas/scripts/package_skill.py`.
 
-## Alcance pendiente
+## Auditoría de simuladores
 
-Simuladores y videos quedan fuera de esta pasada, de acuerdo con la instrucción vigente. La revisión complementaria se publica tras la validación local descrita abajo.
+Se revisaron los 54 simuladores de los cuatro cursos. Los 54 enlaces incluidos en notebooks activos se normalizaron a las rutas de despliegue bajo `/<curso>/simuladores/` y se validó que cada enlace corresponda al archivo existente del mismo curso. En Aplicadas III y IV se reemplazaron los indicadores genéricos y los controles ambiguos por nombres de magnitudes, leyendas y una pregunta de exploración ligada al concepto de cada modelo.
+
+Validación técnica: 108 scripts JavaScript incrustados sin errores de sintaxis, 48 referencias locales de recursos sin rutas rotas, cuatro construcciones MyST completadas y `git diff --check` sin errores. Las simulaciones de II para superficies y cuadratura ya incluyen rotación 3D, curvas/secciones o prismas y lectura matemática explícita.
+
+La validación de comportamiento visual en navegador y el despliegue público de estos cambios quedan como siguiente paso de esta fase; la construcción local confirma la generación de páginas, no sustituye una comprobación HTTP tras publicar.
 
 ## Revisión complementaria de ejecución y representación
 
