@@ -1,31 +1,27 @@
 # Estado de trabajo: Matemáticas Aplicadas I–IV
 
-**Actualizado:** 2026-12-19  
-**Base observada:** commit `a259b92` más los cambios locales de la skill y de los cuatro cursos.
+**Actualizado:** 2026-12-20
+**Base:** rama `master`; auditoría editorial y funcional en curso.
 
-## Alcance completado
+## Fase actual: Aplicadas III y IV
 
-Se integraron y revisaron localmente los cuatro cursos con la arquitectura digital acordada y la retroalimentación editorial acumulada. III y IV se alinearon con el syllabus oficial: tres Cuadernos Colab (10 % cada uno), tres Jornadas (20 % cada una) y proyecto (10 %). Los materiales quedaron agrupados por unidad, secuencia de aprendizaje y evaluación.
+Se realizó una revisión extensa de navegación, secuencia por unidad, títulos de archivo y H1, calendarios, bibliografía, notebooks activos, entregas, créditos, simuladores y referencias matemáticas.
 
-El Cuaderno 12 de Aplicadas III sobre campos vectoriales e integrales de línea y superficie forma parte de la Unidad 3. De los repositorios antiguos de III, únicamente los applets de integrales dobles y triples se trasladaron a Aplicadas II; los applets restantes de álgebra lineal y otros temas permanecen en III.
+- Las entregas 5–7 de III y IV tienen nombres, títulos y orden de prerrequisitos sincronizados con los índices y menús MyST. Las páginas de unidad intercalan cuadernos y entregas en el orden de aprendizaje.
+- Los calendarios III/IV usan el componente visual con columnas Clase 1 y Clase 2 y trabajo académico, coherente con Aplicadas II.
+- Las bibliografías mapean los títulos activos; se retiró la nota editorial de rediseño de III y se corrigió la correspondencia de IV. En III, el Cuaderno 12 de cálculo vectorial forma parte activa de U3 y la Entrega 7 ahora lo evalúa junto con PCA.
+- Se eliminaron logos y encabezados repetidos del cuerpo de notebooks y notas de integración editorial de las entregas. El crédito visible queda para el editor académico Aníbal Sosa.
+- Se repararon separadores de fila en fórmulas matriciales de seis cuadernos. La Entrega 7 de III se ejecutó y guardó con comparación numérica y una figura de campo, curva orientada y flujo.
+- El simulador del Cuaderno 6 de III explora la imagen geométrica del círculo bajo una matriz simétrica. El del Cuaderno 13 de IV compara el péndulo no lineal con su linealización y permite variar el amortiguamiento y las condiciones iniciales.
 
-Se revisaron títulos duplicados, créditos y licencias, referencias, calendarios, ejercicios, laboratorios y ubicación de experiencias interactivas. Los créditos visibles quedan a nombre de Aníbal Sosa. Los simuladores tienen enlaces con destino único por cuaderno y se mejoraron para permitir exploración interactiva.
+## Validación
 
-## Notebooks y sitios
+- `audit_structure.py`: 102 notebooks activos; 0 errores y 0 avisos.
+- 56 scripts JavaScript inline de III/IV pasan `node --check`.
+- Builds MyST sin errores: III (31 páginas) e IV (35 páginas).
+- Los notebooks activos de contenido en III (65 celdas de código) y IV (48) conservan salidas; no hay errores de ejecución. Celdas vacías de respuesta en instrumentos de evaluación permanecen para el estudiante.
+- Enlaces internos a simuladores resuelven y cada simulador enlazado en los índices pertenece a un único cuaderno.
 
-- 60 cuadernos activos y 12 laboratorios tienen sus celdas de código ejecutadas y guardadas: 354 celdas en total, ninguna pendiente.
-- Las entregas y evaluaciones con celdas de respuesta vacías se conservaron como instrumentos para estudiantes; no se precargaron soluciones.
-- Auditoría estructural: 102 notebooks activos inspeccionados, 0 errores y 0 avisos; 54 simuladores con propietario único.
-- Se analizaron 1,788 archivos notebook JSON sin errores.
-- JavaScript inline: 348 scripts comprobados con `node --check`, 0 errores.
-- Builds MyST HTML: I (38 páginas), II (31), III (31) y IV (35), todos correctos.
+## Pendiente de revisión
 
-## Videos V000 y V001
-
-Se conservan las animaciones y el cuerpo de los episodios. Solo se ajustó el cierre de V000 para anunciar el Laboratorio 2 real de optimización de bombeo, búsqueda acotada y sensibilidad. Solo se ajustó la escena final de V001 para anunciar el Laboratorio 3 real: estimación de energía con cuadratura y enfriamiento de Newton con Euler, comparado con la solución exacta. Colab 12 queda como recurso separado, no como el laboratorio.
-
-El audio y la sincronía de los cierres anteriores ya no corresponden a los textos actualizados. La generación de voz, sincronización y corte de revisión quedan pendientes. No se ha renderizado ni aprobado un nuevo corte o máster.
-
-## Publicación
-
-Los cambios están en el workspace local. No se hizo commit, push ni despliegue. La publicación audiovisual sigue pendiente de contar con los cierres corregidos en un corte concreto y revisable.
+Publicar esta fase III/IV para revisión del usuario. Después de su retroalimentación, realizar la pasada global de I–IV y retomar la producción audiovisual cuando corresponda. No se han iniciado cambios de video en esta fase.

@@ -17,6 +17,10 @@ Un notebook es material de enseñanza: articula pregunta, idea, construcción co
 - El código debe ser pertinente, ejecutable en el entorno indicado y dejar evidencia interpretable. Diferencia celdas no ejecutadas de resultados ejecutados; no simules outputs.
 - Conserva fuentes GeoGebra originales útiles y compleméntalas con cálculos/gráficas Python cuando aporten una comparación adicional.
 - Evita emojis y señales editoriales de borrador en material final estudiantil. Referencias al final y con datos bibliográficos comprobables.
+- Un encabezado de actividad no puede aparecer como si fuera una portada gigante. Usa H1 solo para `Cuaderno N. Título`, H2 para secciones principales y H3 para subsecciones; cada encabezado debe describir el contenido que sigue. Quita H1 duplicados, restos de títulos anteriores y créditos institucionales repetidos sin borrar la explicación matemática asociada.
+- Compara el título del archivo, el H1, los rótulos de navegación, la entrega, el calendario y el simulador. Una renumeración o cambio de nombre exige sincronizar todos esos lugares y revisar referencias internas al número anterior.
+- La bibliografía estudiantil no contiene encabezados de actualización, referencias a versiones de rediseño, notas del proceso editorial ni títulos de notebooks archivados. Presenta las referencias verificables y el mapa de lecturas para los títulos activos.
+- Los cuadernos y las entregas aparecen juntos en secuencia pedagógica: cada entrega va después de los cuadernos que aportan sus prerrequisitos. Repite el enlace solo si es necesario para explicar una actividad progresiva, y no adelantes una entrega antes del contenido que evalúa.
 - Normaliza títulos/numeración con el orden real de enseñanza. Evita repetir H1, logotipo y cabecera institucional dentro del cuerpo y en el encabezado generado por MyST. Comprueba notebooks de todo el alcance del patrón.
 
 ## Validación

@@ -6,6 +6,13 @@ Cada simulador web/interactivo tiene un cuaderno propietario único, documentado
 
 Define qué idea explora, qué puede manipular la persona, qué observa, qué pregunta responde y cómo vuelve al cuaderno. Una colección de sliders sin interacción con el objeto matemático no cumple por sí sola este propósito.
 
+## Criterio funcional para cada control
+
+- Escribe para cada control una relación explícita `parámetro → cambio matemático → cambio visible → interpretación`. Si el valor cambia pero el objeto mostrado no, el control no está implementado.
+- Una gráfica debe identificar ejes, variables, unidades, curvas y régimen del modelo; el estudiante debe poder decir qué significa una trayectoria, equilibrio, error o región sin inferirlo por su cuenta.
+- Evita dos simuladores que trazan la misma curva con nombres distintos. Si dos cuadernos comparten una familia de modelos, asigna a cada herramienta una pregunta y una interacción distinta, por ejemplo selección de condición inicial frente a comparación de métodos.
+- Prueba cada control en sus extremos y con combinaciones representativas; confirma que etiquetas, ecuaciones, datos numéricos y trazos se actualicen juntos. No basta con que el HTML cargue o que el JavaScript pase un análisis sintáctico.
+
 ## Selección tecnológica
 
 Escoge tecnología según interacción y distribución: GeoGebra para exploración geométrica flexible; canvas/JavaScript, Plotly u otras herramientas para control web; ipywidgets para actividades ligadas al kernel del notebook; Matplotlib para visualización, comparación o experimento computacional. Manim es principalmente para animación narrativa preproducida y no reemplaza automáticamente un simulador manipulable.

@@ -1,6 +1,128 @@
 # Calendario académico
 
-<style>
-:root{font-family:Inter,system-ui,-apple-system,Segoe UI,sans-serif;color:#18304a;background:#f4f7fb;--navy:#14365c;--blue:#23639a;--teal:#198179;--gold:#d89a38;--ink:#1a3147;--muted:#5e7182;--line:#d9e2ec}
-*{box-sizing:border-box}.calendar{max-width:1100px;margin:0 auto}.calendar h1{color:var(--navy);font-size:clamp(1.7rem,3vw,2.3rem);margin:.35rem 0}.intro{color:var(--muted);line-height:1.6}.facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:10px;margin:18px 0}.fact{background:#fff;border:1px solid var(--line);border-top:4px solid var(--teal);border-radius:9px;padding:12px}.fact strong{display:block;color:var(--navy);font-size:1.15rem}.weeklist{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.week{background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden;box-shadow:0 2px 8px #1d3c5510}.weekhead{display:flex;align-items:center;justify-content:space-between;padding:10px 14px;background:#eaf1f7;color:var(--navy);font-weight:750}.weekhead span:last-child{font-size:.78rem;background:#fff;border-radius:20px;padding:4px 9px;color:var(--blue)}.sessions{display:grid;grid-template-columns:1fr 1fr}.session{padding:12px 14px;line-height:1.5;font-size:.91rem}.session+ .session{border-left:1px solid var(--line)}.session strong{display:block;color:var(--teal);margin-bottom:4px}.assessment{padding:9px 14px;border-top:1px solid var(--line);font-size:.85rem;color:var(--muted);background:#fbfcfe}.grading{margin:18px 0;padding:16px;border-radius:12px;background:var(--navy);color:white}.grading h2{margin:0 0 8px;font-size:1.1rem}.weights{display:flex;gap:8px;flex-wrap:wrap}.weight{background:#ffffff18;border:1px solid #ffffff35;padding:8px 11px;border-radius:8px}.weight b{color:#f4c878}.footnote{font-size:.86rem;color:var(--muted);line-height:1.55;margin-top:16px}@media(max-width:760px){.weeklist{grid-template-columns:1fr}.sessions{grid-template-columns:1fr}.session+ .session{border-left:0;border-top:1px solid var(--line)}}
-</style><main class="calendar"><p class="intro">Organización semanal alineada con el syllabus vigente de Matemáticas Aplicadas III. Cada semana distingue las actividades de sus dos clases; la duración de cada sesión depende del horario asignado.</p><section class="facts"><div class="fact"><span>Intensidad</span><strong>5 horas semanales</strong></div><div class="fact"><span>Organización</span><strong>12 cuadernos activos</strong></div><div class="fact"><span>Editor académico</span><strong>Aníbal Sosa</strong></div></section><section class="weeklist"><article class="week"><header class="weekhead"><span>Semana 1</span><span>U1 · Sistemas lineales</span></header><div class="sessions"><div class="session"><strong>Clase 1</strong>Cuaderno 1: formulación de Ax=b, compatibilidad, rango e interpretación de las soluciones.</div><div class="session"><strong>Clase 2</strong>Eliminación con pivoteo y factorización LU/PLU; residuo y resolución con varios vectores independientes.</div></div><div class="assessment"><b>Evaluación y trabajo:</b> Entrega 1: sistemas, rango y residuo.</div></article><article class="week"><header class="weekhead"><span>Semana 2</span><span>U1 · Sistemas lineales</span></header><div class="sessions"><div class="session"><strong>Clase 1</strong>Condicionamiento, sensibilidad y comparación entre error hacia adelante y residuo.</div><div class="session"><strong>Clase 2</strong>Matriz de Hilbert y diagnóstico de estabilidad; cierre de Entrega 1 y asignación de Entrega 2.</div></div><div class="assessment"><b>Evaluación y trabajo:</b> Entrega 1.</div></article><article class="week"><header class="weekhead"><span>Semana 3</span><span>U1 · Subespacios</span></header><div class="sessions"><div class="session"><strong>Clase 1</strong>Independencia lineal, combinación lineal, bases y dimensión.</div><div class="session"><strong>Clase 2</strong>Espacios columna, fila y nulo; rango-nulidad y sus interpretaciones.</div></div><div class="assessment"><b>Evaluación y trabajo:</b> Entrega 2: subespacios y bases.</div></article><article class="week"><header class="weekhead"><span>Semana 4</span><span>U1 · Ortogonalidad</span></header><div class="sessions"><div class="session"><strong>Clase 1</strong>Ortogonalidad, conjuntos ortonormales y proyección sobre un subespacio.</div><div class="session"><strong>Clase 2</strong>Gram–Schmidt, QR y pérdida de ortogonalidad; asignación de Entrega 3.</div></div><div class="assessment"><b>Evaluación y trabajo:</b> Entrega 3: proyección y QR.</div></article><article class="week"><header class="weekhead"><span>Semana 5</span><span>Cierre de U1</span></header><div class="sessions"><div class="session"><strong>Clase 1</strong>Síntesis de sistemas, condicionamiento, subespacios y ortogonalidad.</div><div class="session"><strong>Clase 2</strong>Jornada de Solución de Problemas 1.</div></div><div class="assessment"><b>Evaluación y trabajo:</b> Jornada 1 · 20 %.</div></article><article class="week"><header class="weekhead"><span>Semana 6</span><span>U2 · Mínimos cuadrados</span></header><div class="sessions"><div class="session"><strong>Clase 1</strong>Sistemas incompatibles y solución de mínimos cuadrados como proyección.</div><div class="session"><strong>Clase 2</strong>Ecuaciones normales, factorización QR y residuo; asignación de Entrega 4.</div></div><div class="assessment"><b>Evaluación y trabajo:</b> Entrega 4: mínimos cuadrados.</div></article><article class="week"><header class="weekhead"><span>Semana 7</span><span>U2 · Ajuste de datos</span></header><div class="sessions"><div class="session"><strong>Clase 1</strong>Modelos lineales en parámetros, regresión y análisis de residuos.</div><div class="session"><strong>Clase 2</strong>Validación, extrapolación y sobreajuste; cierre de Entrega 4.</div></div><div class="assessment"><b>Evaluación y trabajo:</b> Entrega 4.</div></article><article class="week"><header class="weekhead"><span>Semana 8</span><span>U2 · Espectro</span></header><div class="sessions"><div class="session"><strong>Clase 1</strong>Ajuste polinómico y matriz de Vandermonde; condición del problema.</div><div class="session"><strong>Clase 2</strong>Valores y vectores propios, espacios propios y aplicaciones a recurrencias; asignación de Entrega 5.</div></div><div class="assessment"><b>Evaluación y trabajo:</b> Entrega 5: espectro.</div></article><article class="week"><header class="weekhead"><span>Semana 9</span><span>U2 · SVD</span></header><div class="sessions"><div class="session"><strong>Clase 1</strong>Diagonalización, teorema espectral y formas cuadráticas.</div><div class="session"><strong>Clase 2</strong>SVD, pseudoinversa y aproximación de bajo rango; lectura de compresión y recomendación.</div></div><div class="assessment"><b>Evaluación y trabajo:</b> Entrega 5.</div></article><article class="week"><header class="weekhead"><span>Semana 10</span><span>U2 · Métodos espectrales</span></header><div class="sessions"><div class="session"><strong>Clase 1</strong>Gershgorin y localización del espectro.</div><div class="session"><strong>Clase 2</strong>Métodos de potencia, potencia inversa y QR; comparación de convergencia; cierre de Entrega 5.</div></div><div class="assessment"><b>Evaluación y trabajo:</b> Cierre de Colab 2 · 10 %.</div></article><article class="week"><header class="weekhead"><span>Semana 11</span><span>Cierre de U2</span></header><div class="sessions"><div class="session"><strong>Clase 1</strong>Síntesis de mínimos cuadrados, ajuste, espectro y SVD.</div><div class="session"><strong>Clase 2</strong>Jornada de Solución de Problemas 2.</div></div><div class="assessment"><b>Evaluación y trabajo:</b> Jornada 2 · 20 %.</div></article><article class="week"><header class="weekhead"><span>Semana 12</span><span>U3 · Problemas inversos</span></header><div class="sessions"><div class="session"><strong>Clase 1</strong>Problemas mal condicionados y regularización de Tikhonov.</div><div class="session"><strong>Clase 2</strong>Selección del parámetro y validación; asignación de Entrega 6.</div></div><div class="assessment"><b>Evaluación y trabajo:</b> Entrega 6: problemas inversos.</div></article><article class="week"><header class="weekhead"><span>Semana 13</span><span>U3 · Ajuste no lineal</span></header><div class="sessions"><div class="session"><strong>Clase 1</strong>Función objetivo, Jacobiano del residuo y linealización.</div><div class="session"><strong>Clase 2</strong>Gauss–Newton y Levenberg–Marquardt; identificabilidad, sensibilidad y cierre de Entrega 6.</div></div><div class="assessment"><b>Evaluación y trabajo:</b> Entrega 6.</div></article><article class="week"><header class="weekhead"><span>Semana 14</span><span>U3 · Métodos de gran escala y datos</span></header><div class="sessions"><div class="session"><strong>Clase 1</strong>Matriz de covarianza, PCA y varianza explicada.</div><div class="session"><strong>Clase 2</strong>Cholesky, gradiente conjugado y precondicionamiento; asignación de Entrega 7 y avance del proyecto.</div></div><div class="assessment"><b>Evaluación y trabajo:</b> Entrega 7: análisis y validación.</div></article><article class="week"><header class="weekhead"><span>Semana 15</span><span>U3 · Cálculo vectorial aplicado</span></header><div class="sessions"><div class="session"><strong>Clase 1</strong>Campos, integrales de línea, trabajo y campos conservativos.</div><div class="session"><strong>Clase 2</strong>Superficies parametrizadas, flujo, orientación y teorema de Green; cierre de Colab 3 y proyecto.</div></div><div class="assessment"><b>Evaluación y trabajo:</b> Colab 3 · 10 %; proyecto · 10 %.</div></article><article class="week"><header class="weekhead"><span>Semana 16</span><span>Cierre de U3</span></header><div class="sessions"><div class="session"><strong>Clase 1</strong>Teoremas de Stokes y de la divergencia; interpretación de circulación, flujo y balances.</div><div class="session"><strong>Clase 2</strong>Síntesis del curso y Jornada de Solución de Problemas 3.</div></div><div class="assessment"><b>Evaluación y trabajo:</b> Jornada 3 · 20 %.</div></article></section><section class="grading"><h2>Evaluación según el syllabus</h2><div class="weights"><span class="weight"><b>Colab 1</b> · 10 %</span><span class="weight"><b>Colab 2</b> · 10 %</span><span class="weight"><b>Colab 3</b> · 10 %</span><span class="weight"><b>Jornada 1</b> · 20 %</span><span class="weight"><b>Jornada 2</b> · 20 %</span><span class="weight"><b>Jornada 3</b> · 20 %</span><span class="weight"><b>Proyecto</b> · 10 %</span></div><p>Las entregas numeradas que aparecen en los cuadernos son hitos de trabajo agrupados dentro de los tres Cuadernos Colab oficiales; no generan siete calificaciones adicionales. El proyecto se desarrolla transversalmente y se entrega al cierre del semestre.</p></section><p class="footnote">Los contenidos, resultados y semanas por unidad corresponden al syllabus. La distribución de temas entre Clase 1 y Clase 2 es una organización académica del repositorio; puede ajustarse al calendario institucional sin alterar la secuencia ni evaluar contenidos antes de su enseñanza.</p></main>
+Calendario de Matemáticas Aplicadas III. Cada semana distingue los contenidos de Clase 1 y Clase 2 y señala el trabajo académico correspondiente. La distribución de horas entre sesiones depende del horario asignado.
+
+<div class="calendar-scroll" role="region" aria-label="Cronograma académico; desplácese horizontalmente para ver todas las columnas" tabindex="0">
+<table class="calendar-table">
+<thead><tr>
+<th scope="col" class="calendar-col-0">Semana</th>
+<th scope="col" class="calendar-col-1">Unidad</th>
+<th scope="col" class="calendar-col-2">Clase 1</th>
+<th scope="col" class="calendar-col-3">Clase 2</th>
+<th scope="col" class="calendar-col-4">Trabajo académico</th>
+</tr></thead><tbody>
+<tr data-unit="1">
+<th scope="row" class="calendar-col-0"><span class="calendar-week">1</span></th>
+<td class="calendar-col-1"><span class="calendar-unit unit-1">1. Sistemas lineales</span></td>
+<td class="calendar-col-2">Formulación de $A\mathbf{x}=\mathbf{b}$; clasificación y significado de una solución.</td>
+<td class="calendar-col-3">Rango, compatibilidad e interpretación de las columnas de la matriz.</td>
+<td class="calendar-col-4">Cuaderno 1. Sistemas lineales y matrices.</td>
+</tr>
+<tr data-unit="1">
+<th scope="row" class="calendar-col-0"><span class="calendar-week">2</span></th>
+<td class="calendar-col-1"><span class="calendar-unit unit-1">1. Sistemas lineales</span></td>
+<td class="calendar-col-2">Eliminación gaussiana, pivoteo y factorización LU/PLU.</td>
+<td class="calendar-col-3">Residuo, resolución con varios términos independientes y lectura de una solución.</td>
+<td class="calendar-col-4">Cuaderno 1. Entrega 1: sistemas lineales, rango y condicionamiento.</td>
+</tr>
+<tr data-unit="1">
+<th scope="row" class="calendar-col-0"><span class="calendar-week">3</span></th>
+<td class="calendar-col-1"><span class="calendar-unit unit-1">1. Subespacios</span></td>
+<td class="calendar-col-2">Combinaciones lineales, conjunto generado e independencia.</td>
+<td class="calendar-col-3">Espacios columna, fila y nulo; bases, dimensión y rango-nulidad.</td>
+<td class="calendar-col-4">Cuaderno 2. Entrega 2: subespacios, independencia y bases.</td>
+</tr>
+<tr data-unit="1">
+<th scope="row" class="calendar-col-0"><span class="calendar-week">4</span></th>
+<td class="calendar-col-1"><span class="calendar-unit unit-1">1. Ortogonalidad</span></td>
+<td class="calendar-col-2">Producto interno, norma, ortogonalidad y proyección.</td>
+<td class="calendar-col-3">Gram–Schmidt, factorización QR y comprobación de ortogonalidad.</td>
+<td class="calendar-col-4">Cuaderno 3. Entrega 3: ortogonalidad, proyecciones y QR.</td>
+</tr>
+<tr data-unit="1">
+<th scope="row" class="calendar-col-0"><span class="calendar-week">5</span></th>
+<td class="calendar-col-1"><span class="calendar-unit unit-1">Cierre de Unidad 1</span></td>
+<td class="calendar-col-2">Síntesis de sistemas, subespacios y ortogonalidad.</td>
+<td class="calendar-col-3">Jornada de Solución de Problemas 1.</td>
+<td class="calendar-col-4">Jornada 1 · 20 %.</td>
+</tr>
+<tr data-unit="2">
+<th scope="row" class="calendar-col-0"><span class="calendar-week">6</span></th>
+<td class="calendar-col-1"><span class="calendar-unit unit-2">2. Mínimos cuadrados</span></td>
+<td class="calendar-col-2">Sistemas incompatibles y mejor aproximación por proyección.</td>
+<td class="calendar-col-3">Ecuaciones normales, QR y análisis del residuo.</td>
+<td class="calendar-col-4">Cuaderno 4. Inicio de Entrega 4.</td>
+</tr>
+<tr data-unit="2">
+<th scope="row" class="calendar-col-0"><span class="calendar-week">7</span></th>
+<td class="calendar-col-1"><span class="calendar-unit unit-2">2. Ajuste de datos</span></td>
+<td class="calendar-col-2">Regresión y ajuste lineal en parámetros.</td>
+<td class="calendar-col-3">Validación, extrapolación y análisis de residuos.</td>
+<td class="calendar-col-4">Cuaderno 5. Entrega 4: mínimos cuadrados, ajuste y validación.</td>
+</tr>
+<tr data-unit="2">
+<th scope="row" class="calendar-col-0"><span class="calendar-week">8</span></th>
+<td class="calendar-col-1"><span class="calendar-unit unit-2">2. Valores propios</span></td>
+<td class="calendar-col-2">Valores y vectores propios; subespacios propios.</td>
+<td class="calendar-col-3">Diagonalización y potencias de matrices.</td>
+<td class="calendar-col-4">Cuaderno 6. Aplicaciones espectrales.</td>
+</tr>
+<tr data-unit="2">
+<th scope="row" class="calendar-col-0"><span class="calendar-week">9</span></th>
+<td class="calendar-col-1"><span class="calendar-unit unit-2">2. Diagonalización y SVD</span></td>
+<td class="calendar-col-2">Matrices simétricas, formas cuadráticas y ejes principales.</td>
+<td class="calendar-col-3">Descomposición SVD y aproximación de bajo rango.</td>
+<td class="calendar-col-4">Cuaderno 7. Comparación de espectro y SVD.</td>
+</tr>
+<tr data-unit="2">
+<th scope="row" class="calendar-col-0"><span class="calendar-week">10</span></th>
+<td class="calendar-col-1"><span class="calendar-unit unit-2">2. Métodos espectrales</span></td>
+<td class="calendar-col-2">Discos de Gershgorin y método de potencias.</td>
+<td class="calendar-col-3">Potencia inversa, iteración QR y diagnóstico de convergencia.</td>
+<td class="calendar-col-4">Cuaderno 8. Entrega 5: valores propios, diagonalización y SVD.</td>
+</tr>
+<tr data-unit="2">
+<th scope="row" class="calendar-col-0"><span class="calendar-week">11</span></th>
+<td class="calendar-col-1"><span class="calendar-unit unit-2">Cierre de Unidad 2</span></td>
+<td class="calendar-col-2">Síntesis de mínimos cuadrados, ajuste, espectro y SVD.</td>
+<td class="calendar-col-3">Jornada de Solución de Problemas 2.</td>
+<td class="calendar-col-4">Jornada 2 · 20 %; Colab 2 · 10 %.</td>
+</tr>
+<tr data-unit="3">
+<th scope="row" class="calendar-col-0"><span class="calendar-week">12</span></th>
+<td class="calendar-col-1"><span class="calendar-unit unit-3">3. Problemas inversos</span></td>
+<td class="calendar-col-2">Problemas mal condicionados y no identificables.</td>
+<td class="calendar-col-3">Regularización de Tikhonov y selección del parámetro.</td>
+<td class="calendar-col-4">Cuaderno 9. Inicio de Entrega 6.</td>
+</tr>
+<tr data-unit="3">
+<th scope="row" class="calendar-col-0"><span class="calendar-week">13</span></th>
+<td class="calendar-col-1"><span class="calendar-unit unit-3">3. Ajuste no lineal</span></td>
+<td class="calendar-col-2">Modelos no lineales y función objetivo.</td>
+<td class="calendar-col-3">Gauss–Newton, Levenberg–Marquardt e identificabilidad.</td>
+<td class="calendar-col-4">Cuaderno 10. Entrega 6: problemas inversos y ajuste no lineal.</td>
+</tr>
+<tr data-unit="3">
+<th scope="row" class="calendar-col-0"><span class="calendar-week">14</span></th>
+<td class="calendar-col-1"><span class="calendar-unit unit-3">3. Análisis de datos</span></td>
+<td class="calendar-col-2">Covarianza y componentes principales.</td>
+<td class="calendar-col-3">Validación, varianza explicada y detección de observaciones atípicas.</td>
+<td class="calendar-col-4">Cuaderno 11. Análisis reproducible de datos.</td>
+</tr>
+<tr data-unit="3">
+<th scope="row" class="calendar-col-0"><span class="calendar-week">15</span></th>
+<td class="calendar-col-1"><span class="calendar-unit unit-3">3. Cálculo vectorial</span></td>
+<td class="calendar-col-2">Campos conservativos, parametrización e integral de línea.</td>
+<td class="calendar-col-3">Flujo, integrales de superficie y teoremas integrales.</td>
+<td class="calendar-col-4">Cuaderno 12. Entrega 7: PCA, análisis de datos y cálculo vectorial aplicado; Colab 3 · 10 %.</td>
+</tr>
+<tr data-unit="3">
+<th scope="row" class="calendar-col-0"><span class="calendar-week">16</span></th>
+<td class="calendar-col-1"><span class="calendar-unit unit-3">Cierre de Unidad 3</span></td>
+<td class="calendar-col-2">Síntesis de problemas inversos, datos y cálculo vectorial.</td>
+<td class="calendar-col-3">Jornada de Solución de Problemas 3; presentación del proyecto.</td>
+<td class="calendar-col-4">Jornada 3 · 20 %; proyecto · 10 %.</td>
+</tr>
+</tbody></table></div>
+
+La evaluación conserva la ponderación oficial del syllabus. Las entregas se realizan después de estudiar los conceptos necesarios; sus títulos y orden coinciden con la secuencia de cuadernos.

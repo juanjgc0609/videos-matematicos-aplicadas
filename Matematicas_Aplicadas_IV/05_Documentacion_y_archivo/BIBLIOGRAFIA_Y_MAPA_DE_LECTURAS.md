@@ -1,18 +1,14 @@
 # Bibliografía y mapa de lecturas — Matemáticas Aplicadas IV
 
-La bibliografía distingue los textos recomendados por el sílabo institucional, los textos de profundización y la documentación de software. Cada lectura se vincula con los temas que efectivamente aparecen en los cuadernos, las evaluaciones y el proyecto. Las referencias curriculares universitarias se identifican como referentes de alcance, no como libros de texto.
+La bibliografía distingue los textos recomendados por el syllabus institucional, los textos de profundización y la documentación de software. Cada lectura se vincula con los temas que efectivamente aparecen en los cuadernos, las evaluaciones y el proyecto. Las referencias curriculares universitarias se identifican como referentes de alcance, no como libros de texto.
 
-## Textos recomendados por el sílabo institucional
+## Textos recomendados por el syllabus institucional
 
-1. **Blanchard, P., Devaney, R. L., & Hall, G. R. (2012). _Differential Equations_ (4th ed.). Cengage Learning. ISBN 978-1-133-10903-7.** Lecturas dirigidas: capítulo 1, §§1.1–1.9 (modelación, separación, campos de direcciones, Euler, existencia y unicidad, equilibrios, bifurcaciones y ecuaciones lineales); capítulo 2 (sistemas de primer orden); capítulo 3 (sistemas lineales y retratos de fase); capítulo 4 (forzamiento y resonancia); capítulo 5, §§5.1–5.4 (equilibrios, análisis cualitativo, sistemas hamiltonianos y disipativos); capítulo 7 (métodos numéricos). Esta obra coincide con el texto señalado por el sílabo oficial.
+1. **Blanchard, P., Devaney, R. L., & Hall, G. R. (2012). _Differential Equations_ (4th ed.). Cengage Learning. ISBN 978-1-133-10903-7.** Lecturas dirigidas: capítulo 1, §§1.1–1.9 (modelación, separación, campos de direcciones, Euler, existencia y unicidad, equilibrios, bifurcaciones y ecuaciones lineales); capítulo 2 (sistemas de primer orden); capítulo 3 (sistemas lineales y retratos de fase); capítulo 4 (forzamiento y resonancia); capítulo 5, §§5.1–5.4 (equilibrios, análisis cualitativo, sistemas hamiltonianos y disipativos); capítulo 7 (métodos numéricos). Esta obra coincide con el texto señalado por el syllabus oficial.
 
 2. **Strang, G. (2014). _Differential Equations and Linear Algebra_. Wellesley-Cambridge Press. ISBN 978-0-9802327-9-0.** Lectura dirigida: capítulo 2, §2.5 (redes eléctricas y sistemas mecánicos); capítulo 6 (valores propios, diagonalización, sistemas lineales y exponencial matricial).
 
 3. **Edwards, C. H., Penney, D. E., & Calvis, D. T. (2018). _Differential Equations & Linear Algebra_ (4th ed.). Pearson. ISBN 978-0-13-673969-2.** Lecturas dirigidas: capítulo 1 (EDO de primer orden); capítulo 2, §§2.1–2.6 (modelos, equilibrio, Euler y Runge–Kutta); capítulo 3 (sistemas lineales y matrices); capítulos 6–7 (valores propios y sistemas de primer orden).
-
-## Textos especializados añadidos para estabilidad no lineal
-
-13. **Khalil, H. K. (2002). _Nonlinear Systems_ (3rd ed.). Prentice Hall.** Lectura dirigida: capítulo 4, §§4.1–4.3 (estabilidad de sistemas autónomos, principio de invariancia y estabilidad de sistemas lineales/linealización). Es una referencia matemática más especializada para las afirmaciones de estabilidad de Lyapunov y LaSalle; complementa el tratamiento geométrico de Strogatz, pero no lo sustituye.
 
 ## Textos de profundización
 
@@ -34,51 +30,43 @@ La bibliografía distingue los textos recomendados por el sílabo institucional,
 
 12. **Brunton, S. L., Proctor, J. L., & Kutz, J. N. (2016).** Discovering governing equations from data by sparse identification of nonlinear dynamical systems. _Proceedings of the National Academy of Sciences, 113_(15), 3932–3937. https://doi.org/10.1073/pnas.1517384113. Referencia primaria para SINDy.
 
+
+
+13. **Khalil, H. K. (2002). _Nonlinear Systems_ (3rd ed.). Prentice Hall.** Lectura dirigida: capítulo 4, §§4.1–4.3 (estabilidad de sistemas autónomos, principio de invariancia y estabilidad de sistemas lineales/linealización). Es una referencia matemática más especializada para las afirmaciones de estabilidad de Lyapunov y LaSalle; complementa el tratamiento geométrico de Strogatz, pero no lo sustituye.
+
 ## Correspondencia por cuaderno
 
 | Cuaderno | Lectura principal | Complemento |
 |---|---|---|
-| 1. Introducción a EDO | Blanchard, cap. 1, §§1.1–1.6 | Strogatz, cap. 2 |
-| 2. Problemas de valor inicial | Blanchard, cap. 1, §§1.1, 1.4–1.6 | Heath, cap. 9 |
+| 1. Introducción a las ecuaciones diferenciales ordinarias | Blanchard, cap. 1, §§1.1–1.6 | Strogatz, cap. 2 |
+| 2. Modelos de EDO de primer orden y problemas de valor inicial | Blanchard, cap. 1, §§1.1, 1.4–1.6 | Heath, cap. 9 |
 | 3. Campos de direcciones | Blanchard, cap. 1, §§1.3, 1.6 | Strogatz, cap. 2 |
-| 4. EDO lineales de primer orden | Blanchard, cap. 1, §§1.8–1.9 | Boyce, cap. 2 |
-| 5. Aplicaciones y métodos de orden superior | Blanchard, cap. 7 | Hairer et al., vol. I, cap. II; Heath, cap. 9 |
-| 6. Sistemas de primer orden y depredador–presa | Blanchard, caps. 2 y 5 | Strogatz, cap. 6 |
+| 4. Ecuaciones diferenciales lineales de primer orden | Blanchard, cap. 1, §§1.8–1.9 | Boyce, cap. 2 |
+| 5. Aplicaciones de EDO y métodos de orden superior | Blanchard, cap. 7 | Hairer et al., vol. I, cap. II; Heath, cap. 9 |
+| 6. Sistemas de ecuaciones diferenciales de primer orden | Blanchard, cap. 2 | Strang, cap. 6 |
 | 7. Sistemas lineales planos | Blanchard, cap. 3 | Strang, cap. 6 |
-| 8. Euler para sistemas | Blanchard, caps. 2 y 7 | Hairer et al., vol. I, cap. II |
-| 9. Estabilidad de sistemas lineales | Blanchard, cap. 3 | Strogatz, cap. 5 |
+| 8. Método de Euler para sistemas de ecuaciones diferenciales | Blanchard, cap. 7 | Hairer et al., vol. I, cap. II |
+| 9. Estabilidad de sistemas lineales canónicos | Blanchard, cap. 3 | Strogatz, cap. 5 |
 | 10. Sistemas masa–resorte | Blanchard, cap. 4 | Strang, cap. 2, §2.5 |
-| 11. Sistemas no lineales | Blanchard, cap. 5 | Strogatz, cap. 6 |
-| 12. Linealización | Blanchard, cap. 5, §§5.1–5.2 | Strogatz, cap. 6 |
-| 13. Modelos poblacionales | Blanchard, cap. 5 | Strogatz, caps. 2 y 6 |
-| 14. Estabilidad numérica y rigidez | Hairer y Wanner, vol. II, caps. IV–V | Heath, cap. 9; SciPy `solve_ivp` |
-| 15. Hamiltonianos, Lyapunov y SINDy | Blanchard, cap. 5, §§5.3–5.4 | Khalil, cap. 4, §§4.1–4.3; Hairer–Wanner–Lubich, caps. 5, 7, 10 y 13; Brunton–Kutz, cap. 7 |
-| 16. Calibración de modelos dinámicos | Brunton–Kutz, caps. 4 y 7 | Nocedal–Wright, cap. 10; Heath, cap. 6 |
+| 11. Estabilidad numérica, rigidez y métodos implícitos | Hairer y Wanner, vol. II, caps. IV–V | Heath, cap. 9; SciPy `solve_ivp` |
+| 12. Sistemas de ecuaciones diferenciales no lineales | Blanchard, cap. 5 | Strogatz, cap. 6 |
+| 13. Linealización de sistemas no lineales planos | Blanchard, cap. 5, §§5.1–5.2 | Strogatz, cap. 6 |
+| 14. Modelos poblacionales no lineales | Blanchard, cap. 5 | Strogatz, caps. 2 y 6 |
+| 15. Sistemas hamiltonianos, disipativos y funciones de Lyapunov | Blanchard, cap. 5, §§5.3–5.4 | Khalil, cap. 4, §§4.1–4.3; Hairer–Wanner–Lubich, caps. 5, 7, 10 y 13 |
+| 16. Calibración y validación de modelos dinámicos | Brunton y Kutz, caps. 4 y 7 | Nocedal y Wright, cap. 10; Heath, cap. 6 |
 
 ## Correspondencia por entregas
 
 | Entrega | Lectura dirigida |
 |---|---|
-| 1. EDO lineales de primer orden | Blanchard, cap. 1, §§1.8–1.9 |
-| 2. Heun y RK4 | Blanchard, cap. 7; Hairer et al., vol. I, cap. II |
-| 3. Calibración de modelos | Brunton–Kutz, cap. 4; Nocedal–Wright, cap. 10 |
-| 4. Sistemas lineales y matrices | Blanchard, cap. 3; Strang, cap. 6 |
-| 5. Retratos de fase y estabilidad | Blanchard, cap. 3; Strogatz, caps. 5–6 |
-| 6. Euler para sistemas y Runge–Kutta | Blanchard, cap. 7; Hairer et al., vol. I, cap. II |
-| 7. Equilibrios no lineales | Blanchard, cap. 5, §§5.1–5.2 |
-| 8. Sistemas hamiltonianos y disipativos | Blanchard, cap. 5, §§5.3–5.4; Hairer–Wanner–Lubich, cap. 7 |
-| 9. Lyapunov y bifurcaciones | Blanchard, cap. 5; Khalil, cap. 4, §§4.1–4.3; Strogatz, caps. 3 y 6 |
-| 10. Rigidez y métodos implícitos | Hairer–Wanner, vol. II, caps. IV–V; Heath, cap. 9 |
+| 1. EDO lineales de primer orden y modelación | Blanchard, cap. 1, §§1.1–1.9; Heath, cap. 9 |
+| 2. Heun, RK4, error y convergencia | Blanchard, cap. 7; Hairer et al., vol. I, cap. II |
+| 3. Sistemas lineales, espectro y exponencial matricial | Blanchard, cap. 3; Strang, cap. 6 |
+| 4. Retratos de fase, Euler vectorial y eventos | Blanchard, caps. 2–3 y 7; Hairer et al., vol. I, cap. II |
+| 5. Sistemas no lineales, poblaciones y energía | Blanchard, cap. 5; Strogatz, caps. 2 y 6 |
+| 6. Lyapunov, bifurcaciones y rigidez | Blanchard, cap. 5; Khalil, cap. 4; Strogatz, caps. 3 y 6; Hairer y Wanner, vol. II |
+| 7. Calibración, validación e identificabilidad dinámica | Brunton y Kutz, caps. 4 y 7; Nocedal y Wright, cap. 10 |
 
-## Correspondencia por evaluaciones y jornadas
-
-- **Entrega 1:** Blanchard, cap. 1, modelación y EDO de primer orden; Heath, cap. 9, métodos numéricos para problemas de valor inicial; Nocedal–Wright, cap. 10, calibración no lineal.
-- **Entrega 2:** Blanchard, cap. 3, sistemas lineales y valores propios; Strang, cap. 6, sistemas lineales y exponencial matricial.
-- **Entrega 3:** Blanchard, cap. 5, sistemas no lineales, hamiltonianos y disipativos; Khalil, cap. 4, §§4.1–4.3, estabilidad de Lyapunov e invariancia; Strogatz, cap. 6, §§6.1–6.7, retratos de fase, sistemas conservativos y péndulo; Hairer–Wanner–Lubich, caps. 5 y 7.
-- **Jornada 1:** Blanchard, cap. 1 y cap. 7; Hairer et al., vol. I, cap. II; Hairer–Wanner, vol. II, caps. IV–V.
-- **Jornada 2:** Blanchard, cap. 3; Strang, cap. 6; Strogatz, cap. 5.
-- **Jornada 3:** Blanchard, cap. 5, §§5.1–5.4; Khalil, cap. 4, §§4.1–4.3; Strogatz, caps. 3 y 6; Hairer–Wanner–Lubich, caps. 5 y 7.
-- **Proyecto final:** Blanchard, caps. 3 y 7; Strang, cap. 6; Hairer et al., vol. I, cap. II.
 
 ## Documentación técnica
 

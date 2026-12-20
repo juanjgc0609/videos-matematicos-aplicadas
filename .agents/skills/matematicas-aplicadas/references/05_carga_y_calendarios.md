@@ -6,4 +6,6 @@ El marco de 16 semanas puede ser una base organizativa si la documentación loca
 
 Cuando se planifiquen dos sesiones semanales, presenta `Clase 1` y `Clase 2` con sus temas y actividades. El calendario estudiantil debe ser legible en escritorio y móvil; prioriza página/HTML con jerarquía visual, color moderado, contraste y estilos reutilizables, no una tabla Markdown extensa sin tratamiento. Mantén la carga semanal y el trabajo autónomo comprensibles. Sincroniza cambios con cronograma docente, notebooks, entregas, jornadas y matriz curricular.
 
+Para mantener coherencia entre cursos, reutiliza el componente de calendario visual ya aprobado en Aplicadas II (clases en columnas, semana y unidad claramente rotuladas, tarea académica al final). No introduzcas una segunda plantilla de tarjetas sin necesidad curricular. El calendario no es una ficha editorial: omite créditos, metadatos y avisos de proceso.
+
 Documenta carga estimada por notebook y criterio utilizado. No dividas cuadernos para alcanzar una distribución estética, no sacrifiques prerrequisitos por el calendario y distingue propuesta de calendario aprobado.

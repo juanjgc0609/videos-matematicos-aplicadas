@@ -10,3 +10,5 @@
 - Normalizadas las configuraciones MyST para que los cuatro cursos construyan sitios estáticos con tema y rutas base.
 - Añadido workflow de GitHub Pages y portal de selección de curso; sitio habilitado y publicado en https://juanjgc0609.github.io/videos-matematicos-aplicadas/.
 - Generados los ocho ZIP separados, el maestro integrado y el ZIP de fuentes Manim.
+
+- 2026-12-20: auditoría profunda de Aplicadas III/IV: secuencia y entregas sincronizadas, calendario/bibliografía homogeneizados, duplicación de títulos retirada, LaTeX reparado, simuladores de espectro y linealización diferenciados, cálculo vectorial aplicado integrado a Entrega 7 de III; builds MyST verificados.

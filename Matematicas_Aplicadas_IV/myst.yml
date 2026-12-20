@@ -14,8 +14,6 @@ project:
     - "02_Recursos_digitales/Simuladores_y_herramientas"
     - "02_Recursos_digitales/Videos/Finales"
   keywords: [matematicas, aplicadas, jupyter-book, modelacion, python, docencia]
-  authors:
-    - name: Aníbal Sosa (editor académico)
   settings:
     output_matplotlib_strings: remove
   github: https://github.com/Icesi-MA/Matematicas-Aplicadas-IV
@@ -37,31 +35,31 @@ project:
       children:
         - file: 03_Experimentos_de_aprendizaje/Notebooks/Unidad_1/Cuaderno_01_introduccion_a_las_ecuaciones_diferenciales_ordinarias.ipynb
         - file: 03_Experimentos_de_aprendizaje/Notebooks/Unidad_1/Cuaderno_02_modelos_de_edo_de_primer_orden_y_problemas_de_valor_inicial.ipynb
-        - file: 04_Evaluacion_de_resultados/Evaluaciones/Entrega_01_modelacion_EDO_lineales.ipynb
         - file: 03_Experimentos_de_aprendizaje/Notebooks/Unidad_1/Cuaderno_03_campos_de_direcciones.ipynb
         - file: 03_Experimentos_de_aprendizaje/Notebooks/Unidad_1/Cuaderno_04_ecuaciones_diferenciales_lineales_de_primer_orden.ipynb
+        - file: 04_Evaluacion_de_resultados/Evaluaciones/Entrega_01_modelacion_EDO_lineales.ipynb
         - file: 03_Experimentos_de_aprendizaje/Notebooks/Unidad_1/Cuaderno_05_aplicaciones_de_edo_y_metodos_de_orden_superior.ipynb
         - file: 04_Evaluacion_de_resultados/Evaluaciones/Entrega_02_Heun_RK4_convergencia.ipynb
-    - title: Unidad 2. Sistemas lineales de EDO
+    - title: Unidad 2. Sistemas lineales y métodos numéricos
       children:
         - file: 03_Experimentos_de_aprendizaje/Notebooks/Unidad_2/Cuaderno_06_sistemas_de_ecuaciones_diferenciales_de_primer_orden.ipynb
         - file: 03_Experimentos_de_aprendizaje/Notebooks/Unidad_2/Cuaderno_07_sistemas_lineales_planos.ipynb
         - file: 04_Evaluacion_de_resultados/Evaluaciones/Entrega_03_sistemas_lineales_espectro.ipynb
         - file: 03_Experimentos_de_aprendizaje/Notebooks/Unidad_2/Cuaderno_08_metodo_de_euler_para_sistemas_de_ecuaciones_diferenciales.ipynb
-        - file: 04_Evaluacion_de_resultados/Evaluaciones/Entrega_04_retratos_fase_Euler_sistemas.ipynb
         - file: 03_Experimentos_de_aprendizaje/Notebooks/Unidad_2/Cuaderno_09_estabilidad_de_sistemas_lineales_canonicos.ipynb
         - file: 03_Experimentos_de_aprendizaje/Notebooks/Unidad_2/Cuaderno_10_sistemas_masa_resorte.ipynb
         - file: 03_Experimentos_de_aprendizaje/Notebooks/Unidad_2/Cuaderno_11_estabilidad_rigidez_bdf_radau.ipynb
-    - title: Unidad 3. Sistemas no lineales de EDO y calibración dinámica
+        - file: 04_Evaluacion_de_resultados/Evaluaciones/Entrega_04_retratos_fase_Euler_sistemas.ipynb
+    - title: Unidad 3. Sistemas no lineales y calibración dinámica
       children:
         - file: 03_Experimentos_de_aprendizaje/Notebooks/Unidad_3/Cuaderno_12_sistemas_de_ecuaciones_diferenciales_no_lineales.ipynb
         - file: 03_Experimentos_de_aprendizaje/Notebooks/Unidad_3/Cuaderno_13_linealizacion_de_sistemas_no_lineales_planos.ipynb
-        - file: 04_Evaluacion_de_resultados/Evaluaciones/Entrega_05_calibracion_dinamica.ipynb
         - file: 03_Experimentos_de_aprendizaje/Notebooks/Unidad_3/Cuaderno_14_modelos_poblacionales_no_lineales.ipynb
-        - file: 04_Evaluacion_de_resultados/Evaluaciones/Entrega_06_no_linealidad_energia.ipynb
         - file: 03_Experimentos_de_aprendizaje/Notebooks/Unidad_3/Cuaderno_15_hamiltonianos_lyapunov_sindy.ipynb
-        - file: 04_Evaluacion_de_resultados/Evaluaciones/Entrega_07_bifurcaciones_transcriticas_pitchfork.ipynb
+        - file: 04_Evaluacion_de_resultados/Evaluaciones/Entrega_06_lyapunov_bifurcaciones_rigidez.ipynb
+        - file: 04_Evaluacion_de_resultados/Evaluaciones/Entrega_05_no_linealidad_energia.ipynb
         - file: 03_Experimentos_de_aprendizaje/Notebooks/Unidad_3/Cuaderno_16_calibracion_modelos_dinamicos.ipynb
+        - file: 04_Evaluacion_de_resultados/Evaluaciones/Entrega_07_calibracion_dinamica.ipynb
     - file: 04_Evaluacion_de_resultados/Proyecto/ProyectoMatematicasAplicadas4.ipynb
     - title: Laboratorios
       children:
