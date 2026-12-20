@@ -14,11 +14,11 @@
 | 4 | U2. Mínimos cuadrados, valores propios y SVD | `Cuaderno_04_minimos_cuadrados_y_proyecciones.ipynb` | `Nb6_minimos_cuadrados_y_proyecciones.ipynb` | Validación de dimensiones/rango, resolución triangular estable y comparación con `lstsq`; datos reproducibles. |
 | 5 | U2 | `Cuaderno_05_ajuste_de_datos_y_validacion.ipynb` | `Nb7_ajuste_de_datos_minimos_cuadrados.ipynb` | Corrección de MSE frente a MMSE y protocolo de separación ajuste/validación/prueba sin fuga de datos. |
 | 6 | U2 | `Cuaderno_06_valores_vectores_propios_diagonalizacion.ipynb` | `Nb8_valores_y_vectores_propios_y_diagonalizacion.ipynb` | Revisión de conceptos espectrales, cociente de Rayleigh e interpretación de valores/vectores propios. |
-| 7 | U2 | `Cuaderno_07_diagonalizacion_ortogonal_svd.ipynb` | `Nb9_diagonalizacion_ortogonal_y_svd.ipynb` | Corrección de forma cuadrática 3D, Hessiana, extremos en autoespacios, dimensiones de SVD completa/económica/truncada y SVD de imagen con resolución acotada. |
-| 8 | U2 | `Cuaderno_08_metodos_numericos_espectrales_gershgorin.ipynb` | `Nb13_metodos_numericos_valores_propios_Gershgorin.ipynb` | Criterios de convergencia basados en residuo e iteración inversa desplazada mediante resolución de sistemas. |
+| 7 | U2 | `Cuaderno_07_diagonalizacion_ortogonal_SVD.ipynb` | `Nb9_diagonalizacion_ortogonal_y_svd.ipynb` | Corrección de forma cuadrática 3D, Hessiana, extremos en autoespacios, dimensiones de SVD completa/económica/truncada y SVD de imagen con resolución acotada. |
+| 8 | U2 | `Cuaderno_08_metodos_numericos_espectrales_Gershgorin.ipynb` | `Nb13_metodos_numericos_valores_propios_Gershgorin.ipynb` | Criterios de convergencia basados en residuo e iteración inversa desplazada mediante resolución de sistemas. |
 | 9 | U3. Problemas inversos, regularización, optimización numérica y análisis de datos | `Cuaderno_09_problemas_inversos_regularizacion.ipynb` | `Nb10_regularizacion_problemas_inversos.ipynb` | Comprobación del estado de CG y residuo real; explicitación de hipótesis SPD y formulación Tikhonov coherente. |
-| 10 | U3 | `Cuaderno_10_minimos_cuadrados_no_lineales_gn_lm.ipynb` | `Nb11_minimos_cuadrados_no_lineales_GN_LM.ipynb` | Manejo de Jacobianas mal condicionadas, valores singulares nulos, escalamiento y diferencia entre `lm` y `trf`. |
-| 11 | U3 | `Cuaderno_11_pca_covarianza_validacion.ipynb` | `Nb12_PCA_covarianza_validacion_datos.ipynb` | PCA sin fuga de información; escalador y PCA ajustados solo con entrenamiento; diagnóstico de Mahalanobis con supuestos explícitos. |
+| 10 | U3 | `Cuaderno_10_minimos_cuadrados_no_lineales_GN_LM.ipynb` | `Nb11_minimos_cuadrados_no_lineales_GN_LM.ipynb` | Manejo de Jacobianas mal condicionadas, valores singulares nulos, escalamiento y diferencia entre `lm` y `trf`. |
+| 11 | U3 | `Cuaderno_11_PCA_covarianza_validacion.ipynb` | `Nb12_PCA_covarianza_validacion_datos.ipynb` | PCA sin fuga de información; escalador y PCA ajustados solo con entrenamiento; diagnóstico de Mahalanobis con supuestos explícitos. |
 
 ## Material complementario conservado
 

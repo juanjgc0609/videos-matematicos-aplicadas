@@ -4,19 +4,43 @@ from __future__ import annotations
 import argparse
 import json
 import re
+import subprocess
 import sys
 from collections import defaultdict
 from pathlib import Path
+from pathlib import PurePosixPath
 
 COURSES = [f"Matematicas_Aplicadas_{roman}" for roman in ("I", "II", "III", "IV")]
 REQUIRED = ("01_Resultados_de_aprendizaje", "02_Recursos_digitales", "03_Experimentos_de_aprendizaje", "04_Evaluacion_de_resultados", "05_Documentacion_y_archivo")
 EXCLUDED = {"Paquete_Docente", "_archivo", "_paquetes_fuente", "_build", "node_modules"}
 SIM_RE = re.compile(r"simulador_[a-z0-9_-]+\.html", re.I)
+TOC_FILE_RE = re.compile(r"^\s*- file:\s*(.+?)\s*$", re.M)
+
+def path_exists_exact(root: Path, relative: str, tracked: set[str] | None = None) -> bool:
+    """Check each path component with exact spelling, including on Windows."""
+    if tracked is not None:
+        return relative.replace("\\", "/") in tracked
+    current = root
+    for part in PurePosixPath(relative).parts:
+        if part in {"", "."}:
+            continue
+        try:
+            names = {child.name for child in current.iterdir()}
+        except OSError:
+            return False
+        if part not in names:
+            return False
+        current = current / part
+    return current.is_file()
 
 def main() -> int:
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--root", type=Path, default=Path(__file__).resolve().parents[4], help="Raíz del repositorio")
     root = parser.parse_args().root.resolve()
+    try:
+        tracked_paths = set(subprocess.check_output(["git", "ls-files"], cwd=root, text=True, encoding="utf-8").splitlines())
+    except (OSError, subprocess.CalledProcessError):
+        tracked_paths = None
     errors: list[str] = []
     warnings: list[str] = []
     total_notebooks = 0
@@ -31,6 +55,10 @@ def main() -> int:
         config = course / "myst.yml"
         if config.exists():
             config_text = config.read_text(encoding="utf-8")
+            for entry in TOC_FILE_RE.findall(config_text):
+                entry = entry.strip().strip("'\"")
+                if not path_exists_exact(course, f"{course_name}/{entry}", tracked_paths):
+                    errors.append(f"{course_name}: ruta MyST inexistente o con mayúsculas distintas: {entry}")
             authors = re.findall(r"^\s+- name:\s*['\"]?(.+?)['\"]?\s*$", config_text, re.M)
             approved_names = {"Aníbal Sosa", "Aníbal Sosa (editor académico)"}
             unexpected = [author for author in authors if author.strip() not in approved_names]

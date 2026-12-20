@@ -26,7 +26,7 @@ La secuencia presenta cuadernos y evaluaciones en el orden de aprendizaje de la 
 <li class="sequence-notebook">
 <p class="sequence-label">Cuaderno 3</p>
 <h2>Ortogonalidad, proyecciones y factorización QR</h2>
-<a class="sequence-open" href="Cuaderno_03_ortogonalidad_proyecciones_qr.ipynb">Abrir cuaderno</a>
+<a class="sequence-open" href="Cuaderno_03_ortogonalidad_proyecciones_QR.ipynb">Abrir cuaderno</a>
 </li>
 <li class="sequence-assessment">
 <p class="sequence-label">Entrega 3</p>

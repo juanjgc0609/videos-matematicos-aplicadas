@@ -37,7 +37,7 @@ project:
         - file: 04_Evaluacion_de_resultados/Entregas/Entrega_01_sistemas_lineales_rango_condicionamiento.ipynb
         - file: 03_Experimentos_de_aprendizaje/Notebooks/Unidad_1/Cuaderno_02_independencia_y_subespacios_fundamentales.ipynb
         - file: 04_Evaluacion_de_resultados/Entregas/Entrega_02_subespacios_bases_independencia.ipynb
-        - file: 03_Experimentos_de_aprendizaje/Notebooks/Unidad_1/Cuaderno_03_ortogonalidad_proyecciones_qr.ipynb
+        - file: 03_Experimentos_de_aprendizaje/Notebooks/Unidad_1/Cuaderno_03_ortogonalidad_proyecciones_QR.ipynb
         - file: 04_Evaluacion_de_resultados/Entregas/Entrega_03_ortogonalidad_proyecciones_QR.ipynb
     - title: Unidad 2. Mínimos cuadrados y análisis espectral
       children:
@@ -45,15 +45,15 @@ project:
         - file: 03_Experimentos_de_aprendizaje/Notebooks/Unidad_2/Cuaderno_05_ajuste_de_datos_y_validacion.ipynb
         - file: 04_Evaluacion_de_resultados/Entregas/Entrega_04_minimos_cuadrados.ipynb
         - file: 03_Experimentos_de_aprendizaje/Notebooks/Unidad_2/Cuaderno_06_valores_vectores_propios_diagonalizacion.ipynb
-        - file: 03_Experimentos_de_aprendizaje/Notebooks/Unidad_2/Cuaderno_07_diagonalizacion_ortogonal_svd.ipynb
-        - file: 03_Experimentos_de_aprendizaje/Notebooks/Unidad_2/Cuaderno_08_metodos_numericos_espectrales_gershgorin.ipynb
+        - file: 03_Experimentos_de_aprendizaje/Notebooks/Unidad_2/Cuaderno_07_diagonalizacion_ortogonal_SVD.ipynb
+        - file: 03_Experimentos_de_aprendizaje/Notebooks/Unidad_2/Cuaderno_08_metodos_numericos_espectrales_Gershgorin.ipynb
         - file: 04_Evaluacion_de_resultados/Entregas/Entrega_05_valores_propios_diagonalizacion_svd.ipynb
     - title: Unidad 3. Problemas inversos, datos y cálculo vectorial
       children:
         - file: 03_Experimentos_de_aprendizaje/Notebooks/Unidad_3/Cuaderno_09_problemas_inversos_regularizacion.ipynb
-        - file: 03_Experimentos_de_aprendizaje/Notebooks/Unidad_3/Cuaderno_10_minimos_cuadrados_no_lineales_gn_lm.ipynb
+        - file: 03_Experimentos_de_aprendizaje/Notebooks/Unidad_3/Cuaderno_10_minimos_cuadrados_no_lineales_GN_LM.ipynb
         - file: 04_Evaluacion_de_resultados/Entregas/Entrega_06_problemas_inversos_ajuste_no_lineal.ipynb
-        - file: 03_Experimentos_de_aprendizaje/Notebooks/Unidad_3/Cuaderno_11_pca_covarianza_validacion.ipynb
+        - file: 03_Experimentos_de_aprendizaje/Notebooks/Unidad_3/Cuaderno_11_PCA_covarianza_validacion.ipynb
         - file: 03_Experimentos_de_aprendizaje/Notebooks/Unidad_3/Cuaderno_12_campos_vectoriales_e_integrales_de_linea_y_superficie.ipynb
         - file: 04_Evaluacion_de_resultados/Entregas/Entrega_07_pca_analisis_datos_calculo_vectorial.ipynb
     - file: 04_Evaluacion_de_resultados/Proyecto/Proyecto_Matematicas_Aplicadas_III.ipynb

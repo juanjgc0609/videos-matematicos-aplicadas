@@ -26,12 +26,12 @@ La secuencia presenta cuadernos y evaluaciones en el orden de aprendizaje de la 
 <li class="sequence-notebook">
 <p class="sequence-label">Cuaderno 7</p>
 <h2>Diagonalización ortogonal y descomposición SVD</h2>
-<a class="sequence-open" href="Cuaderno_07_diagonalizacion_ortogonal_svd.ipynb">Abrir cuaderno</a>
+<a class="sequence-open" href="Cuaderno_07_diagonalizacion_ortogonal_SVD.ipynb">Abrir cuaderno</a>
 </li>
 <li class="sequence-notebook">
 <p class="sequence-label">Cuaderno 8</p>
 <h2>Métodos numéricos espectrales y discos de Gershgorin</h2>
-<a class="sequence-open" href="Cuaderno_08_metodos_numericos_espectrales_gershgorin.ipynb">Abrir cuaderno</a>
+<a class="sequence-open" href="Cuaderno_08_metodos_numericos_espectrales_Gershgorin.ipynb">Abrir cuaderno</a>
 </li>
 <li class="sequence-assessment">
 <p class="sequence-label">Entrega 5</p>

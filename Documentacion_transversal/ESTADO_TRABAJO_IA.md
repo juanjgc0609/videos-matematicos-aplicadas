@@ -30,3 +30,5 @@ Tras la revisión del estudiante, se confirmó que Unidad 1 de Aplicadas III enu
 En Aplicadas III, las exploraciones que antes terminaban con `No module named 'ipywidgets'` ahora conservan una visualización estática con parámetros de referencia. En Aplicadas II se añadió la misma salida estática a los Cuadernos 6 y 8. Se reejecutaron los 12 notebooks activos de III, los 16 notebooks de contenido de IV, sus siete entregas y el proyecto; también los Cuadernos 6 y 8 de II. Las celdas de respuesta y de laboratorio que debe completar el estudiante siguen vacías.
 
 Validación complementaria: 0 errores de ejecución; 0 salidas activas de Aplicadas III con error de importación de `ipywidgets`; todos los notebooks activos que contienen código de gráfica dejan una imagen renderizada.
+
+El sitio público no mostraba Cuaderno 3 porque MyST usaba cinco rutas de archivos con capitalización distinta a la que Git registra (QR, SVD, Gershgorin, GN_LM y PCA). Se corrigieron las rutas en la navegación y los índices; el auditor de estructura ahora compara las rutas MyST con el índice exacto de Git para detectar este problema también desde Windows.
