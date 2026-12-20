@@ -50,8 +50,8 @@ project:
         - file: 04_Evaluacion_de_resultados/Entregas/Entrega_04_derivadas_parciales_operadores.ipynb
         - file: 03_Experimentos_de_aprendizaje/Notebooks/Unidad_2/Cuaderno_06_jacobiano_regla_cadena_hessiano.ipynb
         - file: 03_Experimentos_de_aprendizaje/Notebooks/Unidad_2/Cuaderno_07_extremos_optimizacion_multivariable.ipynb
-        - file: 04_Evaluacion_de_resultados/Entregas/Entrega_05_optimizacion_newton.ipynb
         - file: 03_Experimentos_de_aprendizaje/Notebooks/Unidad_2/Cuaderno_08_newton_optimizacion_numerica.ipynb
+        - file: 04_Evaluacion_de_resultados/Entregas/Entrega_05_optimizacion_newton.ipynb
     - title: Unidad 3. Integración en varias variables
       children:
         - file: 03_Experimentos_de_aprendizaje/Notebooks/Unidad_3/Cuaderno_09_integrales_dobles_rectangulos.ipynb

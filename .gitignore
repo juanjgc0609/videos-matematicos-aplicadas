@@ -19,6 +19,7 @@ models/
 .env
 .vscode/
 .cursor/
+.cache/
 
 # DaVinci Resolve cache/proxies (keep project files separately)
 CacheClip/

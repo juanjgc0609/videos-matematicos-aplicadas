@@ -14,3 +14,5 @@
 - 2026-12-20: auditoría profunda de Aplicadas III/IV: secuencia y entregas sincronizadas, calendario/bibliografía homogeneizados, duplicación de títulos retirada, LaTeX reparado, simuladores de espectro y linealización diferenciados, cálculo vectorial aplicado integrado a Entrega 7 de III; builds MyST verificados.
 
 - Aplicadas III/IV publicadas en GitHub Pages; el workflow de build y deploy terminó correctamente y ambas páginas responden HTTP 200.
+
+- 2026-12-20: barrido editorial global I–IV de notebooks, entregas y laboratorios: se retiraron duplicaciones y notas de proceso, se corrigieron secuencias y formato matemático, se regeneraron salidas demostrativas completas y se ampliaron las reglas de la skill. Los simuladores y videos quedan fuera de esta fase.

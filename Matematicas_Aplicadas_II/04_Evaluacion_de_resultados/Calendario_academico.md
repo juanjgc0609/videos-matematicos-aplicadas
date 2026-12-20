@@ -65,21 +65,21 @@ Secuencia de trabajo para las 16 semanas del curso. Cada semana se desarrolla en
 <td class="calendar-col-1"><span class="calendar-unit unit-2">2. Derivadas de orden superior</span></td>
 <td class="calendar-col-2">Derivadas mixtas y matriz Hessiana; interpretación de la curvatura local.</td>
 <td class="calendar-col-3">Taylor multivariable como extensión de la aproximación de Taylor de una variable.</td>
-<td class="calendar-col-4">Cuaderno 6. Inicio de Entrega 5.</td>
+<td class="calendar-col-4">Cuaderno 6. Jacobiano, regla de la cadena y Hessiano.</td>
 </tr>
 <tr data-unit="2">
 <th scope="row" class="calendar-col-0"><span class="calendar-week">9</span></th>
 <td class="calendar-col-1"><span class="calendar-unit unit-2">2. Optimización</span></td>
 <td class="calendar-col-2">Puntos críticos y clasificación con el Hessiano.</td>
 <td class="calendar-col-3">Restricciones, multiplicadores de Lagrange y lectura geométrica de las condiciones.</td>
-<td class="calendar-col-4">Cuaderno 7. Entrega 5.</td>
+<td class="calendar-col-4">Cuaderno 7. Extremos y optimización multivariable.</td>
 </tr>
 <tr data-unit="2">
 <th scope="row" class="calendar-col-0"><span class="calendar-week">10</span></th>
 <td class="calendar-col-1"><span class="calendar-unit unit-2">2. Métodos numéricos</span></td>
 <td class="calendar-col-2">Newton para sistemas no lineales; descenso de gradiente y búsqueda lineal.</td>
 <td class="calendar-col-3">Comparación de métodos, condiciones de parada y sensibilidad al punto inicial.</td>
-<td class="calendar-col-4">Cuaderno 8. Jornada 2.</td>
+<td class="calendar-col-4">Cuaderno 8. Newton multivariable y optimización numérica; Entrega 5.</td>
 </tr>
 <tr data-unit="3">
 <th scope="row" class="calendar-col-0"><span class="calendar-week">11</span></th>

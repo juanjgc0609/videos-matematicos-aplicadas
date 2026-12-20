@@ -1,32 +1,24 @@
 # Estado de trabajo: Matemáticas Aplicadas I–IV
 
 **Actualizado:** 2026-12-20
-**Base:** rama `master`; auditoría editorial y funcional en curso.
+**Base:** rama `master`; barrido editorial global de contenido completado localmente.
 
-## Fase actual: Aplicadas III y IV
+## Fase actual: notebooks, entregas y laboratorios I–IV
 
-Se realizó una revisión extensa de navegación, secuencia por unidad, títulos de archivo y H1, calendarios, bibliografía, notebooks activos, entregas, créditos, simuladores y referencias matemáticas.
+Se revisaron los notebooks activos, evaluaciones y laboratorios de los cuatro cursos. Se eliminaron títulos duplicados con inicial perdida, se retiraron notas editoriales estudiantiles, se corrigieron fórmulas de matrices y fracciones, se completaron explicaciones puntuales y se sincronizó el orden de las entregas con sus prerrequisitos. En Aplicadas II, Entrega 5 está después del Cuaderno 8; en Aplicadas IV, Entregas 5 y 6 aparecen en ese orden. Los bloques computacionales de IV se presentan como casos aplicados o integradores.
 
-- Las entregas 5–7 de III y IV tienen nombres, títulos y orden de prerrequisitos sincronizados con los índices y menús MyST. Las páginas de unidad intercalan cuadernos y entregas en el orden de aprendizaje.
-- Los calendarios III/IV usan el componente visual con columnas Clase 1 y Clase 2 y trabajo académico, coherente con Aplicadas II.
-- Las bibliografías mapean los títulos activos; se retiró la nota editorial de rediseño de III y se corrigió la correspondencia de IV. En III, el Cuaderno 12 de cálculo vectorial forma parte activa de U3 y la Entrega 7 ahora lo evalúa junto con PCA.
-- Se eliminaron logos y encabezados repetidos del cuerpo de notebooks y notas de integración editorial de las entregas. El crédito visible queda para el editor académico Aníbal Sosa.
-- Se repararon separadores de fila en fórmulas matriciales de seis cuadernos. La Entrega 7 de III se ejecutó y guardó con comparación numérica y una figura de campo, curva orientada y flujo.
-- El simulador del Cuaderno 6 de III explora la imagen geométrica del círculo bajo una matriz simétrica. El del Cuaderno 13 de IV compara el péndulo no lineal con su linealización y permite variar el amortiguamiento y las condiciones iniciales.
+La skill incluye reglas contra encabezados Setext accidentales, duplicados `uaderno`/`ntrega`, consignas incompletas y la confusión entre celdas demostrativas que deben mostrar salidas y celdas de trabajo del estudiante.
 
-## Validación
+Se ejecutaron y guardaron salidas demostrativas completas de Aplicadas I (Cuadernos 3, 10, 13, 15 y 19) y la figura de subespacios de III (Cuaderno 2). Se conservan vacías las respuestas y plantillas que debe resolver el estudiante.
 
-- `audit_structure.py`: 102 notebooks activos; 0 errores y 0 avisos.
-- 56 scripts JavaScript inline de III/IV pasan `node --check`.
-- Builds MyST sin errores: III (31 páginas) e IV (35 páginas).
-- Los notebooks activos de contenido en III (65 celdas de código) y IV (48) conservan salidas; no hay errores de ejecución. Celdas vacías de respuesta en instrumentos de evaluación permanecen para el estudiante.
-- Enlaces internos a simuladores resuelven y cada simulador enlazado en los índices pertenece a un único cuaderno.
+## Validación local
 
-## Pendiente de revisión
+- `python .agents/skills/matematicas-aplicadas/scripts/audit_structure.py`: 102 notebooks activos; 0 errores y 0 avisos.
+- `git diff --check`: sin errores.
+- `npx --yes mystmd build --html` en cada carpeta de curso: construcciones locales de I, II, III y IV completadas.
+- NotebookClient: celdas demostrativas completas ejecutadas; no se usó para rellenar celdas de respuesta.
+- El paquete local de la skill se regeneró con `python .agents/skills/matematicas-aplicadas/scripts/package_skill.py`.
 
-## Publicación
+## Alcance pendiente
 
-La revisión se publicó en GitHub Pages. Aplicadas III: https://juanjgc0609.github.io/videos-matematicos-aplicadas/Matematicas_Aplicadas_III/  
-Aplicadas IV: https://juanjgc0609.github.io/videos-matematicos-aplicadas/Matematicas_Aplicadas_IV/  
-
-El workflow de GitHub Pages completó correctamente el build y despliegue del commit de la auditoría. Después de la revisión del usuario, realizar la pasada global de I–IV y retomar la producción audiovisual cuando corresponda.
+Simuladores y videos quedan fuera de esta pasada, de acuerdo con la instrucción vigente. Falta publicar esta revisión global y comprobar los cuatro sitios desplegados.
