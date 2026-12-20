@@ -24,4 +24,9 @@ Se realizó una revisión extensa de navegación, secuencia por unidad, títulos
 
 ## Pendiente de revisión
 
-Publicar esta fase III/IV para revisión del usuario. Después de su retroalimentación, realizar la pasada global de I–IV y retomar la producción audiovisual cuando corresponda. No se han iniciado cambios de video en esta fase.
+## Publicación
+
+La revisión se publicó en GitHub Pages. Aplicadas III: https://juanjgc0609.github.io/videos-matematicos-aplicadas/Matematicas_Aplicadas_III/  
+Aplicadas IV: https://juanjgc0609.github.io/videos-matematicos-aplicadas/Matematicas_Aplicadas_IV/  
+
+El workflow de GitHub Pages completó correctamente el build y despliegue del commit de la auditoría. Después de la revisión del usuario, realizar la pasada global de I–IV y retomar la producción audiovisual cuando corresponda.

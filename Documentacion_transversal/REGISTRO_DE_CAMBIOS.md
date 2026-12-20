@@ -12,3 +12,5 @@
 - Generados los ocho ZIP separados, el maestro integrado y el ZIP de fuentes Manim.
 
 - 2026-12-20: auditoría profunda de Aplicadas III/IV: secuencia y entregas sincronizadas, calendario/bibliografía homogeneizados, duplicación de títulos retirada, LaTeX reparado, simuladores de espectro y linealización diferenciados, cálculo vectorial aplicado integrado a Entrega 7 de III; builds MyST verificados.
+
+- Aplicadas III/IV publicadas en GitHub Pages; el workflow de build y deploy terminó correctamente y ambas páginas responden HTTP 200.
