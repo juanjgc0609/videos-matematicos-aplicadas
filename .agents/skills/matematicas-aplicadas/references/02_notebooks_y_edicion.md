@@ -15,6 +15,8 @@ Un notebook es material de enseñanza: articula pregunta, idea, construcción co
 - Desarrolla notación y fórmulas con LaTeX/Markdown compatibles. Inspecciona visualmente fracciones, índices, vectores, derivadas, integrales, delimitadores y matrices; cadenas con barras o comandos escritos como prosa no son fórmula renderizada.
 - Verifica ejemplos y cifras por cálculo reproducible; explicita dominio, unidades, hipótesis, estabilidad y limitaciones.
 - El código debe ser pertinente, ejecutable en el entorno indicado y dejar evidencia interpretable. Diferencia celdas no ejecutadas de resultados ejecutados; no simules outputs.
+- En métodos numéricos, representa el proceso de aproximación siempre que sea pertinente: error/residuo por iteración o tamaño de paso, trayectoria frente a solución de referencia, estabilidad o sensibilidad. No concluyas solo con el valor final; explica qué muestra cada eje y qué evidencia aporta la gráfica.
+- Si una exploración usa `ipywidgets`, conserva una salida estática equivalente para lectores sin esa biblioteca. En el fallback, ejecuta la función con parámetros predeterminados y deja figura/valores reproducibles; no publiques como resultado el error de importación.
 - Conserva fuentes GeoGebra originales útiles y compleméntalas con cálculos/gráficas Python cuando aporten una comparación adicional.
 - Evita emojis y señales editoriales de borrador en material final estudiantil. Referencias al final y con datos bibliográficos comprobables.
 - Comprueba los encabezados Markdown de forma sintáctica: una línea `---` sola puede convertir el párrafo anterior en un encabezado Setext y hacerlo aparecer como título gigante. Usa separadores horizontales solo cuando realmente se necesiten y valida el HTML compilado.

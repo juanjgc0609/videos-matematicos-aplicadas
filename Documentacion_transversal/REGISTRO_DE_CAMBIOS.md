@@ -16,3 +16,4 @@
 - Aplicadas III/IV publicadas en GitHub Pages; el workflow de build y deploy terminó correctamente y ambas páginas responden HTTP 200.
 
 - 2026-12-20: barrido editorial global I–IV de notebooks, entregas y laboratorios: se retiraron duplicaciones y notas de proceso, se corrigieron secuencias y formato matemático, se regeneraron salidas demostrativas completas y se ampliaron las reglas de la skill. Los simuladores y videos quedan fuera de esta fase.
+- 2026-12-20: revisión complementaria de ejecución y gráficas: fallback estático para exploraciones con widgets en III, II C6/C8 e IV C5/C7; diagnóstico gráfico del condicionamiento de Hilbert en III C1; se ejecutaron los notebooks y entregas completos de Aplicadas IV.
