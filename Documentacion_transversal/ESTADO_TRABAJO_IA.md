@@ -23,9 +23,9 @@ Se ejecutaron y guardaron salidas demostrativas completas de Aplicadas I (Cuader
 
 Se revisaron los 54 simuladores de los cuatro cursos. Los 54 enlaces incluidos en notebooks activos se normalizaron a las rutas de despliegue bajo `/<curso>/simuladores/` y se validó que cada enlace corresponda al archivo existente del mismo curso. En Aplicadas III y IV se reemplazaron los indicadores genéricos y los controles ambiguos por nombres de magnitudes, leyendas y una pregunta de exploración ligada al concepto de cada modelo.
 
-Validación técnica: 108 scripts JavaScript incrustados sin errores de sintaxis, 48 referencias locales de recursos sin rutas rotas, cuatro construcciones MyST completadas y `git diff --check` sin errores. Las simulaciones de II para superficies y cuadratura ya incluyen rotación 3D, curvas/secciones o prismas y lectura matemática explícita.
+Validación técnica: 108 scripts JavaScript incrustados sin errores de sintaxis, 48 referencias locales de recursos sin rutas rotas, cuatro construcciones MyST completadas y `git diff --check` sin errores. El despliegue de GitHub Pages se completó; las 54 rutas públicas de simuladores responden HTTP 200. Las simulaciones de II para superficies y cuadratura incluyen rotación 3D, curvas/secciones o prismas y lectura matemática explícita.
 
-La validación de comportamiento visual en navegador y el despliegue público de estos cambios quedan como siguiente paso de esta fase; la construcción local confirma la generación de páginas, no sustituye una comprobación HTTP tras publicar.
+La comprobación HTTP posterior al despliegue confirmó las 54 rutas. No se hizo una prueba visual automatizada de todas las combinaciones posibles de controles.
 
 ## Revisión complementaria de ejecución y representación
 
