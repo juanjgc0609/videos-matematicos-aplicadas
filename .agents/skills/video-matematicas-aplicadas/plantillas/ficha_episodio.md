@@ -2,7 +2,7 @@
 
 ## Identidad y alcance
 - Código/título provisional:
-- Curso/unidad según sílabo oficial:
+- Curso/unidad según syllabus oficial:
 - Objetivos de aprendizaje que sí cubre:
 - Contenidos que quedan fuera y motivo:
 - Audiencia y prerrequisitos:

@@ -15,7 +15,7 @@
 </section>
 <div class="metrics"><div class="metric"><span>Iteración</span><strong id="iter">0</strong></div><div class="metric"><span>Punto actual</span><strong id="point">(−2, 2)</strong></div><div class="metric"><span>Función objetivo</span><strong id="value">—</strong></div><div class="metric"><span>Norma del gradiente</span><strong id="gnorm">—</strong></div></div>
 <div class="viz">
-<section class="card"><h2>Superficie tridimensional y trayectoria</h2><div class="canvas"><canvas id="surface" width="780" height="460" role="img" aria-label="Superficie tridimensional con iteraciones de optimización"></canvas></div></section>
+<section class="card"><h2>Superficie tridimensional y trayectoria</h2><div class="canvas"><canvas id="surface" width="780" height="460" role="img" aria-label="Superficie tridimensional con iteraciones de optimización"></canvas><p class="caption">Arrastra la superficie con el ratón o el tacto para rotar la vista; la trayectoria de iteraciones se conserva sobre el modelo.</p></div></section>
 <section class="card"><h2>Curvas de nivel y camino en el plano</h2><div class="canvas"><canvas id="contour" width="620" height="460" role="img" aria-label="Curvas de nivel y trayectoria de las iteraciones"></canvas></div></section>
 </div>
 <p id="message" class="note" aria-live="polite"></p>
@@ -23,7 +23,7 @@
 <script>
 (()=>{const $=id=>document.getElementById(id),surf=$("surface"),sx=surf.getContext("2d"),cont=$("contour"),cx=cont.getContext("2d");let path=[],state={x:-2,y:2},timer=null;
 const f=(x,y)=>(x-1)**2+2*(y+1)**2,g=(x,y)=>[2*(x-1),4*(y+1)];
-const ps=(x,y,z)=>[surf.width/2+(x-y)*58,surf.height*.70+(x+y)*25-z*7.3];
+let yaw=Math.PI/4,pitch=.60;const ps=(x,y,z)=>{const u=x*Math.cos(yaw)-y*Math.sin(yaw),v=x*Math.sin(yaw)+y*Math.cos(yaw);return[surf.width/2+u*82,surf.height*.70+v*35*Math.cos(pitch)-z*16*Math.sin(pitch)]};
 const X=x=>(x+3)/6*cont.width,Y=y=>cont.height-(y+3)/6*cont.height;
 function drawSurface(){sx.clearRect(0,0,surf.width,surf.height);sx.fillStyle="#fbfdfe";sx.fillRect(0,0,surf.width,surf.height);for(let k=0;k<=16;k++){const t=-3+6*k/16,a=[],b=[];for(let q=0;q<=70;q++){const v=-3+6*q/70;a.push([v,t,f(v,t)]);b.push([t,v,f(t,v)])}for(const p of [a,b]){sx.beginPath();p.forEach((v,i)=>{const q=ps(...v);i?sx.lineTo(q[0],q[1]):sx.moveTo(q[0],q[1])});sx.strokeStyle="#88aeb9";sx.lineWidth=.75;sx.stroke()}}
 const C=state,trail=path; if($("constrained").value==="yes"){sx.beginPath();for(let i=0;i<=100;i++){const x=-1.5+3*i/100,y=1.5-x,q=ps(x,y,f(x,y));i?sx.lineTo(q[0],q[1]):sx.moveTo(q[0],q[1])}sx.strokeStyle="#d47c37";sx.lineWidth=3;sx.stroke()}
@@ -40,5 +40,6 @@ function advance(){let {x,y}=state,grad=g(x,y);if($("method").value==="newton"){
 function reset(){if(timer){clearInterval(timer);timer=null;$("play").textContent="Animar"}state=project(+$("x0").value,+$("y0").value);path=[{...state}];$("xo").value=(+$("x0").value).toFixed(1);$("yo").value=(+$("y0").value).toFixed(1);$("ao").value=(+$("rate").value).toFixed(2);render()}
 $("step").addEventListener("click",advance);$("reset").addEventListener("click",reset);[$("x0"),$("y0"),$("rate"),$("method"),$("constrained")].forEach(e=>e.addEventListener("input",reset));
 $("play").addEventListener("click",()=>{if(timer){clearInterval(timer);timer=null;$("play").textContent="Animar";return}$("play").textContent="Pausar";timer=setInterval(()=>{advance();if(path.length>45){clearInterval(timer);timer=null;$("play").textContent="Animar"}},420)});
+let drag=null;surf.style.touchAction="none";surf.style.cursor="grab";surf.addEventListener("pointerdown",e=>{drag=[e.clientX,e.clientY];surf.setPointerCapture(e.pointerId)});surf.addEventListener("pointermove",e=>{if(!drag)return;let dx=e.clientX-drag[0],dy=e.clientY-drag[1];yaw+=dx*.009;pitch=Math.max(-.3,Math.min(1.25,pitch+dy*.009));drag=[e.clientX,e.clientY];render()});surf.addEventListener("pointerup",()=>drag=null);
 reset()})();
 </script></body></html>

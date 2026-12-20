@@ -1,4 +1,7 @@
-"""Cut de revisión V001: integrales y aplicaciones de la Unidad 3."""
+"""Fuentes V001: nueve escenas para el guion vigente de integrales y aplicaciones, Unidad 3.
+
+La exportación y los cues anteriores se consideran históricos hasta preparar y revisar un nuevo corte.
+"""
 
 from __future__ import annotations
 
@@ -953,95 +956,68 @@ class CierreAplicacionesLaboratorio(Narrated):
         names = ["ELECTRICIDAD", "TANQUE", "POBLACIÓN"]
         rates = [r"P(t)\;[\mathrm{kW}]", r"q(t)\;[\mathrm{m^3/h}]", r"r(t)\;[\mathrm{ind/a\tilde{n}o}]"]
         totals = [r"E_0+\Delta E\;[\mathrm{kWh}]", r"V_0+\Delta V\;[\mathrm{m^3}]", r"N_0+\Delta N\;[\mathrm{ind}]"]
-        colors = [CYAN, CYAN, CYAN]
         cards = VGroup()
-        for i, (name, rate, total, color) in enumerate(zip(names, rates, totals, colors)):
-            box = RoundedRectangle(width=3.25, height=2.35, corner_radius=0.14, color="#385970",
-                                   fill_color=PANEL, fill_opacity=1)
-            box.shift(LEFT * 3.65 + RIGHT * i * 3.65 + UP * 0.48)
-            head = txt(name, 17, color, weight=SEMIBOLD).move_to(box.get_top() + DOWN * 0.32)
-            rm = MathTex(rate, color=WHITE).scale(0.62).move_to(box.get_center() + UP * 0.18)
+        for i, (name, rate, total) in enumerate(zip(names, rates, totals)):
+            box = RoundedRectangle(width=3.25, height=2.15, corner_radius=0.14, color="#385970",
+                                   fill_color=PANEL, fill_opacity=1).shift(LEFT * 3.65 + RIGHT * i * 3.65 + UP * 0.55)
+            head = txt(name, 17, CYAN, weight=SEMIBOLD).move_to(box.get_top() + DOWN * 0.32)
+            rm = MathTex(rate, color=WHITE).scale(0.62).move_to(box.get_center() + UP * 0.13)
             arr = Arrow(box.get_left() + RIGHT * 0.55 + DOWN * 0.18,
-                        box.get_right() + LEFT * 0.55 + DOWN * 0.18, color=color, stroke_width=2.3,
+                        box.get_right() + LEFT * 0.55 + DOWN * 0.18, color=CYAN, stroke_width=2.3,
                         max_tip_length_to_length_ratio=0.16)
-            tm = MathTex(total, color=color).scale(0.57).move_to(box.get_bottom() + UP * 0.32)
+            tm = MathTex(total, color=MINT).scale(0.56).move_to(box.get_bottom() + UP * 0.3)
             cards.add(VGroup(box, head, rm, arr, tm))
-        self.play_cue(LaggedStart(*[FadeIn(c, shift=0.12 * UP) for c in cards], lag_ratio=0.1), run_time=1.1)
+        self.play_cue(LaggedStart(*[FadeIn(c, shift=0.12 * UP) for c in cards], lag_ratio=0.1), run_time=1.0)
         self.wait_for_phrase("Electricidad")
-        self.play_cue(Indicate(cards[0][4], color=CYAN, scale_factor=1.05), run_time=0.28)
+        self.play_cue(Indicate(cards[0][4], color=CYAN, scale_factor=1.05), run_time=0.25)
         self.wait_for_phrase("agua")
-        self.play_cue(Indicate(cards[1][4], color=CYAN, scale_factor=1.05), run_time=0.28)
-        self.wait_for_phrase("movimiento")
-        self.play_cue(Indicate(cards[2][4], color=CYAN, scale_factor=1.05), run_time=0.28)
-        integral = MathTex(r"Q(b)=Q(a)+", r"\int_a^b r(t)\,dt", color=WHITE).scale(0.9)
-        integral.set_color_by_tex("Q(a)", MINT)
+        self.play_cue(Indicate(cards[1][4], color=CYAN, scale_factor=1.05), run_time=0.25)
+        self.wait_for_phrase("población")
+        self.play_cue(Indicate(cards[2][4], color=CYAN, scale_factor=1.05), run_time=0.25)
+        integral = MathTex(r"Q(b)=Q(a)+", r"\int_a^b r(t)\,dt", color=WHITE).scale(0.82).move_to(UP * 2.1)
         integral.set_color_by_tex(r"\int", CYAN)
-        integral.move_to(UP * 2.35)
-        self.wait_for_phrase("La cantidad final")
-        self.play_cue(Write(integral), run_time=0.7)
-        self.wait_for_phrase("idea laboratorio")
-        self.play_cue(FadeOut(VGroup(cards, title, integral)), run_time=0.45)
-        lab = txt("LABORATORIO · f(x)=x²+1", 20, MUTED, weight=SEMIBOLD).to_edge(UP, buff=0.32)
-        axes = Axes(x_range=[-1, 2.25, 0.5], y_range=[0, 6.5, 1], x_length=7.1, y_length=3.55,
-                    axis_config={"color": "#58758D", "stroke_width": 2, "include_tip": True}, tips=True)
-        axes.shift(DOWN * 0.45 + LEFT * 0.7)
-        f = lambda x: x * x + 1
-        graph = axes.plot(f, x_range=[-1, 2], color=CYAN, stroke_width=4)
-        labels = VGroup(txt("x", 16, MUTED).next_to(axes.x_axis, DOWN, buff=0.1),
-                        txt("f(x)", 16, MUTED).rotate(PI / 2).next_to(axes.y_axis, LEFT, buff=0.08))
-        self.play_cue(FadeIn(lab), Create(axes), FadeIn(labels), Create(graph), run_time=1.2)
-        left_rectangles = rects(axes, f, -1, 2, 6, "left", AMBER, 0.4, 1.0)
-        self.wait_for_phrase("seis rectángulos", fragment=1)
-        self.play_cue(FadeIn(left_rectangles, lag_ratio=0.08), run_time=0.8)
-        dx = MathTex(r"\Delta x=\frac{2-(-1)}6=0.5", color=WHITE).scale(0.56).to_edge(DOWN, buff=0.62)
-        left_sum = MathTex(r"L_6=5.375", color=AMBER).scale(0.65).to_edge(DOWN, buff=0.25)
-        self.wait_for_phrase("ancho de medio", fragment=1)
-        self.play_cue(Write(dx), run_time=0.55)
-        right_rectangles = rects(axes, f, -1, 2, 6, "right", RED, 0.16, 0.9)
-        exact = MathTex(r"\int_{-1}^{2}(x^2+1)\,dx=6", color=MINT).scale(0.62).move_to(RIGHT * 4.45 + UP * 1.6)
-        right_sum = MathTex(r"R_6=6.875", color=RED).scale(0.62).move_to(RIGHT * 4.45 + UP * 0.75)
-        midpoint_rectangles = rects(axes, f, -1, 2, 6, "mid", MINT, 0.32, 0.9)
-        midpoint_sum = MathTex(r"M_6=5.9375", color=MINT).scale(0.62).move_to(RIGHT * 4.45 + DOWN * 0.08)
-        midpoint_points = VGroup(*[
-            Dot(axes.c2p(x, f(x)), radius=0.065, color=MINT, stroke_color=BG, stroke_width=1.5)
-            for x in [-0.75, -0.25, 0.25, 0.75, 1.25, 1.75]
-        ])
-        midpoint_tag = txt("PUNTO MEDIO · MUESTRA EN CADA CENTRO", 13, MINT, weight=SEMIBOLD)
-        midpoint_tag.move_to(UP * 2.08)
-        self.wait_for_phrase("5.4", fragment=1)
-        self.play_cue(Write(left_sum), run_time=0.5)
-        self.wait_for_phrase("valor exacto", fragment=1)
-        self.play_cue(Write(exact), run_time=0.6)
-        self.wait_for_phrase("la derecha", fragment=1)
-        self.play_cue(FadeIn(right_rectangles, lag_ratio=0.08), run_time=0.75)
-        self.wait_for_phrase("6.9", fragment=1)
-        self.play_cue(Write(right_sum), run_time=0.5)
-        self.play_cue(Indicate(left_sum, color=AMBER), Indicate(exact, color=MINT),
-                      Indicate(right_sum, color=RED), run_time=0.55)
-        self.wait_for_phrase("centro de cada tramo", fragment=2)
-        self.play_cue(FadeOut(right_rectangles), Transform(left_rectangles, midpoint_rectangles),
-                      FadeIn(midpoint_sum), FadeIn(midpoint_points), FadeIn(midpoint_tag), run_time=0.75)
-        prompt = VGroup(
-            txt("Si duplicas n, ¿qué pasa con", 16, CYAN, weight=BOLD),
-            MathTex(r"\Delta x\quad\text{y}\quad R_n-L_n?", color=CYAN).scale(0.56),
-        ).arrange(DOWN, buff=0.08).move_to(RIGHT * 4.2 + DOWN * 1.0)
-        self.wait_for_phrase("Si duplicas", fragment=3)
-        self.play_cue(FadeIn(prompt), run_time=0.5)
-        refined_left = rects(axes, f, -1, 2, 12, "left", AMBER, 0.22, 0.65)
-        refine_note = VGroup(txt("n=12", 17, MINT, weight=BOLD),
-                             MathTex(r"\Delta x=0.25", color=MINT).scale(0.58),
-                             txt("Explóralo en el simulador", 15, WHITE)).arrange(DOWN, buff=0.1)
-        refine_note.move_to(RIGHT * 4.2 + DOWN * 1.9)
-        self.wait_for_phrase("simulador", fragment=4)
-        self.play_cue(FadeOut(left_rectangles), FadeOut(midpoint_points), FadeOut(midpoint_tag),
-                      FadeIn(refined_left, lag_ratio=0.02),
-                      FadeIn(refine_note), run_time=0.6)
-        # Leave the lower edge free: it shares space with the x-axis labels and
-        # the previous left/right sums during the final transition.
-        rail = txt("MEDIMOS  →  PARTIMOS  →  SUMAMOS  →  DECIDIMOS", 17, WHITE, weight=BOLD).move_to(UP * 2.35)
-        self.wait_for_phrase("medimos", fragment=4)
-        self.play_cue(FadeOut(VGroup(dx, left_sum, right_sum, midpoint_sum, exact, prompt)),
-                      FadeIn(rail), run_time=0.55)
+        self.play_cue(Write(integral), run_time=0.65)
+
+        self.wait_for_phrase("Laboratorio tres")
+        self.play_cue(FadeOut(VGroup(cards, title, integral)), run_time=0.4)
+        lab_title = txt("LABORATORIO 3 · DOS PROCESOS APLICADOS", 21, WHITE, weight=SEMIBOLD).to_edge(UP, buff=0.3)
+        self.play_cue(FadeIn(lab_title), run_time=0.4)
+
+        left_box = RoundedRectangle(width=5.5, height=5.0, corner_radius=0.15, color="#385970",
+                                    fill_color=PANEL, fill_opacity=1).shift(LEFT * 3.0 + DOWN * 0.35)
+        right_box = left_box.copy().shift(RIGHT * 6.0)
+        left_head = txt("A · ENERGÍA DESDE POTENCIA", 16, CYAN, weight=SEMIBOLD).move_to(left_box.get_top() + DOWN * 0.38)
+        right_head = txt("B · ENFRIAMIENTO DE NEWTON", 16, CYAN, weight=SEMIBOLD).move_to(right_box.get_top() + DOWN * 0.38)
+        left_axes = Axes(x_range=[0, 5, 1], y_range=[0, 5, 1], x_length=3.9, y_length=2.15,
+                         axis_config={"color": "#58758D", "stroke_width": 1.5}, tips=False).move_to(left_box.get_center() + UP * 0.35)
+        right_axes = Axes(x_range=[0, 5, 1], y_range=[15, 85, 10], x_length=3.9, y_length=2.15,
+                          axis_config={"color": "#58758D", "stroke_width": 1.5}, tips=False).move_to(right_box.get_center() + UP * 0.35)
+        power = left_axes.plot(lambda t: 1.1 + 0.45 * t + 0.08 * t**2, x_range=[0, 5], color=CYAN, stroke_width=3)
+        cooling_exact = right_axes.plot(lambda t: 20 + 60 * np.exp(-0.35 * t), x_range=[0, 5], color=MINT, stroke_width=3)
+        euler_points = VGroup()
+        h = 1.0
+        temp = 80.0
+        euler_points.add(Dot(right_axes.c2p(0, temp), radius=0.045, color=AMBER))
+        for step in range(5):
+            temp = temp + h * (-0.35 * (temp - 20.0))
+            euler_points.add(Dot(right_axes.c2p(step + 1, temp), radius=0.045, color=AMBER))
+        euler_curve = VGroup(*[Line(euler_points[i].get_center(), euler_points[i + 1].get_center(), color=AMBER, stroke_width=2)
+                               for i in range(len(euler_points) - 1)])
+        energy_formula = MathTex(r"E(T)=\int_0^T P(t)\,dt", color=WHITE).scale(0.67).move_to(left_box.get_bottom() + UP * 0.86)
+        quad = txt("Trapecio · Simpson · referencia adaptativa", 12, MUTED).move_to(left_box.get_bottom() + UP * 0.43)
+        cooling_formula = MathTex(r"T'=-k(T-T_a)", color=WHITE).scale(0.67).move_to(right_box.get_bottom() + UP * 0.86)
+        legend = VGroup(Dot(radius=0.05, color=MINT), txt("solución exacta", 12, MUTED),
+                        Dot(radius=0.05, color=AMBER), txt("Euler · paso h", 12, MUTED)).arrange(RIGHT, buff=0.08).move_to(right_box.get_bottom() + UP * 0.43)
+        self.wait_for_phrase("estimarás la energía")
+        self.play_cue(FadeIn(left_box), FadeIn(right_box), FadeIn(left_head), FadeIn(right_head),
+                      Create(left_axes), Create(right_axes), Create(power), Create(cooling_exact), run_time=1.2)
+        self.wait_for_phrase("reglas de cuadratura")
+        self.play_cue(Write(energy_formula), FadeIn(quad), run_time=0.7)
+        self.wait_for_phrase("método de Euler")
+        self.play_cue(Create(euler_curve), FadeIn(euler_points), Write(cooling_formula), FadeIn(legend), run_time=0.9)
+        self.wait_for_phrase("tamaño del paso")
+        compare = txt("CALCULAR · COMPARAR · JUSTIFICAR", 17, WHITE, weight=BOLD).to_edge(DOWN, buff=0.22)
+        self.play_cue(FadeIn(compare, shift=0.08 * UP), Indicate(euler_curve, color=AMBER), run_time=0.65)
         self.finish_voice(voice)
 
 

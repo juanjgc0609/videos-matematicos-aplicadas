@@ -7,4 +7,4 @@ La validación de esta integración combinó la ejecución directa de los dos no
 - **V016 y V018, Aplicadas III:** la biblia V2.2 incluye resultados y scripts de comprobación para el ejemplo de proyección y la curva L.
 - **Cobertura:** no se ejecutaron todos los notebooks de los cuatro cursos; esta limitación se mantiene en el informe técnico.
 
-La compilación MyST confirmó además que el contenido matemático puede procesarse en el sitio; no sustituye una revisión académica integral de los sílabos y problemas.
+La compilación MyST confirmó además que el contenido matemático puede procesarse en el sitio; no sustituye una revisión académica integral de los syllabus y problemas.

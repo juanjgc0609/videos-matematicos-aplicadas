@@ -12,7 +12,7 @@ project:
     - python
     - docencia
   authors:
-    - name: "Editores: Angela Villota y Aníbal Sosa"
+    - name: "Editores: Aníbal Sosa"
   settings:
     output_matplotlib_strings: remove
   # Template repository. When creating a course from this template,

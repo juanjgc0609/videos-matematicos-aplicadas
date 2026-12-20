@@ -1,43 +1,161 @@
 video: V000
-titulo: "La pendiente que puede apagar una ciudad"
-estado: guion_borrador_para_revision
-curso: "Unidad 1 — Matemáticas Aplicadas"
-nivel: B
+titulo: Cuando la frecuencia cambia demasiado rápido
+estado: guion_v1.5; storyboard conceptual actualizado; sin voz ni animatic
+curso: Matemáticas Aplicadas I
+unidad: 2
+id_curricular: VID-MAI-U2-01
+resultado_aprendizaje: RA3
+duracion: por estimar a partir del texto hablado; sin timestamps ni producción en esta fase
 fps: 30
-resolucion: [1920, 1080]
-duracion_estimada_min: [6, 6.5]
-estilo: "Narración con hook; animación vectorial narrativa y explicativa; cortinilla sonora original; gráficas como apoyo"
+resolucion:
+- 1920
+- 1080
+principio_visual: La red eléctrica y una única curva de frecuencia son el hilo persistente. La diferencia entre
+  valor y tasa se vuelve visible con secantes, tangentes y umbrales. Evitar montajes de aplicaciones ajenas.
 escenas:
-  - id: 01_hook_red
-    tiempo: "00:00–00:31"
-    objetivo: Abrir con el evento eléctrico y suscitar la pregunta sobre decisiones basadas en la rapidez de cambio.
-    elementos: [mapa_de_red, relampago, turbinas, central, medidor_analogico, rele, isla_de_generacion]
-    nota: "Reconstrucción visual esquemática, no cronología al segundo."
-  - id: 02_identidad_y_concepto
-    tiempo: "00:32–01:27"
-    objetivo: Identificar curso/unidad y explicar secante, tangente, derivada y muestreo.
-    elementos: [cortinilla_sonora_original, cinta_de_senal, muestras_luminosas, secantes, tangente, rele]
-  - id: 03_montaje_aplicaciones
-    tiempo: "01:28–02:03"
-    objetivo: Mostrar la misma idea en seis áreas.
-    elementos: [medidor_de_energia, condensador, dron, esfera_mecanica, reactor_quimico, relieve_de_perdida]
-  - id: 04_caso_red_britanica
-    tiempo: "02:04–03:42"
-    objetivo: Conectar estimación de RoCoF con protecciones y decisiones de operación.
-    elementos: [red, caida_de_generacion, muestras_de_frecuencia, secante_discreta, LFDD, fasor_vector_shift]
-    cifras: ["~350 MW generación distribuida por RoCoF (estimación del informe)", "931 MW de demanda desconectada por LFDD", "umbral LFDD 48.8 Hz"]
-    nota: "Separar RoCoF de vector shift; no atribuir un segundo exacto."
-  - id: 05_casos_covid
-    tiempo: "03:43–04:24"
-    objetivo: Relacionar pendiente de casos acumulados con incidencia y secante semanal.
-    elementos: [cinta_de_casos, pila_acumulada, ventana_movil_7_dias, indicador_de_tendencia]
-    nota: "Datos sintéticos rotulados en pantalla durante toda la escena."
-  - id: 06_compromiso_error
-    tiempo: "04:25–05:18"
-    objetivo: Visualizar el conflicto entre error de aproximación y amplificación del ruido.
-    elementos: [tecnico_ajustando_perilla, senal_ideal, ruido, dos_canales_de_error, valle, particula]
-    nota: "Óptimo cercano a 0.02 s solo en esta simulación sintética parametrizada."
-  - id: 07_cierre_laboratorio
-    tiempo: "05:19–05:51"
-    objetivo: Sintetizar tres ideas y dirigir al laboratorio.
-    elementos: [red_de_seis_aplicaciones, cursor_de_intervalo, secantes, consigna_de_laboratorio]
+- id: 01_falla_y_pregunta
+  funcion_narrativa: Abrir con el evento real y hacer que la pregunta dependa de una tasa de cambio.
+  ancla_de_narracion: 16:52:33; una falla breve; frecuencia que comienza a descender.
+  estado_visual_inicial: Esquema de red oscuro y un medidor de frecuencia.
+  accion_y_transformacion: Relámpago, despeje de línea, pérdida de aportes y caída del medidor; la pregunta aparece
+    antes del término derivada.
+  que_debe_inferir_el_espectador: La rapidez del cambio puede importar antes de que la frecuencia cruce un valor
+    extremo.
+  camara_y_composicion: Macro de la línea y del medidor; corte breve a negro al formular la pregunta.
+  tecnica_candidata:
+  - Motion graphics 2D
+  - Manim para señal
+  controles_de_fidelidad:
+  - No reconstruir una sala de control real.
+  - No sugerir que la falla permanece activa.
+  - No atribuir el disparo inicial a RoCoF.
+  transicion: El medidor se transforma en una señal de frecuencia.
+  formula_o_datos: 16:52:33 BST; despeje de falla ≈80 ms.
+- id: 02_valor_vs_tasa
+  funcion_narrativa: Distinguir estado y tasa de cambio.
+  ancla_de_narracion: Dos señales pasan por el mismo valor instantáneo.
+  estado_visual_inicial: Dos paneles con un medidor y una gráfica.
+  accion_y_transformacion: Mantener igual altura en dos curvas y cambiar la pendiente.
+  que_debe_inferir_el_espectador: El valor y la tasa de cambio no son la misma magnitud.
+  camara_y_composicion: Cámara frontal fija; cambio de inclinación resaltado con tangentes; unidades junto a cada
+    eje.
+  tecnica_candidata:
+  - Manim
+  - MathTex
+  controles_de_fidelidad:
+  - Frecuencia en Hz.
+  - RoCoF en Hz/s.
+  transicion: La pendiente se construye a partir de dos muestras.
+  formula_o_datos: Hz frente a Hz/s.
+- id: 03_secante_a_derivada
+  funcion_narrativa: Construir secante y límite de la derivada.
+  ancla_de_narracion: Dos muestras discretas en una señal.
+  estado_visual_inicial: Puntos aislados sobre una curva.
+  accion_y_transformacion: Reducir h, mover secante hacia tangente y volver a muestras discretas para relé.
+  que_debe_inferir_el_espectador: La derivada es el límite de razones de cambio promedio; los instrumentos trabajan
+    con señal procesada.
+  camara_y_composicion: Dolly-in al intervalo, luego macro a la tangente; cerrar en la forma discreta.
+  tecnica_candidata:
+  - Manim
+  - MathTex
+  controles_de_fidelidad:
+  - No describir todos los relés como sistemas de dos muestras.
+  - No igualar diferencia finita con derivada exacta.
+  transicion: Las muestras se convierten en la cronología del evento.
+  formula_o_datos: f′(t)=lim_{h→0}[f(t+h)−f(t)]/h.
+- id: 04_perdidas_iniciales_rocof
+  funcion_narrativa: Separar vector shift de las pérdidas y disparos asociados a RoCoF.
+  ancla_de_narracion: Cronología de las pérdidas iniciales del 9 de agosto.
+  estado_visual_inicial: Línea de tiempo con generación distribuida, Hornsea y Little Barford.
+  accion_y_transformacion: Anotar 150 MW vector shift, −737 MW Hornsea, −244 MW vapor; después banda RoCoF >0.125
+    Hz/s y estimación 350–430 MW.
+  que_debe_inferir_el_espectador: El cambio de fase, pérdida de generación y RoCoF son mecanismos distintos.
+  camara_y_composicion: Plano de timeline horizontal; cada mecanismo ocupa una banda etiquetada y no aditiva.
+  tecnica_candidata:
+  - Motion graphics
+  - Manim para curva
+  controles_de_fidelidad:
+  - 150 MW no equivale a RoCoF.
+  - 350–430 MW es una estimación.
+  - Pérdidas iniciales >1,130 MW son suma de 150+737+244, no incluir el rango RoCoF en esa suma.
+  transicion: La curva se frena y la historia continúa.
+  formula_o_datos: 150, 737, 244, >1,130 MW; RoCoF >0.125 Hz/s; 350–430 MW estimados.
+- id: 05_segunda_caida
+  funcion_narrativa: Mostrar que la primera caída se frena y el evento tiene una segunda fase.
+  ancla_de_narracion: Respuesta inicial y pérdida posterior de GT1A.
+  estado_visual_inicial: Curva de frecuencia con marcadores temporales.
+  accion_y_transformacion: Marcar 49.1 Hz a 25s, recuperación/meseta 49.2 Hz a 45s, luego −210 MW de GT1A y reducción
+    adicional ~200 MW alrededor de 49 Hz.
+  que_debe_inferir_el_espectador: La frecuencia no cayó monotónicamente; la cronología tiene fases diferenciadas.
+  camara_y_composicion: Seguimiento de la curva; pausas en cada fase; no interpolar como dato medido si no hay puntos
+    completos.
+  tecnica_candidata:
+  - Manim
+  - Motion graphics
+  controles_de_fidelidad:
+  - Seguir cronología Ofgem.
+  - La reducción de 200 MW tiene causa no determinada.
+  transicion: La segunda caída lleva al umbral LFDD.
+  formula_o_datos: 49.1 Hz; 49.2 Hz; −210 MW GT1A; reducción adicional ~200 MW.
+- id: 06_lfdd_valor_umbral
+  funcion_narrativa: Diferenciar tasa de cambio y umbral de frecuencia; resolver la aparente diferencia 892/931.
+  ancla_de_narracion: Frecuencia cruza 48.8 Hz; se activa LFDD.
+  estado_visual_inicial: Línea horizontal del umbral y panel de reportes.
+  accion_y_transformacion: Mostrar RoCoF Hz/s, LFDD 48.8 Hz; cuadro separado de 892 Ofgem neto y 931 ESO reportado
+    por DNO.
+  que_debe_inferir_el_espectador: LFDD responde al valor; los reportes tienen bases distintas; demanda y generación
+    no son equivalentes.
+  camara_y_composicion: Panel tripartito no aditivo; zoom al cruce; evitar barras apiladas.
+  tecnica_candidata:
+  - Manim
+  - Composición 2D
+  controles_de_fidelidad:
+  - '892 MW: demanda neta local en Ofgem final.'
+  - '931 MW: demanda reportada DNO en ESO técnico.'
+  - ≈350 MW visto desde transmisión no es 892 ni 931.
+  transicion: La curva real inspira una explicación de muestras y ruido.
+  formula_o_datos: 48.8 Hz; 892 MW Ofgem; 931 MW ESO DNO; ≈350 MW neto observado en transmisión.
+- id: 07_ventana_y_ruido
+  funcion_narrativa: Explicar el compromiso entre ventana de muestreo, ruido y retardo.
+  ancla_de_narracion: Misma señal con ruido sintético añadido.
+  estado_visual_inicial: Puntos ruidosos sobre una curva esquemática.
+  accion_y_transformacion: Comparar ventana corta nerviosa y ventana larga suavizada pero retardada.
+  que_debe_inferir_el_espectador: La derivada estimada depende de resolución y ruido; no existe ventana universal
+    óptima.
+  camara_y_composicion: Dos paneles sincronizados y un control de ventana; cámara fija para comparar.
+  tecnica_candidata:
+  - Manim
+  controles_de_fidelidad:
+  - Señal sintética claramente rotulada.
+  - No afirmar mínimo universal ni 0.02 s.
+  - Promedio móvil no equivale a derivada instantánea.
+  transicion: La señal se convierte en la curva de costo del laboratorio.
+  formula_o_datos: Señal sintética; ventanas de distinta longitud.
+- id: 08_pendiente_costo
+  funcion_narrativa: Conectar la pendiente con el trabajo aplicado real del Laboratorio 2: optimizar caudal en un intervalo admisible y comparar análisis derivativo con búsqueda numérica.
+  ancla_de_narracion: J(q)=0.4q²+50/q.
+  estado_visual_inicial: Curva de costo sin mínimo marcado.
+  accion_y_transformacion: Mostrar tangentes en q=2 y q=5 con derivadas de signos opuestos.
+  que_debe_inferir_el_espectador: El signo de la derivada indica si un pequeño aumento de q reduce o eleva el costo.
+  camara_y_composicion: Plano cartesiano estable; tangente y cursor sobre q.
+  tecnica_candidata:
+  - Manim
+  - MathTex
+  controles_de_fidelidad:
+  - J′(2)=−10.9; J′(5)=2.
+  - No revelar el mínimo.
+  transicion: La curva queda abierta como pregunta de V005.
+  formula_o_datos: J(q)=0.4q²+50/q; J′(q)=0.8q−50/q².
+- id: 09_cierre_pendiente
+  funcion_narrativa: Cerrar sobre el contraste valor vs cambio y transferir a decisiones.
+  ancla_de_narracion: Una curva de frecuencia con caída fuerte y meseta.
+  estado_visual_inicial: Curva y dos tangentes en instantes distintos.
+  accion_y_transformacion: Alternar pendiente pronunciada y casi nula; transicionar al costo.
+  que_debe_inferir_el_espectador: La derivada describe cómo cambia una cantidad.
+  camara_y_composicion: Reutilizar motivo de la secante; terminar en plano limpio, sin lista de fórmulas.
+  tecnica_candidata:
+  - Manim
+  controles_de_fidelidad:
+  - No abrir nuevos conceptos ni aplicaciones.
+  transicion: Puente al bloque de optimización.
+  formula_o_datos: Tasa de cambio instantánea.

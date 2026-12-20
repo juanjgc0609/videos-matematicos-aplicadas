@@ -132,7 +132,7 @@ escenas:
   transicion: La señal se convierte en la curva de costo del laboratorio.
   formula_o_datos: Señal sintética; ventanas de distinta longitud.
 - id: 08_pendiente_costo
-  funcion_narrativa: Transferir la pendiente a la función de costo del Lab2.
+  funcion_narrativa: Conectar la pendiente con el trabajo aplicado real del Laboratorio 2: optimizar caudal en un intervalo admisible y comparar análisis derivativo con búsqueda numérica.
   ancla_de_narracion: J(q)=0.4q²+50/q.
   estado_visual_inicial: Curva de costo sin mínimo marcado.
   accion_y_transformacion: Mostrar tangentes en q=2 y q=5 con derivadas de signos opuestos.

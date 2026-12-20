@@ -19,7 +19,7 @@
 <div class="metrics"><div class="metric"><span>Suma de punto medio</span><strong id="approx">—</strong></div><div class="metric"><span>Valor exacto</span><strong id="exact">—</strong></div><div class="metric"><span>Error absoluto</span><strong id="error">—</strong></div></div>
 <p class="note">Cada prisma usa la altura de la función en el centro de su base. El color claro identifica esas alturas; la malla azul muestra la superficie.</p>
 </section>
-<section class="viz"><h2>El volumen se aproxima con prismas</h2><div class="canvasbox"><canvas id="plot" width="980" height="570" role="img" aria-label="Superficie tridimensional y prismas de la suma de punto medio"></canvas></div><div class="legend"><span><i class="swatch surface"></i>Superficie</span><span><i class="swatch"></i>Prismas de la suma</span><span><i class="swatch axes"></i>Dominio</span></div></section>
+<section class="viz"><h2>El volumen se aproxima con prismas</h2><div class="canvasbox"><canvas id="plot" width="980" height="570" role="img" aria-label="Superficie tridimensional y prismas de la suma de punto medio"></canvas></div><p class="note">Arrastra el gráfico con el ratón o el tacto para rotar la superficie y comparar las alturas de los prismas.</p><div class="legend"><span><i class="swatch surface"></i>Superficie</span><span><i class="swatch"></i>Prismas de la suma</span><span><i class="swatch axes"></i>Dominio</span></div></section>
 </div>
 <section class="explain"><h2>Qué se está calculando</h2><div class="math">f(x,y)=1+x²+y², &nbsp; D=[−1,1]×[−1,1], &nbsp; ∬<sub>D</sub>f(x,y) dA = 20/3.</div>
 <p class="note">El teorema de Fubini permite calcular esta integral iterada en cualquiera de los dos órdenes porque la función es continua sobre el rectángulo:</p><div class="math">∫<sub>−1</sub><sup>1</sup>∫<sub>−1</sub><sup>1</sup> f(x,y) dy dx = ∫<sub>−1</sub><sup>1</sup>∫<sub>−1</sub><sup>1</sup> f(x,y) dx dy.</div><p class="note">La gráfica ayuda a interpretar el volumen y el error de la cuadratura; la igualdad de los órdenes se justifica con las hipótesis del teorema, no con la animación.</p></section>
@@ -27,7 +27,7 @@
 <script>
 (() => {
   const canvas=document.getElementById("plot"),ctx=canvas.getContext("2d"),slider=document.getElementById("n");
-  const f=(x,y)=>1+x*x+y*y, project=(x,y,z)=>[490+(x-y)*168,350+(x+y)*76-z*91];
+  const f=(x,y)=>1+x*x+y*y;let yaw=Math.PI/4,pitch=.65;const project=(x,y,z)=>{const u=x*Math.cos(yaw)-y*Math.sin(yaw),v=x*Math.sin(yaw)+y*Math.cos(yaw);return[490+u*238,350+v*107*Math.cos(pitch)-z*150*Math.sin(pitch)]};
   const color=z=>"hsl("+(166-z*30)+" 44% "+(77-z*10)+"%)";
   function polygon(points,fill,stroke="#56747b",width=1){ctx.beginPath();points.forEach((p,i)=>{const q=project(p[0],p[1],p[2]);i?ctx.lineTo(q[0],q[1]):ctx.moveTo(q[0],q[1])});ctx.closePath();ctx.fillStyle=fill;ctx.fill();ctx.strokeStyle=stroke;ctx.lineWidth=width;ctx.stroke()}
   function line(points,stroke,width=1){ctx.beginPath();points.forEach((p,i)=>{const q=project(p[0],p[1],p[2]);i?ctx.lineTo(q[0],q[1]):ctx.moveTo(q[0],q[1])});ctx.strokeStyle=stroke;ctx.lineWidth=width;ctx.stroke()}
@@ -43,7 +43,7 @@
     ctx.fillStyle="#243d48";ctx.font="17px system-ui";for(const [t,x,y,z] of [["x",1.2,-1,0],["y",-1,1.18,0],["z",-1,-1,4.85]]){const q=project(x,y,z);ctx.fillText(t,q[0],q[1])}
     const exact=20/3;document.getElementById("nout").textContent=n+" × "+n;document.getElementById("approx").textContent=sum.toFixed(6);document.getElementById("exact").textContent=exact.toFixed(6);document.getElementById("error").textContent=Math.abs(sum-exact).toExponential(3);
   }
-  slider.addEventListener("input",draw);document.getElementById("reset").addEventListener("click",()=>{slider.value=6;draw()});draw();
+  slider.addEventListener("input",draw);document.getElementById("reset").addEventListener("click",()=>{slider.value=6;draw()});let drag=null;canvas.style.touchAction="none";canvas.style.cursor="grab";canvas.addEventListener("pointerdown",e=>{drag=[e.clientX,e.clientY];canvas.setPointerCapture(e.pointerId)});canvas.addEventListener("pointermove",e=>{if(!drag)return;let dx=e.clientX-drag[0],dy=e.clientY-drag[1];yaw+=dx*.009;pitch=Math.max(-.3,Math.min(1.25,pitch+dy*.009));drag=[e.clientX,e.clientY];draw()});canvas.addEventListener("pointerup",()=>drag=null);draw();
 })();
 </script>
 </body></html>

@@ -7,8 +7,8 @@ Repositorio unificado de los cuatro cursos, sus recursos didácticos y la produc
 | Curso | Área principal | Material activo |
 |---|---|---|
 | [Matemáticas Aplicadas I](Matematicas_Aplicadas_I/README.md) | Cálculo y métodos numéricos | 20 cuadernos, 3 laboratorios, 7 Entregas |
-| [Matemáticas Aplicadas II](Matematicas_Aplicadas_II/README.md) | Álgebra lineal y cálculo multivariable | 11 cuadernos, 3 laboratorios, 7 Entregas |
-| [Matemáticas Aplicadas III](Matematicas_Aplicadas_III/README.md) | Álgebra lineal numérica y análisis de datos | 11 cuadernos troncales, 3 laboratorios, 7 Entregas |
+| [Matemáticas Aplicadas II](Matematicas_Aplicadas_II/README.md) | Álgebra lineal y cálculo multivariable | 12 cuadernos, 3 laboratorios, 7 Entregas |
+| [Matemáticas Aplicadas III](Matematicas_Aplicadas_III/README.md) | Álgebra lineal numérica y análisis de datos | 12 cuadernos troncales, 3 laboratorios, 7 Entregas |
 | [Matemáticas Aplicadas IV](Matematicas_Aplicadas_IV/README.md) | Ecuaciones diferenciales y sistemas dinámicos | 16 cuadernos, 3 laboratorios, 7 Colabs |
 
 ## Arquitectura de cada curso

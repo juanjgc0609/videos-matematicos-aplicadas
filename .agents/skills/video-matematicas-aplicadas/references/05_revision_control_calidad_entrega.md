@@ -19,7 +19,7 @@ Para cada sugerencia, registra: hallazgo; evidencia; decisión (aceptada/modific
 
 ### Currículo y contenido
 
-- Alcance cotejado con sílabo y laboratorio oficial.
+- Alcance cotejado con syllabus y laboratorio oficial.
 - Modelo, derivación/argumento, cálculos, cifras, signos, unidades, condiciones, restricciones y resultados reproducidos desde el código fuente.
 - Distinción entre datos, supuestos, aproximaciones y conclusiones, incluyendo límites del método.
 - Notación coherente entre texto hablado, animación y actividad; términos explicados antes de usarse.
@@ -68,18 +68,18 @@ Si no hay control directo de Resolve, no alegues que se realizó el paso. Prepar
 
 ## Git y preservación
 
-- El repo del usuario es privado. No cambies visibilidad.
+- No cambies la visibilidad del repositorio. Usa el estado real de la cuenta y no infieras que es privado o público.
 - Mantén fuentes reproducibles, guion, ficha, storyboard, metadatos útiles, licencias y entregables acordados. No añadas credenciales, caches, envs, proxies, temporales, capturas de trabajo ni renders gigantes por costumbre.
 - MP4 puede estar excluido: confirma el destino esperado antes de forzar la inclusión.
 - Antes de stage/commit, revisa `git status`, diff y lista exacta de rutas; no incluyas modificaciones ajenas.
-- Commitea después de la aprobación y añade solo lo solicitado. Push solo si autorización explícita ya existe para el proyecto/tarea.
+- Un máster requiere la aprobación del corte concreto. Commit, push y publicación requieren autorización explícita aplicable a la acción; si ya fue otorgada y sigue vigente, no vuelvas a pedirla. Añade solo lo solicitado.
 - Confirma que el repo remoto está actualizado con el commit local y proporciona hash, rutas reales y estado del push.
 
 ## Matriz breve de salida
 
 | Capa | Evidencia mínima | No basta |
 |---|---|---|
-| Currículo | sílabo + laboratorio + ficha | presentación heredada sola |
+| Currículo | syllabus + laboratorio + ficha | presentación heredada sola |
 | Matemática | script/tablas + revisión manual | respuesta de un LLM |
 | Visual | animatic/clip + estados por escena | una imagen fija |
 | Voz | pista final escuchada + texto/configuración | guion o nombre de voz |

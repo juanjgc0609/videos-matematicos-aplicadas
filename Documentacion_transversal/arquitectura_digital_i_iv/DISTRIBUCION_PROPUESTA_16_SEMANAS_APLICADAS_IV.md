@@ -11,7 +11,7 @@
 | Cuadernos de contenido | 16 |
 | Unidades | 3 |
 
-Los créditos y la intensidad semanal proceden del sílabo oficial de Matemáticas Aplicadas IV (11357-CFT): 3 créditos y 4 horas semanales. El sílabo también registra intensidad horaria 2; el cálculo de horas del semestre utiliza la intensidad semanal de 4 horas.
+Los créditos y la intensidad semanal proceden del syllabus oficial de Matemáticas Aplicadas IV (11357-CFT): 3 créditos y 4 horas semanales. El syllabus también registra intensidad horaria 2; el cálculo de horas del semestre utiliza la intensidad semanal de 4 horas.
 
 ## Evaluación y entregas del semestre
 
@@ -81,4 +81,4 @@ El proyecto (10 %) se desarrolla durante el semestre: equipos y problema en sema
 
 Cada actividad se presenta después de introducir su contenido; el estudiante dispone de los encuentros siguientes para continuar el tema y desarrollar la consigna, y la entrega se realiza en la semana posterior indicada. La entrega no supone una actividad presencial adicional ni se exige en la misma clase en que se asigna. Las semanas 8, 12 y 16 se reservan para las Jornadas.
 
-**Nota institucional:** el PDF de sílabo base enumera tres Cuadernos Colab; esta versión organiza los materiales nuevos en siete entregas consolidadas dentro del mismo 30 % global del componente Colab. La codificación de calificaciones debe reflejar formalmente las siete actividades antes de la publicación institucional.
+**Nota institucional:** el PDF de syllabus base enumera tres Cuadernos Colab; esta versión organiza los materiales nuevos en siete entregas consolidadas dentro del mismo 30 % global del componente Colab. La codificación de calificaciones debe reflejar formalmente las siete actividades antes de la publicación institucional.

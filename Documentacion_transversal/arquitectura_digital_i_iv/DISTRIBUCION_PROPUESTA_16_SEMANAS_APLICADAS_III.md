@@ -12,7 +12,7 @@
 | Material complementario | 1 cuaderno de cálculo vectorial aplicado |
 | Unidades | 3 |
 
-Los créditos y la intensidad semanal proceden del sílabo oficial de Matemáticas Aplicadas III (11356-CFT): 4 créditos y 5 horas semanales. El material complementario de cálculo vectorial no sustituye los contenidos troncales del rediseño v4.
+Los créditos y la intensidad semanal proceden del syllabus oficial de Matemáticas Aplicadas III (11356-CFT): 4 créditos y 5 horas semanales. El material complementario de cálculo vectorial no sustituye los contenidos troncales del rediseño v4.
 
 ## Evaluación del curso
 
@@ -83,4 +83,4 @@ El proyecto (10 %) se organiza en hitos: selección y formulación de problema (
 
 El cuaderno de campos e integrales de línea/superficie se conserva como ampliación. Puede usarse selectivamente en semanas 14–15 para contextualizar aplicaciones, pero no desplaza los objetivos centrales de la Unidad 3 de problemas inversos, regularización, optimización no lineal y análisis de datos.
 
-**Nota institucional:** el sílabo PDF base enumera tres Cuadernos Colab, tres Jornadas y un proyecto. Este calendario refleja la consolidación operativa de siete Entregas dentro del 30 % global del componente Colab; la codificación de calificaciones debe actualizarse formalmente antes del uso institucional.
+**Nota institucional:** el syllabus PDF base enumera tres Cuadernos Colab, tres Jornadas y un proyecto. Este calendario refleja la consolidación operativa de siete Entregas dentro del 30 % global del componente Colab; la codificación de calificaciones debe actualizarse formalmente antes del uso institucional.

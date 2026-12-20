@@ -1,3 +1,6 @@
+
+> **Actualización de vigencia (19 de diciembre de 2026):** este informe describe una revisión anterior basada en paquetes ZIP. Sus reservas sobre ausencia de syllabus oficiales y siete calificaciones no son vigentes. Se cotejó posteriormente el PDF oficial `Silabos_Matematicas_Aplicadas_I_IV.pdf` proporcionado por el usuario. La versión vigente está registrada en `Documentacion_transversal/ESTADO_TRABAJO_IA.md` y `REGISTRO_DECISIONES_IA.csv`; evaluación se reorganizó en tres Cuadernos Colab, tres Jornadas y proyecto.
+
 # Informe de cierre editorial y auditoría de coherencia — Matemáticas Aplicadas I–IV
 
 **Fecha de cierre de esta revisión:** 17 de diciembre de 2026  
@@ -10,7 +13,7 @@ La secuencia de Matemáticas Aplicadas I–IV queda **armonizada en los material
 La matemática no se elimina. Se mantienen cálculos manuales breves y explicaciones de los conceptos que permiten comprender los métodos. La implementación desde cero se reserva para pasos representativos o ejercicios donde sea necesaria para entender la idea; las simulaciones y ajustes completos pueden apoyarse en bibliotecas numéricas documentadas.
 
 **Estado editorial:** las correcciones descritas abajo se incorporaron en los repositorios estudiantiles y en las copias docentes pertinentes, y los cronogramas se alinearon con los cortes acumulativos.  
-**Estado institucional:** el paquete no contiene los cuatro sílabos oficiales en PDF ni una exportación del sistema institucional de notas. Por tanto, no se certifica aquí la aprobación de los porcentajes, la codificación de las siete entregas dentro del 30 % ni la correspondencia final con los sílabos oficialmente vigentes. Esa verificación requiere contrastar el documento oficial y el gradebook de la institución.
+**Estado institucional:** el paquete no contiene los cuatro syllabus oficiales en PDF ni una exportación del sistema institucional de notas. Por tanto, no se certifica aquí la aprobación de los porcentajes, la codificación de las siete entregas dentro del 30 % ni la correspondencia final con los syllabus oficialmente vigentes. Esa verificación requiere contrastar el documento oficial y el gradebook de la institución.
 
 ## 2. Correcciones incorporadas por curso
 
@@ -84,7 +87,7 @@ Las siete entregas permanecen agrupadas dentro del componente Colab del 30 %; la
 - No se afirma que los aproximadamente 360 notebooks históricos y activos hayan sido ejecutados de principio a fin. La ejecución depende de datos externos, versiones de bibliotecas y, en algunos casos, Google Colab.
 - No se ejecutó una compilación completa de MyST ni se verificó la publicación del sitio o los enlaces externos en producción.
 - No se incorporaron los datasets externos porque no estaban incluidos en el paquete fuente; sus fuentes y condiciones de uso deben permanecer documentadas por el curso.
-- La información curricular oficial suministrada y la matriz de trazabilidad incluida en el material fuente se utilizaron como referencia del rediseño. Este informe no añade un cotejo de sílabos como tarea pendiente de la arquitectura digital; la adopción formal del nuevo diseño corresponde a los procedimientos académicos habituales de la institución.
+- La información curricular oficial suministrada y la matriz de trazabilidad incluida en el material fuente se utilizaron como referencia del rediseño. Este informe no añade un cotejo de syllabus como tarea pendiente de la arquitectura digital; la adopción formal del nuevo diseño corresponde a los procedimientos académicos habituales de la institución.
 
 ## 6. Dictamen de cierre
 

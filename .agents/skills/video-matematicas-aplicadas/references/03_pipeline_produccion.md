@@ -12,7 +12,7 @@ Este flujo es independiente del tema. Conserva las compuertas; adapta programas,
 
 ## Fase 1 — Alcance y verificación
 
-1. Lee sílabo oficial, unidad, laboratorio y entregables. Resuelve discrepancias curriculares antes de desarrollar el tema.
+1. Lee syllabus oficial, unidad, laboratorio y entregables. Resuelve discrepancias curriculares antes de desarrollar el tema.
 2. Completa la ficha del episodio con problema, objetivos observables, audiencia, límites, aplicaciones, datos/supuestos, unidades, fuente y condiciones de evaluación.
 3. Desarrolla el modelo matemático y comprueba sus resultados con código reproducible y revisión manual independiente.
 4. Marca claramente afirmaciones demostradas, afirmaciones externas y ejemplos hipotéticos.
@@ -25,7 +25,7 @@ Este flujo es independiente del tema. Conserva las compuertas; adapta programas,
 2. Enlaza cada número, frase matemática y aplicación con la tabla/script y la ficha.
 3. Revisa oralidad, curiosidad, profundidad explicativa, ritmo, ejemplos, transiciones y pausas reales.
 4. Pide a Claude revisión acotada del diálogo y el contenido **antes de producir voz**. Adjunta el guion y el contexto, pregunta por problemas concretos y solicita límites de lo que no puede comprobar.
-5. Contrasta cada comentario con el sílabo, el laboratorio y el cálculo. Acepta, modifica o rechaza con razón registrada.
+5. Contrasta cada comentario con el syllabus, el laboratorio y el cálculo. Acepta, modifica o rechaza con razón registrada.
 
 **Compuerta:** guion, cifras y orden conceptual aprobados internamente antes de storyboard definitivo o compra/consumo de créditos de voz.
 
@@ -75,11 +75,11 @@ La sincronía técnica por palabra es necesaria, no suficiente. Reproduce y mira
 3. **Antes de la aprobación del corte no generes máster ni hagas commit/push/publicación.** Se permite un render local de revisión para que el usuario pueda inspeccionarlo. La aprobación se refiere a esa versión y a la salida final acordada.
 4. Tras aprobación, abre/actualiza el montaje final en DaVinci Resolve cuando ese paso se haya acordado, exporta el máster con preset explícito y conserva el proyecto reproducible.
 5. Verifica el archivo real: existencia, tamaño, resolución, frame rate, códecs, canales/frecuencia, duración, decodificación completa y reproducción visual/sonora representativa; vuelve a revisar el corte entero si hubo cambios.
-6. Prepara Git: compara la versión aprobada, revisa diff/status, excluye credenciales, cachés, proxies y temporales; añade solo fuentes/artefactos solicitados. Push solo con autorización explícita ya otorgada. Confirma hash local/remoto y estado privado.
+6. Prepara Git: compara la versión aprobada, revisa diff/status, excluye credenciales, cachés, proxies y temporales; añade solo fuentes/artefactos solicitados. Push solo con autorización explícita ya otorgada. Confirma hash local/remoto y estado de publicación; no cambies la visibilidad.
 7. Informa rutas, versión, parámetros, controles hechos, commit y push solo si cada acción ocurrió. No llames final a un animatic, preview ni archivo no reproducido.
 
 ## Dependencias e invalidación
 
-Sílabo/ficha → cálculo/modelo → guion → storyboard → voz → alineación → cues/animación → montaje → render → revisión/aprobación → máster/Git.
+Syllabus/ficha → cálculo/modelo → guion → storyboard → voz → alineación → cues/animación → montaje → render → revisión/aprobación → máster/Git.
 
 Si una etapa cambia, identifica todo lo que depende de ella y vuelve a validarlo. Por ejemplo, cambios de datos invalidan voz/etiquetas/cálculo visual; cambio de guion invalida voz y alineación; cambio de una acción puede invalidar solo cues/render afectados; cambios de render no alteran el repositorio hasta revalidar el corte aprobado.

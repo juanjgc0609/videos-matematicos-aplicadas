@@ -11,7 +11,7 @@
 | Matemáticas Aplicadas III | 11356-CFT | 4 | 5 h/semana | 80 h |
 | Matemáticas Aplicadas IV | 11357-CFT | 3 | 4 h/semana | 64 h |
 
-**Nota de fuente:** estos valores se conservaron del mapeo incluido en el material recibido. Los cuatro sílabos oficiales en PDF no estaban dentro del ZIP, por lo que deben cotejarse con la versión institucional vigente antes de aprobar o publicar el documento.
+**Nota de fuente:** estos valores se conservaron del mapeo incluido en el material recibido. Los cuatro syllabus oficiales en PDF no estaban dentro del ZIP, por lo que deben cotejarse con la versión institucional vigente antes de aprobar o publicar el documento.
 
 ## Evaluación y entregas según el esquema operativo del repositorio
 
@@ -50,4 +50,4 @@ Los cortes no se presentan como “cierre de U1/U2” cuando el curso ya ha inic
 
 ## Advertencia institucional
 
-Este calendario es una propuesta operativa construida a partir de los repositorios, el mapeo y el diseño docente incluidos en el ZIP. Los sílabos oficiales vigentes y el sistema institucional de calificaciones deben confirmar la estructura y ponderaciones finales antes de su adopción administrativa. La secuencia detallada no sustituye la aprobación formal del programa.
+Este calendario es una propuesta operativa construida a partir de los repositorios, el mapeo y el diseño docente incluidos en el ZIP. Los syllabus oficiales vigentes y el sistema institucional de calificaciones deben confirmar la estructura y ponderaciones finales antes de su adopción administrativa. La secuencia detallada no sustituye la aprobación formal del programa.

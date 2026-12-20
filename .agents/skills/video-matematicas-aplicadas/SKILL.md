@@ -1,9 +1,11 @@
 ---
 name: video-matematicas-aplicadas
-description: Planear, investigar, guionizar, visualizar, narrar, sincronizar, editar, revisar y entregar videos académicos de Matemáticas Aplicadas sobre cualquier tema. Úsala para crear o corregir episodios, animaciones, audio y su flujo de producción.
+description: Módulo especializado para investigar, guionizar, diseñar, animar, narrar, sincronizar y revisar videos académicos del ecosistema Matemáticas Aplicadas I–IV. Para gobernanza curricular y trabajo no audiovisual, usa la skill principal matematicas-aplicadas.
 ---
 
 # Skill: producir videos académicos de Matemáticas Aplicadas
+
+Esta es la skill especializada para la producción audiovisual dentro del ecosistema académico. Para tareas curriculares, de notebooks, simuladores, evaluación, laboratorios o cambios transversales usa también [matematicas-aplicadas](../matematicas-aplicadas/SKILL.md).
 
 Esta skill describe una capacidad reutilizable, no un guion ni un método matemático particular. Su proceso completo —currículo, investigación, cálculo, narrativa, demostración visual, voz, sincronía, montaje, revisión y entrega— debe servir para derivadas, integrales, ecuaciones diferenciales y futuros temas del curso. V000 y V001 son estudios de caso; no generalices sus contenidos matemáticos como reglas universales.
 
@@ -14,11 +16,11 @@ Esta skill describe una capacidad reutilizable, no un guion ni un método matem�
 3. Lee `references/02_direccion_visual_animacion_composicion.md`, `references/04_voz_actuacion_y_sincronia.md` y `references/05_revision_control_calidad_entrega.md` para todo trabajo que toque dichas etapas.
 4. Para cada concepto visual importante, lee `references/07_diseno_visual_aplicado.md`; llena `plantillas/ficha_episodio.md` y `plantillas/ficha_concepto_visual.md`; usa `plantillas/storyboard.csv`; consulta `voice_bible.md` para continuidad vocal.
 5. Lee `references/06_memoria_de_aprendizaje.md` al registrar o aplicar nuevas correcciones.
-6. Consulta `examples/V000_derivadas.md` o `examples/V001_integrales.md` solo como referencia histórica. La matemática específica depende del sílabo y laboratorio actuales.
+6. Consulta `examples/V000_derivadas.md` o `examples/V001_integrales.md` solo como referencia histórica. La matemática específica depende del syllabus y laboratorio actuales.
 
 ## Reglas rectoras
 
-- Parte del sílabo oficial y laboratorio de la unidad, no de diapositivas heredadas. Separa reglas de aprendizaje, casos ilustrativos y hechos externos.
+- Parte del syllabus oficial y laboratorio de la unidad, no de diapositivas heredadas. Separa reglas de aprendizaje, casos ilustrativos y hechos externos.
 - Mantén la aplicación y los métodos numéricos como eje: pregunta qué sistema/datos se modelan, qué calcula el método, cómo se interpretan unidades/resultados y cuándo sirven sus límites. La teoría entra para resolver esa tarea y sigue el alcance del curso.
 - La validación matemática reproducible precede a la narración de cifras; Claude puede revisar, pero no sustituye el cálculo independiente.
 - Construye una pregunta y una explicación audiovisual, no una exposición de diapositivas. Diseña la representación para el objeto y espacio matemático real; no reduzcas todo a gráficas de función. La acción demuestra la idea; la notación se formaliza cuando el espectador puede interpretarla.
@@ -28,6 +30,8 @@ Esta skill describe una capacidad reutilizable, no un guion ni un método matem�
 - Registra cada corrección, extrae reglas universales con evidencia y deja cifras/técnicas de un episodio en `examples/`.
 
 ## Mapa del paquete
+
+La memoria de un episodio complementa los registros transversales de `Documentacion_transversal/`; no reemplaza la fuente común de decisiones del proyecto.
 
 - `references/01_curriculo_investigacion_guion.md` — alcance, fuentes, cálculos y narrativa.
 - `references/02_direccion_visual_animacion_composicion.md` — estilo, animación, LaTeX y composición.
@@ -39,4 +43,4 @@ Esta skill describe una capacidad reutilizable, no un guion ni un método matem�
 - `examples/` — V000, V001 y registro de correcciones históricas.
 - `plantillas/` y `voice_bible.md` — ficha de episodio/concepto, storyboard y consistencia vocal.
 
-La duración depende de explicar bien. Cinco/seis minutos es referencia histórica, nunca límite. Un render local claramente marcado para revisión está permitido antes de aprobar; el máster y cualquier commit/push/publicación se hacen después de la aprobación del corte concreto.
+La duración depende de explicar bien. Cinco/seis minutos es referencia histórica, nunca límite. Un render local claramente marcado para revisión está permitido antes de aprobar. El máster requiere aprobación del corte concreto; commit, push y publicación requieren además autorización explícita aplicable a esas acciones.

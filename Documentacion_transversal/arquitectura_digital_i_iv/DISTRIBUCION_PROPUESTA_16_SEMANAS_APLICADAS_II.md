@@ -11,7 +11,7 @@
 | Cuadernos de contenido | 11 |
 | Unidades | 3 |
 
-Los créditos y la intensidad semanal proceden del sílabo oficial de Matemáticas Aplicadas II (11355-CFT): 3 créditos y 4 horas semanales. El sílabo también registra intensidad horaria 2; este cronograma utiliza el dato de intensidad semanal para calcular las 64 horas del semestre.
+Los créditos y la intensidad semanal proceden del syllabus oficial de Matemáticas Aplicadas II (11355-CFT): 3 créditos y 4 horas semanales. El syllabus también registra intensidad horaria 2; este cronograma utiliza el dato de intensidad semanal para calcular las 64 horas del semestre.
 
 ## Evaluación del curso
 
@@ -83,4 +83,4 @@ El proyecto (10 %) se inicia con la formulación de un problema y la organizaci�
 
 La consigna se asigna después de introducir el tema; durante los encuentros siguientes se continúa el contenido y se acompaña el desarrollo; el envío se realiza en la semana posterior señalada. Las semanas de Jornada se reservan para evaluación presencial y no llevan una fecha ordinaria de entrega.
 
-**Nota institucional:** el sílabo PDF base enumera tres Cuadernos Colab, tres Jornadas y un proyecto. Este calendario refleja la consolidación operativa de siete entregas dentro del mismo componente global del 30 %, sin elevar el porcentaje total. La codificación de calificaciones debe actualizarse formalmente antes del uso institucional.
+**Nota institucional:** el syllabus PDF base enumera tres Cuadernos Colab, tres Jornadas y un proyecto. Este calendario refleja la consolidación operativa de siete entregas dentro del mismo componente global del 30 %, sin elevar el porcentaje total. La codificación de calificaciones debe actualizarse formalmente antes del uso institucional.

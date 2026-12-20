@@ -174,17 +174,15 @@ secuencia:
   regla: refutar explícitamente la idea de que izquierda y derecha siempre encierran el valor
 - id: transferencias_y_laboratorio
   duracion_aprox: aprox. 55 s; extensión breve aceptable si mantiene el ritmo explicativo
-  objetivo: Sintetizar tres aplicaciones con tasa, acumulación y condición inicial; conectar con laboratorio y Colab
-    12
+  objetivo: Cerrar con el Laboratorio 3 real: energía por cuadratura y enfriamiento de Newton mediante Euler
   accion:
-  - mostrar tres tarjetas consistentes de electricidad
-  - tanque y población; unirlas con Q(b)=Q(a)+integral y Q₀=Q(a); instanciar la estructura con E(12)=E(6)+ΔE=E(6)+354.6
-    kWh
-  - V(6)=50+63.6=113.6 m³ y N(8)=250+109≈359; narrar izquierda
-  - derecha y punto medio mientras cada regla se construye en el gráfico; revelar las tres sumas y Colab 12
+  - resumir electricidad, tanque y población como ejemplos de acumulación
+  - mostrar una curva de potencia variable y comparar trapecio, Simpson y cuadratura adaptativa para estimar energía
+  - mostrar el enfriamiento de Newton con solución exacta y pasos de Euler; comparar error y tamaño de paso
+  - cerrar con la aplicación al Laboratorio 3; Colab 12 permanece como recurso de estudio independiente
   formula_latex: Q(b)=Q(a)+\int_a^br(t)\,dt;\quad Q_0=Q(a)
-  colab12: 'f(x)=x²+1 en [−1,2], n=6, Δx=0.5: izquierda 5.375; punto medio 5.9375; exacto 6; derecha 6.875'
-  interaccion: si duplicas n, ¿qué pasa con la brecha Rₙ−Lₙ?; el ancho de los subintervalos es Δx=(b−a)/n
+  laboratorio_3: energía a partir de potencia variable con trapecio, Simpson y referencia adaptativa; enfriamiento de Newton con Euler, solución exacta, error y estabilidad
+  separacion: Colab 12 es un recurso independiente y no se presenta como el laboratorio
   cierre_visual: MEDIMOS → PARTIMOS → SUMAMOS → DECIDIMOS
   duracion_minima_voz: 45 s; mantener cadencia clara y permitir una extensión breve sobre 6 min si la explicación
     lo requiere
@@ -195,8 +193,7 @@ verificacion:
     aprobado permanece idéntico al texto canónico; las fórmulas se explican visualmente.
   curva_demanda: graficar P(s)=40+5s+(41/60)s(6−s) en 0≤s≤6 h; la forma y los valores deben salir de esa función.
   curva_tanque: graficar q(t)=14−(6583/3885)t+(554/3885)t²−t⁴/7770 en 0≤t≤6 h; la curva debe salir de esa función.
-  audio: Andrés, Fish Audio Drama 3 Creative, velocidad 1x; frase nueva generada con énfasis; tempo postprocesado
-    0.97 y sincronía comprobada con el render
+  audio: solo el texto del cierre fue actualizado; regenerar la voz y verificar sincronía antes de un nuevo corte
 modelos_explicitos_desde_codigo_manim:
   demanda_electrica:
     variable: s=t−6, horas desde 6:00

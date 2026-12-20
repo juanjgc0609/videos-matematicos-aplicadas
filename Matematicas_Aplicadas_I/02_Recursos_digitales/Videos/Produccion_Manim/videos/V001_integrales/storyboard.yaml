@@ -2,7 +2,7 @@ video: V001
 titulo: "La integral: sumar lo que cambia"
 curso: "Unidad 3 — Matemáticas Aplicadas I"
 fuente_academica: "El syllabus oficial define el alcance; las diapositivas heredadas son material complementario, no temario normativo"
-estado: "guion y animación visual 720p30 revisados; pendiente voz Andrés y ensamblaje del corte hablado"
+estado: "nueve escenas Manim alineadas con guion aprobado; ajustes de corte pendientes; exportación existente histórica"
 duracion_objetivo: "aproximadamente 6 min; se permite una extensión breve para conservar pausas y comprensión"
 formato: {resolucion_revision: "720p para legibilidad matemática", resolucion_final: "1920x1080", fps: 30, subtitulos: false}
 voz:
@@ -78,10 +78,10 @@ secuencia:
     regla: "refutar explícitamente la idea de que izquierda y derecha siempre encierran el valor"
   - id: transferencias_y_laboratorio
     duracion_aprox: "aprox. 55 s; extensión breve aceptable si mantiene el ritmo explicativo"
-    objetivo: "Sintetizar tres aplicaciones con tasa, acumulación y condición inicial; conectar con laboratorio y Colab 12"
-    accion: [mostrar tres tarjetas consistentes de electricidad, tanque y población; unirlas con Q(b)=Q(a)+integral y Q₀=Q(a); instanciar la estructura con E(12)=E(6)+ΔE=E(6)+354.6 kWh, V(6)=50+63.6=113.6 m³ y N(8)=250+109≈359; narrar izquierda, derecha y punto medio mientras cada regla se construye en el gráfico; revelar las tres sumas y Colab 12]
+    objetivo: "Cerrar con el Laboratorio 3 real: energía por cuadratura y enfriamiento de Newton mediante Euler; separar estas dos tareas aplicadas"
+    accion: [mostrar tres tarjetas consistentes de electricidad, tanque y población; unirlas con Q(b)=Q(a)+integral y Q₀=Q(a); instanciar la estructura con E(12)=E(6)+ΔE=E(6)+354.6 kWh, V(6)=50+63.6=113.6 m³ y N(8)=250+109≈359; mostrar trapecio, Simpson y referencia adaptativa para energía; mostrar solución exacta y pasos de Euler para enfriamiento; comparar error y tamaño de paso]
     formula_latex: "Q(b)=Q(a)+\\int_a^br(t)\\,dt;\\quad Q_0=Q(a)"
-    colab12: "f(x)=x²+1 en [−1,2], n=6, Δx=0.5: izquierda 5.375; punto medio 5.9375; exacto 6; derecha 6.875"
+    laboratorio_3: "energía a partir de potencia variable con cuadratura; enfriamiento de Newton, Euler, solución exacta, error y estabilidad"
     interaccion: "si duplicas n, ¿qué pasa con la brecha Rₙ−Lₙ?; el ancho de los subintervalos es Δx=(b−a)/n"
     cierre_visual: "MEDIMOS → PARTIMOS → SUMAMOS → DECIDIMOS"
     duracion_minima_voz: "45 s; mantener cadencia clara y permitir una extensión breve sobre 6 min si la explicación lo requiere"

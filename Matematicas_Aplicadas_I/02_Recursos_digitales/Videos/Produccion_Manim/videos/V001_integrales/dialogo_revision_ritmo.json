@@ -49,8 +49,10 @@
   },
   {
     "escena": 9,
-    "titulo": "Del modelo al laboratorio",
+    "titulo": "Laboratorio 3: energía y enfriamiento",
     "intencion": "Cálida y motivadora. Leer cifras con naturalidad, dejarlas también visibles en LaTeX y hacer una pausa silenciosa para la predicción.",
-    "texto": "Electricidad, agua, movimiento y población: tasas distintas, una estructura común. La cantidad final es la inicial más lo acumulado. Llévate la idea al laboratorio: para equis al cuadrado más uno, entre menos uno y dos, seis rectángulos usan ancho de medio. La suma izquierda da unos cinco coma cuatro; el valor exacto es seis; la derecha, unos seis coma nueve. El punto medio toma la altura de la función en el centro de cada tramo. Así comparamos tres aproximaciones: izquierda, derecha y punto medio. Si duplicas las partes, ¿qué pasa con el ancho y la brecha entre sumas? [PAUSA REAL] Compruébalo en el simulador: medimos, partimos, sumamos y decidimos si basta la precisión."
+    "texto": "Electricidad, agua, movimiento y población: tasas distintas, una estructura común. La cantidad final es la inicial más lo acumulado. En el Laboratorio tres aplicarás estas ideas a dos procesos. Primero estimarás la energía a partir de una potencia cambiante y compararás reglas de cuadratura con una referencia de alta precisión. Después estudiarás el enfriamiento de Newton: implementarás el método de Euler, compararás la trayectoria aproximada con la solución exacta y analizarás cómo el tamaño del paso afecta el error y la estabilidad. No basta con obtener una curva: justificarás qué método responde mejor a cada pregunta.",
+    "estado": "texto actualizado; audio y marcas temporales anteriores de esta escena pendientes de sustituir",
+    "direccion_visual": "Presentar una tarjeta «Laboratorio 3» y dividirla en dos aplicaciones. A la izquierda, una curva de potencia variable alimenta un totalizador de energía; mostrar trapecio, Simpson y la referencia adaptativa como métodos para el modelo energético. A la derecha, representar el enfriamiento de Newton con la curva exacta y pasos de Euler; comparar trayectorias y señalar el efecto del tamaño de paso en el error. Cerrar con «calcular · comparar · justificar». No mostrar una entrega de rectángulos de `x²+1` como si fuera el laboratorio ni anunciar un simulador inexistente."
   }
 ]

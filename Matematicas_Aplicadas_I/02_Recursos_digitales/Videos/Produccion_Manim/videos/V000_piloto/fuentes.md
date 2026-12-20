@@ -2,21 +2,45 @@
 
 ## Apagón de Gran Bretaña, 9 de agosto de 2019
 
-- [Ofgem, Report – 9 August power outage (2020)](https://www.ofgem.gov.uk/sites/default/files/docs/9_august_2019_power_outage_report.pdf): cronología, pérdidas y respuesta; sección 2.4, pp. 18–20. Reporta 931 MW de demanda desconectada por LFDD y estima unos 350 MW de generación distribuida perdida por RoCoF.
-- [National Grid ESO, technical report to Ofgem (2019)](https://www.ofgem.gov.uk/sites/default/files/docs/2019/09/eso_technical_report_-_final.pdf): datos técnicos del evento y análisis de frecuencia.
-- [E3C, GB power system disruption on 9 August 2019: Final report](https://assets.publishing.service.gov.uk/media/5e0e1fa9e5274a0fa7b4d96/e3c-gb-power-disruption-9-august-2019-final-report.pdf): diferencia entre vector shift y RoCoF; rangos estimados de generación distribuida desconectada.
+### Fuente primaria principal: Ofgem
 
-## Distinción entre salto de fase y RoCoF
+- Ofgem, *Report – 9 August power outage* (publicado el 3 de enero de 2020), sección 2.4, especialmente apartados 2.4.1–2.4.16, pp. 16–19 del PDF; RoCoF >0.125 Hz/s en 2.4.6, y los 892 MW en 2.4.12–2.5, p. 19: https://www.ofgem.gov.uk/sites/default/files/docs/9_august_2019_power_outage_report.pdf
+- Apartados relevantes: la falla por rayo se despejó en unos 80 ms; ≈150 MW de generación distribuida se dispararon/dejaron de aportar potencia por vector shift, aunque Ofgem aclara que no quedaron desconectadas físicamente de la red; Hornsea 1 redujo 737 MW; una unidad de vapor de Little Barford perdió 244 MW; las pérdidas iniciales acumuladas superaron 1,130 MW; se estiman 350–430 MW adicionales de generación distribuida bajo protecciones RoCoF; la respuesta de frecuencia frenó la caída cerca de 49.1 Hz y se recuperó hasta aproximadamente 49.2 Hz; alrededor de un minuto después se perdió una turbina de gas de 210 MW; posteriormente la frecuencia cayó bajo 48.8 Hz y actuó LFDD.
+- El informe final registra 892 MW de demanda neta desconectada en las redes locales por LFDD (2.4.12–2.5). El operador de transmisión observó una reducción neta de 350 MW; Ofgem interpreta que ello indica aproximadamente 550 MW de generación distribuida adicional perdida en ese momento (2.4.13). No tratar esas magnitudes como equivalentes.
 
-- [Energy Networks Association, EREC G59 Issue 3 Amendment 6 (2019)](https://www.dcode.org.uk/assets/files/Qualifying%20Standards/ENA_EREC_G59_Issue_3_Amendment_6_%282019%29.pdf): describe el uso histórico de 6° en relés vector shift.
-- [NERC, IEEE 1547-2018: BPS Perspectives, capítulo 2](https://www.nerc.com/globalassets/our-work/guidelines/reliability/guideline-ieee_1547-2018_bps_perspectives---clean.pdf): resume el ride-through para cambios de fase de hasta 20° en el contexto de IEEE 1547.
-- [NREL, Guide to IEEE 1547-2018](https://www.nrel.gov/grid/ieee-standard-1547/assets/pdfs/guide-to-ieee-1547-2018-march-2019.pdf): contexto de requisitos de ride-through de recursos energéticos distribuidos.
+### Fuente técnica primaria complementaria: National Grid ESO
 
-## COVID-19 y promedios semanales
+- National Grid ESO, *Technical Report on the events of 9 August 2019* (6 de septiembre de 2019): https://www.ofgem.gov.uk/sites/default/files/docs/2019/09/eso_technical_report_-_final.pdf
+- La cronología detallada (p. 13–14 del informe) sitúa el disparo de la turbina de gas GT1A de 210 MW a las 16:53:31; la activación de LFDD al cruzar 48.8 Hz a las 16:53:49.398; y el disparo de una segunda turbina de 187 MW después de LFDD.
+- El informe técnico registra 931 MW de demanda desconectada usando los datos reportados por los DNO. Esta cifra no sustituye ni invalida silenciosamente los 892 MW netos que Ofgem presenta en su informe final: se deben identificar como reportes/bases de registro diferentes.
 
-- [The COVID Tracking Project, How Day-of-Week Effects Impact COVID-19 Data](https://covidtracking.com/analysis-updates/how-day-of-week-effects-impact-covid-19-data/): explica oscilaciones por los días de reporte y el uso de medias de 7/14 días.
-- [CDC, FAQ: COVID-19 Data and Surveillance](https://archive.cdc.gov/www_cdc_gov/coronavirus/2019-ncov/covid-data/faq-surveillance.html): documenta el cambio de periodicidad de reportes y agregados semanales.
+### Lectura correcta de las magnitudes
 
-## Revisión antes de producción final
+- **≈150 MW — vector shift:** generación distribuida que dejó de aportar potencia al dispararse inicialmente por protección ante el cambio de la forma de onda/ángulo de fase de tensión asociado a la falla. Ofgem aclara que, en estas circunstancias, los generadores se dispararon pero no quedaron físicamente desconectados de la red.
+- **350–430 MW — RoCoF:** estimación de generación distribuida disparada por protección de tasa de cambio de frecuencia. Ofgem indica que la cifra se infirió de datos indirectos de carga en transformadores y no pudo validarse plenamente con los DNO. No narrarla como medición exacta.
+- **892 MW — LFDD (Ofgem final):** demanda neta desconectada en redes locales por el esquema de deslastre al caer la frecuencia bajo 48.8 Hz.
+- **931 MW — LFDD (ESO técnico):** demanda desconectada registrada a partir de reportes DNO en el informe técnico contemporáneo.
+- **≈350 MW — impacto neto visto desde transmisión:** reducción de demanda neta observada desde el sistema de transmisión en el momento de LFDD; Ofgem indica que la diferencia implica generación distribuida adicional perdida. No confundirla con la demanda bruta/local desconectada.
+- **210 MW — Little Barford GT1A:** pérdida posterior de generación, después de que la respuesta de frecuencia había frenado la caída inicial y antes del cruce de 48.8 Hz. Ofgem también registra una reducción neta adicional de unos 200 MW al llegar a 49 Hz, con causa no identificada con precisión; menciona como posible explicación disparos de generación distribuida.
 
-Confirmar que el guion no equipare RoCoF con vector shift, que 350 MW y 931 MW describan magnitudes distintas, y que el relato no convierta las estimaciones de los informes en mediciones exactas. Las gráficas epidemiológicas y del compromiso de error son ilustrativas y deben llevar rótulos de datos/modelo sintéticos.
+### Implicación didáctica
+
+La secuencia permite distinguir tres preguntas distintas:
+
+1. **Vector shift:** cambio del ángulo/fase de la tensión; no es una derivada de frecuencia.
+2. **RoCoF:** rapidez de cambio de la frecuencia, una tasa expresada en Hz/s.
+3. **LFDD:** valor de frecuencia que cruza un umbral de 48.8 Hz.
+
+El episodio debe mantener la cronología: primera perturbación y pérdidas iniciales → RoCoF y respuesta que frena la caída → pérdida posterior de 210 MW → nueva caída por debajo de 48.8 Hz → LFDD. No comprimirlo como si LFDD fuera el paso inmediato de la primera caída.
+
+## Material retirado del guion vigente
+
+Una versión anterior del piloto incluía un ejemplo exploratorio sobre COVID-19 y promedios semanales. Ese bloque fue retirado por no contribuir al hilo narrativo del evento eléctrico y no aparece en `guion.md` ni en el storyboard vigente. Las referencias históricas conservadas en archivos `*_original_fuente` no autorizan a reincorporarlo sin una nueva decisión editorial.
+
+## Límites de la explicación matemática
+
+- RoCoF es una tasa de cambio de frecuencia, normalmente expresada en Hz/s. Una diferencia finita Δf/Δt sirve como representación didáctica de la idea de derivada.
+- No afirmar que todos los relés reales calculan RoCoF con solo dos muestras; el procesamiento real incluye instrumentación, filtros y lógica de protección.
+- Vector shift responde a una perturbación de la forma de onda/ángulo de fase de tensión; no equivale a RoCoF.
+- La señal de frecuencia con ruido utilizada para explicar el compromiso entre ventana y estimación es sintética; no representa una serie de datos operativos del incidente.
+- No mencionar un mínimo de muestreo de 0.02 s sin identificar un modelo numérico específico y reproducible.

@@ -1,22 +1,17 @@
 # Entregas de Matemáticas Aplicadas III
 
-El repositorio contiene siete Entregas consolidadas a partir de nueve actividades fuente. Las fusiones preservan todas las consignas, códigos y referencias originales:
+Las siete guías de trabajo son partes de los **tres Cuadernos Colab evaluados por el syllabus**; no son siete calificaciones independientes.
 
-1. Sistemas lineales, rango y condicionamiento (fuente 01).
-2. Subespacios, independencia y bases (fuente 02).
-3. Ortogonalidad, proyecciones y QR (fuente 03).
-4. Mínimos cuadrados, ajuste y validación (fuentes 04 y 05).
-5. Valores propios, diagonalización y SVD (fuente 06).
-6. Problemas inversos, regularización y ajuste no lineal (fuentes 07 y 08).
-7. PCA, reconstrucción y análisis de datos (fuente 09; el cálculo vectorial se conserva como suplemento opcional y no se evalúa en esta entrega).
+| Cuaderno Colab oficial | Guías de trabajo | Resultado evaluado | Peso |
+|---|---|---|---:|
+| Colab 1 | Entregas 1, 2 y 3 | Sistemas lineales, subespacios y ortogonalidad | 10 % |
+| Colab 2 | Entregas 4, 5 y 6 | Mínimos cuadrados, ajuste, valores propios y SVD | 10 % |
+| Colab 3 | Entrega 7 y actividades computacionales de la Unidad 3 | Problemas inversos, regularización, optimización y análisis de datos | 10 % |
 
-Las Entregas contienen un problema, espacios de respuesta y experimentos reproducibles. En el esquema operativo de esta versión, las siete conforman conjuntamente el 30 % del curso y tienen igual peso relativo. Las Jornadas suman 60 % (20 % cada una) y el proyecto integrador 10 %. La coordinación debe confirmar que el sílabo vigente y el gradebook reflejen este esquema antes del registro oficial de notas.
+Las entregas conservan su numeración para que el trabajo siga el orden de los cuadernos. El calendario las integra en tres calificaciones, según las categorías del syllabus. Las tres Jornadas de Solución de Problemas suman el 60 % (20 % cada una) y el proyecto integrador aporta el 10 %.
 
+Las tareas combinan, según el problema, formulación y resolución analítica, justificación del método, visualización, implementación reproducible e interpretación de error y límites. Las actividades de cálculo vectorial aplicado se trabajan en el Cuaderno 12 y se integran al Colab 3; no son contenido opcional.
 
 ## Criterio de aplicación
 
-Las entregas mantienen la matemática necesaria para comprender rango, subespacios, proyecciones, QR/SVD, mínimos cuadrados, regularización y PCA. Los algoritmos se emplean para diagnosticar calidad de ajuste, sensibilidad, estabilidad o capacidad de reconstrucción. La evidencia principal es la interpretación de las variables y de los resultados en el problema escogido.
-
-## Parciales y unidades
-
-La Jornada 1 cierra U1 en semana 5; la Jornada 2 cierra U2 en semana 11; la Jornada 3 cierra U3 en semana 16. La primera clase posterior a cada parcial inicia la unidad siguiente.
+Se evalúa la comprensión de las hipótesis y la lectura del resultado computacional, no la cantidad de algoritmos implementados. Los instrumentos de las Jornadas y las claves docentes están en el paquete docente restringido.

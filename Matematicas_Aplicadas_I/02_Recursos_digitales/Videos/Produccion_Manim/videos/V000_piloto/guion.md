@@ -1,143 +1,156 @@
-# Guion de narración — V000
+# V000 — Cuando la frecuencia cambia demasiado rápido
 
-## 1. Hook: el sistema se protege (00:00–00:31)
+**Curso:** Matemáticas Aplicadas I · **Unidad operativa del catálogo:** 2 · **ID curricular:** `VID-MAI-U2-01` · **RA:** RA3.
+**Estado:** piloto de referencia; guion de trabajo revisado v1.5. No es un máster final ni una instrucción de regrabación.
 
-**Narración**
+> Solo los párrafos bajo **Narración** forman parte de la voz. Las indicaciones visuales, ecuaciones y notas de fidelidad no se pronuncian. La secuencia del apagón es una reconstrucción explicativa basada en informes oficiales; no es una recreación operativa segundo a segundo.
 
-Son las cuatro y cincuenta y dos de la tarde. En una red que abastece a millones de personas, un rayo toca una línea de transmisión. La línea se protege y vuelve a operar. Pero, casi al mismo tiempo, dos grandes fuentes de generación dejan de aportar energía. La frecuencia empieza a caer. Y entonces ocurre algo inesperado: más generación se desconecta al detectar que la frecuencia está cambiando demasiado rápido.
+## Pregunta central e intención narrativa
 
-¿Cómo puede un aparato decidir eso a partir de dos lecturas? La respuesta empieza con una pendiente.
+¿Cómo puede una red eléctrica reaccionar no solo a cuánto vale la frecuencia, sino a la rapidez con que está cambiando? El episodio sigue la perturbación británica del 9 de agosto de 2019 para distinguir valor y tasa de cambio. La derivada aparece cuando la secante entre mediciones se convierte en una pendiente instantánea; RoCoF ofrece el caso físico de una tasa, mientras LFDD responde a un umbral de frecuencia. El cierre conecta la lectura de pendientes con la función de costo del Laboratorio 2 y prepara V005.
 
-**Visual y sonido**
+## Guion por escenas
 
-Fondo casi negro. Una red eléctrica dibujada como un mapa vivo: subestaciones que laten, líneas por donde viajan pulsos, turbinas eólicas y una central conectadas a la red. Un relámpago ilumina una línea; el diagrama se sacude, dos aportes caen y un medidor analógico de frecuencia pierde estabilidad. Un relé calcula entre dos muestras; aparece una isla de generación distribuida que se separa. Cortamos a silencio justo antes de revelar el concepto. Datos y tiempos representados en forma esquemática, no como reconstrucción literal.
-
-## 2. Identidad del curso (00:32–00:42)
-
-**Cortinilla sonora original:** dos pulsos breves y un tono que se estabiliza; alrededor de dos segundos.
+### Escena 1 — La red no espera a que el valor llegue al límite
 
 **Narración**
 
-Unidad uno de Matemáticas Aplicadas. Hoy vamos a seguir una idea del cálculo hasta una decisión de ingeniería: cuánto está cambiando una señal y qué hacemos con esa información.
+A las cuatro y cincuenta y dos de la tarde del nueve de agosto de dos mil diecinueve, un rayo provocó una falla breve en una línea de transmisión de Gran Bretaña. La línea se protegió y la falla se despejó en milisegundos. Sin embargo, casi al mismo tiempo, varias fuentes de generación dejaron de aportar energía y la frecuencia comenzó a caer.
 
-**Visual**
+Lo decisivo no fue únicamente el valor que marcaba el medidor. También importaba qué tan rápido cambiaba. ¿Cómo puede una protección distinguir una caída moderada de una caída demasiado rápida? Para responder, necesitamos una idea del cálculo: la pendiente.
 
-Las líneas de la red se convierten en dos puntos sobre una señal. Una recta los une y se transforma gradualmente en la tangente. Rótulo de unidad integrado a la escena, no diapositiva fija.
+**Dirección visual**
 
-## 3. De la secante a la decisión (00:43–01:27)
+Abrir con una secuencia contenida: reloj 16:52:33, relámpago, esquema de línea que se despeja y medidor de frecuencia que empieza a descender. No reconstruir una sala de control real ni atribuir a una sola protección todos los disparos. La pregunta aparece antes de revelar la palabra «derivada».
 
-**Narración**
+**Fidelidad**: Ofgem sitúa el rayo a las 16:52:33 y el despeje de la falla en aproximadamente 80 ms. La apertura no debe sugerir que la línea quedó fuera de servicio de forma prolongada.
 
-Imagina una señal que muestra la frecuencia de una red a lo largo del tiempo. El instrumento no observa todos los instantes: toma muestras. Entre dos lecturas, la pendiente es el cambio de frecuencia dividido por el tiempo transcurrido.
-
-En el dibujo, separamos las muestras: la secante cambia de inclinación. Reducimos el intervalo y la secante se acerca a la tangente. En el límite aparece la derivada, la rapidez de cambio en ese instante.
-
-Pero un relé no recibe un límite matemático. Recibe números, separados por un periodo de muestreo. Esa diferencia importa: la aproximación tiene que ser suficientemente rápida para reaccionar y suficientemente estable para no confundir ruido con una emergencia.
-
-**Visual**
-
-Una señal recorre la pantalla como una cinta de medición. Un sensor toma muestras luminosas. Líneas secantes conectan pares de muestras; una cámara virtual se acerca y el segmento gira hacia la tangente. La etiqueta \(\Delta f/\Delta t\) se convierte en \(df/dt\), y luego vuelve a la forma discreta \((f_k-f_{k-1})/\Delta t\) al aparecer el relé real.
-
-## 4. La misma idea en seis lugares (01:28–02:03)
+### Escena 2 — Un valor y una rapidez cuentan historias distintas
 
 **Narración**
 
-La pendiente aparece cada vez que preguntamos qué tan rápido cambia algo.
+Una frecuencia puede estar por debajo de su valor habitual y, aun así, estar recuperándose. También puede estar cerca de lo normal y caer con una rapidez preocupante. El número que muestra el medidor responde «¿cuánto vale ahora?». La tasa de cambio responde otra pregunta: «¿qué tan rápido se está moviendo ese valor?».
 
-En una red, la pendiente de la energía acumulada es potencia.
+La frecuencia se mide en hercios. Su tasa de cambio se mide en hercios por segundo. No son dos formas de escribir la misma cantidad: una describe un estado; la otra, cómo evoluciona ese estado.
 
-En un circuito, la corriente describe cómo cambia la carga.
+**Dirección visual**
 
-En control, una señal de cambio ayuda a corregir el rumbo.
+Dos paneles sincronizados: a la izquierda, un valor instantáneo que se mantiene fijo; a la derecha, dos señales que pasan por el mismo valor pero tienen pendientes diferentes. La cámara debe detenerse en la diferencia entre altura e inclinación, no en decoraciones de la red.
 
-En mecánica, derivar posición da velocidad, y derivar otra vez da aceleración.
+**Fidelidad**: no comparar Hz y Hz/s como magnitudes intercambiables. Mantener unidades visibles en todos los rótulos.
 
-En un reactor químico, la concentración revela la velocidad de reacción.
-
-Y al entrenar un modelo, el gradiente indica hacia dónde puede bajar la pérdida.
-
-Seis sistemas distintos. La misma pregunta: ¿cuánto cambia una cantidad cuando avanza otra?
-
-**Visual**
-
-Montaje continuo de seis microescenas: rueda de medidor que acumula energía y aguja de potencia; condensador que carga y flechas de corriente; dron que corrige trayectoria con una señal de control; esfera que se mueve y deja estelas de posición/velocidad; reactor transparente con partículas que reaccionan; esfera que desciende por un relieve de pérdida. Cada escena entrega una línea luminosa a la siguiente y conserva un elemento visual común: dos muestras y su pendiente.
-
-## 5. Caso de la red británica (02:04–03:42)
+### Escena 3 — De una secante a la derivada
 
 **Narración**
 
-Volvamos al nueve de agosto de dos mil diecinueve. El rayo no fue toda la historia: la línea se despejó, pero coincidieron pérdidas de generación en Hornsea y Little Barford.
+Un instrumento no observa una señal en todos los instantes posibles. Registra muestras. Si tomamos dos lecturas, podemos calcular cuánto cambió la frecuencia y dividirlo por el tiempo transcurrido. Esa razón es la pendiente de una secante.
 
-Al caer la frecuencia, una protección llamada RoCoF —rapidez de cambio de frecuencia— detectó una variación grande.
+Al acercar los instantes de medición, la secante puede aproximarse a la tangente de la curva. Cuando existe el límite correspondiente, obtenemos la derivada: la tasa de cambio instantánea.
 
-Los informes estiman que unos trescientos cincuenta megavatios de generación distribuida se desconectaron por RoCoF.
+Un relé real no recibe una derivada escrita en una pizarra. Trabaja con señales medidas, procesamiento, filtros y lógica de protección. La diferencia finita nos ayuda a comprender la idea, pero no pretende describir por completo el algoritmo de cada dispositivo.
 
-Más tarde, al caer la frecuencia por debajo de cuarenta y ocho coma ocho hercios, actuó el deslastre automático de demanda. El operador reportó novecientos treinta y un megavatios de demanda desconectada.
+**Dirección visual**
 
-El relé no dibuja una tangente perfecta. Compara lecturas: frecuencia ahora menos frecuencia antes, dividido por el tiempo entre ambas. Eso es una secante aplicada a datos.
+Mostrar una señal con dos muestras, construir la secante y reducir el intervalo. La pendiente se transforma hacia la tangente. Después, recuperar la señal muestreada y el cociente discreto para recordar que una medición real trabaja con muestras y ventanas finitas.
 
-Si usa una ventana muy corta, responde deprisa, pero el ruido puede exagerar la pendiente.
 
-Si la ventana es larga, la medida se suaviza, pero puede reaccionar tarde.
+f'(t)=\lim_{h\to0}\frac{f(t+h)-f(t)}{h}
 
-Hay otra protección que conviene no confundir con RoCoF. El desplazamiento vectorial observa un salto del ángulo de fase, no la pendiente de la frecuencia. En equipos antiguos se usó históricamente un umbral de seis grados.
+**Fidelidad**: usar la definición de derivada solo bajo las condiciones de existencia del límite. La forma discreta `Δf/Δt` es una aproximación didáctica; no afirmar que todos los relés usan solo dos muestras.
 
-A veces se compara con veinte grados, pero esa cifra corresponde al ride-through de IEEE 1547-2018, otra norma y otro contexto. No significa que Gran Bretaña recomendara configurar RoCoF a veinte grados.
-
-La lección no es «hacer la ventana lo más pequeña posible». Es medir con una ventana apropiada, entender qué protección está actuando y conocer los límites del instrumento.
-
-**Visual**
-
-La red animada se reconstruye como una secuencia esquemática con rótulos «pérdida de generación», «RoCoF: Δf/Δt» y «LFDD: demanda». El medidor dibuja muestras antes/después y su secante. En una escena separada, una rueda/fasor cambia de ángulo; se etiqueta VECTOR SHIFT y se contrasta con la lectura de frecuencia ROCOF. Las cifras aparecen junto al evento exacto que describen, con nota visual «estimación del informe» cuando corresponda.
-
-## 6. Casos diarios y promedio de siete días (03:43–04:24)
+### Escena 4 — La primera perturbación y el umbral de RoCoF
 
 **Narración**
 
-La misma idea sirve para leer una epidemia. Si trazamos casos acumulados, su pendiente representa cuántos casos nuevos se notifican por unidad de tiempo. Pero los reportes diarios pueden oscilar por retrasos y ciclos semanales; un lunes puede reunir notificaciones atrasadas del fin de semana.
+En el evento británico, la primera pérdida no tuvo una sola causa. Unos ciento cincuenta megavatios de generación distribuida dejaron de aportar potencia tras una protección por desplazamiento vectorial. Casi al mismo tiempo, Hornsea uno redujo su generación y una unidad de vapor de Little Barford se desconectó. En conjunto, las pérdidas iniciales superaron los mil ciento treinta megavatios en alrededor de un segundo.
 
-Un promedio móvil de siete días reduce esa oscilación. Visto sobre la curva acumulada, equivale a medir la pendiente de una secante que abarca una semana: el cambio total de casos acumulados dividido por siete días.
+La frecuencia cayó con una rapidez superior a cero coma ciento veinticinco hercios por segundo. Ese es el umbral de RoCoF que importa para nuestra historia: una tasa, no un valor de frecuencia. Ofgem estimó que entre trescientos cincuenta y cuatrocientos treinta megavatios adicionales de generación distribuida se dispararon por protecciones antiguas sensibles a esa rapidez de cambio.
 
-La curva que ves aquí es sintética: la inventamos para mostrar el efecto del calendario, no son casos reales ni una afirmación epidemiológica.
+**Dirección visual**
 
-**Visual**
+Una línea de tiempo con tres capas separadas: vector shift ≈150 MW; Hornsea 1 −737 MW; Little Barford vapor −244 MW. Después, una banda marcada `RoCoF > 0.125 Hz/s` y una anotación «350–430 MW adicionales estimados». La voz no debe leer cada cifra de la pantalla.
 
-Una cinta transportadora lleva fichas de casos a una pila acumulada. Las entregas llegan en pulsos irregulares durante la semana; una ventana móvil de siete casillas las promedia y mueve una aguja de tendencia. Se muestran claramente las etiquetas «datos sintéticos», «casos acumulados» y «promedio diario en 7 días».
+**Fidelidad**: los 150 MW no son RoCoF; vector shift responde a desplazamiento angular/fase de tensión. Los 350–430 MW son una estimación, no una medición exacta. Las pérdidas iniciales >1,130 MW son la suma de 150+737+244, pero no sumar esa suma con el rango estimado como si fuera una única medición simultánea. El umbral se expresa en Hz/s.
 
-## 7. ¿Cuánto conviene acercarse? (04:25–05:18)
-
-**Narración**
-
-Hasta aquí podría parecer que debemos hacer cada vez más pequeño el intervalo. Con datos perfectos, la secante se acerca a la tangente. Pero una medición real también trae ruido.
-
-Al estimar una pendiente, el error de aproximación suele bajar cuando reducimos el intervalo. En cambio, el ruido de las lecturas se divide por ese intervalo: cuanto más pequeño, más puede amplificarse. Sumamos ambos efectos y aparece un compromiso. Ni la ventana más grande ni la más pequeña tiene por qué ser la mejor.
-
-Mira el laboratorio simulado. La partícula representa el error total. En este ejemplo sintético, el mínimo aparece cerca de dos centésimas de segundo. Ese valor depende de la señal, el sensor y el nivel de ruido; no es una regla para todos los sistemas.
-
-Elegir el intervalo es una decisión de ingeniería: cambia con lo que medimos y con el instrumento que tenemos.
-
-**Visual**
-
-Un técnico animado ajusta una perilla de intervalo. Una señal ideal y una señal ruidosa se separan en capas. Al disminuir el intervalo, una cinta métrica reduce el error de aproximación, mientras el ruido se amplifica en un segundo canal. Ambos canales se combinan en una superficie animada con un valle; una partícula rueda hasta el mínimo. Rótulo permanente: «simulación sintética; mínimo ilustrativo».
-
-## 8. Cierre y puente al laboratorio (05:19–05:51)
+### Escena 5 — La caída se frena… y después vuelve a caer
 
 **Narración**
 
-Quédate con tres ideas.
+La frecuencia no siguió cayendo sin interrupción. La respuesta automática frenó la primera caída cerca de cuarenta y nueve coma uno hercios, alrededor de veinticinco segundos después de la falla. Luego se recuperó parcialmente y alcanzó una meseta cercana a cuarenta y nueve coma dos hercios.
 
-Una: la derivada describe una rapidez de cambio y se estima en la práctica con secantes sobre datos muestreados.
+Pero aproximadamente un minuto después de la perturbación, una turbina de gas de Little Barford perdió otros doscientos diez megavatios. La frecuencia volvió a descender. Cerca de cuarenta y nueve hercios se registró además una reducción neta de generación de unos doscientos megavatios, cuya causa exacta no pudo identificarse con certeza.
 
-Dos: el intervalo de muestreo influye en el equilibrio entre aproximación, ruido y rapidez de respuesta.
+Cuando la frecuencia cayó por debajo de cuarenta y ocho coma ocho hercios, se activó el esquema automático de desconexión de demanda, LFDD.
 
-Y tres: en el Laboratorio uno vas a explorar esa sucesión de secantes, fijar un criterio de error épsilon y escribir el código que lo comprueba.
+**Dirección visual**
 
-Antes de programar, prueba el simulador: cambia el intervalo y observa qué mejora y qué empeora. La pregunta que nos llevamos es esta: ¿qué tan cerca basta?
+La curva cronológica debe tener cuatro fases explícitas: caída inicial; frenado alrededor de 49.1 Hz; recuperación/meseta alrededor de 49.2 Hz; segundo descenso después de la pérdida de GT1A de 210 MW y la reducción adicional alrededor de 49 Hz. Solo entonces aparece la línea umbral de 48.8 Hz y se ilumina LFDD.
 
-**Visual**
+**Fidelidad**: los tiempos y valores son los reportados por Ofgem. La reducción cercana a 200 MW alrededor de 49 Hz tiene causa no identificada con precisión; no atribuirla categóricamente a una unidad específica.
 
-Las seis microescenas regresan como nodos conectados por una curva. La partícula del laboratorio se transforma en un cursor que mueve el intervalo de las secantes. Aparece la consigna del laboratorio y queda en pantalla una pausa para pensar.
+### Escena 6 — LFDD mira el valor, no la pendiente
 
----
+**Narración**
 
-**Notas de producción:** voz conversacional, no lectura de diapositivas; las indicaciones visuales no se narran. Tiempos provisionales: ajustar con voz real/sintética. Evitar presentar el video como reconstrucción documental exacta; las gráficas del evento serán esquemáticas y las de COVID/error, sintéticas.
+Aquí aparecen dos mecanismos que no debemos confundir. RoCoF responde a la rapidez con que cambia la frecuencia. LFDD se activa cuando la frecuencia cruza un umbral de valor: cuarenta y ocho coma ocho hercios.
+
+El informe final de Ofgem registra ochocientos noventa y dos megavatios de demanda neta desconectada en las redes locales. El informe técnico contemporáneo de ESO recoge novecientos treinta y un megavatios reportados por los operadores de distribución. Son cifras con bases de registro distintas; no se suman ni se sustituyen una por otra.
+
+Y hay otra diferencia: el sistema de transmisión observó una reducción neta mucho menor, porque también se perdió generación distribuida. Demanda desconectada y generación que deja de producir no son la misma magnitud.
+
+**Dirección visual**
+
+Separar en tres paneles no aditivos: (1) RoCoF `Hz/s`; (2) LFDD `48.8 Hz`; (3) dos registros publicados: `892 MW netos, Ofgem final` y `931 MW reportados por DNO, ESO técnico`. Añadir una nota secundaria sobre ≈350 MW observados desde transmisión y la interpretación de generación distribuida adicional. Nunca utilizar una barra apilada que sugiera sumas.
+
+**Fidelidad**: 892 MW corresponde a demanda neta desconectada en redes locales en el informe final de Ofgem; 931 MW corresponde al valor de demanda reportado por DNO en el informe técnico ESO. El ≈350 MW visto desde transmisión es otra base de observación. No confundir estos valores ni presentarlos como mediciones equivalentes.
+
+### Escena 7 — Leer la curva también exige mirar el ruido
+
+**Narración**
+
+La curva de frecuencia cuenta una historia, pero las mediciones reales no son una línea perfecta. Cada lectura puede contener ruido. Si usamos una ventana demasiado corta, la estimación de la pendiente puede reaccionar a fluctuaciones pequeñas. Si usamos una ventana demasiado amplia, la respuesta puede llegar tarde y ocultar un cambio rápido.
+
+Por eso estimar una tasa de cambio exige equilibrar resolución temporal y sensibilidad al ruido. No existe una ventana universal que sea óptima para todos los sensores, señales y sistemas de protección.
+
+**Dirección visual**
+
+Usar la misma señal de frecuencia, ahora con puntos de muestreo y ruido sintético añadido. Comparar una ventana corta y una larga: la primera produce una pendiente más nerviosa; la segunda suaviza, pero retrasa la respuesta. Rotular «señal sintética para explicar el muestreo»; no insertar datos COVID ni fechas ajenas al evento.
+
+**Fidelidad**: los datos de ruido son sintéticos. No mostrar un intervalo óptimo numérico ni un mínimo de 0.02 s sin un modelo reproducible con parámetros y fuente. El promedio móvil es un suavizado de ventana, no la derivada instantánea.
+
+### Escena 8 — La pendiente también permite leer un costo
+
+**Narración**
+
+La misma idea sirve para estudiar una decisión. En el Laboratorio dos se modela el costo de operar una bomba como `J(q)=0,4q²+50/q`. Su derivada es `J'(q)=0,8q−50/q²`: indica cómo cambia el costo cuando modificamos el caudal.
+
+En `q=2`, la pendiente vale menos diez coma nueve; cerca de ese punto, aumentar el caudal reduce el costo. En `q=5`, vale dos; allí, aumentarlo eleva el costo. Esa lectura del signo es una parte de la decisión, no la solución completa.
+
+En el laboratorio definirás el intervalo de caudal admisible, compararás la búsqueda numérica del mínimo con la condición de primer orden y observarás cómo cambian la decisión y el costo al variar los parámetros del modelo. La recomendación deberá respetar las restricciones y explicar qué información haría falta para usarla en una planta real.
+
+**Dirección visual**
+
+Transformar la señal de frecuencia en la curva `J(q)`. Mostrar dos tangentes: una descendente en q=2 con J′(2)=−10.9 y otra ascendente en q=5 con J′(5)=2. No revelar aún el punto mínimo. El cursor recorre la curva y deja la pregunta de optimización.
+
+**Fidelidad**: utilizar los valores del Laboratorio 2. No asignar unidades físicas que el laboratorio no especifica. No anticipar el valor óptimo de V005.
+
+### Escena 9 — La pregunta correcta depende de lo que cambia
+
+**Narración**
+
+Una frecuencia puede estar baja y recuperándose; otra puede estar cerca de su valor habitual y cayendo con rapidez. Una pendiente no es el valor de una señal: describe cómo cambia.
+
+En el Laboratorio dos usarás esa lectura para analizar el costo de operación de una bomba, comparar métodos de búsqueda y justificar un caudal dentro de un intervalo admisible. La derivada convierte la pendiente en información para decidir; los datos y las restricciones determinan si esa decisión tiene sentido en la aplicación.
+
+**Dirección visual**
+
+Volver a la curva de frecuencia y superponer una tangente en dos momentos: caída pronunciada y meseta. Terminar con la misma línea visual de V005, donde la pendiente se interpreta como cambio del costo.
+
+**Fidelidad**: cierre conceptual sin introducir una nueva aplicación ni un nuevo método.
+
+## Cierre editorial y de documentación
+
+- El ID y la unidad operativa se conservan como aparecen en el catálogo; el rótulo de unidad no necesita pronunciarse en la voz.
+- La biblia de voz identifica a Andrés como voz aprobada; la ficha histórica que menciona Kokoro `em_alex` se conserva como antecedente no vigente. No se graba ni sintetiza voz en esta etapa.
+- La escena 5 y la 6 separan cronología y mecanismos para evitar una pared de cifras.
+- No se modifica el máster piloto ni se producen escenas nuevas, animatics o renders.

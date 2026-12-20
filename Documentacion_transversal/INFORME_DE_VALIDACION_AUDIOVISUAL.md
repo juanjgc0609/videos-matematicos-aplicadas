@@ -1,7 +1,7 @@
 # Informe de validación audiovisual
 
-- La matriz maestra contiene 28 códigos consecutivos V000–V027 y sus relaciones curriculares.
-- V000 es el corte de derivadas; V001, el corte de integrales. `ffprobe` confirma H.264/AAC, 1920×1080, 30 fps. Duración: V000 363.301 s; V001 361.168 s.
-- Ambos MP4 se reproducen como videos embebidos en la página MyST de Aplicadas I.
-- V002–V027 tienen guion/storyboard organizados en sus cursos, pero continúan en revisión de narración y no se catalogan como cortes producidos.
-- Las fuentes de Manim están separadas en su ZIP de producción y excluidas de los paquetes estudiantiles y de Pages.
+- La matriz maestra contiene 28 códigos consecutivos V000–V027 y su trazabilidad curricular.
+- Las exportaciones históricas de V000/V001 tienen registros técnicos en la matriz; esos registros no se presentan como validación de los guiones actualizados.
+- V000: el guion y el storyboard del cierre nombran el Laboratorio 2 real (optimización de caudal, búsqueda numérica, condición de primer orden y sensibilidad). Las escenas/audios existentes son anteriores al guion v1.5.
+- V001: el cierre del texto y de la fuente Manim ahora describe las dos partes del Laboratorio 3 (cuadratura de energía y enfriamiento de Newton con Euler). Audio y timestamps de escena 9 continúan con la versión anterior y requieren regeneración/alineación.
+- No se renderizó ni se revisó un nuevo corte completo. V000/V001 requieren corte de revisión antes de cualquier máster o publicación.

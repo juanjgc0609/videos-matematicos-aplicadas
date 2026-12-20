@@ -1,9 +1,9 @@
 # Estado real de producción audiovisual
 
-| Etapa | Códigos | Estado verificable |
-|---|---|---|
-| Corte final aprobado | V000, V001 | MP4 integrados y visibles en el catálogo web de Aplicadas I. |
-| Guion/storyboard en revisión narrativa | V002–V027 | Material editorial integrado en carpetas por código y reflejado en matrices. |
-| Voz, animación y sincronización | V002–V027 | No se reportan como producidos; quedan para después del cierre narrativo. |
+| Episodio | Estado verificable |
+|---|---|
+| V000 | Guion v1.5; su cierre quedó alineado con el Laboratorio 2 real. Las escenas anteriores se conservan; solo se ajustó el cierre para mostrar el Laboratorio 2 real. Falta actualizar la voz/sincronía del cierre y preparar el corte de revisión. El MP4 anterior no contiene ese cierre actualizado. |
+| V001 | Se conserva la estructura y las escenas 1–8. La escena 9 se ajustó a Laboratorio 3: cuadratura de energía y enfriamiento de Newton con Euler. Audio y marcas temporales previas de esa escena ya no corresponden al texto nuevo; falta regenerar voz, realinear y preparar el corte de revisión. |
+| V002–V027 | Guiones/storyboards organizados por curso; producción audiovisual pendiente. |
 
-La estructura separa preproducción escrita de material publicado. Las decisiones de voz, escena, animación, mezcla y subtitulado deben partir de guiones aprobados, manteniendo la trazabilidad del episodio y del laboratorio relacionado.
+No se ha generado ni aprobado un nuevo corte o máster de V000/V001 en esta revisión. Las exportaciones anteriores no se presentan como cortes vigentes.

@@ -6,7 +6,7 @@ project:
   description: Material interactivo y reproducible para el curso Matemáticas Aplicadas IV de la Universidad Icesi.
   keywords: [matematicas, aplicadas, jupyter-book, modelacion, python, docencia]
   authors:
-    - name: 'Editores: Angela Villota y Aníbal Sosa'
+    - name: 'Editores: Aníbal Sosa'
   settings:
     output_matplotlib_strings: remove
   github: https://github.com/Icesi-MA/Matematicas-Aplicadas-IV

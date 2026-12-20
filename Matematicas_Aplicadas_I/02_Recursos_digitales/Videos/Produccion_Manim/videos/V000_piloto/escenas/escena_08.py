@@ -1,4 +1,4 @@
-"""Cierre visual de V000: tres ideas, un laboratorio y un mosaico de aplicaciones."""
+"""Cierre visual de V000: secantes, muestreo y optimización aplicada del caudal."""
 
 import json
 from pathlib import Path
@@ -124,100 +124,57 @@ class CierreYLaboratorio(Scene):
         self.play(window_value.animate.set_value(3.2), Indicate(long_reading, color=cyan),
                   FadeIn(balance), run_time=remaining * 0.53, rate_func=smooth)
 
-        # Idea 3: un panel de laboratorio conserva las secantes mientras h se ajusta.
-        lab_title = title("3 · EL LABORATORIO TE DEJA COMPROBARLO")
-        panel_box = RoundedRectangle(width=3.65, height=3.8, corner_radius=0.16,
+        # Final aplicado: el Laboratorio 2 optimiza el caudal de una bomba dentro de restricciones.
+        lab_title = title("LABORATORIO 2 · OPTIMIZAR UN CAUDAL ADMISIBLE")
+        panel_box = RoundedRectangle(width=4.0, height=3.8, corner_radius=0.16,
                                      color="#54718B", fill_color=panel, fill_opacity=0.96)
-        panel_box.move_to(LEFT * 4.75 + DOWN * 0.35)
-        lab_heading = Text("LABORATORIO 1", font_size=17, color=amber, weight=BOLD)
-        lab_heading.move_to(panel_box.get_top() + DOWN * 0.42)
-        code_lines = VGroup(
-            Text("elige h", font_size=16, color=cyan),
-            Text("calcula m(h)", font_size=16, color=white),
-            Text("comprueba el error", font_size=16, color=white),
-        ).arrange(DOWN, aligned_edge=LEFT, buff=0.30)
-        code_lines.move_to(panel_box.get_center() + UP * 0.32)
-        epsilon = MathTex(r"|m_n-L|<\varepsilon", color=amber, font_size=25)
-        epsilon.move_to(panel_box.get_center() + DOWN * 1.25)
+        panel_box.move_to(LEFT * 4.3 + DOWN * 0.35)
+        lab_heading = Text("COSTO MODELADO", font_size=16, color=amber, weight=BOLD)
+        lab_heading.move_to(panel_box.get_top() + DOWN * 0.43)
+        objective = MathTex(r"J(q;a,b)=a q^2+\frac{b}{q}", color=white, font_size=27)
+        objective.move_to(panel_box.get_center() + UP * 0.7)
+        derivative = MathTex(r"J'(q)=2aq-\frac{b}{q^2}", color=cyan, font_size=25)
+        derivative.move_to(panel_box.get_center() + DOWN * 0.05)
+        analytic = MathTex(r"q_*=(b/2a)^{1/3}", color=amber, font_size=23)
+        analytic.move_to(panel_box.get_center() + DOWN * 0.85)
+        note = Text("contrastar con búsqueda acotada", font_size=14, color=white)
+        note.move_to(panel_box.get_center() + DOWN * 1.45)
 
-        axes3 = Axes(x_range=[0, 10, 2], y_range=[-1.5, 1.5, 1], x_length=5.9, y_length=2.45,
-                     axis_config={"color": "#54718B", "include_ticks": False}, tips=False)
-        axes3.move_to(RIGHT * 2.25 + DOWN * 0.2)
-        curve3 = axes3.plot(f, x_range=[0, 10], color=cyan, stroke_width=3.5)
-        h_lab = ValueTracker(2.8)
-        x_lab = 4.2
-        q0 = axes3.c2p(x_lab, f(x_lab))
-        def q1():
-            return axes3.c2p(x_lab + h_lab.get_value(), f(x_lab + h_lab.get_value()))
-        lab_dot0 = Dot(q0, radius=0.08, color=amber)
-        lab_dot1 = always_redraw(lambda: Dot(q1(), radius=0.08, color=amber))
-        def lab_secant_line(interval, color=amber, width=4, opacity=1):
-            slope = (f(x_lab + interval) - f(x_lab)) / interval
-            return Line(axes3.c2p(0.7, f(x_lab) + slope * (0.7 - x_lab)),
-                        axes3.c2p(9.3, f(x_lab) + slope * (9.3 - x_lab)),
-                        color=color, stroke_width=width, stroke_opacity=opacity)
-        lab_secant = always_redraw(lambda: lab_secant_line(h_lab.get_value()))
-        lab_tangent = axes3.plot(lambda x: f(x_lab) + tangent_slope * (x - x_lab),
-                                 x_range=[0.7, 9.3], color=white, stroke_width=3)
-        trails3 = VGroup(*[
-            lab_secant_line(hh, width=2.1, opacity=0.26)
-            for hh in [2.8, 2.25, 1.75, 1.25, 0.88, 0.55, 0.35]
+        q_min, q_max = 1.0, 10.0
+        a_value, b_value = 0.4, 50.0
+        cost = lambda q: a_value * q**2 + b_value / q
+        q_star = (b_value / (2 * a_value)) ** (1 / 3)
+        axes3 = Axes(x_range=[q_min, q_max, 1], y_range=[0, 42, 10], x_length=6.35, y_length=3.0,
+                     axis_config={"color": "#54718B", "include_ticks": True, "font_size": 13}, tips=False)
+        axes3.move_to(RIGHT * 2.25 + DOWN * 0.25)
+        curve = axes3.plot(cost, x_range=[q_min, q_max], color=cyan, stroke_width=3.5)
+        qdot = Dot(axes3.c2p(q_star, cost(q_star)), radius=0.095, color=amber)
+        min_line = DashedLine(axes3.c2p(q_star, 0), axes3.c2p(q_star, cost(q_star)),
+                              color=amber, stroke_width=2.5)
+        admissible = Line(axes3.c2p(q_min, 0), axes3.c2p(q_max, 0), color=red, stroke_width=8)
+        admissible_label = Text("intervalo de operación admisible", font_size=13, color=red)
+        admissible_label.next_to(axes3, DOWN, buff=0.12)
+        min_label = MathTex(r"q_*\approx3.97", color=amber, font_size=20)
+        min_label.next_to(qdot, UP, buff=0.12)
+        axes_label = Text("caudal q", font_size=14, color=muted).next_to(axes3.x_axis, DOWN, buff=0.28)
+        search_dots = VGroup(*[
+            Dot(axes3.c2p(float(q), cost(float(q))), radius=0.045, color=white)
+            for q in np.linspace(q_min, q_max, 21)
         ])
-        slider = Line(RIGHT * 0.0 + DOWN * 2.55, RIGHT * 5.25 + DOWN * 2.55,
-                      color="#54718B", stroke_width=4)
-        slider_dot = always_redraw(lambda: Dot(
-            slider.get_start() + (slider.get_end() - slider.get_start()) *
-            ((h_lab.get_value() - 0.35) / 2.45), radius=0.14, color=amber,
-        ))
-        lab_group = VGroup(lab_title, panel_box, lab_heading, code_lines, epsilon,
-                           axes3, curve3, lab_dot0, lab_dot1, lab_secant, lab_tangent, trails3, slider, slider_dot)
+        q_range = VGroup(
+            Text("a = 0.4", font_size=14, color=white),
+            Text("b = 50", font_size=14, color=white),
+            Text("al cambiar los parámetros, cambia la decisión", font_size=13, color=muted),
+        ).arrange(DOWN, buff=0.13).move_to(RIGHT * 2.2 + DOWN * 2.65)
+        lab_group = VGroup(lab_title, panel_box, lab_heading, objective, derivative, analytic, note,
+                           axes3, curve, qdot, min_line, admissible, admissible_label, min_label, axes_label,
+                           search_dots, q_range)
         remaining = enter(3, lab_title, tradeoff_group, FadeIn(panel_box), FadeIn(lab_heading),
-                          FadeIn(code_lines), Write(epsilon), Create(axes3), Create(curve3),
-                          FadeIn(lab_dot0), FadeIn(lab_dot1), FadeIn(trails3), Create(lab_secant),
-                          Create(lab_tangent), Create(slider), FadeIn(slider_dot))
-        for next_h in [2.25, 1.75, 1.25, 0.88, 0.55, 0.35]:
-            self.play(h_lab.animate.set_value(next_h), run_time=remaining / 6, rate_func=smooth)
-        self.bring_to_front(lab_secant, lab_dot0, lab_dot1, slider_dot)
-
-        # El simulador deja paso a un mosaico de sistemas, no a otra gráfica de cierre.
-        montage_title = title("ANTES DE PROGRAMAR, CAMBIA EL INTERVALO")
-        centers = [
-            LEFT * 4.7 + UP * 1.45, ORIGIN + UP * 1.45, RIGHT * 4.7 + UP * 1.45,
-            LEFT * 4.7 + DOWN * 1.15, DOWN * 1.15, RIGHT * 4.7 + DOWN * 1.15,
-        ]
-        names = ["RED", "CIRCUITO", "CONTROL", "MECÁNICA", "REACCIÓN", "MODELO"]
-        tiles = VGroup()
-        for c, name in zip(centers, names):
-            shell = RoundedRectangle(width=2.65, height=1.72, corner_radius=0.13,
-                                     color="#31536B", fill_color=panel, fill_opacity=0.72).move_to(c)
-            label = Text(name, font_size=13, color=muted, weight=BOLD).next_to(shell, DOWN, buff=0.05)
-            tiles.add(VGroup(shell, label))
-        # Distinct, compact symbols avoid repeating a single graph animation.
-        symbols = VGroup(
-            VGroup(Line(centers[0] + LEFT * 0.4 + DOWN * 0.15, centers[0] + RIGHT * 0.35 + UP * 0.22,
-                       color=cyan, stroke_width=3), Dot(centers[0] + RIGHT * 0.35 + UP * 0.22, color=amber)),
-            VGroup(Line(centers[1] + LEFT * 0.5 + UP * 0.2, centers[1] + LEFT * 0.1 + UP * 0.2,
-                       color=cyan, stroke_width=4), Line(centers[1] + RIGHT * 0.1 + UP * 0.2,
-                       centers[1] + RIGHT * 0.5 + UP * 0.2, color=cyan, stroke_width=4),
-                  VGroup(*[Dot(centers[1] + [0, y, 0], radius=0.06, color=amber) for y in [-0.2, 0.0, 0.2]])),
-            VGroup(Arrow(centers[2] + LEFT * 0.45, centers[2] + RIGHT * 0.45, color=amber, buff=0,
-                         stroke_width=3), Circle(radius=0.15, color=cyan).move_to(centers[2])),
-            VGroup(Line(centers[3] + LEFT * 0.55 + DOWN * 0.25, centers[3] + RIGHT * 0.5 + DOWN * 0.25,
-                       color=muted, stroke_width=3), Dot(centers[3] + RIGHT * 0.25 + DOWN * 0.25,
-                                                        radius=0.16, color=amber)),
-            VGroup(Arc(radius=0.48, angle=PI, color=cyan, stroke_width=3).move_arc_center_to(centers[4] + DOWN * 0.2),
-                  *[Dot(centers[4] + [x, y, 0], radius=0.07, color=amber if i % 2 == 0 else cyan)
-                    for i, (x, y) in enumerate([(-0.3, 0.0), (0, 0.2), (0.3, -0.1)])]),
-            VGroup(*[Dot(centers[5] + [x, y, 0], radius=0.07, color=cyan)
-                    for x, y in [(-0.5, -0.15), (-0.15, 0.15), (0.15, -0.05), (0.48, 0.28)]],
-                  Line(centers[5] + LEFT * 0.6 + DOWN * 0.3, centers[5] + RIGHT * 0.6 + UP * 0.3,
-                       color=amber, stroke_width=2.5)),
-        )
-        question = Text("¿QUÉ TAN CERCA BASTA?", font_size=30, color=white, weight=BOLD)
-        question.move_to(DOWN * 3.25)
-        montage_group = VGroup(montage_title, tiles, symbols, question)
-        remaining = enter(4, montage_title, lab_group, FadeIn(tiles), FadeIn(symbols), FadeIn(question))
-        self.play(LaggedStart(*[Indicate(symbol, color=amber, scale_factor=1.12) for symbol in symbols],
-                              lag_ratio=0.12), run_time=remaining * 0.66)
-        self.play(Indicate(question, color=cyan), run_time=remaining * 0.34)
+                          Write(objective), Write(derivative), Write(analytic), FadeIn(note),
+                          Create(axes3), Create(curve), Create(admissible), FadeIn(admissible_label),
+                          Create(min_line), FadeIn(qdot), FadeIn(min_label), FadeIn(axes_label))
+        self.play(LaggedStart(*[FadeIn(dot, scale=0.55) for dot in search_dots], lag_ratio=0.025),
+                  run_time=max(0.6, remaining * 0.3))
+        self.play(FadeIn(q_range), Indicate(qdot, color=amber), Indicate(admissible, color=red),
+                  run_time=max(0.6, remaining * 0.3))
         self.play(FadeOut(Group(*self.mobjects)), run_time=0.35)

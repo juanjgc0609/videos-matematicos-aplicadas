@@ -1,0 +1,4 @@
+interface:
+  display_name: "Ecosistema Matemáticas Aplicadas"
+  short_description: "Gobierna y conecta los cursos I–IV"
+  default_prompt: "Usa $matematicas-aplicadas para auditar o mantener los cursos y sus materiales relacionados, con la fuente curricular y trazabilidad vigentes."

@@ -20,7 +20,7 @@ Añade entradas a `examples/registro_de_correcciones.md` con:
 
 `episodio | síntoma observable | causa raíz | regla universal en una frase | cómo se verifica | clase (universal/módulo/ejemplo/preferencia/episodio) | documentos afectados | estado`
 
-Registra la retroalimentación al recibirla, identifica si ya está en el paquete, y evita duplicar reglas. Cuando un aprendizaje sea universal, incorpora la regla al documento principal y deja en el ejemplo el contexto que la originó. Actualiza checklist afectado. Si el feedback contradice una preferencia previa, toma la indicación vigente del usuario como autoridad y documenta el cambio.
+Registra la retroalimentación al recibirla en la memoria del episodio y, si cambia una regla transversal, también en `Documentacion_transversal/REGISTRO_CORRECCIONES_IA.csv`; identifica si ya está registrada y evita duplicar reglas. Cuando un aprendizaje sea universal, incorpora la regla al documento principal y deja en el ejemplo el contexto que la originó. Actualiza checklist afectado. Si el feedback contradice una preferencia previa, toma la indicación vigente del usuario como autoridad y documenta el cambio.
 
 ## Aprender de errores sin sobregeneralizar
 

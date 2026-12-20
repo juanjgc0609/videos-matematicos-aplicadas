@@ -124,9 +124,9 @@ Usar la misma señal de frecuencia, ahora con puntos de muestreo y ruido sintét
 
 La misma idea sirve para estudiar una decisión. En el Laboratorio dos se modela el costo de operar una bomba como `J(q)=0,4q²+50/q`. Su derivada es `J'(q)=0,8q−50/q²`: indica cómo cambia el costo cuando modificamos el caudal.
 
-En `q=2`, la pendiente vale menos diez coma nueve; cerca de ese punto, aumentar el caudal reduce el costo. En `q=5`, vale dos; allí, aumentarlo eleva el costo. La pendiente nos dice hacia dónde cambia la función, aunque todavía no hemos demostrado dónde está el mínimo.
+En `q=2`, la pendiente vale menos diez coma nueve; cerca de ese punto, aumentar el caudal reduce el costo. En `q=5`, vale dos; allí, aumentarlo eleva el costo. Esa lectura del signo es una parte de la decisión, no la solución completa.
 
-Esa será la pregunta del siguiente episodio: cómo localizar una decisión óptima y justificarla dentro de las restricciones del modelo.
+En el laboratorio definirás el intervalo de caudal admisible, compararás la búsqueda numérica del mínimo con la condición de primer orden y observarás cómo cambian la decisión y el costo al variar los parámetros del modelo. La recomendación deberá respetar las restricciones y explicar qué información haría falta para usarla en una planta real.
 
 **Dirección visual**
 
@@ -140,7 +140,7 @@ Transformar la señal de frecuencia en la curva `J(q)`. Mostrar dos tangentes: u
 
 Una frecuencia puede estar baja y recuperándose; otra puede estar cerca de su valor habitual y cayendo con rapidez. Una pendiente no es el valor de una señal: describe cómo cambia.
 
-La derivada convierte esa diferencia en una herramienta para interpretar fenómenos y decisiones. La próxima vez que veas una curva, no mires solamente dónde está. Pregunta también hacia dónde se mueve y qué tan rápido lo hace.
+En el Laboratorio dos usarás esa lectura para analizar el costo de operación de una bomba, comparar métodos de búsqueda y justificar un caudal dentro de un intervalo admisible. La derivada convierte la pendiente en información para decidir; los datos y las restricciones determinan si esa decisión tiene sentido en la aplicación.
 
 **Dirección visual**
 

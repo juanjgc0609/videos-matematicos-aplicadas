@@ -15,7 +15,7 @@ project:
     - "02_Recursos_digitales/Videos/Finales"
   keywords: [matematicas, aplicadas, jupyter-book, modelacion, python, docencia]
   authors:
-    - name: 'Editores: Angela Villota y Aníbal Sosa'
+    - name: Aníbal Sosa (editor académico)
   settings:
     output_matplotlib_strings: remove
   github: https://github.com/Icesi-MA/Matematicas-Aplicadas-IV
@@ -25,6 +25,7 @@ project:
       ref: main
   toc:
     - file: README.md
+    - file: LICENCIA_Y_CREDITOS.md
     - file: 01_Resultados_de_aprendizaje/README.md
     - file: 02_Recursos_digitales/README.md
     - file: 02_Recursos_digitales/Simuladores_y_herramientas/README.md

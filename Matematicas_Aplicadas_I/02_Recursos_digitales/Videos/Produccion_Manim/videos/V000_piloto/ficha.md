@@ -1,33 +1,31 @@
-# Ficha del video piloto
+# Ficha de episodio — V000
 
-- **Código:** V000
-- **Título de trabajo:** La pendiente que puede apagar una ciudad
-- **Curso:** Unidad 1 — Matemáticas Aplicadas
-- **Tema:** La derivada como límite de pendientes de secantes y su estimación con datos muestreados.
-- **Resultado de aprendizaje:** explicar e interpretar una rapidez de cambio como pendiente; estimarla con diferencias finitas; describir el compromiso entre error de aproximación, ruido y periodo de muestreo.
-- **Nivel:** B, con apertura narrativa y animación original.
-- **Pregunta guía:** ¿Cómo puede una pendiente hacer que una protección desconecte una parte de la red eléctrica?
-- **Requisitos previos:** pendiente de una recta, función, lectura de gráfica, cociente de cambios.
-- **Casos:** evento eléctrico de Gran Bretaña del 9 de agosto de 2019; datos diarios de COVID-19 (curva de casos acumulados e incidencia diaria).
-- **Duración estimada:** alrededor de 6 minutos; la narración Alex dura 5 min 50 s y deja pausas para lectura visual.
-- **Tratamiento visual:** animación vectorial original de red eléctrica, relés, medidores y flujo de señal; transformación de secante a tangente; seis viñetas animadas; gráficos generados por código. Las gráficas apoyan la acción y no serán el único recurso visual.
-- **Apertura:** escena inmersiva del evento de red antes de anunciar el tema. Después, una cortinilla sonora original breve y el rótulo «Unidad 1 · Matemáticas Aplicadas».
+- **Título de trabajo vigente:** Cuando la frecuencia cambia demasiado rápido.
+- **Código de producción:** V000.
+- **Curso / unidad operativa de catálogo:** Matemáticas Aplicadas I — Unidad 2.
+- **ID curricular:** `VID-MAI-U2-01`.
+- **Resultado de aprendizaje:** RA3.
+- **Bloque conceptual:** derivada como tasa instantánea de cambio, estimación mediante datos muestreados y compromiso entre resolución temporal y ruido.
+- **Pregunta central:** ¿cómo distinguimos el valor actual de una señal de la rapidez con que está cambiando?
+- **Material y conexión:** referencias de producción originales V000; Laboratorio 2 como transferencia del signo de la pendiente hacia la optimización de V005.
+- **Extensión y duración estimada:** 926 palabras habladas en 9 escenas; 6:23 de locución a 145 ppm y aproximadamente 6:54 con una reserva del 8 % para pausas. No son timestamps ni un plan de montaje.
+- **Escenas del guion:** 9.
+- **Casos utilizados:** perturbación eléctrica de Gran Bretaña del 9 de agosto de 2019; señal sintética de frecuencia con ruido para explicar muestreo. La antigua excursión de COVID-19 ya no forma parte del guion vigente.
+- **Requisitos previos:** funciones, pendiente de una recta, cociente de cambios y lectura de gráficas.
+- **Límites:** `Δf/Δt` es una aproximación didáctica a la tasa; no se presenta como algoritmo universal de los relés. Vector shift, RoCoF y LFDD son mecanismos distintos. No se afirma un intervalo óptimo de muestreo de 0.02 s.
+- **Tratamiento visual escrito:** una sola curva de frecuencia mantiene el hilo; secante a tangente; cronología de caída, frenado, meseta y segundo descenso; umbrales de RoCoF y LFDD separados; ventana corta/larga con ruido sintético; transferencia final a `J(q)` del Laboratorio 2.
+- **Voz de referencia registrada:** Andrés, según la biblia de voz vigente del repositorio Manim. La ficha histórica que menciona Kokoro `em_alex` se conserva como antecedente, no como selección vigente.
+- **Estado:** piloto con guion de trabajo revisado v1.5; no hay máster final V000 en el material recibido. No se ha grabado voz ni producido animación para esta revisión.
 
 ## Verificación matemática y factual
 
-- La pendiente de una secante de \(f\) entre \(t\) y \(t+h\) es \([f(t+h)-f(t)]/h\); bajo las condiciones adecuadas, su límite al tender \(h\) a cero es \(f'(t)\).
-- En señales muestreadas, una diferencia finita aproxima la derivada. El periodo de muestreo no es cero.
-- La protección RoCoF estima el cambio de frecuencia por unidad de tiempo. Vector shift responde a cambios del ángulo de fase; son protecciones distintas.
-- Para el evento británico, distinguir pérdidas de generación, demanda desconectada por LFDD y estimaciones de generación distribuida. No presentar todas como una sola cifra o una secuencia exacta de un segundo.
-- El valor de 6° se contextualiza como umbral históricamente usado por protección vectorial en Gran Bretaña. El valor de 20° se identificará como requisito de ride-through de IEEE 1547-2018, no como recomendación británica.
-- COVID-19: usar únicamente una serie sintética, etiquetada permanentemente como tal; no atribuirle cifras epidemiológicas reales.
-- En el ejemplo de error, declarar modelo, unidades y parámetros. El mínimo cercano a 0,02 s será propiedad de esa simulación sintética, no una regla universal.
+- La pendiente de secante entre `t` y `t+h` es `[f(t+h)-f(t)]/h`; bajo las condiciones apropiadas, su límite cuando `h→0` es `f'(t)`.
+- La frecuencia se expresa en Hz y RoCoF en Hz/s. Un umbral de tasa y un umbral de valor no son intercambiables.
+- En el caso del Laboratorio 2, `J(q)=0.4q²+50/q`; `J'(2)=−10.9` y `J'(5)=2`. El signo de la pendiente permite anticipar si aumentar ligeramente q reduce o aumenta J, sin revelar el óptimo de V005.
+- Para el evento de 2019, las fuentes describen ≈150 MW asociados a vector shift; 350–430 MW adicionales estimados por protecciones RoCoF; caída inicial conjunta superior a 1,130 MW; umbral RoCoF de 0.125 Hz/s; recuperación inicial a ≈49.1/49.2 Hz; pérdida posterior de 210 MW en GT1A; segunda caída y LFDD al cruzar 48.8 Hz.
+- Ofgem final registra 892 MW de demanda neta desconectada localmente; el informe técnico ESO registra 931 MW reportados por DNO. Son bases de registro distintas. La reducción neta de ≈350 MW vista desde transmisión tampoco equivale a esas cifras.
+- No aparece en el guion una cifra de 0.02 s. El compromiso ventana–ruido se ilustra cualitativamente con señal sintética y sin afirmar un óptimo universal.
 
-## Producción
+## Estado de producción
 
-- **Voz:** sintética local Kokoro `em_alex`, elegida por el usuario tras escuchar la muestra.
-- **Acento:** español de la voz seleccionada; revisar pronunciación de nombres propios y siglas durante la audición completa.
-- **Música:** cortinilla de identidad original, breve y con licencia registrada; no imitar una identidad sonora ajena.
-- **Recursos externos:** ninguno visual previsto; diagramas, datos ilustrativos y animaciones propios.
-- **Uso de IA:** apoyo para guion y código visual; contrastar afirmaciones eléctricas con informes oficiales y revisar matemáticas independientemente.
-- **Revisión docente y prueba con estudiantes:** pendientes.
+Esta ficha describe exclusivamente el guion y sus límites. La voz, el animatic, los renders y el máster quedan fuera de esta etapa.

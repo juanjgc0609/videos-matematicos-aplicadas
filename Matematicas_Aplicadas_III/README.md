@@ -3,7 +3,11 @@
 **Universidad Icesi · Curso 11356-CFT**
 Álgebra lineal numérica, problemas inversos y análisis de datos para aplicaciones de ingeniería y ciencias.
 
-El curso desarrolla sistemas lineales, subespacios y ortogonalidad, mínimos cuadrados, métodos espectrales, problemas inversos y análisis de datos. Los once cuadernos presentan los contenidos en la secuencia de aprendizaje del curso.
+El curso desarrolla sistemas lineales, subespacios y ortogonalidad, mínimos cuadrados, métodos espectrales, problemas inversos, análisis de datos y cálculo vectorial aplicado. Los doce cuadernos presentan los contenidos en la secuencia de aprendizaje del curso.
+
+**Editor académico:** Aníbal Sosa
+
+[Licencia y créditos editoriales](LICENCIA_Y_CREDITOS.md)
 
 ## Comienza aquí
 

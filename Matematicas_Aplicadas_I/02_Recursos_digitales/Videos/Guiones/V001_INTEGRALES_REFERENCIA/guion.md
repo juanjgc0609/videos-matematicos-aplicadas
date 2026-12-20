@@ -2,7 +2,7 @@
 
 **Estado:** referencia de producción ya aprobada. Esta copia alinea el guion principal con el texto de voz vigente del máster.
 
-**Fuente canónica de voz:** `narracion_aprobada_por_escena.md`, extraída de `voz_textos_revision.json`. El archivo de narración aprobada y el audio/master no se modifican en esta versión. El antiguo `guion.md` divergente se conserva como `guion_borrador_pre_master_no_vigente.md` para trazabilidad y no debe utilizarse para grabar.
+**Fuente canónica de voz:** `narracion_aprobada_por_escena.md`, extraída de `voz_textos_revision.json`. Se conserva la narración y el montaje de las escenas 1–8; el texto de cierre se actualizó para describir el Laboratorio 3 vigente. El audio y la sincronía del cierre deben regenerarse antes de un nuevo corte. El antiguo `guion.md` divergente se conserva como `guion_borrador_pre_master_no_vigente.md` para trazabilidad y no debe utilizarse para grabar.
 
 **Storyboard de producción:** `storyboard.yaml` (copia de `storyboard_original_fuente.yaml`, enriquecida con los modelos explícitos de potencia y caudal documentados desde el código fuente Manim).
 
@@ -44,11 +44,11 @@ Mira el tanque. Durante seis horas, el caudal baja de catorce a ocho coma ocho m
 
 Pensemos en una población cuya tasa de crecimiento primero sube y luego baja. En ocho años, con seis intervalos de un año y cuatro meses, las sumas izquierda y derecha dan cerca de ciento dos y ciento siete individuos. El cambio exacto del modelo es alrededor de ciento nueve; ambas quedaron por debajo porque el pico ocurrió entre lecturas. [PAUSA REAL] ¿Cómo pudo pasar? En una curva que sube y baja, ninguna suma garantiza quedar a cada lado. Si empezamos con doscientos cincuenta individuos, terminamos cerca de trescientos cincuenta y nueve.
 
-## Escena 9 — Del modelo al laboratorio
+## Escena 9 — Del modelo al Laboratorio 3
 
-Electricidad, agua, movimiento y población: tasas distintas, una estructura común. La cantidad final es la inicial más lo acumulado. Llévate la idea al laboratorio: para equis al cuadrado más uno, entre menos uno y dos, seis rectángulos usan ancho de medio. La suma izquierda da unos cinco coma cuatro; el valor exacto es seis; la derecha, unos seis coma nueve. El punto medio toma la altura de la función en el centro de cada tramo. Así comparamos tres aproximaciones: izquierda, derecha y punto medio. Si duplicas las partes, ¿qué pasa con el ancho y la brecha entre sumas? [PAUSA REAL] Compruébalo en el simulador: medimos, partimos, sumamos y decidimos si basta la precisión.
+Electricidad, agua, movimiento y población: tasas distintas, una estructura común. La cantidad final es la inicial más lo acumulado. En el Laboratorio tres aplicarás estas ideas a dos procesos. Primero estimarás la energía a partir de una potencia cambiante y compararás reglas de cuadratura con una referencia de alta precisión. Después estudiarás el enfriamiento de Newton: implementarás el método de Euler, compararás la trayectoria aproximada con la solución exacta y analizarás cómo el tamaño del paso afecta el error y la estabilidad. No basta con obtener una curva: justificarás qué método responde mejor a cada pregunta.
 
 
 ## Dirección visual y fórmulas de producción
 
-Las indicaciones visuales canónicas permanecen en `storyboard.yaml` y en los archivos de escena Manim del repositorio audiovisual original. Dos modelos que antes faltaban en la ficha se han documentado desde el código fuente: potencia eléctrica del ejemplo de edificio y caudal del tanque. Esto aclara la narración aprobada; no supone regrabarla.
+Las indicaciones visuales canónicas permanecen en `storyboard.yaml` y en los archivos de escena Manim del repositorio audiovisual original. Dos modelos que antes faltaban en la ficha se han documentado desde el código fuente: potencia eléctrica del ejemplo de edificio y caudal del tanque. La documentación del cuerpo se conserva; solo se actualiza el cierre y requiere nueva grabación/sincronía.

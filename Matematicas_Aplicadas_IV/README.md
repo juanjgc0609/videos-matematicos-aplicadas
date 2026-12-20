@@ -5,6 +5,10 @@ Ecuaciones diferenciales ordinarias, estabilidad y calibración de modelos diná
 
 El curso parte de ecuaciones diferenciales ordinarias y problemas de valor inicial, y avanza hacia sistemas dinámicos, estabilidad, métodos numéricos y calibración. Los dieciséis cuadernos presentan los contenidos en la secuencia de aprendizaje del curso.
 
+**Editor académico:** Aníbal Sosa
+
+[Licencia y créditos editoriales](LICENCIA_Y_CREDITOS.md)
+
 ## Comienza aquí
 
 - [Resultados de aprendizaje](01_Resultados_de_aprendizaje/README.md)

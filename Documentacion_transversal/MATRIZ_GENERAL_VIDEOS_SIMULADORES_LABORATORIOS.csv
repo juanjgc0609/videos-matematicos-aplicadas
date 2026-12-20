@@ -1,6 +1,6 @@
-﻿production_id,course,unit,topic,laboratory,notebooks,simulators,assessment,status
-V000,Matematicas_Aplicadas_I,U2,Derivadas y tasa de cambio,Lab2: signo de J'(q) como puente a V005,Fuente Manim V000; materiales sobre derivada/error,,,Corte final aprobado disponible; se conserva el ID curricular legado.
-V001,Matematicas_Aplicadas_I,U3,Integrales y acumulación,Lab3: cuadratura,Narración aprobada y fuente Manim,,,Corte final aprobado disponible; ID curricular legado pendiente de migración coordinada.
+production_id,course,unit,topic,laboratory,notebooks,simulators,assessment,status
+V000,Matematicas_Aplicadas_I,U2,Derivadas y tasa de cambio,Lab2: signo de J'(q) como puente a V005,"Cuadernos 9–14; Laboratorio 2: J(q;a,b), búsqueda acotada, sensibilidad.",,,Episodio conservado; solo cierre actualizado al Laboratorio 2. Falta voz/sincronía del cierre y corte de revisión; exportación anterior no vigente.
+V001,Matematicas_Aplicadas_I,U3,Integrales y acumulación,Lab3: cuadratura,Narración aprobada y fuente Manim,,,Episodio conservado; solo escena 9 actualizada al Laboratorio 3. Audio/timing de escena 9 y corte de revisión pendientes.
 V002,Matematicas_Aplicadas_I,1,"Sucesiones, ε–N, series y residuo/error",Lab1: criterio de parada vs variación de datos,Cuadernos 3 y 15,,,Guion y storyboard integrados; revisión de narración pendiente; sin corte final.
 V003,Matematicas_Aplicadas_I,1 catálogo/RA; discrepancia mapa U2,"Bisección, punto fijo, Newton, secante y Brent",Lab1: contraste calibración lineal; raíz no lineal de cuaderno,"Cuadernos 5, 15 y 16",,,Guion y storyboard integrados; revisión de narración pendiente; sin corte final.
 V004,Matematicas_Aplicadas_I,1 catálogo/RA; mapa no la enumera,"Lagrange, Runge, Chebyshev-Lobatto, splines y extrapolación",Lab1: interpolación vs ajuste,Cuaderno 16,,,Guion y storyboard integrados; revisión de narración pendiente; sin corte final.

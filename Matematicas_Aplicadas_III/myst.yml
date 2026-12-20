@@ -15,8 +15,7 @@ project:
     - "02_Recursos_digitales/Videos/Finales"
   keywords: [matematicas, aplicadas, algebra-lineal-numerica, problemas-inversos, python, docencia]
   authors:
-    - name: Angela Villota
-    - name: Aníbal Sosa
+    - name: Aníbal Sosa (editor académico)
   github: https://github.com/Icesi-MA/Matematicas-Aplicadas-III
   jupyter:
     binder:
@@ -26,6 +25,7 @@ project:
     output_matplotlib_strings: remove
   toc:
     - file: README.md
+    - file: LICENCIA_Y_CREDITOS.md
     - file: 01_Resultados_de_aprendizaje/README.md
     - file: 02_Recursos_digitales/README.md
     - file: 02_Recursos_digitales/Simuladores_y_herramientas/README.md
@@ -57,9 +57,7 @@ project:
         - file: 03_Experimentos_de_aprendizaje/Notebooks/Unidad_3/Cuaderno_10_minimos_cuadrados_no_lineales_gn_lm.ipynb
         - file: 04_Evaluacion_de_resultados/Entregas/Entrega_07_problemas_inversos_regularizacion.ipynb
         - file: 03_Experimentos_de_aprendizaje/Notebooks/Unidad_3/Cuaderno_11_pca_covarianza_validacion.ipynb
-    - title: Material complementario
-      children:
-        - file: 03_Experimentos_de_aprendizaje/Notebooks/Complementario/Material_complementario_calculo_vectorial_integrales_linea_superficie.ipynb
+        - file: 03_Experimentos_de_aprendizaje/Notebooks/Unidad_3/Cuaderno_12_campos_vectoriales_e_integrales_de_linea_y_superficie.ipynb
     - file: 04_Evaluacion_de_resultados/Proyecto/Proyecto_Matematicas_Aplicadas_III.ipynb
     - title: Laboratorios
       children:

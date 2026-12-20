@@ -23,4 +23,4 @@ Este documento preserva incidencias concretas del primer video. Las reglas gener
 
 ## Uso futuro
 
-Estos ejemplos hacen especialmente valiosa la revisión de estado por estado, cambios narrados, trazos y alineación. Solo se reutiliza el estándar; no el caso de red de 2019, cifras, aplicaciones ni orden temático sin respaldo de sílabo y fuentes.
+Estos ejemplos hacen especialmente valiosa la revisión de estado por estado, cambios narrados, trazos y alineación. Solo se reutiliza el estándar; no el caso de red de 2019, cifras, aplicaciones ni orden temático sin respaldo de syllabus y fuentes.
