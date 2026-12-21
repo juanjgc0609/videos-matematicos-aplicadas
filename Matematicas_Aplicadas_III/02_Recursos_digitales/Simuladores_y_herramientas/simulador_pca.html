@@ -6,25 +6,13 @@
 
 :focus-visible{outline:3px solid #e18b35;outline-offset:2px}
 .formula{margin-top:10px;padding:10px 12px;background:#eef5f8;border-left:4px solid #087e83;border-radius:5px;overflow-x:auto;color:#183247}
-</style><script>window.MathJax={tex:{inlineMath:[["$","$"],["\\(","\\)"]],displayMath:[["\\[","\\]"]],processEscapes:true}};</script><script defer src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js"></script></head><body><main class="app"><header class="head"><h1>PCA y direcciones principales de variabilidad</h1><p>Modifica la correlación y la dispersión y observa cómo PCA resume la variabilidad de una nube de datos.</p><div class="formula" role="note" aria-label="Modelo matemático">\(C=\frac{1}{n-1}X^{T}X\)</div></header><div class="layout"><section class="panel"><h2>Datos bidimensionales correlacionados</h2><div class="control"><label for="rho">Correlación ρ <b id="rv">0.80</b></label><input id="rho" max="0.95" min="-0.95" step=".01" type="range" value=".8"/></div><div class="control"><label for="sy">Dispersión en y <b id="sv">0.60</b></label><input id="sy" max="1.5" min=".15" step=".05" type="range" value=".6"/></div><div class="note">La nube sintética está centrada: var(x)=1, desviación estándar de y igual a sy y correlación igual a ρ. Los componentes se calculan con la covarianza empírica de los mismos puntos que ves.</div></section><section class="viz"><h2>Nube de datos y componentes principales</h2><div class="canvasWrap"><canvas aria-label="Nube de datos y componentes principales" height="410" id="g" role="img" width="850"></canvas></div><div class="metrics"><div class="metric"><span>Varianza explicada PC1</span><strong id="p1">—</strong></div><div class="metric"><span>Varianza explicada PC2</span><strong id="p2">—</strong></div><div class="metric"><span>λ₁</span><strong id="l1">—</strong></div><div class="metric"><span>λ₂</span><strong id="l2">—</strong></div></div></section></div></main><script>
+</style><script>window.MathJax={tex:{inlineMath:[["$","$"],["\\(","\\)"]],displayMath:[["\\[","\\]"]],processEscapes:true}};</script><script defer src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js"></script></head><body><main class="app"><header class="head"><h1>PCA y direcciones principales de variabilidad</h1><p>Modifica la correlación y la dispersión y observa cómo PCA resume la variabilidad de una nube de datos.</p><div class="formula" role="note" aria-label="Modelo matemático">\(C=\frac{1}{n-1}X^{T}X\)</div></header><div class="layout"><section class="panel"><h2>Datos bidimensionales correlacionados</h2><div class="control"><label for="rho">Correlación ρ <b id="rv">0.80</b></label><input id="rho" max="0.95" min="-0.95" step=".01" type="range" value=".8"/></div><div class="control"><label for="sy">Dispersión en y <b id="sv">0.60</b></label><input id="sy" max="1.5" min=".15" step=".05" type="range" value=".6"/></div><div class="note">La nube sintética está centrada: var(x)=1, desviación estándar de y igual a sy y correlación igual a ρ. La nube se genera con semilla fija; ρ controla la correlación objetivo. PCA usa la covarianza muestral con divisor n−1 de los mismos puntos que ves.</div></section><section class="viz"><h2>Nube de datos y componentes principales</h2><div class="canvasWrap"><canvas aria-label="Nube de datos y componentes principales" height="410" id="g" role="img" aria-describedby="summary" width="850"></canvas></div><div class="metrics"><div class="metric"><span>Varianza explicada PC1</span><strong id="p1">—</strong></div><div class="metric"><span>Varianza explicada PC2</span><strong id="p2">—</strong></div><div class="metric"><span>λ₁</span><strong id="l1">—</strong></div><div class="metric"><span>λ₂</span><strong id="l2">—</strong></div><div class="metric"><span>Correlación muestral</span><strong id="corr">—</strong></div></div><p class="result" id="summary" aria-live="polite"></p></section></div></main><script>
 const $=id=>document.getElementById(id),cv=$('g'),ctx=cv.getContext('2d');
 function calc(){
-  const rho=+$('rho').value,sy=+$('sy').value,sx=1,N=108;
-  const radii=[.30,.62,1.00],base=[];
-  // Three equally spaced rings give a centred, isotropic deterministic cloud.
-  // Each ring contributes zero mean, equal x/y variance and zero cross-covariance.
-  for(const r of radii){
-    for(let j=0;j<36;j++){
-      const a=2*Math.PI*j/36;
-      base.push([r*Math.cos(a),r*Math.sin(a)]);
-    }
-  }
-  const radialMeanSquare=radii.reduce((s,r)=>s+r*r,0)/radii.length;
-  const isotropicScale=Math.sqrt(2/radialMeanSquare);
-  const cloud=base.map(([z1,z2])=>{
-    const u=isotropicScale*z1,v=isotropicScale*z2;
-    return [sx*u,sy*(rho*u+Math.sqrt(Math.max(0,1-rho*rho))*v)];
-  });
+  const rho=+$('rho').value,sy=+$('sy').value,sx=1,N=108,cloud=[];
+  // A fixed seeded Gaussian cloud avoids perfectly symmetric rings and makes runs reproducible.
+  let seed=20261219;const rand=()=>{seed=(1664525*seed+1013904223)>>>0;return(seed+.5)/4294967296};
+  for(let i=0;i<N;i++){const r1=Math.sqrt(-2*Math.log(rand())),z1=r1*Math.cos(2*Math.PI*rand()),r2=Math.sqrt(-2*Math.log(rand())),z2=r2*Math.sin(2*Math.PI*rand());cloud.push([sx*z1,sy*(rho*z1+Math.sqrt(1-rho*rho)*z2)])}
   // PCA is computed from this exact displayed point cloud, not from a separate model.
   const mx=cloud.reduce((s,p)=>s+p[0],0)/N;
   const my=cloud.reduce((s,p)=>s+p[1],0)/N;
@@ -33,15 +21,15 @@ function calc(){
     const dx=x-mx,dy=y-my;
     varx+=dx*dx; vary+=dy*dy; cov+=dx*dy;
   }
-  varx/=N; vary/=N; cov/=N;
+  varx/=N-1; vary/=N-1; cov/=N-1;
   const tr=varx+vary;
   const disc=Math.sqrt(Math.max(0,(varx-vary)**2+4*cov*cov));
   const l1=Math.max(0,(tr+disc)/2),l2=Math.max(0,(tr-disc)/2);
   const theta=.5*Math.atan2(2*cov,varx-vary);
   const vx=Math.cos(theta),vy=Math.sin(theta);
   const cx=cv.width/2,cy=cv.height/2;
-  const maxY=sy*Math.sqrt(2),sc=Math.min(105,145/Math.max(1,maxY));
-  ctx.clearRect(0,0,cv.width,cv.height);
+  const extent=Math.max(1,...cloud.flatMap(([x,y])=>[Math.abs(x-mx),Math.abs(y-my)]),2.1*Math.sqrt(l1),2.1*Math.sqrt(l2)),sc=Math.min(105,145/extent);
+  ctx.clearRect(0,0,cv.width,cv.height);ctx.strokeStyle='#e7edf1';ctx.beginPath();ctx.moveTo(20,cy);ctx.lineTo(cv.width-20,cy);ctx.moveTo(cx,18);ctx.lineTo(cx,cv.height-18);ctx.stroke();
   // Draw the centered points.
   ctx.fillStyle='#2463a6';
   for(const [x,y] of cloud){
@@ -58,7 +46,7 @@ function calc(){
   $('rv').textContent=rho.toFixed(2);$('sv').textContent=sy.toFixed(2);
   $('p1').textContent=(tr>0?100*l1/tr:0).toFixed(2)+'%';
   $('p2').textContent=(tr>0?100*l2/tr:0).toFixed(2)+'%';
-  $('l1').textContent=l1.toFixed(4);$('l2').textContent=l2.toFixed(4);
+  $('l1').textContent=l1.toFixed(4);$('l2').textContent=l2.toFixed(4);$('corr').textContent=(cov/Math.sqrt(varx*vary)).toFixed(3);$('summary').textContent=`Nube reproducible de ${N} puntos; covarianza muestral divide entre n−1. Correlación observada ${(cov/Math.sqrt(varx*vary)).toFixed(3)}; varianza explicada por PC1 ${(100*l1/tr).toFixed(2)}%. Las direcciones principales se obtienen de la nube dibujada.`;
 }
 ['rho','sy'].forEach(id=>$(id).addEventListener('input',calc));calc();
 </script></body></html>

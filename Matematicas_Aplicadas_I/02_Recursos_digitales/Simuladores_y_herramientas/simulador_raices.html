@@ -7,7 +7,7 @@
 <title>Búsqueda de raíces | Matemáticas Aplicadas I</title>
 <style>
 :root{color-scheme:light;--ink:#182334;--muted:#52647a;--line:#d8e0e9;--panel:#f4f7fb;--blue:#2463a6;--teal:#0c8a73;--orange:#c15a28;font-family:Inter,system-ui,-apple-system,"Segoe UI",sans-serif}
-*{box-sizing:border-box}body{margin:0;background:#f7f9fc;color:var(--ink);line-height:1.5}.app{max-width:1160px;margin:auto;padding:24px}.head h1{font-size:clamp(1.5rem,3vw,2rem);margin:0 0 6px}.head p{max-width:75ch;color:var(--muted);margin:0 0 20px}.layout{display:grid;grid-template-columns:minmax(250px,320px) minmax(0,1fr);gap:16px}.panel,.viz{background:#fff;border:1px solid var(--line);border-radius:14px;padding:18px;box-shadow:0 2px 8px #1b355008}.panel h2,.viz h2{font-size:1rem;margin:0 0 12px}.control{margin:14px 0}.control label{display:flex;justify-content:space-between;gap:8px;font-weight:650;font-size:.9rem}.control input[type=range],select{width:100%;margin-top:6px}select{border:1px solid var(--line);border-radius:8px;padding:9px;background:#fff;color:var(--ink)}input[type=range]{accent-color:var(--blue)}.note{background:#f1f7fb;border-left:4px solid var(--blue);padding:12px;border-radius:6px;margin-top:14px;font-size:.9rem}.canvas-wrap{border:1px solid var(--line);border-radius:10px;overflow:hidden;background:#fff}canvas{display:block;width:100%;height:390px}.metrics{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:8px;margin:12px 0}.metric{background:var(--panel);padding:10px;border-radius:9px;min-width:0}.metric span{display:block;color:var(--muted);font-size:.78rem}.metric strong{font-size:1.05rem;overflow-wrap:anywhere}.result{color:var(--muted);font-size:.9rem;min-height:2.4em}.legend{display:flex;gap:18px;flex-wrap:wrap;margin-top:10px;color:var(--muted);font-size:.82rem}.swatch{display:inline-block;width:13px;height:3px;vertical-align:middle;margin-right:5px;background:var(--blue)}.swatch.root{background:var(--orange);width:10px;height:10px;border-radius:50%}:focus-visible{outline:3px solid #e18b35;outline-offset:2px}@media(max-width:760px){.app{padding:12px}.layout{grid-template-columns:1fr}canvas{height:320px}}
+*{box-sizing:border-box}body{margin:0;background:#f7f9fc;color:var(--ink);line-height:1.5}.app{max-width:1160px;margin:auto;padding:24px}.head h1{font-size:clamp(1.5rem,3vw,2rem);margin:0 0 6px}.head p{max-width:75ch;color:var(--muted);margin:0 0 20px}.layout{display:grid;grid-template-columns:minmax(250px,320px) minmax(0,1fr);gap:16px}.panel,.viz{background:#fff;border:1px solid var(--line);border-radius:14px;padding:18px;box-shadow:0 2px 8px #1b355008}.panel h2,.viz h2{font-size:1rem;margin:0 0 12px}.control{margin:14px 0}.control label{display:flex;justify-content:space-between;gap:8px;font-weight:650;font-size:.9rem}.control input[type=range],select{width:100%;margin-top:6px}select{border:1px solid var(--line);border-radius:8px;padding:9px;background:#fff;color:var(--ink)}input[type=range]{accent-color:var(--blue)}.note{background:#f1f7fb;border-left:4px solid var(--blue);padding:12px;border-radius:6px;margin-top:14px;font-size:.9rem}.canvas-wrap{border:1px solid var(--line);border-radius:10px;overflow:hidden;background:#fff}canvas{display:block;width:100%;height:390px}.metrics{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:8px;margin:12px 0}.metric{background:var(--panel);padding:10px;border-radius:9px;min-width:0}.metric span{display:block;color:var(--muted);font-size:.78rem}.metric strong{font-size:1.05rem;overflow-wrap:anywhere}.result{color:var(--muted);font-size:.9rem;min-height:2.4em}.pair{display:grid;grid-template-columns:1fr 1fr;gap:10px}.legend{display:flex;gap:18px;flex-wrap:wrap;margin-top:10px;color:var(--muted);font-size:.82rem}.swatch{display:inline-block;width:13px;height:3px;vertical-align:middle;margin-right:5px;background:var(--blue)}.swatch.root{background:var(--orange);width:10px;height:10px;border-radius:50%}:focus-visible{outline:3px solid #e18b35;outline-offset:2px}@media(max-width:760px){.pair{grid-template-columns:1fr}.app{padding:12px}.layout{grid-template-columns:1fr}canvas{height:320px}}
 </style>
 <link rel="stylesheet" href="assets/simuladores.css"><script>window.MathJax={tex:{inlineMath:[["$","$"],["\\(","\\)"]],displayMath:[["\\[","\\]"]],processEscapes:true},options:{skipHtmlTags:["script","noscript","style","textarea","pre","code"]}};</script><script defer src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js"></script><script defer src="assets/simuladores.js"></script></head>
 <body>
@@ -18,13 +18,14 @@
 <h2 id="controls-title">Parámetros de exploración</h2>
 <div class="control"><label for="method">Método</label><select id="method"><option value="bis">Bisección</option><option value="sec">Secante</option></select></div>
 <div class="control"><label for="a"><span id="alabel">Extremo izquierdo a</span><b id="av">1.00</b></label><input id="a" type="range" min="0.50" max="1.20" step="0.01" value="1.00"></div>
-<div class="control"><label for="b"><span id="blabel">Extremo derecho b</span><b id="bv">2.00</b></label><input id="b" type="range" min="1.40" max="2.50" step="0.01" value="2.00"></div>
+<div class="control"><label for="b"><span id="blabel">Extremo derecho b</span><b id="bv">2.00</b></label><input id="b" type="range" min="1.10" max="2.50" step="0.01" value="2.00"></div>
 <div class="control"><label for="it">Máximo de iteraciones <b id="iv">12</b></label><input id="it" type="range" min="2" max="30" step="1" value="12"></div>
 <div class="note"><strong>Función de referencia:</strong> $f(x)=x^3-x-1$. Su raíz está aproximadamente en $1.3247$. Bisección necesita un intervalo con cambio de signo; la secante parte de dos aproximaciones. ¿Qué ocurre cuando modificas esos datos?</div>
 </section>
 <section class="viz" aria-labelledby="graph-title">
 <h2 id="graph-title">Función y aproximación</h2>
-<div class="canvas-wrap"><canvas id="graph" width="900" height="430" role="img" aria-label="Gráfica de la función x al cubo menos x menos uno, con su raíz aproximada"></canvas></div>
+<div class="pair"><div class="canvas-wrap"><canvas id="graph" width="900" height="430" role="img" aria-label="Gráfica de la función x al cubo menos x menos uno, con su raíz aproximada" aria-describedby="message"></canvas></div><div class="canvas-wrap"><canvas id="history" width="700" height="430" role="img" aria-label="Residuo y error de cada iteración del método" aria-describedby="message"></canvas></div></div>
+<div class="legend"><span><i class="swatch" style="background:#2463a6"></i>Residuo |f(xₙ)|</span><span><i class="swatch" style="background:#0c8a73"></i>Error frente a la raíz de referencia</span><span><i class="swatch" style="background:#c15a28"></i>Ancho del intervalo (bisección)</span></div>
 <div class="legend"><span><i class="swatch"></i>Función $f(x)$</span><span><i class="swatch root"></i>Aproximación de la raíz</span></div>
 <div class="metrics" aria-live="polite">
 <div class="metric"><span>Raíz aproximada</span><strong id="answer">—</strong></div>
@@ -39,7 +40,7 @@
 (() => {
   const byId = (id) => document.getElementById(id);
   const canvas = byId("graph");
-  const ctx = canvas.getContext("2d");
+  const ctx = canvas.getContext("2d");const hc=byId("history"),hctx=hc.getContext("2d");
   const f = (x) => x * x * x - x - 1;
   const xmin = 0.5, xmax = 2.0, ymin = -2.0, ymax = 5.0;
   const fmt = (x, digits = 6) => Number.isFinite(x) ? x.toFixed(digits) : "—";
@@ -77,13 +78,15 @@
     ctx.fillStyle = "#182334"; ctx.textAlign = "left"; ctx.font = "14px system-ui, sans-serif"; ctx.fillText("f(x) = x³ − x − 1", pad.left + 10, pad.top + 18);
   }
 
+  function drawHistory(items,method){const w=hc.width,h=hc.height,L=50,R=w-18,T=24,B=h-42;hctx.clearRect(0,0,w,h);hctx.fillStyle="#fff";hctx.fillRect(0,0,w,h);if(!items.length){hctx.fillStyle="#52647a";hctx.font="14px system-ui";hctx.fillText("Sin iteraciones válidas",L,T+20);return}const vals=items.flatMap((q)=>[q.residual,Math.abs(q.x-1.3247179572447458),...(Number.isFinite(q.width)?[q.width]:[])]).filter(v=>v>0&&Number.isFinite(v)),lo=Math.min(-16,...vals.map(Math.log10)),hi=Math.max(0,...vals.map(Math.log10)),X=i=>items.length===1?(L+R)/2:L+i*(R-L)/(items.length-1),Y=v=>B-(Math.log10(Math.max(v,1e-16))-lo)/(hi-lo||1)*(B-T);hctx.strokeStyle="#e5ebf1";for(let i=0;i<=5;i++){const y=T+i*(B-T)/5;hctx.beginPath();hctx.moveTo(L,y);hctx.lineTo(R,y);hctx.stroke()}for(const[key,color]of[["residual","#2463a6"],["error","#0c8a73"],["width","#c15a28"]]){if(key==="width"&&method!=="bis")continue;hctx.beginPath();let started=false;items.forEach((q,i)=>{const v=key==="residual"?q.residual:key==="error"?Math.abs(q.x-1.3247179572447458):q.width;if(!Number.isFinite(v)||v<=0)return;started? hctx.lineTo(X(i),Y(v)):hctx.moveTo(X(i),Y(v));started=true});hctx.strokeStyle=color;hctx.lineWidth=2.5;hctx.stroke()}hctx.fillStyle="#52647a";hctx.font="12px system-ui";hctx.fillText("log₁₀(residuo, error real, ancho del intervalo)",L,T+12);hctx.fillText("Iteración",(L+R)/2,B+28)}
+
   function calculate() {
     const method = byId("method").value;
     const a = Number(byId("a").value), b = Number(byId("b").value), maxIter = Number(byId("it").value);
     byId("alabel").textContent = method === "bis" ? "Extremo izquierdo a" : "Inicio x₀";
     byId("blabel").textContent = method === "bis" ? "Extremo derecho b" : "Inicio x₁";
     byId("av").textContent = a.toFixed(2); byId("bv").textContent = b.toFixed(2); byId("iv").textContent = String(maxIter);
-    let root = NaN, iterations = 0, message = "";
+    let root = NaN, iterations = 0, message = "";const history=[];
     if (method === "bis") {
       let lo = Math.min(a, b), hi = Math.max(a, b), flo = f(lo), fhi = f(hi);
       if (flo === 0) { root = lo; }
@@ -91,7 +94,7 @@
       else if (flo * fhi > 0) { message = "Este intervalo no presenta cambio de signo; no se puede aplicar la garantía de bisección."; }
       else {
         for (let k = 0; k < maxIter; k++) {
-          root = (lo + hi) / 2; const fm = f(root); iterations = k + 1;
+          root = (lo + hi) / 2; const fm = f(root); iterations = k + 1;history.push({x:root,residual:Math.abs(fm),width:hi-lo});
           if (Math.abs(fm) < 1e-12) break;
           if (flo * fm < 0) { hi = root; fhi = fm; } else { lo = root; flo = fm; }
         }
@@ -105,10 +108,11 @@
         const next = x1 - f1 * (x1 - x0) / denominator;
         x0 = x1; x1 = next; root = x1;
         if (!Number.isFinite(root) || Math.abs(root) > 1e4) { root = NaN; message = "La sucesión dejó de producir una aproximación finita."; break; }
+        history.push({x:root,residual:Math.abs(f(root)),width:NaN});
         if (Math.abs(f(root)) < 1e-12) break;
       }
     }
-    drawCurve(root);
+    drawCurve(root);drawHistory(history,method);
     byId("answer").textContent = fmt(root, 8);
     byId("residual").textContent = Number.isFinite(root) ? Math.abs(f(root)).toExponential(2) : "—";
     byId("count").textContent = String(iterations);

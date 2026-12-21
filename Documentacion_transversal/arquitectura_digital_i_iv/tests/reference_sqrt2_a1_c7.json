@@ -1,0 +1,5 @@
+{
+  "source": "Decimal.sqrt(2), precisión de 60 cifras; referencia externa al cálculo JavaScript del simulador.",
+  "sqrt2": "1.41421356237309504880168872420969807856967187537694807317668",
+  "display_tolerance": 0.000005
+}
