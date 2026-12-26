@@ -1,25 +1,27 @@
 # Simuladores interactivos
 
-Cada simulador está dedicado a un solo cuaderno. Ábrelo después de estudiar la explicación y úsalo para poner a prueba una predicción; el análisis matemático y la implementación del cuaderno siguen siendo parte del trabajo.
+Explore los simuladores en el orden de los cuadernos del curso.
 
-| Orden | Recurso | Cuaderno |
-|---:|---|---:|
-| 1 | [Sucesiones y sumas parciales](SIP/simulador_sucesiones_series.html) | 3 |
-| 2 | [Convergencia de bisección y Newton: error, residuo y orden](SIP/simulador_convergencia_error.html) | 7 |
-| 3 | [Bisección y secante: raíz, residuo e iteraciones](SIP/simulador_raices.html) | 8 |
-| 4 | [Interpolación de funciones](SIP/simulador_interpolacion.html) | 8 |
-| 5 | [Derivada: secantes, límite del paso y diferenciabilidad](SIP/simulador_derivada.html) | 9 |
-| 6 | [Recta tangente y paso de Newton](SIP/simulador_tangente_newton.html) | 10 |
-| 7 | [Derivación implícita de curvas](SIP/simulador_derivacion_implicita.html) | 11 |
-| 8 | [Diferencias finitas y tamaño de paso](SIP/simulador_diferencias_finitas.html) | 12 |
-| 9 | [Optimización con derivadas](SIP/simulador_optimizacion_1d.html) | 13 |
-| 10 | [Búsqueda por sección dorada](SIP/simulador_seccion_dorada.html) | 14 |
-| 11 | [Acumulación de energía y potencia media](SIP/simulador_integral_definida.html) | 15 |
-| 12 | [Riemann: sesgo y convergencia](SIP/simulador_sumas_riemann.html) | 16 |
-| 13 | [Cuadratura: cinco reglas con igual partición](SIP/simulador_cuadratura_comparada.html) | 17 |
-| 14 | [Simpson adaptativo: malla y error de referencia](SIP/simulador_cuadratura_avanzada.html) | 18 |
-| 15 | [Vaciado de tanque: EDO separable y extinción finita](SIP/simulador_edo_separable.html) | 20 |
+[Abrir índice de simuladores](https://juanjgc0609.github.io/videos-matematicos-aplicadas/Matematicas_Aplicadas_I/simuladores/SIP/index.html)
 
-Las herramientas permiten explorar parámetros y observar sus consecuencias. El cuaderno guía la formulación, el cálculo y la interpretación de cada tema.
+## Unidad 1
 
-[Explorar la colección SIP](SIP/index.html).
+- **Cuaderno 3. Sucesiones y límites de sucesiones** — [Sucesiones y series](https://juanjgc0609.github.io/videos-matematicos-aplicadas/Matematicas_Aplicadas_I/simuladores/SIP/sucesiones_series/index.html)
+- **Cuaderno 7. Error, convergencia y estabilidad numérica** — [Error y orden de convergencia](https://juanjgc0609.github.io/videos-matematicos-aplicadas/Matematicas_Aplicadas_I/simuladores/SIP/convergencia_error/index.html)
+- **Cuaderno 8. Búsqueda de raíces e interpolación** — [Interpolación polinómica](https://juanjgc0609.github.io/videos-matematicos-aplicadas/Matematicas_Aplicadas_I/simuladores/SIP/interpolacion/index.html)
+- **Cuaderno 8. Búsqueda de raíces e interpolación** — [Búsqueda de raíces](https://juanjgc0609.github.io/videos-matematicos-aplicadas/Matematicas_Aplicadas_I/simuladores/SIP/raices/index.html)
+## Unidad 2
+
+- **Cuaderno 9. La derivada** — [Derivada numérica](https://juanjgc0609.github.io/videos-matematicos-aplicadas/Matematicas_Aplicadas_I/simuladores/SIP/derivada/index.html)
+- **Cuaderno 10. Aproximaciones de primer orden y método de Newton** — [Método de Newton](https://juanjgc0609.github.io/videos-matematicos-aplicadas/Matematicas_Aplicadas_I/simuladores/SIP/tangente_newton/index.html)
+- **Cuaderno 11. Derivación implícita** — [Derivada de una curva implícita](https://juanjgc0609.github.io/videos-matematicos-aplicadas/Matematicas_Aplicadas_I/simuladores/SIP/derivacion_implicita/index.html)
+- **Cuaderno 12. Diferenciación numérica y extrapolación de Richardson** — [Diferencias finitas](https://juanjgc0609.github.io/videos-matematicos-aplicadas/Matematicas_Aplicadas_I/simuladores/SIP/diferencias_finitas/index.html)
+- **Cuaderno 13. Optimización** — [Optimización en una variable](https://juanjgc0609.github.io/videos-matematicos-aplicadas/Matematicas_Aplicadas_I/simuladores/SIP/optimizacion_1d/index.html)
+- **Cuaderno 14. Optimización numérica en una variable** — [Búsqueda por sección dorada](https://juanjgc0609.github.io/videos-matematicos-aplicadas/Matematicas_Aplicadas_I/simuladores/SIP/seccion_dorada/index.html)
+## Unidad 3
+
+- **Cuaderno 15. La integral definida** — [Energía acumulada](https://juanjgc0609.github.io/videos-matematicos-aplicadas/Matematicas_Aplicadas_I/simuladores/SIP/integral_definida/index.html)
+- **Cuaderno 16. Sumas de Riemann** — [Sumas de Riemann](https://juanjgc0609.github.io/videos-matematicos-aplicadas/Matematicas_Aplicadas_I/simuladores/SIP/sumas_riemann/index.html)
+- **Cuaderno 17. Aproximación numérica de integrales** — [Comparación de cuadraturas](https://juanjgc0609.github.io/videos-matematicos-aplicadas/Matematicas_Aplicadas_I/simuladores/SIP/cuadratura_comparada/index.html)
+- **Cuaderno 18. Cuadratura gaussiana, Romberg y métodos adaptativos** — [Simpson adaptativo](https://juanjgc0609.github.io/videos-matematicos-aplicadas/Matematicas_Aplicadas_I/simuladores/SIP/cuadratura_avanzada/index.html)
+- **Cuaderno 20. Calibración de modelos y ecuaciones diferenciales separables** — [Vaciado de un tanque](https://juanjgc0609.github.io/videos-matematicos-aplicadas/Matematicas_Aplicadas_I/simuladores/SIP/edo_separable/index.html)

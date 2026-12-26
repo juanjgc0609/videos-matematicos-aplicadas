@@ -1,0 +1,1 @@
+window.SIP_ORDER = ["sucesiones_series", "convergencia_error", "interpolacion", "raices", "derivada", "tangente_newton", "derivacion_implicita", "diferencias_finitas", "optimizacion_1d", "seccion_dorada", "integral_definida", "sumas_riemann", "cuadratura_comparada", "cuadratura_avanzada", "edo_separable"];

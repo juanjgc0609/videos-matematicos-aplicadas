@@ -1,7 +1,7 @@
 /* Armazón común: panel, vistas, arrastre, animación, preguntas y laboratorio de curvas. */
 (()=>{
 const{Chart,T,K,num}=M,name=document.body.dataset.sim,sim=SIMS[name],ORDER=Object.keys(SIMS);
-const SEQ=["problema_valor_inicial","edo_campos","ecuaciones_lineales","modelos_pvi","heun_rk4","euler_vectorial","rigidez","sistemas_lineales","retratos_fase_lineales","masa_resorte","estabilidad_sistemas","linealizacion","modelos_poblacionales","no_lineal","lyapunov_bifurcaciones","calibracion_dinamica"];
+const SEQ=window.SIP_ORDER||Object.keys(SIMS);
 const el=(t,c,h,par)=>{const e=document.createElement(t);if(c)e.className=c;if(h!=null)e.innerHTML=h;if(par)par.append(e);return e};
 const btn=(par,h,fn,c)=>{const b=el('button',c,h,par);b.type='button';b.onclick=fn;return b};
 /* valores de los simuladores → LaTeX */
@@ -10,8 +10,8 @@ const tex=s=>{s=String(s);if(s.includes('$'))return T(s);if(/^(?!x\^)[A-Za-zÁÉ
 
 /* ───── estructura ───── */
 const P={},st={};sim.controls.forEach(c=>P[c.id]=c.value);sim.init?.(st);
-const i0=SEQ.indexOf(name),link=(k,t)=>SEQ[k]?`<a href="simulador_${SEQ[k]}.html" title="${SIMS[SEQ[k]].title}">${t}</a>`:'';
-el('header','top',`<a href="index.html">‹ Simuladores</a><h1>${sim.title}</h1><p>${sim.short}</p><nav>${link(i0-1,'‹ Anterior')}${link(i0+1,'Siguiente ›')}</nav>`,document.body);
+const i0=SEQ.indexOf(name),link=(k,t)=>SEQ[k]?`<a href="${SEQ[k]}/index.html" title="${SIMS[SEQ[k]].title}">${t}</a>`:'';
+el('header','top',`<a href="index.html">‹ Simuladores</a><h1>${sim.title}</h1><p>${document.body.dataset.owner ? document.body.dataset.owner + " · " : ""}${sim.short}</p><nav>${link(i0-1,'‹ Anterior')}${link(i0+1,'Siguiente ›')}</nav>`,document.body);
 const board=el('main','board',null,document.body),stage=el('section','stage',null,board),side=el('aside','side',null,board);
 const view=el('div','view',null,stage),vhead=el('div','vhead',null,view),vtabs=el('div','tabs',null,vhead),tools=el('div','tools',null,vhead),cap=el('div','cap',null,view),panes=el('div','panes',null,view),bar=el('div','bar',null,view),values=el('div','values',null,stage);
 vtabs.setAttribute('role','tablist');values.setAttribute('aria-live','polite');

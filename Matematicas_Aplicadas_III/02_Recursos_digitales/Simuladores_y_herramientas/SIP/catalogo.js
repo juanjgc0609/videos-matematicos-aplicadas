@@ -1,0 +1,1 @@
+window.SIP_ORDER = ["condicionamiento", "subespacios", "ortogonalizacion", "proyeccion", "proyecciones_ajuste", "espectro_iterativo", "espectro_svd", "iteraciones_espectrales", "regularizacion", "gauss_newton", "pca", "campos_integrales"];

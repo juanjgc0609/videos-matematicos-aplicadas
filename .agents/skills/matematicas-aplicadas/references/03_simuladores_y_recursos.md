@@ -25,4 +25,6 @@ Escoge tecnología según interacción y distribución: GeoGebra para exploraci�
 
 ## Comprobaciones
 
+En MyST, enlaza el índice publicado de cada simulador mediante su URL de destino. Los enlaces relativos a HTML con dependencias pueden convertirse en archivos aislados en _public. Comprueba desde un cuaderno publicado que se abre el índice, que la gráfica se dibuja y que los controles responden. Un HTTP 200 por sí solo no demuestra que el simulador funcione.
+
 Verifica dueño único, existencia de archivo y enlaces, consola/sintaxis, controles, rango de parámetros, unidades, comportamiento límite y correspondencia entre modelo y gráfica. Para interacción espacial, prueba arrastre, rotación, zoom y recuperación de vista si la herramienta lo ofrece. Si no hay inspección visual, informa esa limitación.

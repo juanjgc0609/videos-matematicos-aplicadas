@@ -1,0 +1,1 @@
+window.SIP_ORDER = ["transformaciones", "markov", "funciones_varias_variables", "gradiente_superficies", "jacobiano_hessiano", "optimizacion_multivariable", "newton_multivariable", "integracion_multiple", "integrales_dobles_regiones", "integrales_triples_cambio", "monte_carlo"];

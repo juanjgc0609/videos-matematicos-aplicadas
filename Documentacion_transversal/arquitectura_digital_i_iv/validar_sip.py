@@ -19,8 +19,8 @@ for curso in ("I", "II", "III", "IV"):
         documento = json.loads(cuaderno.read_text(encoding="utf-8"))
         for celda in documento["cells"]:
             if celda["cell_type"] == "markdown":
-                for nombre in re.findall(r"simuladores/SIP/(simulador_\w+\.html)", "".join(celda["source"])):
-                    propietarios[nombre].add(cuaderno.name)
+                for nombre in re.findall(r"simuladores/SIP/(\w+)/index\.html", "".join(celda["source"])):
+                    propietarios[f"simulador_{nombre}.html"].add(cuaderno.name)
     for fila in filas:
         ruta = recursos / fila["ruta_relativa_a_simuladores"]
         if not ruta.is_file() or hashlib.sha256(ruta.read_bytes()).hexdigest() != fila["sha256"]:
@@ -28,6 +28,9 @@ for curso in ("I", "II", "III", "IV"):
             continue
         if len(propietarios[ruta.name]) != 1:
             errores.append(f"{curso}: propietarios de {ruta.name}: {sorted(propietarios[ruta.name])}")
+        indice = ruta.parent / ruta.stem.removeprefix("simulador_") / "index.html"
+        if not indice.is_file() or '<base href="../">' not in indice.read_text(encoding="utf-8"):
+            errores.append(f"{curso}: índice ausente o sin base de recursos {indice}")
         for enlace in re.findall(r'(?:src|href)="(assets/[^"#]+)"', ruta.read_text(encoding="utf-8")):
             if not (ruta.parent / enlace).is_file():
                 errores.append(f"{curso}: falta {enlace} para {ruta.name}")

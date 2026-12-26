@@ -106,3 +106,7 @@ Nueva evidencia: pasan los 54 harnesses de simulador y el auditor estructural de
 Se incorporaron los paquetes entregados para I v12 y II–IV v4. Los 54 simuladores se publican desde la subcarpeta `SIP` de cada curso y los cuadernos enlazan a esa colección. Las versiones anteriores permanecen en sus rutas originales para conservar la trazabilidad de las pruebas previas. El inventario `arquitectura_digital_i_iv/INVENTARIO_SIP.csv` registra las huellas de los archivos recibidos.
 
 La validación estructural comprobó los 54 propietarios únicos, recursos locales y manifiestos. Los 54 HTML abrieron en Chromium con controles y fórmulas, sin errores de JavaScript. Los cuatro sitios MyST compilaron localmente. Esta comprobación confirma la integración técnica y no sustituye la evaluación pedagógica de cada SIP.
+
+## Índices de los SIP
+
+Se generó un índice ejecutable por simulador y un catálogo por curso ordenado por unidad y cuaderno. Los enlaces de los cuadernos apuntan a las URL publicadas de los índices para evitar que MyST separe los HTML de sus recursos. Se comprobaron los 54 índices en Chromium local con gráfica visible. La verificación de publicación se realiza con `arquitectura_digital_i_iv/verificar_navegacion_sip.py`.

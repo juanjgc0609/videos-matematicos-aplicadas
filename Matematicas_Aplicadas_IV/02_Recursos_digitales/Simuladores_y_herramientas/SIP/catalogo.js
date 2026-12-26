@@ -1,0 +1,1 @@
+window.SIP_ORDER = ["problema_valor_inicial", "modelos_pvi", "edo_campos", "ecuaciones_lineales", "heun_rk4", "sistemas_lineales", "retratos_fase_lineales", "euler_vectorial", "estabilidad_sistemas", "masa_resorte", "rigidez", "no_lineal", "linealizacion", "modelos_poblacionales", "lyapunov_bifurcaciones", "calibracion_dinamica"];

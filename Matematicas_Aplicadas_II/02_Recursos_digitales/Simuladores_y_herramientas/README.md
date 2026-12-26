@@ -1,21 +1,23 @@
 # Simuladores interactivos
 
-Cada recurso se usa en un único cuaderno. Las actividades del cuaderno indican cuándo abrirlo y qué observar; no se reutiliza el mismo simulador en otro tema.
+Explore los simuladores en el orden de los cuadernos del curso.
 
-| Orden | Recurso | Cuaderno |
-|---:|---|---:|
-| 1 | [Transformaciones lineales y determinante](SIP/simulador_transformaciones.html) | 2 |
-| 2 | [Datos y cadenas de Markov](SIP/simulador_markov.html) | 3 |
-| 3 | [Superficies, curvas de nivel y secciones](SIP/simulador_funciones_varias_variables.html) | 4 |
-| 4 | [Gradiente y plano tangente](SIP/simulador_gradiente_superficies.html) | 5 |
-| 5 | [Jacobiano, Hessiano y Taylor](SIP/simulador_jacobiano_hessiano.html) | 6 |
-| 6 | [Optimización multivariable: trayectoria y condición de Lagrange](SIP/simulador_optimizacion_multivariable.html) | 7 |
-| 7 | [Newton multivariable: Rosenbrock y búsqueda lineal](SIP/simulador_newton_multivariable.html) | 8 |
-| 8 | [Suma de punto medio sobre una superficie](SIP/simulador_integracion_multiple.html) | 9 |
-| 9 | [Regiones y teorema de Fubini](SIP/simulador_integrales_dobles_regiones.html) | 10 |
-| 10 | [Coordenadas y factor de volumen](SIP/simulador_integrales_triples_cambio.html) | 11 |
-| 11 | [Estimación por Monte Carlo](SIP/simulador_monte_carlo.html) | 12 |
+[Abrir índice de simuladores](https://juanjgc0609.github.io/videos-matematicos-aplicadas/Matematicas_Aplicadas_II/simuladores/SIP/index.html)
 
-Usa los controles para contrastar conjeturas y registra en el cuaderno qué parámetros cambiaste y qué evidencia obtuviste.
+## Unidad 1
 
-[Explorar la colección SIP](SIP/index.html).
+- **Cuaderno 2. Matrices, transformaciones lineales y determinantes** — [Transformaciones lineales](https://juanjgc0609.github.io/videos-matematicos-aplicadas/Matematicas_Aplicadas_II/simuladores/SIP/transformaciones/index.html)
+- **Cuaderno 3. Datos, covarianza, sistemas lineales y cadenas de Markov** — [Cadenas de Markov](https://juanjgc0609.github.io/videos-matematicos-aplicadas/Matematicas_Aplicadas_II/simuladores/SIP/markov/index.html)
+- **Cuaderno 4. Funciones de varias variables: dominio, geometría, límites y continuidad** — [Funciones de dos variables](https://juanjgc0609.github.io/videos-matematicos-aplicadas/Matematicas_Aplicadas_II/simuladores/SIP/funciones_varias_variables/index.html)
+## Unidad 2
+
+- **Cuaderno 5. Diferenciabilidad, derivadas parciales, gradiente y plano tangente** — [Gradiente y plano tangente](https://juanjgc0609.github.io/videos-matematicos-aplicadas/Matematicas_Aplicadas_II/simuladores/SIP/gradiente_superficies/index.html)
+- **Cuaderno 6. Regla de la cadena, Jacobiano y derivadas de orden superior** — [Jacobiano, Hessiano y Taylor](https://juanjgc0609.github.io/videos-matematicos-aplicadas/Matematicas_Aplicadas_II/simuladores/SIP/jacobiano_hessiano/index.html)
+- **Cuaderno 7. Extremos y optimización de funciones de varias variables** — [Optimización con y sin restricción](https://juanjgc0609.github.io/videos-matematicos-aplicadas/Matematicas_Aplicadas_II/simuladores/SIP/optimizacion_multivariable/index.html)
+- **Cuaderno 8. Newton multivariable y optimización numérica** — [Newton en varias variables](https://juanjgc0609.github.io/videos-matematicos-aplicadas/Matematicas_Aplicadas_II/simuladores/SIP/newton_multivariable/index.html)
+## Unidad 3
+
+- **Cuaderno 9. Introducción a las integrales dobles sobre rectángulos** — [Integral doble por punto medio](https://juanjgc0609.github.io/videos-matematicos-aplicadas/Matematicas_Aplicadas_II/simuladores/SIP/integracion_multiple/index.html)
+- **Cuaderno 10. Integrales dobles sobre regiones generales** — [Fubini en una región triangular](https://juanjgc0609.github.io/videos-matematicos-aplicadas/Matematicas_Aplicadas_II/simuladores/SIP/integrales_dobles_regiones/index.html)
+- **Cuaderno 11. Integrales triples y mapeos geométricos** — [Cambio de coordenadas y Jacobiano](https://juanjgc0609.github.io/videos-matematicos-aplicadas/Matematicas_Aplicadas_II/simuladores/SIP/integrales_triples_cambio/index.html)
+- **Cuaderno 12. Monte Carlo y cuasi-Monte Carlo para integración múltiple** — [Monte Carlo para áreas](https://juanjgc0609.github.io/videos-matematicos-aplicadas/Matematicas_Aplicadas_II/simuladores/SIP/monte_carlo/index.html)
