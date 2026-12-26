@@ -36,36 +36,225 @@ La bibliografía distingue los textos recomendados por el syllabus institucional
 
 ## Correspondencia por cuaderno
 
-| Cuaderno | Lectura principal | Complemento |
-|---|---|---|
-| 1. Introducción a las ecuaciones diferenciales ordinarias | Blanchard, cap. 1, §§1.1–1.6 | Strogatz, cap. 2 |
-| 2. Modelos de EDO de primer orden y problemas de valor inicial | Blanchard, cap. 1, §§1.1, 1.4–1.6 | Heath, cap. 9 |
-| 3. Campos de direcciones | Blanchard, cap. 1, §§1.3, 1.6 | Strogatz, cap. 2 |
-| 4. Ecuaciones diferenciales lineales de primer orden | Blanchard, cap. 1, §§1.8–1.9 | Boyce, cap. 2 |
-| 5. Aplicaciones de EDO y métodos de orden superior | Blanchard, cap. 7 | Hairer et al., vol. I, cap. II; Heath, cap. 9 |
-| 6. Sistemas de ecuaciones diferenciales de primer orden | Blanchard, cap. 2 | Strang, cap. 6 |
-| 7. Sistemas lineales planos | Blanchard, cap. 3 | Strang, cap. 6 |
-| 8. Método de Euler para sistemas de ecuaciones diferenciales | Blanchard, cap. 7 | Hairer et al., vol. I, cap. II |
-| 9. Estabilidad de sistemas lineales canónicos | Blanchard, cap. 3 | Strogatz, cap. 5 |
-| 10. Sistemas masa–resorte | Blanchard, cap. 4 | Strang, cap. 2, §2.5 |
-| 11. Estabilidad numérica, rigidez y métodos implícitos | Hairer y Wanner, vol. II, caps. IV–V | Heath, cap. 9; SciPy `solve_ivp` |
-| 12. Sistemas de ecuaciones diferenciales no lineales | Blanchard, cap. 5 | Strogatz, cap. 6 |
-| 13. Linealización de sistemas no lineales planos | Blanchard, cap. 5, §§5.1–5.2 | Strogatz, cap. 6 |
-| 14. Modelos poblacionales no lineales | Blanchard, cap. 5 | Strogatz, caps. 2 y 6 |
-| 15. Sistemas hamiltonianos, disipativos y funciones de Lyapunov | Blanchard, cap. 5, §§5.3–5.4 | Khalil, cap. 4, §§4.1–4.3; Hairer–Wanner–Lubich, caps. 5, 7, 10 y 13 |
-| 16. Calibración y validación de modelos dinámicos | Brunton y Kutz, caps. 4 y 7 | Nocedal y Wright, cap. 10; Heath, cap. 6 |
+::::{div}
+:class: academic-card
+
+**1. Introducción a las ecuaciones diferenciales ordinarias**
+
+**Lectura principal.** Blanchard, cap. 1, §§1.1–1.6
+
+**Complemento.** Strogatz, cap. 2
+::::
+
+::::{div}
+:class: academic-card
+
+**2. Modelos de EDO de primer orden y problemas de valor inicial**
+
+**Lectura principal.** Blanchard, cap. 1, §§1.1, 1.4–1.6
+
+**Complemento.** Heath, cap. 9
+::::
+
+::::{div}
+:class: academic-card
+
+**3. Campos de direcciones**
+
+**Lectura principal.** Blanchard, cap. 1, §§1.3, 1.6
+
+**Complemento.** Strogatz, cap. 2
+::::
+
+::::{div}
+:class: academic-card
+
+**4. Ecuaciones diferenciales lineales de primer orden**
+
+**Lectura principal.** Blanchard, cap. 1, §§1.8–1.9
+
+**Complemento.** Boyce, cap. 2
+::::
+
+::::{div}
+:class: academic-card
+
+**5. Aplicaciones de EDO y métodos de orden superior**
+
+**Lectura principal.** Blanchard, cap. 7
+
+**Complemento.** Hairer et al., vol. I, cap. II; Heath, cap. 9
+::::
+
+::::{div}
+:class: academic-card
+
+**6. Sistemas de ecuaciones diferenciales de primer orden**
+
+**Lectura principal.** Blanchard, cap. 2
+
+**Complemento.** Strang, cap. 6
+::::
+
+::::{div}
+:class: academic-card
+
+**7. Sistemas lineales planos**
+
+**Lectura principal.** Blanchard, cap. 3
+
+**Complemento.** Strang, cap. 6
+::::
+
+::::{div}
+:class: academic-card
+
+**8. Método de Euler para sistemas de ecuaciones diferenciales**
+
+**Lectura principal.** Blanchard, cap. 7
+
+**Complemento.** Hairer et al., vol. I, cap. II
+::::
+
+::::{div}
+:class: academic-card
+
+**9. Estabilidad de sistemas lineales canónicos**
+
+**Lectura principal.** Blanchard, cap. 3
+
+**Complemento.** Strogatz, cap. 5
+::::
+
+::::{div}
+:class: academic-card
+
+**10. Sistemas masa–resorte**
+
+**Lectura principal.** Blanchard, cap. 4
+
+**Complemento.** Strang, cap. 2, §2.5
+::::
+
+::::{div}
+:class: academic-card
+
+**11. Estabilidad numérica, rigidez y métodos implícitos**
+
+**Lectura principal.** Hairer y Wanner, vol. II, caps. IV–V
+
+**Complemento.** Heath, cap. 9; SciPy `solve_ivp`
+::::
+
+::::{div}
+:class: academic-card
+
+**12. Sistemas de ecuaciones diferenciales no lineales**
+
+**Lectura principal.** Blanchard, cap. 5
+
+**Complemento.** Strogatz, cap. 6
+::::
+
+::::{div}
+:class: academic-card
+
+**13. Linealización de sistemas no lineales planos**
+
+**Lectura principal.** Blanchard, cap. 5, §§5.1–5.2
+
+**Complemento.** Strogatz, cap. 6
+::::
+
+::::{div}
+:class: academic-card
+
+**14. Modelos poblacionales no lineales**
+
+**Lectura principal.** Blanchard, cap. 5
+
+**Complemento.** Strogatz, caps. 2 y 6
+::::
+
+::::{div}
+:class: academic-card
+
+**15. Sistemas hamiltonianos, disipativos y funciones de Lyapunov**
+
+**Lectura principal.** Blanchard, cap. 5, §§5.3–5.4
+
+**Complemento.** Khalil, cap. 4, §§4.1–4.3; Hairer–Wanner–Lubich, caps. 5, 7, 10 y 13
+::::
+
+::::{div}
+:class: academic-card
+
+**16. Calibración y validación de modelos dinámicos**
+
+**Lectura principal.** Brunton y Kutz, caps. 4 y 7
+
+**Complemento.** Nocedal y Wright, cap. 10; Heath, cap. 6
+::::
+
 
 ## Correspondencia por entregas
 
-| Entrega | Lectura dirigida |
-|---|---|
-| 1. EDO lineales de primer orden y modelación | Blanchard, cap. 1, §§1.1–1.9; Heath, cap. 9 |
-| 2. Heun, RK4, error y convergencia | Blanchard, cap. 7; Hairer et al., vol. I, cap. II |
-| 3. Sistemas lineales, espectro y exponencial matricial | Blanchard, cap. 3; Strang, cap. 6 |
-| 4. Retratos de fase, Euler vectorial y eventos | Blanchard, caps. 2–3 y 7; Hairer et al., vol. I, cap. II |
-| 5. Sistemas no lineales, poblaciones y energía | Blanchard, cap. 5; Strogatz, caps. 2 y 6 |
-| 6. Lyapunov, bifurcaciones y rigidez | Blanchard, cap. 5; Khalil, cap. 4; Strogatz, caps. 3 y 6; Hairer y Wanner, vol. II |
-| 7. Calibración, validación e identificabilidad dinámica | Brunton y Kutz, caps. 4 y 7; Nocedal y Wright, cap. 10 |
+::::{div}
+:class: academic-card
+
+**1. EDO lineales de primer orden y modelación**
+
+**Lectura dirigida.** Blanchard, cap. 1, §§1.1–1.9; Heath, cap. 9
+::::
+
+::::{div}
+:class: academic-card
+
+**2. Heun, RK4, error y convergencia**
+
+**Lectura dirigida.** Blanchard, cap. 7; Hairer et al., vol. I, cap. II
+::::
+
+::::{div}
+:class: academic-card
+
+**3. Sistemas lineales, espectro y exponencial matricial**
+
+**Lectura dirigida.** Blanchard, cap. 3; Strang, cap. 6
+::::
+
+::::{div}
+:class: academic-card
+
+**4. Retratos de fase, Euler vectorial y eventos**
+
+**Lectura dirigida.** Blanchard, caps. 2–3 y 7; Hairer et al., vol. I, cap. II
+::::
+
+::::{div}
+:class: academic-card
+
+**5. Sistemas no lineales, poblaciones y energía**
+
+**Lectura dirigida.** Blanchard, cap. 5; Strogatz, caps. 2 y 6
+::::
+
+::::{div}
+:class: academic-card
+
+**6. Lyapunov, bifurcaciones y rigidez**
+
+**Lectura dirigida.** Blanchard, cap. 5; Khalil, cap. 4; Strogatz, caps. 3 y 6; Hairer y Wanner, vol. II
+::::
+
+::::{div}
+:class: academic-card
+
+**7. Calibración, validación e identificabilidad dinámica**
+
+**Lectura dirigida.** Brunton y Kutz, caps. 4 y 7; Nocedal y Wright, cap. 10
+::::
+
 
 
 ## Documentación técnica

@@ -1,0 +1,27 @@
+/* Academic reading layout shared by the four course sites. */
+.calendar-week-card, .academic-card {
+  box-sizing: border-box;
+  min-width: 0;
+  margin: 1rem 0;
+  padding: 1rem 1.2rem;
+  border: 1px solid #d7dfe7;
+  border-radius: 10px;
+  background: #f7f9fb;
+  color: #263747;
+  overflow-wrap: anywhere;
+}
+.calendar-week-card { container-type: inline-size; border-left: 3px solid #72899d; }
+.calendar-week-card h3 { margin: 0 0 .35rem; font-size: 1.15rem; color: #344e63; }
+.calendar-classes { display: grid; grid-template-columns: minmax(0, 1fr); gap: .65rem; margin: .8rem 0; }
+.calendar-class { min-width: 0; padding: .7rem .85rem; background: #fff; border: 1px solid #e0e6ed; border-radius: 7px; }
+.calendar-class > :first-child, .academic-card > :first-child { margin-top: 0; }
+.calendar-class > :last-child, .academic-card > :last-child { margin-bottom: 0; }
+.academic-card > :first-child { color: #344e63; font-size: 1.03rem; }
+@container (min-width: 35rem) {
+  .calendar-classes { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (prefers-color-scheme: dark) {
+  .calendar-week-card, .academic-card { background: #222d38; color: #e1e7ee; border-color: #435363; }
+  .calendar-week-card h3, .academic-card > :first-child { color: #c4d8e8; }
+  .calendar-class { background: #293541; border-color: #435363; }
+}

@@ -24,20 +24,126 @@ Las lecturas se organizan según los doce cuadernos activos del curso. La docume
 
 ## Mapa de lecturas por cuaderno
 
-| Cuaderno | Lectura principal | Lectura complementaria |
-|---|---|---|
-| 1. Sistemas lineales y matrices | Salgado y Wise, caps. 3–4 | Trefethen y Bau, caps. 20–23 |
-| 2. Independencia lineal y subespacios fundamentales | Boyd y Vandenberghe, cap. 5 | Deisenroth et al., cap. 2 |
-| 3. Ortogonalidad, proyecciones y factorización QR | Trefethen y Bau, caps. 2, 6–10 | Deisenroth et al., §§3.4–3.8 |
-| 4. Mínimos cuadrados y proyecciones | Boyd y Vandenberghe, cap. 12 | Salgado y Wise, cap. 5 |
-| 5. Ajuste de datos y validación | Boyd y Vandenberghe, cap. 13 | Trefethen y Bau, caps. 11, 18–19 |
-| 6. Valores propios y diagonalización | Salgado y Wise, cap. 8 | Trefethen y Bau, caps. 24–30 |
-| 7. Diagonalización ortogonal y SVD | Salgado y Wise, cap. 2 | Trefethen y Bau, caps. 4–5 y 31 |
-| 8. Métodos numéricos espectrales y discos de Gershgorin | Salgado y Wise, cap. 8 | Trefethen y Bau, caps. 24–30 |
-| 9. Problemas inversos y regularización | Hansen, caps. 1–7 | Trefethen y Bau, caps. 12 y 18–19 |
-| 10. Mínimos cuadrados no lineales | Nocedal y Wright, cap. 10 | Boyd y Vandenberghe, cap. 19 |
-| 11. PCA, covarianza y validación | Jolliffe y Cadima (2016) | Salgado y Wise, cap. 2 |
-| 12. Campos vectoriales e integrales de línea y superficie | Marsden y Tromba, caps. 4, 7–8 | Lax y Terrell, caps. 8–9 |
+::::{div}
+:class: academic-card
+
+**1. Sistemas lineales y matrices**
+
+**Lectura principal.** Salgado y Wise, caps. 3–4
+
+**Lectura complementaria.** Trefethen y Bau, caps. 20–23
+::::
+
+::::{div}
+:class: academic-card
+
+**2. Independencia lineal y subespacios fundamentales**
+
+**Lectura principal.** Boyd y Vandenberghe, cap. 5
+
+**Lectura complementaria.** Deisenroth et al., cap. 2
+::::
+
+::::{div}
+:class: academic-card
+
+**3. Ortogonalidad, proyecciones y factorización QR**
+
+**Lectura principal.** Trefethen y Bau, caps. 2, 6–10
+
+**Lectura complementaria.** Deisenroth et al., §§3.4–3.8
+::::
+
+::::{div}
+:class: academic-card
+
+**4. Mínimos cuadrados y proyecciones**
+
+**Lectura principal.** Boyd y Vandenberghe, cap. 12
+
+**Lectura complementaria.** Salgado y Wise, cap. 5
+::::
+
+::::{div}
+:class: academic-card
+
+**5. Ajuste de datos y validación**
+
+**Lectura principal.** Boyd y Vandenberghe, cap. 13
+
+**Lectura complementaria.** Trefethen y Bau, caps. 11, 18–19
+::::
+
+::::{div}
+:class: academic-card
+
+**6. Valores propios y diagonalización**
+
+**Lectura principal.** Salgado y Wise, cap. 8
+
+**Lectura complementaria.** Trefethen y Bau, caps. 24–30
+::::
+
+::::{div}
+:class: academic-card
+
+**7. Diagonalización ortogonal y SVD**
+
+**Lectura principal.** Salgado y Wise, cap. 2
+
+**Lectura complementaria.** Trefethen y Bau, caps. 4–5 y 31
+::::
+
+::::{div}
+:class: academic-card
+
+**8. Métodos numéricos espectrales y discos de Gershgorin**
+
+**Lectura principal.** Salgado y Wise, cap. 8
+
+**Lectura complementaria.** Trefethen y Bau, caps. 24–30
+::::
+
+::::{div}
+:class: academic-card
+
+**9. Problemas inversos y regularización**
+
+**Lectura principal.** Hansen, caps. 1–7
+
+**Lectura complementaria.** Trefethen y Bau, caps. 12 y 18–19
+::::
+
+::::{div}
+:class: academic-card
+
+**10. Mínimos cuadrados no lineales**
+
+**Lectura principal.** Nocedal y Wright, cap. 10
+
+**Lectura complementaria.** Boyd y Vandenberghe, cap. 19
+::::
+
+::::{div}
+:class: academic-card
+
+**11. PCA, covarianza y validación**
+
+**Lectura principal.** Jolliffe y Cadima (2016)
+
+**Lectura complementaria.** Salgado y Wise, cap. 2
+::::
+
+::::{div}
+:class: academic-card
+
+**12. Campos vectoriales e integrales de línea y superficie**
+
+**Lectura principal.** Marsden y Tromba, caps. 4, 7–8
+
+**Lectura complementaria.** Lax y Terrell, caps. 8–9
+::::
+
 
 
 ## Referentes curriculares y de implementación

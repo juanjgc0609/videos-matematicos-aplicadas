@@ -24,9 +24,9 @@ project:
     output_matplotlib_strings: remove
   toc:
     - file: README.md
-    - file: LICENCIA_Y_CREDITOS.md
-    - file: 01_Resultados_de_aprendizaje/README.md
     - file: 02_Recursos_digitales/README.md
+      children:
+        - file: 02_Recursos_digitales/Videos_disponibles.md
     - title: Calendario y lecturas
       children:
         - file: 04_Evaluacion_de_resultados/Calendario_academico.md
@@ -68,7 +68,7 @@ site:
   options:
     logo: _static/icesi-logo.svg
     logo_dark: _static/icesi-logo-dark.svg
-    logo_text: Matemáticas Aplicadas III
+    logo_text: Menú de cursos
     logo_url: https://juanjgc0609.github.io/videos-matematicos-aplicadas/
     logo_alt: Universidad Icesi
     style: _static/icesi.css

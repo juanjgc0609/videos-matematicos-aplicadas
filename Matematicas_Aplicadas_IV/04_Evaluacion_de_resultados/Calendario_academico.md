@@ -2,155 +2,657 @@
 
 Calendario de Matemáticas Aplicadas IV. Cada semana distingue los contenidos de Clase 1 y Clase 2 y señala el trabajo académico correspondiente. La distribución de horas entre sesiones depende del horario asignado.
 
-<div class="calendar-scroll" role="region" aria-label="Cronograma académico; desplácese horizontalmente para ver todas las columnas" tabindex="0">
-<table class="calendar-table">
-<thead><tr>
-<th scope="col" class="calendar-col-0">Semana</th>
-<th scope="col" class="calendar-col-1">Unidad</th>
-<th scope="col" class="calendar-col-2">Clase 1</th>
-<th scope="col" class="calendar-col-3">Clase 2</th>
-<th scope="col" class="calendar-col-4">Trabajo académico</th>
-</tr></thead><tbody>
-<tr data-unit="1">
-<th scope="row" class="calendar-col-0"><span class="calendar-week">1</span></th>
-<td class="calendar-col-1"><span class="calendar-unit unit-1">1. Conceptos de EDO</span></td>
-<td class="calendar-col-2">Orden, solución, condición inicial y problema de valor inicial.</td>
-<td class="calendar-col-3">Solución explícita, interpretación de parámetros y pregunta de unicidad.</td>
-<td class="calendar-col-4">Cuaderno 1. Introducción a las ecuaciones diferenciales ordinarias.</td>
-</tr>
-<tr data-unit="1">
-<th scope="row" class="calendar-col-0"><span class="calendar-week">2</span></th>
-<td class="calendar-col-1"><span class="calendar-unit unit-1">1. Modelación</span></td>
-<td class="calendar-col-2">Balances para crecimiento, enfriamiento y mezclas.</td>
-<td class="calendar-col-3">Formulación del modelo y traducción de datos a condiciones iniciales.</td>
-<td class="calendar-col-4">Cuaderno 2. Modelos de EDO de primer orden.</td>
-</tr>
-<tr data-unit="1">
-<th scope="row" class="calendar-col-0"><span class="calendar-week">3</span></th>
-<td class="calendar-col-1"><span class="calendar-unit unit-1">1. Campos de direcciones</span></td>
-<td class="calendar-col-2">Pendiente local y lectura cualitativa de trayectorias.</td>
-<td class="calendar-col-3">Equilibrios y comportamiento de soluciones autónomas.</td>
-<td class="calendar-col-4">Cuaderno 3. Campos de direcciones.</td>
-</tr>
-<tr data-unit="1">
-<th scope="row" class="calendar-col-0"><span class="calendar-week">4</span></th>
-<td class="calendar-col-1"><span class="calendar-unit unit-1">1. EDO lineales</span></td>
-<td class="calendar-col-2">Ecuaciones homogéneas de primer orden.</td>
-<td class="calendar-col-3">Factor integrante, respuesta forzada y problema de valor inicial.</td>
-<td class="calendar-col-4">Cuaderno 4. Entrega 1: EDO lineales y modelación.</td>
-</tr>
-<tr data-unit="1">
-<th scope="row" class="calendar-col-0"><span class="calendar-week">5</span></th>
-<td class="calendar-col-1"><span class="calendar-unit unit-1">1. Métodos numéricos</span></td>
-<td class="calendar-col-2">Método de Euler y refinamiento del paso.</td>
-<td class="calendar-col-3">Heun, Runge–Kutta de cuarto orden, error y convergencia.</td>
-<td class="calendar-col-4">Cuaderno 5. Entrega 2: Heun, RK4, error y convergencia · Colab 1 · 10 %.</td>
-</tr>
-<tr data-unit="2">
-<th scope="row" class="calendar-col-0"><span class="calendar-week">6</span></th>
-<td class="calendar-col-1"><span class="calendar-unit unit-2">2. Sistemas de primer orden</span></td>
-<td class="calendar-col-2">Representación vectorial y matricial; condición inicial vectorial.</td>
-<td class="calendar-col-3">Sistemas homogéneos y forzados; interpretación de componentes.</td>
-<td class="calendar-col-4">Cuaderno 6. Sistemas de ecuaciones diferenciales de primer orden.</td>
-</tr>
-<tr data-unit="2">
-<th scope="row" class="calendar-col-0"><span class="calendar-week">7</span></th>
-<td class="calendar-col-1"><span class="calendar-unit unit-2">2. Sistemas lineales planos</span></td>
-<td class="calendar-col-2">Valores propios y modos de la solución.</td>
-<td class="calendar-col-3">Nodos, sillas, focos y centros en el plano de fase.</td>
-<td class="calendar-col-4">Cuaderno 7. Entrega 3: sistemas lineales y espectro.</td>
-</tr>
-<tr data-unit="2">
-<th scope="row" class="calendar-col-0"><span class="calendar-week">8</span></th>
-<td class="calendar-col-1"><span class="calendar-unit unit-2">2. Euler vectorial</span></td>
-<td class="calendar-col-2">Actualización simultánea de las componentes del estado.</td>
-<td class="calendar-col-3">Comparación de Euler y Runge–Kutta; error por componente.</td>
-<td class="calendar-col-4">Cuaderno 8. Métodos numéricos para sistemas.</td>
-</tr>
-<tr data-unit="2">
-<th scope="row" class="calendar-col-0"><span class="calendar-week">9</span></th>
-<td class="calendar-col-1"><span class="calendar-unit unit-2">2. Estabilidad lineal</span></td>
-<td class="calendar-col-2">Estabilidad asintótica y clasificación espectral.</td>
-<td class="calendar-col-3">Límites de la linealización y separación entre dinámica y estabilidad numérica.</td>
-<td class="calendar-col-4">Cuaderno 9. Análisis de estabilidad.</td>
-</tr>
-<tr data-unit="2">
-<th scope="row" class="calendar-col-0"><span class="calendar-week">10</span></th>
-<td class="calendar-col-1"><span class="calendar-unit unit-2">2. Modelos mecánicos</span></td>
-<td class="calendar-col-2">Diagrama de fuerzas del sistema masa–resorte–amortiguador.</td>
-<td class="calendar-col-3">Retrato de fase y efecto de masa, rigidez y amortiguamiento.</td>
-<td class="calendar-col-4">Cuaderno 10. Aplicación física de sistemas de EDO.</td>
-</tr>
-<tr data-unit="2">
-<th scope="row" class="calendar-col-0"><span class="calendar-week">11</span></th>
-<td class="calendar-col-1"><span class="calendar-unit unit-2">2. Rigidez</span></td>
-<td class="calendar-col-2">Escalas temporales y estabilidad absoluta.</td>
-<td class="calendar-col-3">Euler implícito, BDF y Radau; costo y elección del integrador.</td>
-<td class="calendar-col-4">Cuaderno 11. Entrega 4: retratos de fase, Euler y eventos · Colab 2 · 10 %.</td>
-</tr>
-<tr data-unit="3">
-<th scope="row" class="calendar-col-0"><span class="calendar-week">12</span></th>
-<td class="calendar-col-1"><span class="calendar-unit unit-3">3. Sistemas no lineales</span></td>
-<td class="calendar-col-2">Equilibrios y nulclinas.</td>
-<td class="calendar-col-3">Clasificación local de sistemas autónomos planos.</td>
-<td class="calendar-col-4">Cuaderno 12. Sistemas de ecuaciones diferenciales no lineales.</td>
-</tr>
-<tr data-unit="3">
-<th scope="row" class="calendar-col-0"><span class="calendar-week">13</span></th>
-<td class="calendar-col-1"><span class="calendar-unit unit-3">3. Linealización</span></td>
-<td class="calendar-col-2">Jacobiana evaluada en un equilibrio.</td>
-<td class="calendar-col-3">Comparación de la trayectoria no lineal con la aproximación local.</td>
-<td class="calendar-col-4">Cuaderno 13. Linealización de sistemas no lineales.</td>
-</tr>
-<tr data-unit="3">
-<th scope="row" class="calendar-col-0"><span class="calendar-week">14</span></th>
-<td class="calendar-col-1"><span class="calendar-unit unit-3">3. Modelos poblacionales</span></td>
-<td class="calendar-col-2">Competencia y depredador–presa.</td>
-<td class="calendar-col-3">Equilibrios, estabilidad y límites de las predicciones del modelo.</td>
-<td class="calendar-col-4">Cuaderno 14. Inicio de Entrega 5.</td>
-</tr>
-<tr data-unit="3">
-<th scope="row" class="calendar-col-0"><span class="calendar-week">15</span></th>
-<td class="calendar-col-1"><span class="calendar-unit unit-3">3. Estabilidad y energía</span></td>
-<td class="calendar-col-2">Sistemas conservativos y disipativos.</td>
-<td class="calendar-col-3">Lyapunov, integradores geométricos y estabilidad no lineal.</td>
-<td class="calendar-col-4">Cuaderno 15. Entrega 5: sistemas no lineales, poblaciones y energía.</td>
-</tr>
-<tr data-unit="3">
-<th scope="row" class="calendar-col-0"><span class="calendar-week">16</span></th>
-<td class="calendar-col-1"><span class="calendar-unit unit-3">3. Bifurcaciones</span></td>
-<td class="calendar-col-2">Cambios cualitativos al variar un parámetro.</td>
-<td class="calendar-col-3">Bifurcaciones y comparación de modelos dinámicos.</td>
-<td class="calendar-col-4">Entrega 6: Lyapunov, bifurcaciones y rigidez.</td>
-</tr>
-<tr data-unit="3">
-<th scope="row" class="calendar-col-0"><span class="calendar-week">17</span></th>
-<td class="calendar-col-1"><span class="calendar-unit unit-3">3. Calibración</span></td>
-<td class="calendar-col-2">Estimación de parámetros e identificabilidad.</td>
-<td class="calendar-col-3">Validación, sensibilidad e incertidumbre de predicción.</td>
-<td class="calendar-col-4">Cuaderno 16. Entrega 7: calibración, validación e identificabilidad · Colab 3 · 10 %.</td>
-</tr>
-<tr data-unit="3">
-<th scope="row" class="calendar-col-0"><span class="calendar-week">18</span></th>
-<td class="calendar-col-1"><span class="calendar-unit unit-3">Proyecto integrador</span></td>
-<td class="calendar-col-2">Definición final del modelo, datos y supuestos.</td>
-<td class="calendar-col-3">Revisión de la estrategia de estimación y validación.</td>
-<td class="calendar-col-4">Jornada 3 · 20 %; avance del proyecto.</td>
-</tr>
-<tr data-unit="3">
-<th scope="row" class="calendar-col-0"><span class="calendar-week">19</span></th>
-<td class="calendar-col-1"><span class="calendar-unit unit-3">Proyecto integrador</span></td>
-<td class="calendar-col-2">Comparación de predicción, incertidumbre y sensibilidad.</td>
-<td class="calendar-col-3">Comunicación de resultados y límites del modelo.</td>
-<td class="calendar-col-4">Proyecto · 10 %.</td>
-</tr>
-<tr data-unit="3">
-<th scope="row" class="calendar-col-0"><span class="calendar-week">20</span></th>
-<td class="calendar-col-1"><span class="calendar-unit unit-3">Cierre del curso</span></td>
-<td class="calendar-col-2">Síntesis de modelos, métodos y estabilidad.</td>
-<td class="calendar-col-3">Presentación final y reflexión sobre evidencia y alcance.</td>
-<td class="calendar-col-4">Cierre del proyecto integrador.</td>
-</tr>
-</tbody></table></div>
+:::::{div}
+:class: calendar-week-card
+
+### Semana 1
+
+**1. Conceptos de EDO**
+
+::::{div}
+:class: calendar-classes
+
+:::{div}
+:class: calendar-class
+
+**Clase 1**
+
+Orden, solución, condición inicial y problema de valor inicial.
+:::
+
+:::{div}
+:class: calendar-class
+
+**Clase 2**
+
+Solución explícita, interpretación de parámetros y pregunta de unicidad.
+:::
+::::
+
+**Trabajo académico.** Cuaderno 1. Introducción a las ecuaciones diferenciales ordinarias.
+:::::
+
+
+:::::{div}
+:class: calendar-week-card
+
+### Semana 2
+
+**1. Modelación**
+
+::::{div}
+:class: calendar-classes
+
+:::{div}
+:class: calendar-class
+
+**Clase 1**
+
+Balances para crecimiento, enfriamiento y mezclas.
+:::
+
+:::{div}
+:class: calendar-class
+
+**Clase 2**
+
+Formulación del modelo y traducción de datos a condiciones iniciales.
+:::
+::::
+
+**Trabajo académico.** Cuaderno 2. Modelos de EDO de primer orden.
+:::::
+
+
+:::::{div}
+:class: calendar-week-card
+
+### Semana 3
+
+**1. Campos de direcciones**
+
+::::{div}
+:class: calendar-classes
+
+:::{div}
+:class: calendar-class
+
+**Clase 1**
+
+Pendiente local y lectura cualitativa de trayectorias.
+:::
+
+:::{div}
+:class: calendar-class
+
+**Clase 2**
+
+Equilibrios y comportamiento de soluciones autónomas.
+:::
+::::
+
+**Trabajo académico.** Cuaderno 3. Campos de direcciones.
+:::::
+
+
+:::::{div}
+:class: calendar-week-card
+
+### Semana 4
+
+**1. EDO lineales**
+
+::::{div}
+:class: calendar-classes
+
+:::{div}
+:class: calendar-class
+
+**Clase 1**
+
+Ecuaciones homogéneas de primer orden.
+:::
+
+:::{div}
+:class: calendar-class
+
+**Clase 2**
+
+Factor integrante, respuesta forzada y problema de valor inicial.
+:::
+::::
+
+**Trabajo académico.** Cuaderno 4. Entrega 1: EDO lineales y modelación.
+:::::
+
+
+:::::{div}
+:class: calendar-week-card
+
+### Semana 5
+
+**1. Métodos numéricos**
+
+::::{div}
+:class: calendar-classes
+
+:::{div}
+:class: calendar-class
+
+**Clase 1**
+
+Método de Euler y refinamiento del paso.
+:::
+
+:::{div}
+:class: calendar-class
+
+**Clase 2**
+
+Heun, Runge–Kutta de cuarto orden, error y convergencia.
+:::
+::::
+
+**Trabajo académico.** Cuaderno 5. Entrega 2: Heun, RK4, error y convergencia · Colab 1 · 10 %.
+:::::
+
+
+:::::{div}
+:class: calendar-week-card
+
+### Semana 6
+
+**2. Sistemas de primer orden**
+
+::::{div}
+:class: calendar-classes
+
+:::{div}
+:class: calendar-class
+
+**Clase 1**
+
+Representación vectorial y matricial; condición inicial vectorial.
+:::
+
+:::{div}
+:class: calendar-class
+
+**Clase 2**
+
+Sistemas homogéneos y forzados; interpretación de componentes.
+:::
+::::
+
+**Trabajo académico.** Cuaderno 6. Sistemas de ecuaciones diferenciales de primer orden.
+:::::
+
+
+:::::{div}
+:class: calendar-week-card
+
+### Semana 7
+
+**2. Sistemas lineales planos**
+
+::::{div}
+:class: calendar-classes
+
+:::{div}
+:class: calendar-class
+
+**Clase 1**
+
+Valores propios y modos de la solución.
+:::
+
+:::{div}
+:class: calendar-class
+
+**Clase 2**
+
+Nodos, sillas, focos y centros en el plano de fase.
+:::
+::::
+
+**Trabajo académico.** Cuaderno 7. Entrega 3: sistemas lineales y espectro.
+:::::
+
+
+:::::{div}
+:class: calendar-week-card
+
+### Semana 8
+
+**2. Euler vectorial**
+
+::::{div}
+:class: calendar-classes
+
+:::{div}
+:class: calendar-class
+
+**Clase 1**
+
+Actualización simultánea de las componentes del estado.
+:::
+
+:::{div}
+:class: calendar-class
+
+**Clase 2**
+
+Comparación de Euler y Runge–Kutta; error por componente.
+:::
+::::
+
+**Trabajo académico.** Cuaderno 8. Métodos numéricos para sistemas.
+:::::
+
+
+:::::{div}
+:class: calendar-week-card
+
+### Semana 9
+
+**2. Estabilidad lineal**
+
+::::{div}
+:class: calendar-classes
+
+:::{div}
+:class: calendar-class
+
+**Clase 1**
+
+Estabilidad asintótica y clasificación espectral.
+:::
+
+:::{div}
+:class: calendar-class
+
+**Clase 2**
+
+Límites de la linealización y separación entre dinámica y estabilidad numérica.
+:::
+::::
+
+**Trabajo académico.** Cuaderno 9. Análisis de estabilidad.
+:::::
+
+
+:::::{div}
+:class: calendar-week-card
+
+### Semana 10
+
+**2. Modelos mecánicos**
+
+::::{div}
+:class: calendar-classes
+
+:::{div}
+:class: calendar-class
+
+**Clase 1**
+
+Diagrama de fuerzas del sistema masa–resorte–amortiguador.
+:::
+
+:::{div}
+:class: calendar-class
+
+**Clase 2**
+
+Retrato de fase y efecto de masa, rigidez y amortiguamiento.
+:::
+::::
+
+**Trabajo académico.** Cuaderno 10. Aplicación física de sistemas de EDO.
+:::::
+
+
+:::::{div}
+:class: calendar-week-card
+
+### Semana 11
+
+**2. Rigidez**
+
+::::{div}
+:class: calendar-classes
+
+:::{div}
+:class: calendar-class
+
+**Clase 1**
+
+Escalas temporales y estabilidad absoluta.
+:::
+
+:::{div}
+:class: calendar-class
+
+**Clase 2**
+
+Euler implícito, BDF y Radau; costo y elección del integrador.
+:::
+::::
+
+**Trabajo académico.** Cuaderno 11. Entrega 4: retratos de fase, Euler y eventos · Colab 2 · 10 %.
+:::::
+
+
+:::::{div}
+:class: calendar-week-card
+
+### Semana 12
+
+**3. Sistemas no lineales**
+
+::::{div}
+:class: calendar-classes
+
+:::{div}
+:class: calendar-class
+
+**Clase 1**
+
+Equilibrios y nulclinas.
+:::
+
+:::{div}
+:class: calendar-class
+
+**Clase 2**
+
+Clasificación local de sistemas autónomos planos.
+:::
+::::
+
+**Trabajo académico.** Cuaderno 12. Sistemas de ecuaciones diferenciales no lineales.
+:::::
+
+
+:::::{div}
+:class: calendar-week-card
+
+### Semana 13
+
+**3. Linealización**
+
+::::{div}
+:class: calendar-classes
+
+:::{div}
+:class: calendar-class
+
+**Clase 1**
+
+Jacobiana evaluada en un equilibrio.
+:::
+
+:::{div}
+:class: calendar-class
+
+**Clase 2**
+
+Comparación de la trayectoria no lineal con la aproximación local.
+:::
+::::
+
+**Trabajo académico.** Cuaderno 13. Linealización de sistemas no lineales.
+:::::
+
+
+:::::{div}
+:class: calendar-week-card
+
+### Semana 14
+
+**3. Modelos poblacionales**
+
+::::{div}
+:class: calendar-classes
+
+:::{div}
+:class: calendar-class
+
+**Clase 1**
+
+Competencia y depredador–presa.
+:::
+
+:::{div}
+:class: calendar-class
+
+**Clase 2**
+
+Equilibrios, estabilidad y límites de las predicciones del modelo.
+:::
+::::
+
+**Trabajo académico.** Cuaderno 14. Inicio de Entrega 5.
+:::::
+
+
+:::::{div}
+:class: calendar-week-card
+
+### Semana 15
+
+**3. Estabilidad y energía**
+
+::::{div}
+:class: calendar-classes
+
+:::{div}
+:class: calendar-class
+
+**Clase 1**
+
+Sistemas conservativos y disipativos.
+:::
+
+:::{div}
+:class: calendar-class
+
+**Clase 2**
+
+Lyapunov, integradores geométricos y estabilidad no lineal.
+:::
+::::
+
+**Trabajo académico.** Cuaderno 15. Entrega 5: sistemas no lineales, poblaciones y energía.
+:::::
+
+
+:::::{div}
+:class: calendar-week-card
+
+### Semana 16
+
+**3. Bifurcaciones**
+
+::::{div}
+:class: calendar-classes
+
+:::{div}
+:class: calendar-class
+
+**Clase 1**
+
+Cambios cualitativos al variar un parámetro.
+:::
+
+:::{div}
+:class: calendar-class
+
+**Clase 2**
+
+Bifurcaciones y comparación de modelos dinámicos.
+:::
+::::
+
+**Trabajo académico.** Entrega 6: Lyapunov, bifurcaciones y rigidez.
+:::::
+
+
+:::::{div}
+:class: calendar-week-card
+
+### Semana 17
+
+**3. Calibración**
+
+::::{div}
+:class: calendar-classes
+
+:::{div}
+:class: calendar-class
+
+**Clase 1**
+
+Estimación de parámetros e identificabilidad.
+:::
+
+:::{div}
+:class: calendar-class
+
+**Clase 2**
+
+Validación, sensibilidad e incertidumbre de predicción.
+:::
+::::
+
+**Trabajo académico.** Cuaderno 16. Entrega 7: calibración, validación e identificabilidad · Colab 3 · 10 %.
+:::::
+
+
+:::::{div}
+:class: calendar-week-card
+
+### Semana 18
+
+**Proyecto integrador**
+
+::::{div}
+:class: calendar-classes
+
+:::{div}
+:class: calendar-class
+
+**Clase 1**
+
+Definición final del modelo, datos y supuestos.
+:::
+
+:::{div}
+:class: calendar-class
+
+**Clase 2**
+
+Revisión de la estrategia de estimación y validación.
+:::
+::::
+
+**Trabajo académico.** Jornada 3 · 20 %; avance del proyecto.
+:::::
+
+
+:::::{div}
+:class: calendar-week-card
+
+### Semana 19
+
+**Proyecto integrador**
+
+::::{div}
+:class: calendar-classes
+
+:::{div}
+:class: calendar-class
+
+**Clase 1**
+
+Comparación de predicción, incertidumbre y sensibilidad.
+:::
+
+:::{div}
+:class: calendar-class
+
+**Clase 2**
+
+Comunicación de resultados y límites del modelo.
+:::
+::::
+
+**Trabajo académico.** Proyecto · 10 %.
+:::::
+
+
+:::::{div}
+:class: calendar-week-card
+
+### Semana 20
+
+**Cierre del curso**
+
+::::{div}
+:class: calendar-classes
+
+:::{div}
+:class: calendar-class
+
+**Clase 1**
+
+Síntesis de modelos, métodos y estabilidad.
+:::
+
+:::{div}
+:class: calendar-class
+
+**Clase 2**
+
+Presentación final y reflexión sobre evidencia y alcance.
+:::
+::::
+
+**Trabajo académico.** Cierre del proyecto integrador.
+:::::
+
 
 La evaluación conserva la ponderación oficial del syllabus. Las entregas se realizan después de estudiar los conceptos necesarios; sus títulos y orden coinciden con la secuencia de cuadernos.
+
+
+## Organización curricular
+
+::::{div}
+:class: academic-card
+
+**Unidad 1. EDO de primer orden y problemas de valor inicial**
+
+**Semanas.** 1–5
+
+**Cuadernos.** 1–5
+::::
+
+::::{div}
+:class: academic-card
+
+**Unidad 2. Sistemas lineales y métodos numéricos**
+
+**Semanas.** 6–11
+
+**Cuadernos.** 6–11
+::::
+
+::::{div}
+:class: academic-card
+
+**Unidad 3. Sistemas no lineales y calibración dinámica**
+
+**Semanas.** 12–17
+
+**Cuadernos.** 12–16
+::::

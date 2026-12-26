@@ -2,127 +2,533 @@
 
 Secuencia de trabajo para las 16 semanas del curso. Cada semana se desarrolla en dos clases; la distribución de temas puede ajustarse al ritmo del grupo sin alterar los resultados previstos ni la secuencia conceptual.
 
-<div class="calendar-scroll" role="region" aria-label="Cronograma académico; desplácese horizontalmente para ver todas las columnas" tabindex="0">
-<table class="calendar-table">
-<thead><tr>
-<th scope="col" class="calendar-col-0">Semana</th>
-<th scope="col" class="calendar-col-1">Unidad</th>
-<th scope="col" class="calendar-col-2">Clase 1</th>
-<th scope="col" class="calendar-col-3">Clase 2</th>
-<th scope="col" class="calendar-col-4">Trabajo académico</th>
-</tr></thead><tbody>
-<tr data-unit="1">
-<th scope="row" class="calendar-col-0"><span class="calendar-week">1</span></th>
-<td class="calendar-col-1"><span class="calendar-unit unit-1">1. Vectores y matrices</span></td>
-<td class="calendar-col-2">Vectores como estados; componentes, coordenadas, suma y producto por escalar.</td>
-<td class="calendar-col-3">Producto interno, normas y similitud coseno; efecto de las unidades y la escala.</td>
-<td class="calendar-col-4">Cuaderno 1. Práctica de operaciones y comparación de estados.</td>
-</tr>
-<tr data-unit="1">
-<th scope="row" class="calendar-col-0"><span class="calendar-week">2</span></th>
-<td class="calendar-col-1"><span class="calendar-unit unit-1">1. Vectores y matrices</span></td>
-<td class="calendar-col-2">Combinaciones lineales y lectura de una matriz como arreglo de coeficientes.</td>
-<td class="calendar-col-3">Producto matriz-vector; transformaciones lineales, imágenes de los vectores coordenados y composición.</td>
-<td class="calendar-col-4">Cuaderno 2. Entrega 1: formulación y análisis de una transformación aplicada.</td>
-</tr>
-<tr data-unit="1">
-<th scope="row" class="calendar-col-0"><span class="calendar-week">3</span></th>
-<td class="calendar-col-1"><span class="calendar-unit unit-1">1. Datos y sistemas</span></td>
-<td class="calendar-col-2">Matrices de datos; centrado, covarianza, correlación y lectura de asociaciones.</td>
-<td class="calendar-col-3">Sistemas lineales $Ax=b$; eliminación y factorización LU con pivoteo.</td>
-<td class="calendar-col-4">Cuaderno 3. Entrega 1. Inicio de Entrega 2.</td>
-</tr>
-<tr data-unit="1">
-<th scope="row" class="calendar-col-0"><span class="calendar-week">4</span></th>
-<td class="calendar-col-1"><span class="calendar-unit unit-1">1. Datos y sistemas</span></td>
-<td class="calendar-col-2">Sensibilidad y condicionamiento; residuo y selección de un método numérico.</td>
-<td class="calendar-col-3">Jacobi y Gauss–Seidel; cadenas de Markov y distribuciones estacionarias.</td>
-<td class="calendar-col-4">Cuaderno 3. Entrega 2: comparación reproducible de métodos.</td>
-</tr>
-<tr data-unit="1">
-<th scope="row" class="calendar-col-0"><span class="calendar-week">5</span></th>
-<td class="calendar-col-1"><span class="calendar-unit unit-1">1. Funciones multivariables</span></td>
-<td class="calendar-col-2">Dominio y representación de funciones de dos variables; superficies.</td>
-<td class="calendar-col-3">Curvas de nivel, secciones, límites y continuidad; interpretación de funciones vectoriales.</td>
-<td class="calendar-col-4">Cuaderno 4. Entrega 3. Jornada 1.</td>
-</tr>
-<tr data-unit="2">
-<th scope="row" class="calendar-col-0"><span class="calendar-week">6</span></th>
-<td class="calendar-col-1"><span class="calendar-unit unit-2">2. Cambio local</span></td>
-<td class="calendar-col-2">Derivadas parciales como variación de una coordenada.</td>
-<td class="calendar-col-3">Diferenciabilidad, aproximación lineal y plano tangente.</td>
-<td class="calendar-col-4">Cuaderno 5. Inicio de Entrega 4.</td>
-</tr>
-<tr data-unit="2">
-<th scope="row" class="calendar-col-0"><span class="calendar-week">7</span></th>
-<td class="calendar-col-1"><span class="calendar-unit unit-2">2. Cambio local</span></td>
-<td class="calendar-col-2">Gradiente y derivadas direccionales; dirección y rapidez del cambio.</td>
-<td class="calendar-col-3">Regla de la cadena; Jacobiano de una composición y propagación de incertidumbre.</td>
-<td class="calendar-col-4">Cuadernos 5–6. Entrega 4.</td>
-</tr>
-<tr data-unit="2">
-<th scope="row" class="calendar-col-0"><span class="calendar-week">8</span></th>
-<td class="calendar-col-1"><span class="calendar-unit unit-2">2. Derivadas de orden superior</span></td>
-<td class="calendar-col-2">Derivadas mixtas y matriz Hessiana; interpretación de la curvatura local.</td>
-<td class="calendar-col-3">Taylor multivariable como extensión de la aproximación de Taylor de una variable.</td>
-<td class="calendar-col-4">Cuaderno 6. Jacobiano, regla de la cadena y Hessiano.</td>
-</tr>
-<tr data-unit="2">
-<th scope="row" class="calendar-col-0"><span class="calendar-week">9</span></th>
-<td class="calendar-col-1"><span class="calendar-unit unit-2">2. Optimización</span></td>
-<td class="calendar-col-2">Puntos críticos y clasificación con el Hessiano.</td>
-<td class="calendar-col-3">Restricciones, multiplicadores de Lagrange y lectura geométrica de las condiciones.</td>
-<td class="calendar-col-4">Cuaderno 7. Extremos y optimización multivariable.</td>
-</tr>
-<tr data-unit="2">
-<th scope="row" class="calendar-col-0"><span class="calendar-week">10</span></th>
-<td class="calendar-col-1"><span class="calendar-unit unit-2">2. Métodos numéricos</span></td>
-<td class="calendar-col-2">Newton para sistemas no lineales; descenso de gradiente y búsqueda lineal.</td>
-<td class="calendar-col-3">Comparación de métodos, condiciones de parada y sensibilidad al punto inicial.</td>
-<td class="calendar-col-4">Cuaderno 8. Newton multivariable y optimización numérica; Entrega 5.</td>
-</tr>
-<tr data-unit="3">
-<th scope="row" class="calendar-col-0"><span class="calendar-week">11</span></th>
-<td class="calendar-col-1"><span class="calendar-unit unit-3">3. Integración doble</span></td>
-<td class="calendar-col-2">Integral sobre rectángulos; acumulación y volumen.</td>
-<td class="calendar-col-3">Sumas de Riemann bidimensionales; regla del punto medio y estimación del error.</td>
-<td class="calendar-col-4">Cuaderno 9. Inicio de Entrega 6.</td>
-</tr>
-<tr data-unit="3">
-<th scope="row" class="calendar-col-0"><span class="calendar-week">12</span></th>
-<td class="calendar-col-1"><span class="calendar-unit unit-3">3. Integración doble</span></td>
-<td class="calendar-col-2">Describir regiones generales y expresar límites de integración.</td>
-<td class="calendar-col-3">Teorema de Fubini, cambio del orden e interpretación de secciones.</td>
-<td class="calendar-col-4">Cuaderno 10. Entrega 6.</td>
-</tr>
-<tr data-unit="3">
-<th scope="row" class="calendar-col-0"><span class="calendar-week">13</span></th>
-<td class="calendar-col-1"><span class="calendar-unit unit-3">3. Integración triple</span></td>
-<td class="calendar-col-2">Regiones espaciales y cortes; principio de Cavalieri.</td>
-<td class="calendar-col-3">Coordenadas cilíndricas y esféricas; Jacobiano como factor local de volumen.</td>
-<td class="calendar-col-4">Cuaderno 11. Preparación de Entrega 7.</td>
-</tr>
-<tr data-unit="3">
-<th scope="row" class="calendar-col-0"><span class="calendar-week">14</span></th>
-<td class="calendar-col-1"><span class="calendar-unit unit-3">3. Integración numérica</span></td>
-<td class="calendar-col-2">Monte Carlo como esperanza y estimador; error estándar e intervalo de confianza.</td>
-<td class="calendar-col-3">Muestreo en dominios transformados; secuencias de baja discrepancia.</td>
-<td class="calendar-col-4">Cuaderno 12. Inicio del proyecto aplicado.</td>
-</tr>
-<tr data-unit="3">
-<th scope="row" class="calendar-col-0"><span class="calendar-week">15</span></th>
-<td class="calendar-col-1"><span class="calendar-unit unit-3">3. Integración numérica</span></td>
-<td class="calendar-col-2">Comparar Monte Carlo, cuasi-Monte Carlo y cuadratura determinista.</td>
-<td class="calendar-col-3">Presentar y discutir resultados del proyecto aplicado.</td>
-<td class="calendar-col-4">Entrega 7. Entrega del proyecto aplicado.</td>
-</tr>
-<tr data-unit="1">
-<th scope="row" class="calendar-col-0"><span class="calendar-week">16</span></th>
-<td class="calendar-col-1"><span class="calendar-unit unit-1">Cierre</span></td>
-<td class="calendar-col-2">Síntesis de integración doble y triple, Jacobianos y estimación de error.</td>
-<td class="calendar-col-3">Jornada 3 y reflexión sobre los métodos usados durante el curso.</td>
-<td class="calendar-col-4">Jornada 3.</td>
-</tr>
-</tbody></table></div>
+:::::{div}
+:class: calendar-week-card
+
+### Semana 1
+
+**1. Vectores y matrices**
+
+::::{div}
+:class: calendar-classes
+
+:::{div}
+:class: calendar-class
+
+**Clase 1**
+
+Vectores como estados; componentes, coordenadas, suma y producto por escalar.
+:::
+
+:::{div}
+:class: calendar-class
+
+**Clase 2**
+
+Producto interno, normas y similitud coseno; efecto de las unidades y la escala.
+:::
+::::
+
+**Trabajo académico.** Cuaderno 1. Práctica de operaciones y comparación de estados.
+:::::
+
+
+:::::{div}
+:class: calendar-week-card
+
+### Semana 2
+
+**1. Vectores y matrices**
+
+::::{div}
+:class: calendar-classes
+
+:::{div}
+:class: calendar-class
+
+**Clase 1**
+
+Combinaciones lineales y lectura de una matriz como arreglo de coeficientes.
+:::
+
+:::{div}
+:class: calendar-class
+
+**Clase 2**
+
+Producto matriz-vector; transformaciones lineales, imágenes de los vectores coordenados y composición.
+:::
+::::
+
+**Trabajo académico.** Cuaderno 2. Entrega 1: formulación y análisis de una transformación aplicada.
+:::::
+
+
+:::::{div}
+:class: calendar-week-card
+
+### Semana 3
+
+**1. Datos y sistemas**
+
+::::{div}
+:class: calendar-classes
+
+:::{div}
+:class: calendar-class
+
+**Clase 1**
+
+Matrices de datos; centrado, covarianza, correlación y lectura de asociaciones.
+:::
+
+:::{div}
+:class: calendar-class
+
+**Clase 2**
+
+Sistemas lineales $Ax=b$; eliminación y factorización LU con pivoteo.
+:::
+::::
+
+**Trabajo académico.** Cuaderno 3. Entrega 1. Inicio de Entrega 2.
+:::::
+
+
+:::::{div}
+:class: calendar-week-card
+
+### Semana 4
+
+**1. Datos y sistemas**
+
+::::{div}
+:class: calendar-classes
+
+:::{div}
+:class: calendar-class
+
+**Clase 1**
+
+Sensibilidad y condicionamiento; residuo y selección de un método numérico.
+:::
+
+:::{div}
+:class: calendar-class
+
+**Clase 2**
+
+Jacobi y Gauss–Seidel; cadenas de Markov y distribuciones estacionarias.
+:::
+::::
+
+**Trabajo académico.** Cuaderno 3. Entrega 2: comparación reproducible de métodos.
+:::::
+
+
+:::::{div}
+:class: calendar-week-card
+
+### Semana 5
+
+**1. Funciones multivariables**
+
+::::{div}
+:class: calendar-classes
+
+:::{div}
+:class: calendar-class
+
+**Clase 1**
+
+Dominio y representación de funciones de dos variables; superficies.
+:::
+
+:::{div}
+:class: calendar-class
+
+**Clase 2**
+
+Curvas de nivel, secciones, límites y continuidad; interpretación de funciones vectoriales.
+:::
+::::
+
+**Trabajo académico.** Cuaderno 4. Entrega 3. Jornada 1.
+:::::
+
+
+:::::{div}
+:class: calendar-week-card
+
+### Semana 6
+
+**2. Cambio local**
+
+::::{div}
+:class: calendar-classes
+
+:::{div}
+:class: calendar-class
+
+**Clase 1**
+
+Derivadas parciales como variación de una coordenada.
+:::
+
+:::{div}
+:class: calendar-class
+
+**Clase 2**
+
+Diferenciabilidad, aproximación lineal y plano tangente.
+:::
+::::
+
+**Trabajo académico.** Cuaderno 5. Inicio de Entrega 4.
+:::::
+
+
+:::::{div}
+:class: calendar-week-card
+
+### Semana 7
+
+**2. Cambio local**
+
+::::{div}
+:class: calendar-classes
+
+:::{div}
+:class: calendar-class
+
+**Clase 1**
+
+Gradiente y derivadas direccionales; dirección y rapidez del cambio.
+:::
+
+:::{div}
+:class: calendar-class
+
+**Clase 2**
+
+Regla de la cadena; Jacobiano de una composición y propagación de incertidumbre.
+:::
+::::
+
+**Trabajo académico.** Cuadernos 5–6. Entrega 4.
+:::::
+
+
+:::::{div}
+:class: calendar-week-card
+
+### Semana 8
+
+**2. Derivadas de orden superior**
+
+::::{div}
+:class: calendar-classes
+
+:::{div}
+:class: calendar-class
+
+**Clase 1**
+
+Derivadas mixtas y matriz Hessiana; interpretación de la curvatura local.
+:::
+
+:::{div}
+:class: calendar-class
+
+**Clase 2**
+
+Taylor multivariable como extensión de la aproximación de Taylor de una variable.
+:::
+::::
+
+**Trabajo académico.** Cuaderno 6. Jacobiano, regla de la cadena y Hessiano.
+:::::
+
+
+:::::{div}
+:class: calendar-week-card
+
+### Semana 9
+
+**2. Optimización**
+
+::::{div}
+:class: calendar-classes
+
+:::{div}
+:class: calendar-class
+
+**Clase 1**
+
+Puntos críticos y clasificación con el Hessiano.
+:::
+
+:::{div}
+:class: calendar-class
+
+**Clase 2**
+
+Restricciones, multiplicadores de Lagrange y lectura geométrica de las condiciones.
+:::
+::::
+
+**Trabajo académico.** Cuaderno 7. Extremos y optimización multivariable.
+:::::
+
+
+:::::{div}
+:class: calendar-week-card
+
+### Semana 10
+
+**2. Métodos numéricos**
+
+::::{div}
+:class: calendar-classes
+
+:::{div}
+:class: calendar-class
+
+**Clase 1**
+
+Newton para sistemas no lineales; descenso de gradiente y búsqueda lineal.
+:::
+
+:::{div}
+:class: calendar-class
+
+**Clase 2**
+
+Comparación de métodos, condiciones de parada y sensibilidad al punto inicial.
+:::
+::::
+
+**Trabajo académico.** Cuaderno 8. Newton multivariable y optimización numérica; Entrega 5.
+:::::
+
+
+:::::{div}
+:class: calendar-week-card
+
+### Semana 11
+
+**3. Integración doble**
+
+::::{div}
+:class: calendar-classes
+
+:::{div}
+:class: calendar-class
+
+**Clase 1**
+
+Integral sobre rectángulos; acumulación y volumen.
+:::
+
+:::{div}
+:class: calendar-class
+
+**Clase 2**
+
+Sumas de Riemann bidimensionales; regla del punto medio y estimación del error.
+:::
+::::
+
+**Trabajo académico.** Cuaderno 9. Inicio de Entrega 6.
+:::::
+
+
+:::::{div}
+:class: calendar-week-card
+
+### Semana 12
+
+**3. Integración doble**
+
+::::{div}
+:class: calendar-classes
+
+:::{div}
+:class: calendar-class
+
+**Clase 1**
+
+Describir regiones generales y expresar límites de integración.
+:::
+
+:::{div}
+:class: calendar-class
+
+**Clase 2**
+
+Teorema de Fubini, cambio del orden e interpretación de secciones.
+:::
+::::
+
+**Trabajo académico.** Cuaderno 10. Entrega 6.
+:::::
+
+
+:::::{div}
+:class: calendar-week-card
+
+### Semana 13
+
+**3. Integración triple**
+
+::::{div}
+:class: calendar-classes
+
+:::{div}
+:class: calendar-class
+
+**Clase 1**
+
+Regiones espaciales y cortes; principio de Cavalieri.
+:::
+
+:::{div}
+:class: calendar-class
+
+**Clase 2**
+
+Coordenadas cilíndricas y esféricas; Jacobiano como factor local de volumen.
+:::
+::::
+
+**Trabajo académico.** Cuaderno 11. Preparación de Entrega 7.
+:::::
+
+
+:::::{div}
+:class: calendar-week-card
+
+### Semana 14
+
+**3. Integración numérica**
+
+::::{div}
+:class: calendar-classes
+
+:::{div}
+:class: calendar-class
+
+**Clase 1**
+
+Monte Carlo como esperanza y estimador; error estándar e intervalo de confianza.
+:::
+
+:::{div}
+:class: calendar-class
+
+**Clase 2**
+
+Muestreo en dominios transformados; secuencias de baja discrepancia.
+:::
+::::
+
+**Trabajo académico.** Cuaderno 12. Inicio del proyecto aplicado.
+:::::
+
+
+:::::{div}
+:class: calendar-week-card
+
+### Semana 15
+
+**3. Integración numérica**
+
+::::{div}
+:class: calendar-classes
+
+:::{div}
+:class: calendar-class
+
+**Clase 1**
+
+Comparar Monte Carlo, cuasi-Monte Carlo y cuadratura determinista.
+:::
+
+:::{div}
+:class: calendar-class
+
+**Clase 2**
+
+Presentar y discutir resultados del proyecto aplicado.
+:::
+::::
+
+**Trabajo académico.** Entrega 7. Entrega del proyecto aplicado.
+:::::
+
+
+:::::{div}
+:class: calendar-week-card
+
+### Semana 16
+
+**Cierre**
+
+::::{div}
+:class: calendar-classes
+
+:::{div}
+:class: calendar-class
+
+**Clase 1**
+
+Síntesis de integración doble y triple, Jacobianos y estimación de error.
+:::
+
+:::{div}
+:class: calendar-class
+
+**Clase 2**
+
+Jornada 3 y reflexión sobre los métodos usados durante el curso.
+:::
+::::
+
+**Trabajo académico.** Jornada 3.
+:::::
+
 
 Las entregas se desarrollan después de los conceptos requeridos. Los ejercicios computacionales deben documentar datos, supuestos, código, resultados, gráficas e interpretación.
+
+
+## Organización curricular
+
+::::{div}
+:class: academic-card
+
+**Unidad 1. Vectores, matrices, datos y funciones de varias variables**
+
+**Semanas.** 1–5
+
+**Cuadernos.** 1–4
+::::
+
+::::{div}
+:class: academic-card
+
+**Unidad 2. Operadores diferenciales y optimización multivariable**
+
+**Semanas.** 6–10
+
+**Cuadernos.** 5–8
+::::
+
+::::{div}
+:class: academic-card
+
+**Unidad 3. Integración en varias variables**
+
+**Semanas.** 11–15
+
+**Cuadernos.** 9–12
+::::

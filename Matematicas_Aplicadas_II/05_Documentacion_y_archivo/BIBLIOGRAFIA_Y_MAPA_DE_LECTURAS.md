@@ -22,20 +22,126 @@ Niederreiter, H. (1992). *Random Number Generation and Quasi-Monte Carlo Methods
 
 ## Mapa de lecturas
 
-| Cuaderno | Tema | Lectura orientada |
-|---:|---|---|
-| 1 | Vectores, operaciones, normas y distancias | Boyd y Vandenberghe, capítulos 1–3. |
-| 2 | Matrices, transformaciones, determinantes e inversas | Boyd y Vandenberghe, capítulos 6–8 y 10–11; Strang, capítulos 1–3. |
-| 3 | Covarianza, sistemas lineales, métodos iterativos y Markov | Boyd y Vandenberghe, capítulos 8–9; Salgado y Wise, capítulos 3, 4 y 6; Norris, capítulo 1. |
-| 4 | Funciones, dominios, curvas de nivel, límites y continuidad | Lax y Terrell, capítulo 3. |
-| 5 | Derivadas parciales, diferenciabilidad y gradiente | Lax y Terrell, capítulos 4–5. |
-| 6 | Jacobiano, regla de la cadena, Hessiano y Taylor multivariable | Lax y Terrell, capítulos 4–5; Boyd y Vandenberghe, capítulo 7. |
-| 7 | Extremos, Hessiano y multiplicadores de Lagrange | Lax y Terrell, capítulo 5; Nocedal y Wright, capítulos 2–4 y 12. |
-| 8 | Newton para sistemas y optimización numérica | Nocedal y Wright, capítulos 2, 3 y 6; Salgado y Wise, capítulo 15, §15.5, y capítulo 16, §§16.4–16.10. |
-| 9 | Integrales dobles sobre rectángulos | Lax y Terrell, capítulo 7. |
-| 10 | Regiones generales, Fubini y cambio del orden | Lax y Terrell, capítulo 7. |
-| 11 | Integrales triples, coordenadas y Jacobianos | Lax y Terrell, capítulo 7. |
-| 12 | Monte Carlo y cuasi-Monte Carlo | Robert y Casella, capítulos 3–4; Niederreiter, capítulos 1–2. |
+::::{div}
+:class: academic-card
+
+**Cuaderno 1**
+
+**Tema.** Vectores, operaciones, normas y distancias
+
+**Lectura orientada.** Boyd y Vandenberghe, capítulos 1–3.
+::::
+
+::::{div}
+:class: academic-card
+
+**Cuaderno 2**
+
+**Tema.** Matrices, transformaciones, determinantes e inversas
+
+**Lectura orientada.** Boyd y Vandenberghe, capítulos 6–8 y 10–11; Strang, capítulos 1–3.
+::::
+
+::::{div}
+:class: academic-card
+
+**Cuaderno 3**
+
+**Tema.** Covarianza, sistemas lineales, métodos iterativos y Markov
+
+**Lectura orientada.** Boyd y Vandenberghe, capítulos 8–9; Salgado y Wise, capítulos 3, 4 y 6; Norris, capítulo 1.
+::::
+
+::::{div}
+:class: academic-card
+
+**Cuaderno 4**
+
+**Tema.** Funciones, dominios, curvas de nivel, límites y continuidad
+
+**Lectura orientada.** Lax y Terrell, capítulo 3.
+::::
+
+::::{div}
+:class: academic-card
+
+**Cuaderno 5**
+
+**Tema.** Derivadas parciales, diferenciabilidad y gradiente
+
+**Lectura orientada.** Lax y Terrell, capítulos 4–5.
+::::
+
+::::{div}
+:class: academic-card
+
+**Cuaderno 6**
+
+**Tema.** Jacobiano, regla de la cadena, Hessiano y Taylor multivariable
+
+**Lectura orientada.** Lax y Terrell, capítulos 4–5; Boyd y Vandenberghe, capítulo 7.
+::::
+
+::::{div}
+:class: academic-card
+
+**Cuaderno 7**
+
+**Tema.** Extremos, Hessiano y multiplicadores de Lagrange
+
+**Lectura orientada.** Lax y Terrell, capítulo 5; Nocedal y Wright, capítulos 2–4 y 12.
+::::
+
+::::{div}
+:class: academic-card
+
+**Cuaderno 8**
+
+**Tema.** Newton para sistemas y optimización numérica
+
+**Lectura orientada.** Nocedal y Wright, capítulos 2, 3 y 6; Salgado y Wise, capítulo 15, §15.5, y capítulo 16, §§16.4–16.10.
+::::
+
+::::{div}
+:class: academic-card
+
+**Cuaderno 9**
+
+**Tema.** Integrales dobles sobre rectángulos
+
+**Lectura orientada.** Lax y Terrell, capítulo 7.
+::::
+
+::::{div}
+:class: academic-card
+
+**Cuaderno 10**
+
+**Tema.** Regiones generales, Fubini y cambio del orden
+
+**Lectura orientada.** Lax y Terrell, capítulo 7.
+::::
+
+::::{div}
+:class: academic-card
+
+**Cuaderno 11**
+
+**Tema.** Integrales triples, coordenadas y Jacobianos
+
+**Lectura orientada.** Lax y Terrell, capítulo 7.
+::::
+
+::::{div}
+:class: academic-card
+
+**Cuaderno 12**
+
+**Tema.** Monte Carlo y cuasi-Monte Carlo
+
+**Lectura orientada.** Robert y Casella, capítulos 3–4; Niederreiter, capítulos 1–2.
+::::
+
 
 ## Documentación técnica
 

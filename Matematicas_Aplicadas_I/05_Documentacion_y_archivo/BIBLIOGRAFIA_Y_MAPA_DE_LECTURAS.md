@@ -18,42 +18,308 @@ Massachusetts Institute of Technology. (2012). *18.330: Introduction to numerica
 
 ## Lecturas por cuaderno
 
-| Cuaderno | Tema | Lectura sugerida |
-|---:|---|---|
-| 1 | Entorno computacional, Markdown y notebooks | Documentación de Jupyter y Google Colab. |
-| 2 | Python y primeras representaciones | Tutorial oficial de Python; guías de NumPy y Matplotlib. |
-| 3 | Sucesiones, límites y series | Sloughter, cap. 1; Heath, cap. 1; MIT OpenCourseWare 18.330, conferencias sobre sucesiones y series. |
-| 4 | Funciones, dominio y transformaciones | Sloughter, cap. 2. |
-| 5 | Límites, continuidad y valor intermedio | Sloughter, cap. 2; Burden et al., cap. 2, §§2.1–2.4. |
-| 6 | Propiedades de los límites | Sloughter, cap. 2. |
-| 7 | Error, convergencia y estabilidad | Heath, cap. 1, §§1.2.1–1.2.7; Burden et al., cap. 1. |
-| 8 | Búsqueda de raíces e interpolación | Burden et al., caps. 2–3; Heath, caps. 5 y 7; Trefethen, caps. 2–3 y 5. |
-| 9 | Derivada y tasa instantánea de cambio | Sloughter, cap. 3. |
-| 10 | Aproximación afín y método de Newton | Sloughter, cap. 3; Burden et al., cap. 2, §§2.2–2.5; Heath, cap. 5. |
-| 11 | Derivación implícita | Sloughter, cap. 3. |
-| 12 | Diferenciación numérica y Richardson | Burden et al., cap. 4, §§4.1–4.2; Heath, cap. 8, §§8.6–8.7. |
-| 13 | Optimización en una variable | Sloughter, cap. 3; Heath, cap. 6. |
-| 14 | Optimización numérica unidimensional | Heath, cap. 6; Burden et al., capítulos sobre optimización numérica. |
-| 15 | Integral definida y cotas de Darboux | Sloughter, cap. 4. |
-| 16 | Sumas de Riemann | Sloughter, cap. 4; MIT OpenCourseWare 18.330, conferencia sobre integrales como sumas. |
-| 17 | Reglas de rectángulo, punto medio, trapecio y Simpson | Burden et al., cap. 4; Heath, cap. 8, §§8.3.1–8.3.6. |
-| 18 | Gauss–Legendre, Romberg y cuadratura adaptativa | Heath, cap. 8, §§8.3.1–8.3.6; Burden et al., cap. 4. |
-| 19 | Teorema Fundamental del Cálculo y acumulación | Sloughter, cap. 4. |
-| 20 | Ecuaciones separables, calibración y Euler | Boyce et al., cap. 2, §§2.2–2.3 y §2.7; Heath, cap. 9, §9.3. |
+::::{div}
+:class: academic-card
+
+**Cuaderno 1**
+
+**Tema.** Entorno computacional, Markdown y notebooks
+
+**Lectura sugerida.** Documentación de Jupyter y Google Colab.
+::::
+
+::::{div}
+:class: academic-card
+
+**Cuaderno 2**
+
+**Tema.** Python y primeras representaciones
+
+**Lectura sugerida.** Tutorial oficial de Python; guías de NumPy y Matplotlib.
+::::
+
+::::{div}
+:class: academic-card
+
+**Cuaderno 3**
+
+**Tema.** Sucesiones, límites y series
+
+**Lectura sugerida.** Sloughter, cap. 1; Heath, cap. 1; MIT OpenCourseWare 18.330, conferencias sobre sucesiones y series.
+::::
+
+::::{div}
+:class: academic-card
+
+**Cuaderno 4**
+
+**Tema.** Funciones, dominio y transformaciones
+
+**Lectura sugerida.** Sloughter, cap. 2.
+::::
+
+::::{div}
+:class: academic-card
+
+**Cuaderno 5**
+
+**Tema.** Límites, continuidad y valor intermedio
+
+**Lectura sugerida.** Sloughter, cap. 2; Burden et al., cap. 2, §§2.1–2.4.
+::::
+
+::::{div}
+:class: academic-card
+
+**Cuaderno 6**
+
+**Tema.** Propiedades de los límites
+
+**Lectura sugerida.** Sloughter, cap. 2.
+::::
+
+::::{div}
+:class: academic-card
+
+**Cuaderno 7**
+
+**Tema.** Error, convergencia y estabilidad
+
+**Lectura sugerida.** Heath, cap. 1, §§1.2.1–1.2.7; Burden et al., cap. 1.
+::::
+
+::::{div}
+:class: academic-card
+
+**Cuaderno 8**
+
+**Tema.** Búsqueda de raíces e interpolación
+
+**Lectura sugerida.** Burden et al., caps. 2–3; Heath, caps. 5 y 7; Trefethen, caps. 2–3 y 5.
+::::
+
+::::{div}
+:class: academic-card
+
+**Cuaderno 9**
+
+**Tema.** Derivada y tasa instantánea de cambio
+
+**Lectura sugerida.** Sloughter, cap. 3.
+::::
+
+::::{div}
+:class: academic-card
+
+**Cuaderno 10**
+
+**Tema.** Aproximación afín y método de Newton
+
+**Lectura sugerida.** Sloughter, cap. 3; Burden et al., cap. 2, §§2.2–2.5; Heath, cap. 5.
+::::
+
+::::{div}
+:class: academic-card
+
+**Cuaderno 11**
+
+**Tema.** Derivación implícita
+
+**Lectura sugerida.** Sloughter, cap. 3.
+::::
+
+::::{div}
+:class: academic-card
+
+**Cuaderno 12**
+
+**Tema.** Diferenciación numérica y Richardson
+
+**Lectura sugerida.** Burden et al., cap. 4, §§4.1–4.2; Heath, cap. 8, §§8.6–8.7.
+::::
+
+::::{div}
+:class: academic-card
+
+**Cuaderno 13**
+
+**Tema.** Optimización en una variable
+
+**Lectura sugerida.** Sloughter, cap. 3; Heath, cap. 6.
+::::
+
+::::{div}
+:class: academic-card
+
+**Cuaderno 14**
+
+**Tema.** Optimización numérica unidimensional
+
+**Lectura sugerida.** Heath, cap. 6; Burden et al., capítulos sobre optimización numérica.
+::::
+
+::::{div}
+:class: academic-card
+
+**Cuaderno 15**
+
+**Tema.** Integral definida y cotas de Darboux
+
+**Lectura sugerida.** Sloughter, cap. 4.
+::::
+
+::::{div}
+:class: academic-card
+
+**Cuaderno 16**
+
+**Tema.** Sumas de Riemann
+
+**Lectura sugerida.** Sloughter, cap. 4; MIT OpenCourseWare 18.330, conferencia sobre integrales como sumas.
+::::
+
+::::{div}
+:class: academic-card
+
+**Cuaderno 17**
+
+**Tema.** Reglas de rectángulo, punto medio, trapecio y Simpson
+
+**Lectura sugerida.** Burden et al., cap. 4; Heath, cap. 8, §§8.3.1–8.3.6.
+::::
+
+::::{div}
+:class: academic-card
+
+**Cuaderno 18**
+
+**Tema.** Gauss–Legendre, Romberg y cuadratura adaptativa
+
+**Lectura sugerida.** Heath, cap. 8, §§8.3.1–8.3.6; Burden et al., cap. 4.
+::::
+
+::::{div}
+:class: academic-card
+
+**Cuaderno 19**
+
+**Tema.** Teorema Fundamental del Cálculo y acumulación
+
+**Lectura sugerida.** Sloughter, cap. 4.
+::::
+
+::::{div}
+:class: academic-card
+
+**Cuaderno 20**
+
+**Tema.** Ecuaciones separables, calibración y Euler
+
+**Lectura sugerida.** Boyce et al., cap. 2, §§2.2–2.3 y §2.7; Heath, cap. 9, §9.3.
+::::
+
 
 ## Lecturas por entrega y laboratorio
 
-| Actividad | Unidad | Lecturas relacionadas |
-|---|---:|---|
-| Entrega 1. Sucesiones, series y convergencia | 1 | Sloughter, cap. 1; Heath, cap. 1; MIT OpenCourseWare 18.330. |
-| Entrega 2. Raíces e interpolación | 1 | Burden et al., caps. 2–3; Heath, caps. 5 y 7; Trefethen, caps. 2–3 y 5. |
-| Entrega 3. Aproximaciones y raíces | 2 | Sloughter, cap. 3; Burden et al., cap. 2; Heath, cap. 5. |
-| Entrega 4. Diferenciación numérica y optimización | 2 | Burden et al., cap. 4, §§4.1–4.2; Heath, caps. 6 y 8. |
-| Entrega 5. Derivadas, aproximación y optimización | 2 | Sloughter, cap. 3; Heath, cap. 6. |
-| Entrega 6. Cuadratura, calibración y valor inicial | 3 | Burden et al., caps. 4–5; Heath, caps. 8–9; Boyce et al., cap. 2. |
-| Entrega 7. Integración y modelos con condición inicial | 3 | Sloughter, caps. 4 y 8; Heath, caps. 8–9; Boyce et al., cap. 2. |
-| Laboratorio 1. Calibración y raíces | 1–2 | Burden et al., cap. 2; Heath, cap. 5. |
-| Laboratorio 2. Optimización en una variable | 2 | Sloughter, cap. 3; Heath, cap. 6. |
-| Laboratorio 3. Cuadratura y EDO | 3 | Burden et al., caps. 4–5; Heath, caps. 8–9; Boyce et al., cap. 2. |
+::::{div}
+:class: academic-card
+
+**Entrega 1. Sucesiones, series y convergencia**
+
+**Unidad.** 1
+
+**Lecturas relacionadas.** Sloughter, cap. 1; Heath, cap. 1; MIT OpenCourseWare 18.330.
+::::
+
+::::{div}
+:class: academic-card
+
+**Entrega 2. Raíces e interpolación**
+
+**Unidad.** 1
+
+**Lecturas relacionadas.** Burden et al., caps. 2–3; Heath, caps. 5 y 7; Trefethen, caps. 2–3 y 5.
+::::
+
+::::{div}
+:class: academic-card
+
+**Entrega 3. Aproximaciones y raíces**
+
+**Unidad.** 2
+
+**Lecturas relacionadas.** Sloughter, cap. 3; Burden et al., cap. 2; Heath, cap. 5.
+::::
+
+::::{div}
+:class: academic-card
+
+**Entrega 4. Diferenciación numérica y optimización**
+
+**Unidad.** 2
+
+**Lecturas relacionadas.** Burden et al., cap. 4, §§4.1–4.2; Heath, caps. 6 y 8.
+::::
+
+::::{div}
+:class: academic-card
+
+**Entrega 5. Derivadas, aproximación y optimización**
+
+**Unidad.** 2
+
+**Lecturas relacionadas.** Sloughter, cap. 3; Heath, cap. 6.
+::::
+
+::::{div}
+:class: academic-card
+
+**Entrega 6. Cuadratura, calibración y valor inicial**
+
+**Unidad.** 3
+
+**Lecturas relacionadas.** Burden et al., caps. 4–5; Heath, caps. 8–9; Boyce et al., cap. 2.
+::::
+
+::::{div}
+:class: academic-card
+
+**Entrega 7. Integración y modelos con condición inicial**
+
+**Unidad.** 3
+
+**Lecturas relacionadas.** Sloughter, caps. 4 y 8; Heath, caps. 8–9; Boyce et al., cap. 2.
+::::
+
+::::{div}
+:class: academic-card
+
+**Laboratorio 1. Calibración y raíces**
+
+**Unidad.** 1–2
+
+**Lecturas relacionadas.** Burden et al., cap. 2; Heath, cap. 5.
+::::
+
+::::{div}
+:class: academic-card
+
+**Laboratorio 2. Optimización en una variable**
+
+**Unidad.** 2
+
+**Lecturas relacionadas.** Sloughter, cap. 3; Heath, cap. 6.
+::::
+
+::::{div}
+:class: academic-card
+
+**Laboratorio 3. Cuadratura y EDO**
+
+**Unidad.** 3
+
+**Lecturas relacionadas.** Burden et al., caps. 4–5; Heath, caps. 8–9; Boyce et al., cap. 2.
+::::
+
 
 Las referencias se presentan en formato APA (7.ª ed.). Las lecturas indicadas son secciones de consulta vinculadas con los temas del curso. La documentación de Python, NumPy, SciPy, Matplotlib, Jupyter y Google Colab respalda el uso de las herramientas computacionales.

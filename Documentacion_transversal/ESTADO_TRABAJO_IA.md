@@ -1,5 +1,9 @@
 # Estado de trabajo: Matemáticas Aplicadas I–IV
 
+## Presentación y navegación de los cursos
+
+Se integraron resultados y licencia en las portadas de los cuatro cursos. La cabecera enlaza al menú de cursos y Recursos digitales ofrece acceso al índice SIP y a los videos disponibles. Los calendarios, la organización curricular y los mapas de lecturas usan bloques adaptables con estilos compartidos. Los cuatro sitios MyST se compilaron con la ruta base de Pages.
+
 **Actualizado:** 2026-12-20
 **Base:** rama `master`; barrido editorial global de contenido completado localmente.
 
