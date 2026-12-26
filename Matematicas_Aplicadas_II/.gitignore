@@ -32,3 +32,4 @@ outputs/
 *.html
 *.pdf
 !02_Recursos_digitales/Simuladores_y_herramientas/*.html
+!02_Recursos_digitales/Simuladores_y_herramientas/SIP/*.html
