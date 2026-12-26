@@ -5,6 +5,7 @@ project:
   title: Matemáticas Aplicadas I
   description: Material interactivo y reproducible para el curso Matemáticas Aplicadas I de la Universidad Icesi.
   exclude:
+    - "02_Recursos_digitales/Simuladores_y_herramientas/README.md"
     - "Paquete_Docente/**"
     - "05_Documentacion_y_archivo/_archivo/**"
     - "05_Documentacion_y_archivo/_paquetes_fuente/**"
@@ -30,7 +31,6 @@ project:
     - file: LICENCIA_Y_CREDITOS.md
     - file: 01_Resultados_de_aprendizaje/README.md
     - file: 02_Recursos_digitales/README.md
-    - file: 02_Recursos_digitales/Simuladores_y_herramientas/README.md
     - title: Calendario y lecturas
       children:
         - file: 04_Evaluacion_de_resultados/Calendario_academico.md

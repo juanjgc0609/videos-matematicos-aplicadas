@@ -110,3 +110,7 @@ La validación estructural comprobó los 54 propietarios únicos, recursos local
 ## Índices de los SIP
 
 Se generó un índice ejecutable por simulador y un catálogo por curso ordenado por unidad y cuaderno. Los enlaces de los cuadernos apuntan a las URL publicadas de los índices para evitar que MyST separe los HTML de sus recursos. Se comprobaron los 54 índices en Chromium local con gráfica visible. La verificación de publicación se realiza con `arquitectura_digital_i_iv/verificar_navegacion_sip.py`.
+
+## Actualización de SIP I–IV
+
+Se integraron I v14 y II–IV v6, incluidos sus recursos de guía. Los índices recuperan el diseño azul de los paquetes y muestran unidad, cuaderno y tema. La navegación MyST conserva una sola entrada de Recursos digitales, cuyo enlace abre el índice del curso. Se comprobaron los 54 índices y sus gráficas en Chromium.

@@ -11,7 +11,7 @@ const tex=s=>{s=String(s);if(s.includes('$'))return T(s);if(/^(?!x\^)[A-Za-zÁÉ
 /* ───── estructura ───── */
 const P={},st={};sim.controls.forEach(c=>P[c.id]=c.value);sim.init?.(st);
 const i0=SEQ.indexOf(name),link=(k,t)=>SEQ[k]?`<a href="${SEQ[k]}/index.html" title="${SIMS[SEQ[k]].title}">${t}</a>`:'';
-el('header','top',`<a href="index.html">‹ Simuladores</a><h1>${sim.title}</h1><p>${document.body.dataset.owner ? document.body.dataset.owner + " · " : ""}${sim.short}</p><nav>${link(i0-1,'‹ Anterior')}${link(i0+1,'Siguiente ›')}</nav>`,document.body);
+el('header','top',`<a href="index.html">‹ Simuladores</a><h1>${sim.title}</h1><p>${document.body.dataset.owner ? document.body.dataset.owner + " · " : ""}${T(sim.short)}</p><nav>${link(i0-1,'‹ Anterior')}${link(i0+1,'Siguiente ›')}</nav>`,document.body);
 const board=el('main','board',null,document.body),stage=el('section','stage',null,board),side=el('aside','side',null,board);
 const view=el('div','view',null,stage),vhead=el('div','vhead',null,view),vtabs=el('div','tabs',null,vhead),tools=el('div','tools',null,vhead),cap=el('div','cap',null,view),panes=el('div','panes',null,view),bar=el('div','bar',null,view),values=el('div','values',null,stage);
 vtabs.setAttribute('role','tablist');values.setAttribute('aria-live','polite');
@@ -53,15 +53,16 @@ function show(i){cur=i;const o=views[i];views.forEach(x=>{x.pane.classList.toggl
  const keys=(o.v.legend||o.lab?.legend||[]).map(([c,l,k])=>`<span><i class="${k||''}" style="--k:${c}"></i>${T(l)}</span>`).join('');
  cap.innerHTML=o.v.table?'':`<p>${T(o.v.note||o.lab?.note||'')}</p><div class="keys">${keys}</div>`;
  update()}
-st.follow=!!sim.follow;
+st.follow=false;
 
 /* ───── cálculo y dibujo ───── */
 function update(){const d=sim.calc(P,st),o=views[cur];sync();
+ const G_=window.GUIA?.[name];if(G_?.el&&!G_.done&&!labBox.offsetParent){let ok=false;try{ok=!!G_.ok(P,d,st)}catch{}if(ok){G_.done=true;G_.el.classList.add('ok');G_.el.querySelector('i').textContent='★'}}
  let vals,msg;
  if(o.lab){o.lab.draw();vals=o.lab.values();msg=o.lab.msg()}else{vals=sim.values(d,P,st);msg=sim.msg(d,P,st);
   if(o.v.canvas)paint(o);else if(o.v.table){const[head,rows]=o.v.table(d,P,st);o.pane.innerHTML=rows.length?`<table><thead><tr>${head.map(h=>`<th>${T(h)}</th>`).join('')}</tr></thead><tbody>${rows.map(r=>`<tr>${r.map(c=>`<td data-v="${c.replace(/"/g,'&quot;')}">${tex(c)}</td>`).join('')}</tr>`).join('')}</tbody></table>`:`<p class="empty">${name==='convergencia_error'?'Responde la pregunta para ver los datos.':'Todavía no hay filas. Usa el botón de paso o sube las iteraciones.'}</p>`}
   else{const sc=o.v.scene(d,P,st);sc.ylab??=o.v.ylab;sc.xlab??=o.v.xlab;sc.handles?.forEach(h=>{const f=h.drag;h.drag=(x,y)=>{stop();unpress();const r=f(x,y);r===undefined?update():apply(r,true)}});o.chart.follows=!!(sim.follow&&st.follow);if(sc.brush){const br=sc.brush,mv=br.move;sc.brush={...br,start:(...a)=>{const ok=br.start(...a);if(ok){stop();unpress()}return ok},move:(x,y)=>{mv(x,y);update()}}}
-  o.chart.set(sc)}}
+  M.usedHeat=false;o.chart.set(sc);let hb=tools.querySelector('.colores');if(M.usedHeat&&!hb){hb=btn(tools,'Colores',()=>{M.noHeat=!M.noHeat;update()},'colores');hb.title='Mostrar u ocultar el mapa de calor'}hb?.setAttribute('aria-pressed',!M.noHeat)}}
  values.innerHTML=vals.map(([l,v])=>`<div><span>${T(l)}</span><strong data-v="${v.replace(/"/g,'&quot;')}">${tex(v)}</strong></div>`).join('');values.dataset.n=vals.length;
  now.innerHTML=T(msg);
  liveNote.innerHTML=now.innerHTML}
@@ -96,7 +97,7 @@ function odeLab(pane){const R=String.raw,L=makeLab('deriv',pane),[top,low]=L.cha
 function makeLab(kind,pane){const integral=kind==='integral',a=integral?0:-8,b=integral?24:8,N=integral?961:801,H=(b-a)/(N-1),lo=integral?0:-12,hi=integral?60:12,va=integral?0:-4,vb=integral?10:4;
  const BLUE='#5cc0ee',AMB='#f5b544',GRN='#4fd1a1',VIO='#bda4f5',ROSE='#f58a9b',INK='#e3e9f4',DIM='#8b9ab8';
  const presets=integral?[['Modelo del equipo',t=>2+.5*t],['Constante',()=>4],['Pico a media jornada',t=>2+8*Math.exp(-((t-5)**2)/3)],['Sube y baja',t=>6+4*Math.sin(t)]]
-  :[['Seno',x=>2*Math.sin(x)],['Parábola',x=>.4*x*x-2],['Recta',x=>.7*x],['Con pico',x=>Math.abs(x)-1.5]];
+  :[...(name==='edo_campos'?[['Logística',x=>1.6*x*(1-x/3)]]:[]),['Seno',x=>2*Math.sin(x)],['Parábola',x=>.4*x*x-2],['Recta',x=>.7*x],['Con pico',x=>Math.abs(x)-1.5]];
  let tool='hill',touched=false,last=null,ys,ghost,snap,gx=null,gy=0,x0=integral?3:1,w=integral?1.2:.7,hist=[];
  const sample=f=>Float64Array.from({length:N},(_,i)=>f(a+i*H)),xs=i=>a+i*H;
  const at=(arr,x)=>{const u=Math.min(N-1,Math.max(0,(x-a)/H)),i=Math.min(N-2,Math.floor(u));return arr[i]+(arr[i+1]-arr[i])*(u-i)};
@@ -155,11 +156,12 @@ function buildQuiz(){pQ.innerHTML='';const list=sim.quiz||[];
  if(list.length>1||sim.free){const chips=el('div','cases',null,pQ);list.forEach((q,i)=>btn(chips,T(q.name||`Pregunta ${i+1}`),()=>pick(i)).setAttribute('aria-pressed',item===i));
   if(sim.free)btn(chips,'Sin pregunta',()=>{item=-1;sim.free(st);buildQuiz();update()}).setAttribute('aria-pressed',item===-1)}
  const q=list[item];if(!q){el('p','hint','Modo libre: mueve los controles o arrastra los puntos.',pQ);return}
- const ans=[];let tries=0;q.parts.forEach((part,k)=>{const f=el('fieldset',null,`<legend>${T(part.q)}</legend>`,pQ);part.opts.forEach((o,j)=>{const l=el('label',null,`<input type="radio" name="q${k}"><span>${T(o)}</span>`,f);l.firstChild.onchange=()=>{ans[k]=j;go.disabled=ans.filter(v=>v!==undefined).length<q.parts.length;fb.innerHTML=''}})});
- const go=btn(pQ,'Responder',()=>{let ok,text;if(q.check)[ok,text]=q.check(ans,P,sim.calc(P,st));else{ok=ans[0]===q.right;text=ok?q.ok:q.hints?q.hints[Math.min(tries++,q.hints.length-1)]:q.ok}
+ if(q.set)btn(pQ,'Ver este caso en la gráfica',()=>{stop();unpress();sim.onItem?.(st);resetViews();apply(q.set,true)},'mas');
+ const ans=[];let tries=0;q.parts.forEach((part,k)=>{const f=el('fieldset',null,`<legend>${T(part.q)}</legend>`,pQ);part.opts.map((o,j)=>[o,j]).sort(()=>Math.random()-.5).forEach(([o,j])=>{const l=el('label',null,`<input type="radio" name="q${k}"><span>${T(o)}</span>`,f);l.firstChild.onchange=()=>{ans[k]=j;go.disabled=ans.filter(v=>v!==undefined).length<q.parts.length;fb.innerHTML=''}})});
+ const go=btn(pQ,'Responder',()=>{let ok,text;if(q.check)[ok,text]=q.check(ans,P,sim.calc(P,st));else{ok=ans[0]===q.right;text=ok?(q.ok||'Correcto.'):q.hints?q.hints[Math.min(tries++,q.hints.length-1)]:q.pista||'Cambia los valores en la gráfica, observa qué pasa y vuelve a responder.'}
    fb.className='feedback '+(ok?'ok':'no');fb.innerHTML=`<b>${ok?'Sí.':'No todavía.'}</b> ${T(text)}`;
    if(sim.onAnswer){const r=sim.onAnswer(st);update();if(r==='play'){stop();play()}}},'ask');go.disabled=true;const fb=el('p','feedback',null,pQ);fb.setAttribute('role','status')}
-function pick(i){item=i;stop();const q=sim.quiz[i];if(q.set){Object.assign(P,q.set)}sim.onItem?.(st);resetViews();buildQuiz();update()}
+function pick(i){item=i;stop();const q=sim.quiz[i];sim.onItem?.(st);resetViews();if(q.set){stop();unpress();apply(q.set,true)}buildQuiz();update()}
 buildQuiz();
 
 /* ───── Notas ───── */
@@ -171,6 +173,16 @@ el('p','hint','Arrastra los puntos marcados con un aro. Arrastra el fondo para m
 /* estado compartible por la dirección */
 if(name==='convergencia_error'){const h=location.hash.match(/^#x-(\d+)-a-(\d+)-n-(\d+)-t-(\d+)$/);if(h){apply({x0:h[1]/1000,alpha:h[2]/100,K:+h[3],tol:Number('1e-'+ +h[4])},false);st.shown=true;st.n=P.K;st.first=null;item=-1;buildQuiz()}}
 openSide(st.first==='quiz'?1:0);if(st.first!=='quiz'&&sim.quiz?.length)sbtn[1].classList.add('dot');
+/* guía, palabras y controles plegables */
+const guia=window.GUIA?.[name];
+if(guia){const box=el('div','guia',null,null);pEx.prepend(box);el('p','idea',T(guia.idea),box);el('p','prueba',`<b>Prueba:</b> ${T(guia.prueba)} <b>¿Qué cambió y por qué?</b>`,box);
+ if(guia.reto&&guia.ok){guia.el=el('p','reto',`<i>☆</i> <span><b>Reto:</b> ${T(guia.reto)}</span>`,box);guia.el.setAttribute('role','status')}}
+pEx.append(pEx.querySelector('.eq'));
+const plegados=(window.PLEGADOS?.[name]||[]).map(id=>widgets[id]?.i?.parentElement||widgets[id]?.buttons?.[0]?.[1].closest('.control')).filter(Boolean);
+if(plegados.length){plegados.forEach(e=>e.classList.add('extra'));const b=btn(simBox,'Más controles',()=>{const on=simBox.classList.toggle('todos');b.textContent=on?'Menos controles':'Más controles';b.setAttribute('aria-expanded',on)},'mas');b.setAttribute('aria-expanded','false')}
+const glos=el('details','palabras','<summary>¿Qué significan las palabras?</summary>',pEx),dl=el('dl',null,null,glos);
+function palabras(){const t=(document.querySelector('.board').textContent+document.querySelector('.top').textContent).toLowerCase();dl.innerHTML=(window.PALABRAS||[]).filter(([re])=>new RegExp(re,'i').test(t)).map(([,w,d])=>`<dt>${w}</dt><dd>${d}</dd>`).join('');glos.hidden=!dl.innerHTML}
+glos.addEventListener('toggle',()=>glos.open&&palabras());
 show(0);
 document.fonts.ready.then(update);
 })();

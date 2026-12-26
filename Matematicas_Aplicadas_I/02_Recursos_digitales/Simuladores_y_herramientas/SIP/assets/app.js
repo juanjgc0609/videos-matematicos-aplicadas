@@ -30,7 +30,7 @@ function slider(par,label,min,max,step,value,oninput){const box=el('div','contro
 sim.controls.forEach(c=>{if(c.options){const box=el('div','control',`<label><span>${T(c.label)}</span></label>`,simBox),g=el('div','seg',null,box);g.dataset.id=c.id;
   widgets[c.id]={c,buttons:c.options.map(([v,l])=>{const b=btn(g,T(l),()=>{stop();unpress();apply({[c.id]:v},true)});b.dataset.v=v;return[v,b]})}}
  else{const w=slider(simBox,c.label,c.min,c.max,c.step,c.value,v=>{stop();unpress();apply({[c.id]:v},true)});w.i.dataset.id=c.id;widgets[c.id]={c,...w}}});
-function sync(){for(const{c,i,out,buttons}of Object.values(widgets)){if(buttons)buttons.forEach(([v,b])=>b.setAttribute('aria-pressed',v===P[c.id]));else{if(+i.value!==P[c.id])i.value=P[c.id];out.innerHTML=K(String(c.fmt(P[c.id])))}}}
+function sync(){for(const{c,i,out,buttons}of Object.values(widgets)){if(buttons)buttons.forEach(([v,b])=>b.setAttribute('aria-pressed',v===P[c.id]));else{i.parentElement.hidden=!!c.show&&!c.show(P);if(+i.value!==P[c.id])i.value=P[c.id];out.innerHTML=K(String(c.fmt(P[c.id])))}}}
 /* cambia parámetros: ajusta al rango y al paso de cada control */
 function apply(obj,edit){for(let[id,v]of Object.entries(obj||{})){const c=widgets[id]?.c;if(!c)continue;
   if(c.options){const o=c.options.find(o=>o[0]==v);if(!o)continue;v=o[0]}else if(edit!=='raw'){if(!Number.isFinite(+v))continue;const dec=(String(c.step).split('.')[1]||'').length;v=Math.min(c.max,Math.max(c.min,+(c.min+Math.round((v-c.min)/c.step)*c.step).toFixed(dec)))}
@@ -50,14 +50,15 @@ function show(i){cur=i;const o=views[i];views.forEach(x=>{x.pane.classList.toggl
  const keys=(o.v.legend||o.lab?.legend||[]).map(([c,l,k])=>`<span><i class="${k||''}" style="--k:${c}"></i>${T(l)}</span>`).join('');
  cap.innerHTML=o.v.table?'':`<p>${T(o.v.note||o.lab?.note||'')}</p><div class="keys">${keys}</div>`;
  update()}
-st.follow=!!sim.follow;
+st.follow=false;
 
 /* ───── cálculo y dibujo ───── */
 function update(){const d=sim.calc(P,st),o=views[cur];sync();
+ const G_=window.GUIA?.[name];if(G_?.el&&!G_.done&&!labBox.offsetParent){let ok=false;try{ok=!!G_.ok(P,d,st)}catch{}if(ok){G_.done=true;G_.el.classList.add('ok');G_.el.querySelector('i').textContent='★'}}
  let vals,msg;
  if(o.lab){o.lab.draw();vals=o.lab.values();msg=o.lab.msg()}else{vals=sim.values(d,P,st);msg=sim.msg(d,P,st);
   if(o.v.table){const[head,rows]=o.v.table(d,P,st);o.pane.innerHTML=rows.length?`<table><thead><tr>${head.map(h=>`<th>${T(h)}</th>`).join('')}</tr></thead><tbody>${rows.map(r=>`<tr>${r.map(c=>`<td data-v="${c.replace(/"/g,'&quot;')}">${tex(c)}</td>`).join('')}</tr>`).join('')}</tbody></table>`:`<p class="empty">${name==='convergencia_error'?'Responde la pregunta para ver los datos.':'Todavía no hay filas. Usa el botón de paso o sube las iteraciones.'}</p>`}
-  else{const sc=o.v.scene(d,P,st);sc.ylab??=o.v.ylab;sc.xlab??=o.v.xlab;sc.handles?.forEach(h=>{const f=h.drag;h.drag=(x,y)=>{stop();unpress();const r=f(x,y);r===undefined?update():apply(r,true)}});o.chart.follows=!!(sim.follow&&st.follow);o.chart.set(sc)}}
+  else{const sc=o.v.scene(d,P,st);sc.ylab??=o.v.ylab;sc.xlab??=o.v.xlab;sc.handles?.forEach(h=>{const f=h.drag;h.drag=(x,y)=>{stop();unpress();const r=f(x,y);r===undefined?update():apply(r,true)}});o.chart.follows=!!(sim.follow&&st.follow);M.usedHeat=false;o.chart.set(sc);let hb=tools.querySelector('.colores');if(M.usedHeat&&!hb){hb=btn(tools,'Colores',()=>{M.noHeat=!M.noHeat;update()},'colores');hb.title='Mostrar u ocultar el mapa de calor'}hb?.setAttribute('aria-pressed',!M.noHeat)}}
  values.innerHTML=vals.map(([l,v])=>`<div><span>${T(l)}</span><strong data-v="${v.replace(/"/g,'&quot;')}">${tex(v)}</strong></div>`).join('');values.dataset.n=vals.length;
  now.innerHTML=T(msg);
  liveNote.innerHTML=now.innerHTML}
@@ -143,11 +144,12 @@ function buildQuiz(){pQ.innerHTML='';const list=sim.quiz||[];
  if(list.length>1||sim.free){const chips=el('div','cases',null,pQ);list.forEach((q,i)=>btn(chips,T(q.name||`Pregunta ${i+1}`),()=>pick(i)).setAttribute('aria-pressed',item===i));
   if(sim.free)btn(chips,'Sin pregunta',()=>{item=-1;sim.free(st);buildQuiz();update()}).setAttribute('aria-pressed',item===-1)}
  const q=list[item];if(!q){el('p','hint','Modo libre: mueve los controles o arrastra los puntos.',pQ);return}
- const ans=[];let tries=0;q.parts.forEach((part,k)=>{const f=el('fieldset',null,`<legend>${T(part.q)}</legend>`,pQ);part.opts.forEach((o,j)=>{const l=el('label',null,`<input type="radio" name="q${k}"><span>${T(o)}</span>`,f);l.firstChild.onchange=()=>{ans[k]=j;go.disabled=ans.filter(v=>v!==undefined).length<q.parts.length;fb.innerHTML=''}})});
- const go=btn(pQ,'Responder',()=>{let ok,text;if(q.check)[ok,text]=q.check(ans,P,sim.calc(P,st));else{ok=ans[0]===q.right;text=ok?q.ok:q.hints?q.hints[Math.min(tries++,q.hints.length-1)]:q.ok}
+ if(q.set)btn(pQ,'Ver este caso en la gráfica',()=>{stop();unpress();sim.onItem?.(st);resetViews();apply(q.set,true)},'mas');
+ const ans=[];let tries=0;q.parts.forEach((part,k)=>{const f=el('fieldset',null,`<legend>${T(part.q)}</legend>`,pQ);part.opts.map((o,j)=>[o,j]).sort(()=>Math.random()-.5).forEach(([o,j])=>{const l=el('label',null,`<input type="radio" name="q${k}"><span>${T(o)}</span>`,f);l.firstChild.onchange=()=>{ans[k]=j;go.disabled=ans.filter(v=>v!==undefined).length<q.parts.length;fb.innerHTML=''}})});
+ const go=btn(pQ,'Responder',()=>{let ok,text;if(q.check)[ok,text]=q.check(ans,P,sim.calc(P,st));else{ok=ans[0]===q.right;text=ok?(q.ok||'Correcto.'):q.hints?q.hints[Math.min(tries++,q.hints.length-1)]:q.pista||'Cambia los valores en la gráfica, observa qué pasa y vuelve a responder.'}
    fb.className='feedback '+(ok?'ok':'no');fb.innerHTML=`<b>${ok?'Sí.':'No todavía.'}</b> ${T(text)}`;
    if(sim.onAnswer){const r=sim.onAnswer(st);update();if(r==='play'){stop();play()}}},'ask');go.disabled=true;const fb=el('p','feedback',null,pQ);fb.setAttribute('role','status')}
-function pick(i){item=i;stop();const q=sim.quiz[i];if(q.set){Object.assign(P,q.set)}sim.onItem?.(st);resetViews();buildQuiz();update()}
+function pick(i){item=i;stop();const q=sim.quiz[i];sim.onItem?.(st);resetViews();if(q.set){stop();unpress();apply(q.set,true)}buildQuiz();update()}
 buildQuiz();
 
 /* ───── Notas ───── */
@@ -159,6 +161,16 @@ el('p','hint','Arrastra los puntos marcados con un aro. Arrastra el fondo para m
 /* estado compartible por la dirección */
 if(name==='convergencia_error'){const h=location.hash.match(/^#x-(\d+)-a-(\d+)-n-(\d+)-t-(\d+)$/);if(h){apply({x0:h[1]/1000,alpha:h[2]/100,K:+h[3],tol:Number('1e-'+ +h[4])},false);st.shown=true;st.n=P.K;st.first=null;item=-1;buildQuiz()}}
 openSide(st.first==='quiz'?1:0);if(st.first!=='quiz'&&sim.quiz?.length)sbtn[1].classList.add('dot');
+/* guía, palabras y controles plegables */
+const guia=window.GUIA?.[name];
+if(guia){const box=el('div','guia',null,null);pEx.prepend(box);el('p','idea',T(guia.idea),box);el('p','prueba',`<b>Prueba:</b> ${T(guia.prueba)} <b>¿Qué cambió y por qué?</b>`,box);
+ if(guia.reto&&guia.ok){guia.el=el('p','reto',`<i>☆</i> <span><b>Reto:</b> ${T(guia.reto)}</span>`,box);guia.el.setAttribute('role','status')}}
+pEx.append(pEx.querySelector('.eq'));
+const plegados=(window.PLEGADOS?.[name]||[]).map(id=>widgets[id]?.i?.parentElement||widgets[id]?.buttons?.[0]?.[1].closest('.control')).filter(Boolean);
+if(plegados.length){plegados.forEach(e=>e.classList.add('extra'));const b=btn(simBox,'Más controles',()=>{const on=simBox.classList.toggle('todos');b.textContent=on?'Menos controles':'Más controles';b.setAttribute('aria-expanded',on)},'mas');b.setAttribute('aria-expanded','false')}
+const glos=el('details','palabras','<summary>¿Qué significan las palabras?</summary>',pEx),dl=el('dl',null,null,glos);
+function palabras(){const t=(document.querySelector('.board').textContent+document.querySelector('.top').textContent).toLowerCase();dl.innerHTML=(window.PALABRAS||[]).filter(([re])=>new RegExp(re,'i').test(t)).map(([,w,d])=>`<dt>${w}</dt><dd>${d}</dd>`).join('');glos.hidden=!dl.innerHTML}
+glos.addEventListener('toggle',()=>glos.open&&palabras());
 show(0);
 document.fonts.ready.then(update);
 })();

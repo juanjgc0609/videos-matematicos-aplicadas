@@ -1,5 +1,5 @@
 # Recursos digitales
 
-Los simuladores se presentan en el orden del curso y cada uno se asocia a un solo cuaderno. Los videos conceptuales se integran directamente en los temas que explican.
+Los videos conceptuales acompañan a los cuadernos del curso. Los simuladores permiten explorar los modelos en el orden de aprendizaje.
 
-[Consultar simuladores interactivos](Simuladores_y_herramientas/README.md)
+[Ir a los simuladores interactivos](https://juanjgc0609.github.io/videos-matematicos-aplicadas/Matematicas_Aplicadas_II/simuladores/SIP/index.html)

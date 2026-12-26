@@ -6,7 +6,7 @@ const rk=(F,u,T,h)=>{const n=Math.ceil(T/h-1e-9);h=T/n;const o=[[0,...u]],add=(a
 const upto=(o,t)=>o.filter(r=>r[0]<=t+1e-9),pts=(o,i,j)=>o.map(r=>[r[i],r[j]]),last=o=>o[o.length-1];
 const run=(a,o,i,j,c,t,x)=>{a.poly(pts(o,i,j),c,{w:1.2,dash:'3 5'});const u=upto(o,t);a.poly(pts(u,i,j),c,x);const p=last(u);a.dot(p[i],p[j],c,5)};
 const view=(tab,xlab,ylab,note,legend,x,y,draw,extra)=>({tab,xlab,ylab,note,legend,scene:(d,p,st)=>({x:x(d,p),y:y(d,p),draw:a=>draw(a,d,p),...(extra?extra(d,p):{})})});
-const add=(k,o,T,q,note)=>{if(T){o.controls.push(C('t',R`Tiempo $t$`,0,T,T/100,T));o.anim=['t',0,T,T/100];o.delay=50}o.quiz=[{parts:[{q:q[0],opts:q[1]}],right:q[2],ok:q[3]}];o.notes=[note];S[k]=o};
+const add=(k,o,T,q,note)=>{if(T){o.controls.push(C('t',R`Tiempo $t$`,0,T,T/200,T));o.anim=['t',0,T,T/200];o.delay=33}o.quiz=[{parts:[{q:q[0],opts:q[1]}],right:q[2],ok:q[3]}];o.notes=[note];S[k]=o};
 const k=v=>()=>v;
 
 add('edo_campos',{title:'Campos de direcciones',short:'Cada condición inicial elige una trayectoria.',eq:[R`y'=r\,y\left(1-\dfrac{y}{K}\right)`],
@@ -30,7 +30,7 @@ msg:({r},p)=>`Energía final de Euler: $${f(last(r[0])[1]**2+last(r[0])[2]**2,4)
 ['¿Qué le pasa a la energía con Euler explícito?',['Aumenta en cada paso','Se conserva','Disminuye'],0,R`Cada paso la multiplica por $1+h^2$.`],'Reduce $h$ a la mitad y mira cuánto baja cada error.');
 
 const pend=(p,lin)=>rk(([x,w])=>[w,-p.c*w-(lin?x:Math.sin(x))],[p.th,0],12,.02);
-add('linealizacion',{title:'Péndulo y su linealización',short:'¿Hasta qué ángulo sirve sin θ ≈ θ?',eq:[R`\theta''+c\,\theta'+\sin\theta=0`,R`\sin\theta\approx\theta`],
+add('linealizacion',{title:'Péndulo y su linealización',short:'¿Hasta qué ángulo sirve $\\sin\\theta\\approx\\theta$?',eq:[R`\theta''+c\,\theta'+\sin\theta=0`,R`\sin\theta\approx\theta`],
 controls:[C('th',R`Ángulo $\theta_0$`,.1,2.8,.05,1.2),C('c',R`Amortiguamiento $c$`,0,.8,.02,.1)],
 calc:p=>({n:pend(p),l:pend(p,true)}),
 views:[view('Ángulo','$t$',R`$\theta$`,'Observa cómo se desfasan las dos curvas.',[[B,'no lineal'],[A,'lineal']],k([0,12]),k([-3.1,3.1]),(a,{n,l},p)=>{run(a,n,0,1,B,p.t);run(a,l,0,1,A,p.t)}),
@@ -73,7 +73,7 @@ controls:[C('l',R`Rapidez $\lambda$`,3,80,1,20),C('h',R`Paso $h$`,.005,.25,.005,
 calc:p=>{const n=Math.ceil(3/p.h),h=3/n,g=p.m==='x'?1-p.l*h:1/(1+p.l*h);return{h,o:Array.from({length:n+1},(_,i)=>[i*h,g**i])}},
 views:[view('Modo rápido','$t$','$v$','La órbita naranja es la aproximación numérica.',[[B,'lenta $u$'],[G,'rápida $v$'],[A,'numérica']],k([0,3]),k([-1.3,1.3]),(a,{o},p)=>{a.fn(t=>t>=0?Math.exp(-t):NaN,B);a.fn(t=>t>=0?Math.exp(-p.l*t):NaN,G);const u=upto(o,p.t);a.poly(pts(u,0,1),A);u.forEach(r=>a.dot(r[0],r[1],A,3))})],
 values:({h,o},p)=>[[R`$h\lambda$`,f(h*p.l,2)],['Pasos',String(o.length-1)],['Error máximo',e(Math.max(...o.map(r=>Math.abs(r[1]-Math.exp(-p.l*r[0])))))]],
-msg:({h},p)=>p.m==='i'?'Implícito: estable con cualquier paso, aunque no siempre preciso.':h*p.l>2?'Inestable: la oscilación crece.':h*p.l>1?'Estable, pero oscila alrededor de cero.':'Estable y sin oscilaciones.'},3,
+msg:({h},p)=>p.m==='i'?'Implícito: estable con cualquier paso, aunque no siempre preciso.':h*p.l>2+1e-9?'Inestable: la oscilación crece.':h*p.l>2-1e-9?R`Justo en el límite $h\lambda=2$: la solución salta entre $1$ y $-1$ y nunca decae.`:h*p.l>1?'Estable, pero oscila alrededor de cero.':'Estable y sin oscilaciones.'},3,
 [R`Con $\lambda=40$, ¿qué paso explícito es estable?`,[R`$h=0.04$`,R`$h=0.06$`,R`$h=0.1$`],0,R`Se necesita $h<2/40=0.05$.`],'Estabilidad y precisión son cosas distintas.');
 
 const ts=[0,1,2,3,4,5,6,7],tr=t=>100/(1+9*Math.exp(-.65*t)),obs=ts.map((t,i)=>tr(t)+[0,.8,-1.4,1.8,-1.6,1.4,-.9,.5][i]),val=[[8,tr(8)-.7],[9,tr(9)+1.2]];
@@ -90,7 +90,7 @@ msg:k('Los puntos morados no intervienen en el ajuste.')},0,
 ['¿Qué indica un residuo con signo constante en un tramo?',['Ruido puro','Un sesgo del modelo o de los parámetros','Ajuste perfecto'],1,'Un buen ajuste deja residuos sin patrón.'],'Los datos son sintéticos, con perturbaciones fijas.');
 const two=(name,title,short,eq,ctr,F,x0,T,def,q,note,msg,extra=[])=>{add(name,{title,short,eq,controls:ctr,
 calc:p=>({o:rk(F(p),x0(p),T,.01)}),
-views:[view('Plano de fase','$x$','$y$','Arrastra el punto inicial: la trayectoria responde.',[[B,'trayectoria'],[A,'inicio','dot']],k([-3,3]),k([-3,3]),(a,{o},p)=>{for(let x=-2.75;x<3;x+=.5)for(let y=-2.75;y<3;y+=.5){const[u,v]=F(p)([x,y]),m=Math.hypot(u,v)||1;a.line(x,y,x+.17*u/m,y+.17*v/m,D,{op:.6});a.dot(x+.17*u/m,y+.17*v/m,D,1.5)}run(a,o,1,2,B,p.t);a.dot(p.x0,p.y0,A,7)},(d,p)=>({equal:true,handles:[{x:p.x0,y:p.y0,c:A,drag:(x,y)=>({x0:x,y0:y})}]})),
+views:[view('Plano de fase','$x$','$y$','Arrastra el punto inicial: la trayectoria responde.',[[B,'trayectoria'],[A,'inicio','dot']],k([-3,3]),k([-3,3]),(a,{o},p)=>{const stp=Math.max(.5,(a.xr[1]-a.xr[0])/26);for(let x=Math.ceil(a.xr[0]/stp)*stp+stp/2;x<a.xr[1];x+=stp)for(let y=Math.ceil(a.yr[0]/stp)*stp;y<a.yr[1];y+=stp){const[u,v]=F(p)([x,y]),m=Math.hypot(u,v)||1;a.line(x,y,x+.34*stp*u/m,y+.34*stp*v/m,D,{op:.6});a.dot(x+.34*stp*u/m,y+.34*stp*v/m,D,1.5)}run(a,o,1,2,B,p.t);a.dot(p.x0,p.y0,A,7)},(d,p)=>({equal:true,handles:[{x:p.x0,y:p.y0,c:A,drag:(x,y)=>({x0:x,y0:y})}]})),
 view('En el tiempo','$t$','$x,\\;y$','Cómo cambia cada componente.',[[G,'$x(t)$'],[V,'$y(t)$']],k([0,T]),({o},p)=>{const m=Math.max(1,...upto(o,p.t).flatMap(r=>[Math.abs(r[1]),Math.abs(r[2])]));return[-1.15*m,1.15*m]},(a,{o},p)=>{run(a,o,0,1,G,p.t);run(a,o,0,2,V,p.t)}),...extra],
 values:({o},p)=>{const r=last(upto(o,p.t));return[['$x(t)$',f(r[1])],['$y(t)$',f(r[2])],[R`$\lVert X(t)\rVert$`,f(Math.hypot(r[1],r[2]))]]},msg},T,q,note);S[name].controls.at(-1).value=def};
 const xy=(a,b,m)=>[C('x0',R`Inicial $x_0$`,-m,m,.05,a),C('y0',R`Inicial $y_0$`,-m,m,.05,b)],X0=p=>[p.x0,p.y0],Q0=['',[''],0,''];
@@ -221,13 +221,13 @@ S.edo_campos.eq.push(String.raw`\text{Al deformar: }y'=f(y)`);
 {const R=String.raw,cl=(v,a,b)=>Math.min(b,Math.max(a,v)),at=(o,t)=>last(upto(o,t)),H=(i,n)=>{const v=Math.sin(i*n)*43758.5;return v-Math.floor(v)};
 const dot=(g,x,y,r,c)=>{g.fillStyle=c;g.beginPath();g.arc(x,y,r,0,7);g.fill()},box=(g,x,y,w,h,c)=>{g.fillStyle=c;g.fillRect(x,y,w,h)},txt=(g,s,x,y,c=I)=>{g.fillStyle=c;g.font='14px Inter,system-ui';g.textAlign='center';g.fillText(s,x,y)};
 const scene=(n,tab,note,canvas,drag)=>S[n].views.push({tab,note,drag,text:t=>{note=t},canvas:(g,w,h,d,p)=>{canvas(g,w,h,d,p);const L=[''];for(const word of note.split(' ')){g.font='13px Inter,system-ui';if(g.measureText(L.at(-1)+word).width>w-30)L.push('');L[L.length-1]+=word+' '}if(innerWidth>700)L.forEach((l,i)=>{box(g,w/2-g.measureText(l).width/2-6,6+i*19,g.measureText(l).width+12,19,'#111827dd');g.textAlign='center';g.fillStyle=I;g.fillText(l,w/2,20+i*19)})}});
-const crowd=(g,cx,cy,r,n,c,seed,t=0,tri)=>{for(let i=0;i<n;i++){const q=Math.sqrt(H(i+1,seed))*(r-8),an=H(i+1,seed+7)*7+Math.sin(t*2+i)*.08,x=cx+q*Math.cos(an),y=cy+q*Math.sin(an);if(tri){g.fillStyle=c;g.beginPath();g.moveTo(x,y-7);g.lineTo(x+6,y+5);g.lineTo(x-6,y+5);g.fill()}else dot(g,x,y,4,c)}};
+const crowd=(g,cx,cy,r,n,c,seed,t=0,tri)=>{for(let i=0;i<n;i++){const q=Math.sqrt(H(i+1,seed))*(r-8),an=H(i+1,seed+7)*7,x=cx+q*Math.cos(an),y=cy+q*Math.sin(an);if(tri){g.fillStyle=c;g.beginPath();g.moveTo(x,y-7);g.lineTo(x+6,y+5);g.lineTo(x-6,y+5);g.fill()}else dot(g,x,y,4,c)}};
 const bars=(g,w,h,list)=>{const m=Math.max(1e-12,...list.map(q=>q[1])),s=w/list.length;list.forEach(([l,v,c,rel],i)=>{const z=(rel??v/m)*(h-120);box(g,i*s+s*.25,h-45-z,s*.5,z,c);txt(g,l,i*s+s/2,h-20);txt(g,Math.abs(v)>=.001?String(+v.toPrecision(3)):v.toExponential(1),i*s+s/2,Math.max(58,h-52-z))})};
 
 const dish=(n,y,max,cap)=>scene(n,'Cultivo','Cada punto representa parte de la población. Anima para verla cambiar.',(g,w,h,d,p)=>{const r=Math.min(w,h)*.44,v=y(d,p),f_=cl(v/max,0,1);dot(g,w/2,h/2,r,'#1c2742');g.strokeStyle=cap?G:D;g.lineWidth=3;g.setLineDash(cap?[8,6]:[]);g.beginPath();g.arc(w/2,h/2,cap?r*Math.sqrt(p.K/max):r,0,7);g.stroke();g.setLineDash([]);crowd(g,w/2,h/2,r*Math.sqrt(f_),Math.round(600*f_),B,3,p.t)});
 dish('edo_campos',(d,p)=>d.y(p.t),160,true);dish('problema_valor_inicial',(d,p)=>d.y(p.t),60);
 
-scene('modelos_pvi','Taza y termómetro','Arrastra dentro del termómetro para fijar la temperatura inicial y anima.',(g,w,h,d,p)=>{const T=d.y(p.t),u=cl((T-5)/45,0,1),amb=cl((p.Ta-5)/45,0,1),cx=w*.35,base=h*.82;box(g,0,0,w,h,`rgba(${40+amb*120},60,${160-amb*120},.18)`);g.strokeStyle=I;g.lineWidth=4;g.strokeRect(cx-70,base-130,140,130);g.beginPath();g.arc(cx+70,base-65,32,-1.4,1.4);g.stroke();box(g,cx-66,base-110,132,106,`rgb(${70+u*180},${110},${220-u*180})`);const steam=Math.max(0,T-p.Ta);for(let i=0;i<steam;i++)dot(g,cx-50+H(i,5)*100+Math.sin(p.t*3+i)*6,base-140-((H(i,9)*90+p.t*30)%90),3,'#d3dbe855');const x=w*.7,hh=h*.68,top=h*.1;box(g,x-12,top,24,hh,'#26324d');box(g,x-8,top+hh*(1-u),16,hh*u,O);dot(g,x,top+hh+16,22,O);box(g,x+16,top+hh*(1-amb),26,4,G);txt(g,'ambiente',x+74,top+hh*(1-amb)+5,G)},(x,y,p)=>({T0:Math.round(cl(5+45*(1-(y-.1)/.68),5,50)),t:0}));
+scene('modelos_pvi','Taza y termómetro','Arrastra dentro del termómetro para fijar la temperatura inicial y anima.',(g,w,h,d,p)=>{const T=d.y(p.t),u=cl((T-5)/45,0,1),amb=cl((p.Ta-5)/45,0,1),cx=w*.35,base=h*.82;box(g,0,0,w,h,`rgba(${40+amb*120},60,${160-amb*120},.18)`);g.strokeStyle=I;g.lineWidth=4;g.strokeRect(cx-70,base-130,140,130);g.beginPath();g.arc(cx+70,base-65,32,-1.4,1.4);g.stroke();box(g,cx-66,base-110,132,106,`rgb(${70+u*180},${110},${220-u*180})`);const steam=cl((T-p.Ta)/20,0,1);if(steam>.01){g.lineWidth=3;g.lineCap='round';g.strokeStyle=`rgba(211,219,232,${.55*steam})`;for(let k=-1;k<=1;k++){const x0=cx+k*36,y0=base-142;g.beginPath();g.moveTo(x0,y0);g.bezierCurveTo(x0-14,y0-24,x0+14,y0-42,x0,y0-30-44*steam);g.stroke()}}const x=w*.7,hh=h*.68,top=h*.1;box(g,x-12,top,24,hh,'#26324d');box(g,x-8,top+hh*(1-u),16,hh*u,O);dot(g,x,top+hh+16,22,O);box(g,x+16,top+hh*(1-amb),26,4,G);txt(g,'ambiente',x+74,top+hh*(1-amb)+5,G)},(x,y,p)=>({T0:Math.round(cl(5+45*(1-(y-.1)/.68),5,50)),t:0}));
 
 for(const n of['modelos_poblacionales','no_lineal'])scene(n,'Ecosistema','Puntos: presas. Triángulos: depredadores. Anima para ver el desfase.',(g,w,h,{o},p)=>{const r=Math.min(w,h)*.45,q=at(o,p.t),mx=Math.max(...o.map(v=>v[1])),my=Math.max(...o.map(v=>v[2]));dot(g,w/2,h/2,r,'#16322c');crowd(g,w/2,h/2,r,Math.round(180*q[1]/mx),G,2,p.t);crowd(g,w/2,h/2,r,Math.round(70*q[2]/my),O,11,p.t,true)});
 
@@ -273,10 +273,10 @@ add('calibracion_dinamica',1,(sc,d)=>put(sc,...ts.map((t,i)=>({x:t,y:d.m(t)-obs[
 /* vistas dibujadas: todas responden al dedo */
 const touch=(n,tab,note,drag)=>{const v=S[n].views.find(v=>v.tab===tab);v.note=note;v.drag=drag;v.text(note)};
 const up=(y,a,b)=>a+(b-a)*cl((.92-y)/.8,0,1),across=(x,a,b)=>a+(b-a)*cl((x-.05)/.9,0,1);
-touch('edo_campos','Cultivo','Arrastra: arriba o abajo cambia y₀; a los lados, el tiempo.',(x,y)=>({y0:up(y,2,150),t:across(x,0,10)}));
-touch('problema_valor_inicial','Cultivo','Arrastra: arriba o abajo cambia y₀; a los lados, el tiempo.',(x,y)=>({y0:up(y,.8,2.5),t:across(x,0,5)}));
+touch('edo_campos','Cultivo','Arrastra: arriba o abajo cambia $y_0$; a los lados, el tiempo.',(x,y)=>({y0:up(y,2,150),t:across(x,0,10)}));
+touch('problema_valor_inicial','Cultivo','Arrastra: arriba o abajo cambia $y_0$; a los lados, el tiempo.',(x,y)=>({y0:up(y,.8,2.5),t:across(x,0,5)}));
 touch('ecuaciones_lineales','Niveles','Arrastra: arriba o abajo cambia b; a los lados, el tiempo.',(x,y)=>({b:up(y,.1,2),t:across(x,0,8)}));
-touch('euler_vectorial','Energía','Arrastra: arriba o abajo cambia x₀; a los lados, el paso h.',(x,y)=>({x0:up(y,.1,1),h:across(x,.02,.5)}));
+touch('euler_vectorial','Energía','Arrastra: arriba o abajo cambia $x_0$; a los lados, el paso h.',(x,y)=>({x0:up(y,.1,1),h:across(x,.02,.5)}));
 touch('heun_rk4','Carrera de errores','Arrastra: a los lados cambia n; arriba o abajo, k. Escala logarítmica.',(x,y)=>({n:across(x,1,120),k:up(y,.2,4)}));
 touch('rigidez','Dos ritmos','Arrastra cada fila: arriba el tiempo, en medio λ, abajo el paso h.',(x,y)=>y<.375?{t:across(x,0,3)}:y<.625?{l:across(x,3,80)}:{h:across(x,.005,.25)});
 touch('calibracion_dinamica','Cuadrados del error','Arrastra: a los lados cambia r; arriba o abajo, K. Encoge los cuadrados.',(x,y)=>({r:across(x,.2,1.2),K:up(y,50,150)}));

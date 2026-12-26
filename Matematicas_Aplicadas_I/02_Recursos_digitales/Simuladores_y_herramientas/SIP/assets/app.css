@@ -108,3 +108,15 @@ thead th{position:sticky;top:0;background:var(--raise);font-weight:600}
 .bar .notice{align-self:center;font-size:.8rem;color:var(--amber);flex:1 1 200px}.bar .notice:empty{display:none}
 
 .labs>.cb{transform:translateY(-50%);font-size:.7rem;color:#e3e9f4;text-shadow:0 0 3px #0e1424}
+
+.guia{margin:0 0 10px;font-size:.84rem;line-height:1.45}.guia p{margin:0 0 5px}.guia .idea{font-weight:500;color:var(--ink)}.guia .prueba{border-left:2px solid var(--sky);padding-left:9px}.guia .prueba b{color:var(--sky);font-weight:600}
+.guia .reto{display:flex;gap:7px;border:1px dashed var(--line);border-radius:9px;padding:5px 9px;color:var(--muted)}.guia .reto i{font-style:normal;color:var(--amber)}.guia .reto.ok{border-color:var(--green);color:var(--ink)}.guia .reto.ok i{color:var(--green)}
+.control.extra{display:none}.todos .control.extra{display:block}.control.extra[hidden]{display:none}button.mas{width:100%;margin-bottom:9px;font-size:.76rem;background:var(--page)}
+.palabras{font-size:.8rem}.palabras dt{font-weight:600;margin-top:6px}.palabras dd{margin:0;color:var(--muted)}
+.cap{font-size:max(1em,12px)}.values>div>span,.keys{font-size:max(.76rem,12px)}
+@media(max-width:900px){
+.stage{display:contents}
+.view{order:1;position:sticky;top:0;z-index:20;height:43vh;min-height:300px;box-shadow:0 8px 14px #05081088}
+.side{order:2}.values{order:3}.cap p{display:none}.side .cases{margin-bottom:8px}.guia .idea,.guia .prueba{font-size:.8rem}}
+@media(max-width:900px){.view:has(.pane.lab.on){position:relative;height:640px}}
+.cases button,.seg button,.toolset button,.hint,.note{font-size:max(.76rem,12px)}

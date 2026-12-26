@@ -1,5 +1,5 @@
 # Recursos digitales
 
-Explora los conceptos del curso mediante aplicaciones interactivas. Los videos disponibles acompañan los cuadernos en los que se estudia cada tema.
+Los videos conceptuales acompañan a los cuadernos del curso. Los simuladores permiten explorar los modelos en el orden de aprendizaje.
 
-- [Abrir simuladores interactivos](Simuladores_y_herramientas/README.md)
+[Ir a los simuladores interactivos](https://juanjgc0609.github.io/videos-matematicos-aplicadas/Matematicas_Aplicadas_IV/simuladores/SIP/index.html)

@@ -84,7 +84,7 @@ class Chart{
    px:(x,y)=>[X(x),Y(y)]};
   api.contour=(f,L_,c='rgba(255,255,255,.45)',w_=1)=>{const n=80,x0=xa,y0=ya,dx=(xb-xa)/n,dy=(yb-ya)/n,z=Array.from({length:n+1},(_,i)=>Array.from({length:n+1},(_,j)=>f(x0+i*dx,y0+j*dy)));let d='';
    for(let i=0;i<n;i++)for(let j=0;j<n;j++){const q=[[0,0],[1,0],[1,1],[0,1]].map(([u,v])=>[x0+(i+u)*dx,y0+(j+v)*dy,z[i+u][j+v]]);for(const l of L_){const h=[];for(let k=0;k<4;k++){const a=q[k],b=q[(k+1)%4];if((a[2]-l)*(b[2]-l)<0){const t=(l-a[2])/(b[2]-a[2]);h.push([X(a[0]+t*(b[0]-a[0])),Y(a[1]+t*(b[1]-a[1]))])}}if(h.length>1)d+=`M${F(h[0][0])} ${F(h[0][1])}L${F(h[1][0])} ${F(h[1][1])}`}}if(d)path(d,c,{w:w_})};
-  api.heat=(f,o={})=>{g.heat=true;const nx=Math.max(2,Math.ceil(W/3)),ny=Math.max(2,Math.ceil(H/3)),v=new Float64Array(nx*ny),all=[];
+  api.heat=(f,o={})=>{window.M.usedHeat=true;if(window.M.noHeat)return;g.heat=true;const nx=Math.max(2,Math.ceil(W/3)),ny=Math.max(2,Math.ceil(H/3)),v=new Float64Array(nx*ny),all=[];
    for(let j=0;j<ny;j++)for(let i=0;i<nx;i++){const u=xa+(i+.5)/nx*(xb-xa),w=yb-(j+.5)/ny*(yb-ya),z=f(xlog?10**u:u,ylog?10**w:w);v[j*nx+i]=z;if(Number.isFinite(z))all.push(z)}
    if(!all.length)return;all.sort((a,b)=>a-b);const lo=o.lo??all[0],hi=o.hi??all[Math.floor((all.length-1)*(o.cut??.985))],span=hi-lo||1,
     warp=t=>o.scale==='log'?Math.log1p(60*t)/Math.log(61):o.scale==='sqrt'?Math.sqrt(t):t;

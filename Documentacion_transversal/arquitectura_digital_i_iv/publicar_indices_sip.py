@@ -54,8 +54,15 @@ def publicar(curso):
     js = re.sub(r"const SEQ=.*?;", "const SEQ=window.SIP_ORDER||Object.keys(SIMS);", js, count=1)
     js = js.replace('href="simulador_${SEQ[k]}.html"', 'href="${SEQ[k]}/index.html"')
     js = js.replace('<p>${sim.short}</p>', '<p>${document.body.dataset.owner ? document.body.dataset.owner + " · " : ""}${sim.short}</p>')
+    js = js.replace('<p>${T(sim.short)}</p>', '<p>${document.body.dataset.owner ? document.body.dataset.owner + " · " : ""}${T(sim.short)}</p>')
     app.write_text(js, encoding="utf-8")
 
+    fuente = Path(__file__).parent / "fuentes_sip" / f"{curso}_index.html"
+    diseno = fuente.read_text(encoding="utf-8")
+    fichas = dict((m[1], (m[2], m[3])) for m in re.finditer(
+        r'<a href="simulador_(\w+)\.html"><strong>(.*?)</strong><span class="d">(.*?)</span></a>', diseno))
+    if set(fichas) != existentes:
+        raise ValueError(f"{curso}: el índice original no coincide con los simuladores")
     partes = []
     unidad_anterior = None
     readme = ["# Simuladores interactivos", "", "Explore los simuladores en el orden de los cuadernos del curso.", "",
@@ -72,24 +79,26 @@ def publicar(curso):
         destino.write_text(pagina, encoding="utf-8")
         if unidad != unidad_anterior:
             if unidad_anterior is not None:
-                partes.append("</section>")
-            partes.append(f"<section><h2>Unidad {unidad}</h2>")
+                partes.append("</ul></section>")
+            partes.append(f"<section><h2>Unidad {unidad}</h2><ul>")
             readme.extend([f"## Unidad {unidad}", ""])
             unidad_anterior = unidad
-        partes.append(f'<article><h3>{html.escape(titulo)}</h3><p>{html.escape(nombre)}</p><a href="{identificador}/index.html">Abrir simulador</a></article>')
+        nombre_original, descripcion = fichas[identificador]
+        partes.append(f'<li><a href="{identificador}/index.html"><strong>{nombre_original}</strong>'
+                      f'<span class="cuaderno">{html.escape(titulo)}</span><span class="d">{descripcion}</span></a></li>')
         readme.append(f"- **{titulo}** — [{nombre}]({base}/{identificador}/index.html)")
-    partes.append("</section>")
-    catalogo = f'''<!doctype html>
-<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Simuladores · Matemáticas Aplicadas {curso}</title>
-<style>
-*{{box-sizing:border-box}}body{{margin:0;background:#f3f5fa;color:#182741;font:16px/1.55 system-ui,sans-serif}}
-main{{max-width:1100px;margin:auto;padding:32px 20px}}h1{{line-height:1.2;margin:0}}header{{border-bottom:3px solid #4756b8;padding-bottom:18px}}
-section{{margin:26px 0}}h2{{color:#34469c}}article{{background:white;border:1px solid #d6dcea;border-radius:10px;padding:16px;margin:10px 0}}
-h3,p{{margin:0 0 8px}}a{{color:#3045a8;font-weight:600}}a:focus-visible{{outline:3px solid #536bdf;outline-offset:3px}}
-</style></head><body><main><header><h1>Simuladores interactivos</h1><p>Matemáticas Aplicadas {curso}</p></header>
-<p>Explore cada recurso siguiendo el orden de los cuadernos.</p>
-{''.join(partes)}</main></body></html>'''
+    partes.append("</ul></section>")
+    # Conserva la composición, la tipografía y los colores del índice entregado.
+    catalogo = re.sub(r'<div class="temas">.*?(?=</main>)',
+                      lambda _: '<div class="temas">' + "".join(partes) + '</div>',
+                      diseno, count=1, flags=re.S)
+    catalogo = catalogo.replace("Agarra la gráfica y mira qué cambia.", "Simuladores interactivos · Orden de los cuadernos")
+    catalogo = catalogo.replace("</head>", """<style>
+body{background:radial-gradient(ellipse at top left,#172b50 0%,#0a0f1c 62%);min-height:100vh}
+.temas section{background:#111b30;border:1px solid var(--line);border-radius:12px;padding:16px}
+.temas span.cuaderno{display:block;color:var(--sky);font-size:.77rem;line-height:1.4;margin-top:3px}
+.temas a:focus-visible{outline:2px solid var(--sky);outline-offset:3px}
+</style></head>""")
     (sip / "index.html").write_text(catalogo, encoding="utf-8")
     (recursos / "README.md").write_text("\n".join(readme) + "\n", encoding="utf-8")
     print(curso, len(registros))

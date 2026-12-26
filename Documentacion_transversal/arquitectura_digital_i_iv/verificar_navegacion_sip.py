@@ -18,7 +18,7 @@ def verificar(base, ejecutable=None):
         for curso, esperado in (("I", 15), ("II", 11), ("III", 12), ("IV", 16)):
             raiz = f"{base.rstrip('/')}/Matematicas_Aplicadas_{curso}/simuladores/SIP/"
             pagina.goto(raiz + "index.html", wait_until="networkidle")
-            enlaces = pagina.locator('article a[href$="/index.html"]')
+            enlaces = pagina.locator('.temas a[href$="/index.html"]')
             urls = enlaces.evaluate_all("(elementos) => elementos.map(e => e.href)")
             if len(urls) != esperado or len(set(urls)) != esperado:
                 errores.append(f"{curso}: {len(urls)} enlaces, se esperaban {esperado}")
